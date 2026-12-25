@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,12 @@
               "key": "Skill_1003003_SkillDescribe",
               "raw": "菲比将手中的光辉凝聚为启明之镜，用力敲碎，造成<color=Light>衍射伤害</color>。\n·<color=Highlight>赦罪</color>状态：伤害倍率提升{0}。\n·<color=Highlight>告解</color>状态：为命中的目标附加{1}层<color=Highlight>【<te href=850008>光噪效应</te>】</color>。",
               "text": "菲比将手中的光辉凝聚为启明之镜，用力敲碎，造成衍射伤害。\n·赦罪状态：伤害倍率提升{0}。\n·告解状态：为命中的目标附加{1}层【光噪效应】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "255%",
+                "8"
+              ],
+              "rendered": "菲比将手中的光辉凝聚为启明之镜，用力敲碎，造成衍射伤害。\n·赦罪状态：伤害倍率提升255%。\n·告解状态：为命中的目标附加8层【光噪效应】。"
             },
             "技能简述": {
               "key": "Skill_1003003_SkillResume",
@@ -45,7 +50,12 @@
               "key": "Skill_1003003_SkillDescribe",
               "raw": "菲比将手中的光辉凝聚为启明之镜，用力敲碎，造成<color=Light>衍射伤害</color>。\n·<color=Highlight>赦罪</color>状态：伤害倍率提升{0}。\n·<color=Highlight>告解</color>状态：为命中的目标附加{1}层<color=Highlight>【<te href=850008>光噪效应</te>】</color>。",
               "text": "菲比将手中的光辉凝聚为启明之镜，用力敲碎，造成衍射伤害。\n·赦罪状态：伤害倍率提升{0}。\n·告解状态：为命中的目标附加{1}层【光噪效应】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "255%",
+                "8"
+              ],
+              "rendered": "菲比将手中的光辉凝聚为启明之镜，用力敲碎，造成衍射伤害。\n·赦罪状态：伤害倍率提升255%。\n·告解状态：为命中的目标附加8层【光噪效应】。"
             }
           }
         }

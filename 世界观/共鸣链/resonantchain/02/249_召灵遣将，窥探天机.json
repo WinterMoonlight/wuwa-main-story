@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_249_AttributesDescription",
               "raw": "<color=Highlight>【<te href=130703>五雷荡煞阵</te>】</color>持续期间，队伍中的角色生命值低于{0}时，立即回复{1}+{2}卜灵攻击的生命值，该效果每24秒可生效1次。",
               "text": "【五雷荡煞阵】持续期间，队伍中的角色生命值低于{0}时，立即回复{1}+{2}卜灵攻击的生命值，该效果每24秒可生效1次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "50%",
+                "350",
+                "150%"
+              ],
+              "rendered": "【五雷荡煞阵】持续期间，队伍中的角色生命值低于50%时，立即回复350+150%卜灵攻击的生命值，该效果每24秒可生效1次。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

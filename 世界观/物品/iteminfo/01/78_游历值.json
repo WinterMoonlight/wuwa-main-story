@@ -1,11 +1,11 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "items",
       "kind": "物品",
       "id": 78,
-      "title": "【名称待核】",
+      "title": "游历值",
       "source": {
         "file": "db_item.db",
         "table": "iteminfo",
@@ -26,8 +26,13 @@
             "名称": {
               "key": "ItemInfo_78Name",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "游历值",
+              "status": "recovered",
+              "evidence": {
+                "method": "key_variant",
+                "key": "ItemInfo_78_Name",
+                "raw": "游历值"
+              }
             },
             "用途": {
               "key": "ItemInfo_9_AttributesDescription",

@@ -1,11 +1,11 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "records",
       "kind": "资料正文",
       "id": 70050063,
-      "title": "【名称待核】",
+      "title": "星空之上",
       "source": {
         "file": "db_infodisplay.db",
         "table": "infodisplay",
@@ -26,8 +26,13 @@
             "名称": {
               "key": "InfoDisplay_70050063_Title",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "星空之上",
+              "status": "recovered",
+              "evidence": {
+                "method": "key_variant",
+                "key": "InfoDisplay_70050063_Tittle",
+                "raw": "星空之上"
+              }
             },
             "正文": {
               "key": "InfoDisplay_70050063_Text",

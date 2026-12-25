@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_107_AttributesDescription",
               "raw": "处于<color=Highlight><te href=850034>暗涌</te></color>状态时<color=Highlight>第5段普攻</color>可额外造成一次<color=Dark>湮灭伤害</color>，此次伤害为<color=Highlight>第5段普攻</color>伤害的{0}。",
               "text": "处于暗涌状态时第5段普攻可额外造成一次湮灭伤害，此次伤害为第5段普攻伤害的{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "50%"
+              ],
+              "rendered": "处于暗涌状态时第5段普攻可额外造成一次湮灭伤害，此次伤害为第5段普攻伤害的50%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

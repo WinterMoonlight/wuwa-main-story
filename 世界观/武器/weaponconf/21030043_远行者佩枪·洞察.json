@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "weapons",
@@ -51,8 +51,63 @@
             "类型": {
               "key": "WeaponConf_21030043_TypeDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "武器",
+              "status": "recovered",
+              "evidence": {
+                "method": "weapon_type",
+                "key": "WeaponConf_21030011_TypeDescription",
+                "raw": "武器",
+                "peer_ids": [
+                  21030011,
+                  21030012,
+                  21030013,
+                  21030015,
+                  21030016,
+                  21030023,
+                  21030024,
+                  21030026,
+                  21030034,
+                  21030036,
+                  21030044,
+                  21030045,
+                  21030046,
+                  21030053,
+                  21030056,
+                  21030064,
+                  21030066,
+                  21030074,
+                  21030076,
+                  21030084,
+                  21030086,
+                  21030094,
+                  21030104
+                ],
+                "peer_keys": [
+                  "WeaponConf_21030011_TypeDescription",
+                  "WeaponConf_21030012_TypeDescription",
+                  "WeaponConf_21030013_TypeDescription",
+                  "WeaponConf_21030015_TypeDescription",
+                  "WeaponConf_21030016_TypeDescription",
+                  "WeaponConf_21030023_TypeDescription",
+                  "WeaponConf_21030024_TypeDescription",
+                  "WeaponConf_21030026_TypeDescription",
+                  "WeaponConf_21030034_TypeDescription",
+                  "WeaponConf_21030036_TypeDescription",
+                  "WeaponConf_21030044_TypeDescription",
+                  "WeaponConf_21030045_TypeDescription",
+                  "WeaponConf_21030046_TypeDescription",
+                  "WeaponConf_21030053_TypeDescription",
+                  "WeaponConf_21030056_TypeDescription",
+                  "WeaponConf_21030064_TypeDescription",
+                  "WeaponConf_21030066_TypeDescription",
+                  "WeaponConf_21030074_TypeDescription",
+                  "WeaponConf_21030076_TypeDescription",
+                  "WeaponConf_21030084_TypeDescription",
+                  "WeaponConf_21030086_TypeDescription",
+                  "WeaponConf_21030094_TypeDescription",
+                  "WeaponConf_21030104_TypeDescription"
+                ]
+              }
             },
             "效果": {
               "key": "WeaponConf_21030043_Desc",

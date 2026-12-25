@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_10_AttributesDescription",
               "raw": "施放共鸣解放<color=Highlight>炽烈焰火</color>时，炽霞获得{0}发【<te href=850041>热压弹</te>】，并立即重置一次共鸣技能<color=Highlight>咻咻斗意</color>的冷却时间。",
               "text": "施放共鸣解放炽烈焰火时，炽霞获得{0}发【热压弹】，并立即重置一次共鸣技能咻咻斗意的冷却时间。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "60"
+              ],
+              "rendered": "施放共鸣解放炽烈焰火时，炽霞获得60发【热压弹】，并立即重置一次共鸣技能咻咻斗意的冷却时间。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

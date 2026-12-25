@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,14 @@
               "key": "ResonantChain_52_AttributesDescription",
               "raw": "成功触发重击<color=Highlight>后发制人</color>时，回复桃祈{0}生命值，同时防御提升{1}，持续{2}秒，每{3}秒可触发1次。",
               "text": "成功触发重击后发制人时，回复桃祈{0}生命值，同时防御提升{1}，持续{2}秒，每{3}秒可触发1次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "25%",
+                "50%",
+                "5",
+                "15"
+              ],
+              "rendered": "成功触发重击后发制人时，回复桃祈25%生命值，同时防御提升50%，持续5秒，每15秒可触发1次。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_202_AttributesDescription",
               "raw": "夏空重击<color=Highlight>四拍重奏</color>造成伤害时无视敌人{0}的防御；\n夏空造成共鸣解放伤害时无视敌人{0}的防御。",
               "text": "夏空重击四拍重奏造成伤害时无视敌人{0}的防御；\n夏空造成共鸣解放伤害时无视敌人{0}的防御。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "45%"
+              ],
+              "rendered": "夏空重击四拍重奏造成伤害时无视敌人45%的防御；\n夏空造成共鸣解放伤害时无视敌人45%的防御。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_218_AttributesDescription",
               "raw": "<color=Highlight>谱曲终末</color>伤害倍率提升{0}，<color=Highlight><te href=160803>余响</te></color>对<color=Highlight>谱曲终末</color>的倍率增加效果提升{1}。\n施放<color=Highlight>谱曲终末</color>时可获得{2}层<color=Highlight>余响</color>。",
               "text": "谱曲终末伤害倍率提升{0}，余响对谱曲终末的倍率增加效果提升{1}。\n施放谱曲终末时可获得{2}层余响。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "75%",
+                "75%",
+                "14"
+              ],
+              "rendered": "谱曲终末伤害倍率提升75%，余响对谱曲终末的倍率增加效果提升75%。\n施放谱曲终末时可获得14层余响。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

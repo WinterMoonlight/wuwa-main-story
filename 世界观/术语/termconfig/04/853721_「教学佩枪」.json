@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,32 @@
             "释义": {
               "key": "Term853721_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "战斗开始时，我方获得{0}层幸运。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100135",
+                "raw": "战斗开始时，我方获得{0}层<te href=853706>幸运</te>。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 1
+                },
+                "event_key": "DangoBrawlShopEvt_Des_01",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100135
+                },
+                "name_key": "DangoBrawlItemName_100135"
+              }
             }
           },
-          "term": "「教学佩枪」"
+          "term": "「教学佩枪」",
+          "arguments": [
+            "1"
+          ],
+          "rendered": "战斗开始时，我方获得1层幸运。"
         }
       ]
     }

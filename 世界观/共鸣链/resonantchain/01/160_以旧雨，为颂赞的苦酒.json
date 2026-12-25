@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_160_AttributesDescription",
               "raw": "珂莱塔施放重击、重击<color=Highlight>限制性策略</color>、重击<color=Highlight>末路见行</color>时，队伍中的角色共鸣技能伤害加成提升{0}，持续{1}秒。",
               "text": "珂莱塔施放重击、重击限制性策略、重击末路见行时，队伍中的角色共鸣技能伤害加成提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "25%",
+                "30"
+              ],
+              "rendered": "珂莱塔施放重击、重击限制性策略、重击末路见行时，队伍中的角色共鸣技能伤害加成提升25%，持续30秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

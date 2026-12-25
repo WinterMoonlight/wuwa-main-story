@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_61_AttributesDescription",
               "raw": "共鸣技能<color=Highlight>枪扫风定</color>可使用次数增加1次。\n施放共鸣技能<color=Highlight>枪扫风定</color>时，消耗的【<te href=850032>破阵值</te>】减少{1}点。",
               "text": "共鸣技能枪扫风定可使用次数增加1次。\n施放共鸣技能枪扫风定时，消耗的【破阵值】减少{1}点。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1",
+                "15"
+              ],
+              "rendered": "共鸣技能枪扫风定可使用次数增加1次。\n施放共鸣技能枪扫风定时，消耗的【破阵值】减少15点。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

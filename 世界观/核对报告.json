@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "counts": {
     "roles": 67,
     "weapons": 138,
@@ -38,143 +38,594 @@
       "field_counts": {
         "ok": 11084
       },
-      "issues": []
+      "issues": [],
+      "recoveries": [],
+      "progress_templates": []
     },
     "weapons": {
       "field_counts": {
         "ok": 1440,
-        "missing": 8
+        "recovered": 8
       },
-      "issues": [
+      "issues": [],
+      "recoveries": [
         {
           "file": "db_weapon.db",
           "table": "weaponconf",
           "id": 21010066,
-          "issue": "missing",
           "entry_id": 21010066,
+          "entry_table": "weaponconf",
           "field": "类型",
-          "key": "WeaponConf_21010066_TypeDescription"
+          "key": "WeaponConf_21010066_TypeDescription",
+          "evidence": {
+            "method": "weapon_type",
+            "key": "WeaponConf_21010011_TypeDescription",
+            "raw": "武器",
+            "peer_ids": [
+              21010011,
+              21010012,
+              21010013,
+              21010015,
+              21010016,
+              21010023,
+              21010024,
+              21010026,
+              21010034,
+              21010036,
+              21010043,
+              21010044,
+              21010045,
+              21010046,
+              21010053,
+              21010056,
+              21010063,
+              21010064,
+              21010074,
+              21010076,
+              21010084,
+              21010094,
+              21010104,
+              21010114
+            ],
+            "peer_keys": [
+              "WeaponConf_21010011_TypeDescription",
+              "WeaponConf_21010012_TypeDescription",
+              "WeaponConf_21010013_TypeDescription",
+              "WeaponConf_21010015_TypeDescription",
+              "WeaponConf_21010016_TypeDescription",
+              "WeaponConf_21010023_TypeDescription",
+              "WeaponConf_21010024_TypeDescription",
+              "WeaponConf_21010026_TypeDescription",
+              "WeaponConf_21010034_TypeDescription",
+              "WeaponConf_21010036_TypeDescription",
+              "WeaponConf_21010043_TypeDescription",
+              "WeaponConf_21010044_TypeDescription",
+              "WeaponConf_21010045_TypeDescription",
+              "WeaponConf_21010046_TypeDescription",
+              "WeaponConf_21010053_TypeDescription",
+              "WeaponConf_21010056_TypeDescription",
+              "WeaponConf_21010063_TypeDescription",
+              "WeaponConf_21010064_TypeDescription",
+              "WeaponConf_21010074_TypeDescription",
+              "WeaponConf_21010076_TypeDescription",
+              "WeaponConf_21010084_TypeDescription",
+              "WeaponConf_21010094_TypeDescription",
+              "WeaponConf_21010104_TypeDescription",
+              "WeaponConf_21010114_TypeDescription"
+            ]
+          }
         },
         {
           "file": "db_weapon.db",
           "table": "weaponconf",
           "id": 21020086,
-          "issue": "missing",
           "entry_id": 21020086,
+          "entry_table": "weaponconf",
           "field": "类型",
-          "key": "WeaponConf_21020086_TypeDescription"
+          "key": "WeaponConf_21020086_TypeDescription",
+          "evidence": {
+            "method": "weapon_type",
+            "key": "WeaponConf_21020011_TypeDescription",
+            "raw": "武器",
+            "peer_ids": [
+              21020011,
+              21020012,
+              21020013,
+              21020015,
+              21020016,
+              21020017,
+              21020023,
+              21020024,
+              21020026,
+              21020034,
+              21020036,
+              21020043,
+              21020044,
+              21020045,
+              21020046,
+              21020053,
+              21020056,
+              21020064,
+              21020066,
+              21020074,
+              21020076,
+              21020084,
+              21020094,
+              21020104,
+              21020106,
+              21020107
+            ],
+            "peer_keys": [
+              "WeaponConf_21020011_TypeDescription",
+              "WeaponConf_21020012_TypeDescription",
+              "WeaponConf_21020013_TypeDescription",
+              "WeaponConf_21020015_TypeDescription",
+              "WeaponConf_21020016_TypeDescription",
+              "WeaponConf_21020017_TypeDescription",
+              "WeaponConf_21020023_TypeDescription",
+              "WeaponConf_21020024_TypeDescription",
+              "WeaponConf_21020026_TypeDescription",
+              "WeaponConf_21020034_TypeDescription",
+              "WeaponConf_21020036_TypeDescription",
+              "WeaponConf_21020043_TypeDescription",
+              "WeaponConf_21020044_TypeDescription",
+              "WeaponConf_21020045_TypeDescription",
+              "WeaponConf_21020046_TypeDescription",
+              "WeaponConf_21020053_TypeDescription",
+              "WeaponConf_21020056_TypeDescription",
+              "WeaponConf_21020064_TypeDescription",
+              "WeaponConf_21020066_TypeDescription",
+              "WeaponConf_21020074_TypeDescription",
+              "WeaponConf_21020076_TypeDescription",
+              "WeaponConf_21020084_TypeDescription",
+              "WeaponConf_21020094_TypeDescription",
+              "WeaponConf_21020104_TypeDescription",
+              "WeaponConf_21020106_TypeDescription",
+              "WeaponConf_21020107_TypeDescription"
+            ]
+          }
         },
         {
           "file": "db_weapon.db",
           "table": "weaponconf",
           "id": 21020096,
-          "issue": "missing",
           "entry_id": 21020096,
+          "entry_table": "weaponconf",
           "field": "类型",
-          "key": "WeaponConf_21020096_TypeDescription"
+          "key": "WeaponConf_21020096_TypeDescription",
+          "evidence": {
+            "method": "weapon_type",
+            "key": "WeaponConf_21020011_TypeDescription",
+            "raw": "武器",
+            "peer_ids": [
+              21020011,
+              21020012,
+              21020013,
+              21020015,
+              21020016,
+              21020017,
+              21020023,
+              21020024,
+              21020026,
+              21020034,
+              21020036,
+              21020043,
+              21020044,
+              21020045,
+              21020046,
+              21020053,
+              21020056,
+              21020064,
+              21020066,
+              21020074,
+              21020076,
+              21020084,
+              21020094,
+              21020104,
+              21020106,
+              21020107
+            ],
+            "peer_keys": [
+              "WeaponConf_21020011_TypeDescription",
+              "WeaponConf_21020012_TypeDescription",
+              "WeaponConf_21020013_TypeDescription",
+              "WeaponConf_21020015_TypeDescription",
+              "WeaponConf_21020016_TypeDescription",
+              "WeaponConf_21020017_TypeDescription",
+              "WeaponConf_21020023_TypeDescription",
+              "WeaponConf_21020024_TypeDescription",
+              "WeaponConf_21020026_TypeDescription",
+              "WeaponConf_21020034_TypeDescription",
+              "WeaponConf_21020036_TypeDescription",
+              "WeaponConf_21020043_TypeDescription",
+              "WeaponConf_21020044_TypeDescription",
+              "WeaponConf_21020045_TypeDescription",
+              "WeaponConf_21020046_TypeDescription",
+              "WeaponConf_21020053_TypeDescription",
+              "WeaponConf_21020056_TypeDescription",
+              "WeaponConf_21020064_TypeDescription",
+              "WeaponConf_21020066_TypeDescription",
+              "WeaponConf_21020074_TypeDescription",
+              "WeaponConf_21020076_TypeDescription",
+              "WeaponConf_21020084_TypeDescription",
+              "WeaponConf_21020094_TypeDescription",
+              "WeaponConf_21020104_TypeDescription",
+              "WeaponConf_21020106_TypeDescription",
+              "WeaponConf_21020107_TypeDescription"
+            ]
+          }
         },
         {
           "file": "db_weapon.db",
           "table": "weaponconf",
           "id": 21030043,
-          "issue": "missing",
           "entry_id": 21030043,
+          "entry_table": "weaponconf",
           "field": "类型",
-          "key": "WeaponConf_21030043_TypeDescription"
+          "key": "WeaponConf_21030043_TypeDescription",
+          "evidence": {
+            "method": "weapon_type",
+            "key": "WeaponConf_21030011_TypeDescription",
+            "raw": "武器",
+            "peer_ids": [
+              21030011,
+              21030012,
+              21030013,
+              21030015,
+              21030016,
+              21030023,
+              21030024,
+              21030026,
+              21030034,
+              21030036,
+              21030044,
+              21030045,
+              21030046,
+              21030053,
+              21030056,
+              21030064,
+              21030066,
+              21030074,
+              21030076,
+              21030084,
+              21030086,
+              21030094,
+              21030104
+            ],
+            "peer_keys": [
+              "WeaponConf_21030011_TypeDescription",
+              "WeaponConf_21030012_TypeDescription",
+              "WeaponConf_21030013_TypeDescription",
+              "WeaponConf_21030015_TypeDescription",
+              "WeaponConf_21030016_TypeDescription",
+              "WeaponConf_21030023_TypeDescription",
+              "WeaponConf_21030024_TypeDescription",
+              "WeaponConf_21030026_TypeDescription",
+              "WeaponConf_21030034_TypeDescription",
+              "WeaponConf_21030036_TypeDescription",
+              "WeaponConf_21030044_TypeDescription",
+              "WeaponConf_21030045_TypeDescription",
+              "WeaponConf_21030046_TypeDescription",
+              "WeaponConf_21030053_TypeDescription",
+              "WeaponConf_21030056_TypeDescription",
+              "WeaponConf_21030064_TypeDescription",
+              "WeaponConf_21030066_TypeDescription",
+              "WeaponConf_21030074_TypeDescription",
+              "WeaponConf_21030076_TypeDescription",
+              "WeaponConf_21030084_TypeDescription",
+              "WeaponConf_21030086_TypeDescription",
+              "WeaponConf_21030094_TypeDescription",
+              "WeaponConf_21030104_TypeDescription"
+            ]
+          }
         },
         {
           "file": "db_weapon.db",
           "table": "weaponreson",
           "id": 585,
-          "issue": "unresolved_parameters",
           "entry_id": 21030104,
+          "entry_table": "weaponconf",
           "section": "谐振 5 阶",
-          "tokens": [
-            "{1}"
-          ]
+          "evidence": {
+            "method": "buff_stack_limit",
+            "index": 1,
+            "value": "4",
+            "source": "db_buff.db/buff",
+            "trigger": 110031005,
+            "buffs": [
+              110031010,
+              110031015
+            ],
+            "slot": 19
+          }
         },
         {
           "file": "db_weapon.db",
           "table": "weaponconf",
           "id": 21040043,
-          "issue": "missing",
           "entry_id": 21040043,
+          "entry_table": "weaponconf",
           "field": "类型",
-          "key": "WeaponConf_21040043_TypeDescription"
+          "key": "WeaponConf_21040043_TypeDescription",
+          "evidence": {
+            "method": "weapon_type",
+            "key": "WeaponConf_21040011_TypeDescription",
+            "raw": "武器",
+            "peer_ids": [
+              21040011,
+              21040012,
+              21040013,
+              21040015,
+              21040016,
+              21040023,
+              21040024,
+              21040026,
+              21040034,
+              21040036,
+              21040044,
+              21040045,
+              21040046,
+              21040053,
+              21040056,
+              21040064,
+              21040074,
+              21040084,
+              21040094,
+              21040104
+            ],
+            "peer_keys": [
+              "WeaponConf_21040011_TypeDescription",
+              "WeaponConf_21040012_TypeDescription",
+              "WeaponConf_21040013_TypeDescription",
+              "WeaponConf_21040015_TypeDescription",
+              "WeaponConf_21040016_TypeDescription",
+              "WeaponConf_21040023_TypeDescription",
+              "WeaponConf_21040024_TypeDescription",
+              "WeaponConf_21040026_TypeDescription",
+              "WeaponConf_21040034_TypeDescription",
+              "WeaponConf_21040036_TypeDescription",
+              "WeaponConf_21040044_TypeDescription",
+              "WeaponConf_21040045_TypeDescription",
+              "WeaponConf_21040046_TypeDescription",
+              "WeaponConf_21040053_TypeDescription",
+              "WeaponConf_21040056_TypeDescription",
+              "WeaponConf_21040064_TypeDescription",
+              "WeaponConf_21040074_TypeDescription",
+              "WeaponConf_21040084_TypeDescription",
+              "WeaponConf_21040094_TypeDescription",
+              "WeaponConf_21040104_TypeDescription"
+            ]
+          }
         },
         {
           "file": "db_weapon.db",
           "table": "weaponconf",
           "id": 21040066,
-          "issue": "missing",
           "entry_id": 21040066,
+          "entry_table": "weaponconf",
           "field": "类型",
-          "key": "WeaponConf_21040066_TypeDescription"
+          "key": "WeaponConf_21040066_TypeDescription",
+          "evidence": {
+            "method": "weapon_type",
+            "key": "WeaponConf_21040011_TypeDescription",
+            "raw": "武器",
+            "peer_ids": [
+              21040011,
+              21040012,
+              21040013,
+              21040015,
+              21040016,
+              21040023,
+              21040024,
+              21040026,
+              21040034,
+              21040036,
+              21040044,
+              21040045,
+              21040046,
+              21040053,
+              21040056,
+              21040064,
+              21040074,
+              21040084,
+              21040094,
+              21040104
+            ],
+            "peer_keys": [
+              "WeaponConf_21040011_TypeDescription",
+              "WeaponConf_21040012_TypeDescription",
+              "WeaponConf_21040013_TypeDescription",
+              "WeaponConf_21040015_TypeDescription",
+              "WeaponConf_21040016_TypeDescription",
+              "WeaponConf_21040023_TypeDescription",
+              "WeaponConf_21040024_TypeDescription",
+              "WeaponConf_21040026_TypeDescription",
+              "WeaponConf_21040034_TypeDescription",
+              "WeaponConf_21040036_TypeDescription",
+              "WeaponConf_21040044_TypeDescription",
+              "WeaponConf_21040045_TypeDescription",
+              "WeaponConf_21040046_TypeDescription",
+              "WeaponConf_21040053_TypeDescription",
+              "WeaponConf_21040056_TypeDescription",
+              "WeaponConf_21040064_TypeDescription",
+              "WeaponConf_21040074_TypeDescription",
+              "WeaponConf_21040084_TypeDescription",
+              "WeaponConf_21040094_TypeDescription",
+              "WeaponConf_21040104_TypeDescription"
+            ]
+          }
         },
         {
           "file": "db_weapon.db",
           "table": "weaponconf",
           "id": 21050076,
-          "issue": "missing",
           "entry_id": 21050076,
+          "entry_table": "weaponconf",
           "field": "类型",
-          "key": "WeaponConf_21050076_TypeDescription"
+          "key": "WeaponConf_21050076_TypeDescription",
+          "evidence": {
+            "method": "weapon_type",
+            "key": "WeaponConf_21050011_TypeDescription",
+            "raw": "武器",
+            "peer_ids": [
+              21050011,
+              21050012,
+              21050013,
+              21050015,
+              21050016,
+              21050017,
+              21050023,
+              21050024,
+              21050026,
+              21050027,
+              21050034,
+              21050036,
+              21050043,
+              21050044,
+              21050045,
+              21050046,
+              21050053,
+              21050056,
+              21050064,
+              21050066,
+              21050074,
+              21050084,
+              21050086,
+              21050094,
+              21050096,
+              21050104,
+              21050126
+            ],
+            "peer_keys": [
+              "WeaponConf_21050011_TypeDescription",
+              "WeaponConf_21050012_TypeDescription",
+              "WeaponConf_21050013_TypeDescription",
+              "WeaponConf_21050015_TypeDescription",
+              "WeaponConf_21050016_TypeDescription",
+              "WeaponConf_21050017_TypeDescription",
+              "WeaponConf_21050023_TypeDescription",
+              "WeaponConf_21050024_TypeDescription",
+              "WeaponConf_21050026_TypeDescription",
+              "WeaponConf_21050027_TypeDescription",
+              "WeaponConf_21050034_TypeDescription",
+              "WeaponConf_21050036_TypeDescription",
+              "WeaponConf_21050043_TypeDescription",
+              "WeaponConf_21050044_TypeDescription",
+              "WeaponConf_21050045_TypeDescription",
+              "WeaponConf_21050046_TypeDescription",
+              "WeaponConf_21050053_TypeDescription",
+              "WeaponConf_21050056_TypeDescription",
+              "WeaponConf_21050064_TypeDescription",
+              "WeaponConf_21050066_TypeDescription",
+              "WeaponConf_21050074_TypeDescription",
+              "WeaponConf_21050084_TypeDescription",
+              "WeaponConf_21050086_TypeDescription",
+              "WeaponConf_21050094_TypeDescription",
+              "WeaponConf_21050096_TypeDescription",
+              "WeaponConf_21050104_TypeDescription",
+              "WeaponConf_21050126_TypeDescription"
+            ]
+          }
         },
         {
           "file": "db_weapon.db",
           "table": "weaponconf",
           "id": 21050116,
-          "issue": "missing",
           "entry_id": 21050116,
+          "entry_table": "weaponconf",
           "field": "类型",
-          "key": "WeaponConf_21050116_TypeDescription"
+          "key": "WeaponConf_21050116_TypeDescription",
+          "evidence": {
+            "method": "weapon_type",
+            "key": "WeaponConf_21050011_TypeDescription",
+            "raw": "武器",
+            "peer_ids": [
+              21050011,
+              21050012,
+              21050013,
+              21050015,
+              21050016,
+              21050017,
+              21050023,
+              21050024,
+              21050026,
+              21050027,
+              21050034,
+              21050036,
+              21050043,
+              21050044,
+              21050045,
+              21050046,
+              21050053,
+              21050056,
+              21050064,
+              21050066,
+              21050074,
+              21050084,
+              21050086,
+              21050094,
+              21050096,
+              21050104,
+              21050126
+            ],
+            "peer_keys": [
+              "WeaponConf_21050011_TypeDescription",
+              "WeaponConf_21050012_TypeDescription",
+              "WeaponConf_21050013_TypeDescription",
+              "WeaponConf_21050015_TypeDescription",
+              "WeaponConf_21050016_TypeDescription",
+              "WeaponConf_21050017_TypeDescription",
+              "WeaponConf_21050023_TypeDescription",
+              "WeaponConf_21050024_TypeDescription",
+              "WeaponConf_21050026_TypeDescription",
+              "WeaponConf_21050027_TypeDescription",
+              "WeaponConf_21050034_TypeDescription",
+              "WeaponConf_21050036_TypeDescription",
+              "WeaponConf_21050043_TypeDescription",
+              "WeaponConf_21050044_TypeDescription",
+              "WeaponConf_21050045_TypeDescription",
+              "WeaponConf_21050046_TypeDescription",
+              "WeaponConf_21050053_TypeDescription",
+              "WeaponConf_21050056_TypeDescription",
+              "WeaponConf_21050064_TypeDescription",
+              "WeaponConf_21050066_TypeDescription",
+              "WeaponConf_21050074_TypeDescription",
+              "WeaponConf_21050084_TypeDescription",
+              "WeaponConf_21050086_TypeDescription",
+              "WeaponConf_21050094_TypeDescription",
+              "WeaponConf_21050096_TypeDescription",
+              "WeaponConf_21050104_TypeDescription",
+              "WeaponConf_21050126_TypeDescription"
+            ]
+          }
         }
-      ]
+      ],
+      "progress_templates": []
     },
     "items": {
       "field_counts": {
         "ok": 12661,
         "unconfigured": 213,
-        "missing": 134,
+        "recovered": 26,
+        "missing": 108,
         "empty": 125
       },
       "issues": [
         {
           "file": "db_item.db",
           "table": "iteminfo",
-          "id": 51,
-          "issue": "missing",
-          "entry_id": 51,
-          "field": "获得说明",
-          "key": "ItemInfo_51._ObtainedShowDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 78,
-          "issue": "untitled"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 78,
-          "issue": "missing",
-          "entry_id": 78,
-          "field": "名称",
-          "key": "ItemInfo_78Name"
+          "id": 203,
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 203,
-          "issue": "untitled"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 203,
-          "issue": "missing",
           "entry_id": 203,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "ItemInfo_202_Name"
         },
@@ -182,14 +633,17 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 204,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 204,
-          "issue": "missing",
           "entry_id": 204,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "ItemInfo_202_Name"
         },
@@ -197,26 +651,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000051,
-          "issue": "missing",
           "entry_id": 50000051,
-          "field": "用途",
-          "key": "ItemInfo_50000051_AttributesDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000051,
+          "entry_table": "iteminfo",
           "issue": "missing",
-          "entry_id": 50000051,
-          "field": "背景",
-          "key": "ItemInfo_50000051_BgDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000051,
-          "issue": "missing",
-          "entry_id": 50000051,
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000051_ObtainedShowDescription"
         },
@@ -224,26 +662,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000052,
-          "issue": "missing",
           "entry_id": 50000052,
-          "field": "用途",
-          "key": "ItemInfo_50000052_AttributesDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000052,
+          "entry_table": "iteminfo",
           "issue": "missing",
-          "entry_id": 50000052,
-          "field": "背景",
-          "key": "ItemInfo_50000052_BgDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000052,
-          "issue": "missing",
-          "entry_id": 50000052,
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000052_ObtainedShowDescription"
         },
@@ -251,26 +673,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000053,
-          "issue": "missing",
           "entry_id": 50000053,
-          "field": "用途",
-          "key": "ItemInfo_50000053_AttributesDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000053,
+          "entry_table": "iteminfo",
           "issue": "missing",
-          "entry_id": 50000053,
-          "field": "背景",
-          "key": "ItemInfo_50000053_BgDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000053,
-          "issue": "missing",
-          "entry_id": 50000053,
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000053_ObtainedShowDescription"
         },
@@ -278,26 +684,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000054,
-          "issue": "missing",
           "entry_id": 50000054,
-          "field": "用途",
-          "key": "ItemInfo_50000054_AttributesDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000054,
+          "entry_table": "iteminfo",
           "issue": "missing",
-          "entry_id": 50000054,
-          "field": "背景",
-          "key": "ItemInfo_50000054_BgDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000054,
-          "issue": "missing",
-          "entry_id": 50000054,
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000054_ObtainedShowDescription"
         },
@@ -305,26 +695,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000055,
-          "issue": "missing",
           "entry_id": 50000055,
-          "field": "用途",
-          "key": "ItemInfo_50000055_AttributesDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000055,
+          "entry_table": "iteminfo",
           "issue": "missing",
-          "entry_id": 50000055,
-          "field": "背景",
-          "key": "ItemInfo_50000055_BgDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000055,
-          "issue": "missing",
-          "entry_id": 50000055,
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000055_ObtainedShowDescription"
         },
@@ -332,26 +706,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000056,
-          "issue": "missing",
           "entry_id": 50000056,
-          "field": "用途",
-          "key": "ItemInfo_50000056_AttributesDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000056,
+          "entry_table": "iteminfo",
           "issue": "missing",
-          "entry_id": 50000056,
-          "field": "背景",
-          "key": "ItemInfo_50000056_BgDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000056,
-          "issue": "missing",
-          "entry_id": 50000056,
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000056_ObtainedShowDescription"
         },
@@ -359,26 +717,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000057,
-          "issue": "missing",
           "entry_id": 50000057,
-          "field": "用途",
-          "key": "ItemInfo_50000057_AttributesDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000057,
+          "entry_table": "iteminfo",
           "issue": "missing",
-          "entry_id": 50000057,
-          "field": "背景",
-          "key": "ItemInfo_50000057_BgDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000057,
-          "issue": "missing",
-          "entry_id": 50000057,
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000057_ObtainedShowDescription"
         },
@@ -386,44 +728,21 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000058,
-          "issue": "missing",
           "entry_id": 50000058,
-          "field": "用途",
-          "key": "ItemInfo_50000058_AttributesDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000058,
+          "entry_table": "iteminfo",
           "issue": "missing",
-          "entry_id": 50000058,
-          "field": "背景",
-          "key": "ItemInfo_50000058_BgDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50000058,
-          "issue": "missing",
-          "entry_id": 50000058,
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000058_ObtainedShowDescription"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
-          "id": 50000059,
-          "issue": "missing",
-          "entry_id": 50000059,
-          "field": "用途",
-          "key": "ItemInfo_50000059_AttributesDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
           "id": 50000064,
-          "issue": "missing",
           "entry_id": 50000064,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000051_ObtainedShowDescription"
         },
@@ -431,8 +750,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000065,
-          "issue": "missing",
           "entry_id": 50000065,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000052_ObtainedShowDescription"
         },
@@ -440,8 +761,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000066,
-          "issue": "missing",
           "entry_id": 50000066,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000053_ObtainedShowDescription"
         },
@@ -449,8 +772,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000067,
-          "issue": "missing",
           "entry_id": 50000067,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000054_ObtainedShowDescription"
         },
@@ -458,8 +783,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000068,
-          "issue": "missing",
           "entry_id": 50000068,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000055_ObtainedShowDescription"
         },
@@ -467,8 +794,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000069,
-          "issue": "missing",
           "entry_id": 50000069,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000056_ObtainedShowDescription"
         },
@@ -476,8 +805,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000070,
-          "issue": "missing",
           "entry_id": 50000070,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000057_ObtainedShowDescription"
         },
@@ -485,8 +816,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000071,
-          "issue": "missing",
           "entry_id": 50000071,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000058_ObtainedShowDescription"
         },
@@ -494,8 +827,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000073,
-          "issue": "missing",
           "entry_id": 50000073,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000051_ObtainedShowDescription"
         },
@@ -503,8 +838,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000074,
-          "issue": "missing",
           "entry_id": 50000074,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000052_ObtainedShowDescription"
         },
@@ -512,8 +849,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000075,
-          "issue": "missing",
           "entry_id": 50000075,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000053_ObtainedShowDescription"
         },
@@ -521,8 +860,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000076,
-          "issue": "missing",
           "entry_id": 50000076,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000054_ObtainedShowDescription"
         },
@@ -530,8 +871,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000077,
-          "issue": "missing",
           "entry_id": 50000077,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000055_ObtainedShowDescription"
         },
@@ -539,8 +882,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000078,
-          "issue": "missing",
           "entry_id": 50000078,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000056_ObtainedShowDescription"
         },
@@ -548,8 +893,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000079,
-          "issue": "missing",
           "entry_id": 50000079,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000057_ObtainedShowDescription"
         },
@@ -557,8 +904,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000080,
-          "issue": "missing",
           "entry_id": 50000080,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000058_ObtainedShowDescription"
         },
@@ -566,20 +915,24 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000460,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50000461,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50001501,
-          "issue": "missing",
           "entry_id": 50001501,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000311_ObtainedShowDescription"
         },
@@ -587,8 +940,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50001502,
-          "issue": "missing",
           "entry_id": 50001502,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000321_ObtainedShowDescription"
         },
@@ -596,8 +951,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50001503,
-          "issue": "missing",
           "entry_id": 50001503,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000331_ObtainedShowDescription"
         },
@@ -605,8 +962,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50001504,
-          "issue": "missing",
           "entry_id": 50001504,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000341_ObtainedShowDescription"
         },
@@ -614,8 +973,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50001505,
-          "issue": "missing",
           "entry_id": 50001505,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000351_ObtainedShowDescription"
         },
@@ -623,8 +984,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50001506,
-          "issue": "missing",
           "entry_id": 50001506,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000361_ObtainedShowDescription"
         },
@@ -632,8 +995,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50001507,
-          "issue": "missing",
           "entry_id": 50001507,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000371_ObtainedShowDescription"
         },
@@ -641,8 +1006,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50001508,
-          "issue": "missing",
           "entry_id": 50001508,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000381_ObtainedShowDescription"
         },
@@ -650,8 +1017,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50001509,
-          "issue": "missing",
           "entry_id": 50001509,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50000391_ObtainedShowDescription"
         },
@@ -659,8 +1028,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50010004,
-          "issue": "missing",
           "entry_id": 50010004,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50010004_ObtainedShowDescription"
         },
@@ -668,8 +1039,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50010005,
-          "issue": "missing",
           "entry_id": 50010005,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50010005_ObtainedShowDescription"
         },
@@ -677,8 +1050,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50010006,
-          "issue": "missing",
           "entry_id": 50010006,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50010006_ObtainedShowDescription"
         },
@@ -686,8 +1061,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50020004,
-          "issue": "missing",
           "entry_id": 50020004,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50020004_ObtainedShowDescription"
         },
@@ -695,8 +1072,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50020005,
-          "issue": "missing",
           "entry_id": 50020005,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50020005_ObtainedShowDescription"
         },
@@ -704,59 +1083,28 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 50020006,
-          "issue": "missing",
           "entry_id": 50020006,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_50020006_ObtainedShowDescription"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
-          "id": 50020015,
-          "issue": "missing",
-          "entry_id": 50020015,
-          "field": "背景",
-          "key": "ItemInfo_50020002_BgDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50020016,
-          "issue": "missing",
-          "entry_id": 50020016,
-          "field": "背景",
-          "key": "ItemInfo_50020002_BgDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50032007,
-          "issue": "missing",
-          "entry_id": 50032007,
-          "field": "获得说明",
-          "key": "ItemInfo_50032007_ObtainedShowDescription"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 50032008,
-          "issue": "missing",
-          "entry_id": 50032008,
-          "field": "获得说明",
-          "key": "ItemInfo_50032008_ObtainedShowDescription"
+          "id": 70010066,
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70010066,
-          "issue": "untitled"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 70010066,
-          "issue": "missing",
           "entry_id": 70010066,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "ItemInfo_70010066_Name"
         },
@@ -764,8 +1112,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70010066,
-          "issue": "missing",
           "entry_id": 70010066,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "用途",
           "key": "ItemInfo_70010066_AttributesDescription"
         },
@@ -773,8 +1123,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70010066,
-          "issue": "missing",
           "entry_id": 70010066,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "背景",
           "key": "ItemInfo_70010066_BgDescription"
         },
@@ -782,14 +1134,17 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70010067,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70010067,
-          "issue": "missing",
           "entry_id": 70010067,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "ItemInfo_70010067_Name"
         },
@@ -797,8 +1152,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70010067,
-          "issue": "missing",
           "entry_id": 70010067,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "用途",
           "key": "ItemInfo_70010067_AttributesDescription"
         },
@@ -806,8 +1163,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70010067,
-          "issue": "missing",
           "entry_id": 70010067,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "背景",
           "key": "ItemInfo_70010067_BgDescription"
         },
@@ -815,14 +1174,17 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70050009,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70050009,
-          "issue": "missing",
           "entry_id": 70050009,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "ItemInfo_70050009_Name"
         },
@@ -830,8 +1192,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70050009,
-          "issue": "missing",
           "entry_id": 70050009,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "用途",
           "key": "ItemInfo_70050009_AttributesDescription"
         },
@@ -839,8 +1203,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70050009,
-          "issue": "missing",
           "entry_id": 70050009,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "背景",
           "key": "ItemInfo_70050009_BgDescription"
         },
@@ -848,8 +1214,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70050009,
-          "issue": "missing",
           "entry_id": 70050009,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_70050009_ObtainedShowDescription"
         },
@@ -857,56 +1225,35 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70050026,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "unconfigured"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70050050,
-          "issue": "missing",
           "entry_id": 70050050,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "背景",
           "key": "ItemInfo_70050050_BgDescription"
         },
         {
-          "file": "db_infodisplay.db",
-          "table": "infodisplay",
-          "id": 70050063,
-          "issue": "missing",
-          "entry_id": 70050063,
-          "field": "标题",
-          "key": "InfoDisplay_70050063_Title"
-        },
-        {
-          "file": "db_infodisplay.db",
-          "table": "infodisplay",
-          "id": 70050065,
-          "issue": "missing",
-          "entry_id": 70050065,
-          "field": "标题",
-          "key": "InfoDisplay_70050065_Title"
-        },
-        {
-          "file": "db_infodisplay.db",
-          "table": "infodisplay",
-          "id": 70050066,
-          "issue": "missing",
-          "entry_id": 70050066,
-          "field": "标题",
-          "key": "InfoDisplay_70050063_Title"
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050078,
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70050078,
-          "issue": "untitled"
-        },
-        {
-          "file": "db_item.db",
-          "table": "iteminfo",
-          "id": 70050078,
-          "issue": "missing",
           "entry_id": 70050078,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "ItemInfo_70050078_Name"
         },
@@ -914,8 +1261,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70050078,
-          "issue": "missing",
           "entry_id": 70050078,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "用途",
           "key": "ItemInfo_70050078_AttributesDescription"
         },
@@ -923,8 +1272,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70050078,
-          "issue": "missing",
           "entry_id": 70050078,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "背景",
           "key": "ItemInfo_70050078_BgDescription"
         },
@@ -932,8 +1283,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70050078,
-          "issue": "missing",
           "entry_id": 70050078,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_70050078_ObtainedShowDescription"
         },
@@ -941,14 +1294,17 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70051234,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70051234,
-          "issue": "missing",
           "entry_id": 70051234,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "ItemInfo_70051234_Name"
         },
@@ -956,8 +1312,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70051234,
-          "issue": "missing",
           "entry_id": 70051234,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "用途",
           "key": "ItemInfo_70051234_AttributesDescription"
         },
@@ -965,8 +1323,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70051234,
-          "issue": "missing",
           "entry_id": 70051234,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "背景",
           "key": "ItemInfo_70051234_BgDescription"
         },
@@ -974,8 +1334,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 70051234,
-          "issue": "missing",
           "entry_id": 70051234,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_70051234_ObtainedShowDescription"
         },
@@ -983,8 +1345,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71260004,
-          "issue": "missing",
           "entry_id": 71260004,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_71260004_ObtainedShowDescription"
         },
@@ -992,8 +1356,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71300514,
-          "issue": "missing",
           "entry_id": 71300514,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_71300514_ObtainedShowDescription"
         },
@@ -1001,8 +1367,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71300515,
-          "issue": "missing",
           "entry_id": 71300515,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_71300515_ObtainedShowDescription"
         },
@@ -1010,8 +1378,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71500009,
-          "issue": "missing",
           "entry_id": 71500009,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "用途",
           "key": "ItemInfo_71500009_AttributesDescription"
         },
@@ -1019,8 +1389,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71500009,
-          "issue": "missing",
           "entry_id": 71500009,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_71500009_ObtainedShowDescription"
         },
@@ -1028,8 +1400,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71500012,
-          "issue": "missing",
           "entry_id": 71500012,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "用途",
           "key": "ItemInfo_71500012_AttributesDescription"
         },
@@ -1037,8 +1411,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71500012,
-          "issue": "missing",
           "entry_id": 71500012,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_71500012_ObtainedShowDescription"
         },
@@ -1046,8 +1422,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71500013,
-          "issue": "missing",
           "entry_id": 71500013,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "用途",
           "key": "ItemInfo_71500013_AttributesDescription"
         },
@@ -1055,8 +1433,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71500013,
-          "issue": "missing",
           "entry_id": 71500013,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_71500013_ObtainedShowDescription"
         },
@@ -1064,8 +1444,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71500015,
-          "issue": "missing",
           "entry_id": 71500015,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "用途",
           "key": "ItemInfo_71500015_AttributesDescription"
         },
@@ -1073,8 +1455,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71500015,
-          "issue": "missing",
           "entry_id": 71500015,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_71500015_ObtainedShowDescription"
         },
@@ -1082,8 +1466,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71600001,
-          "issue": "missing",
           "entry_id": 71600001,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_71600001_ObtainedShowDescription"
         },
@@ -1091,8 +1477,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71600002,
-          "issue": "missing",
           "entry_id": 71600002,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_71600002_ObtainedShowDescription"
         },
@@ -1100,8 +1488,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 71600003,
-          "issue": "missing",
           "entry_id": 71600003,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_71600003_ObtainedShowDescription"
         },
@@ -1109,14 +1499,17 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80110417,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80110417,
-          "issue": "missing",
           "entry_id": 80110417,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "ItemInfo_80110417_Name"
         },
@@ -1124,14 +1517,17 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80300010,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80300010,
-          "issue": "missing",
           "entry_id": 80300010,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "ItemInfo_80300010_Name"
         },
@@ -1139,8 +1535,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80300010,
-          "issue": "missing",
           "entry_id": 80300010,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "用途",
           "key": "ItemInfo_80300010_AttributesDescription"
         },
@@ -1148,8 +1546,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80300010,
-          "issue": "missing",
           "entry_id": 80300010,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "背景",
           "key": "ItemInfo_80300010_BgDescription"
         },
@@ -1157,8 +1557,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601002,
-          "issue": "missing",
           "entry_id": 80601002,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601002_ObtainedShowDescription"
         },
@@ -1166,8 +1568,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601003,
-          "issue": "missing",
           "entry_id": 80601003,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601003_ObtainedShowDescription"
         },
@@ -1175,8 +1579,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601004,
-          "issue": "missing",
           "entry_id": 80601004,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601004_ObtainedShowDescription"
         },
@@ -1184,8 +1590,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601005,
-          "issue": "missing",
           "entry_id": 80601005,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601005_ObtainedShowDescription"
         },
@@ -1193,8 +1601,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601006,
-          "issue": "missing",
           "entry_id": 80601006,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601006_ObtainedShowDescription"
         },
@@ -1202,8 +1612,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601007,
-          "issue": "missing",
           "entry_id": 80601007,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601007_ObtainedShowDescription"
         },
@@ -1211,8 +1623,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601008,
-          "issue": "missing",
           "entry_id": 80601008,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601008_ObtainedShowDescription"
         },
@@ -1220,8 +1634,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601009,
-          "issue": "missing",
           "entry_id": 80601009,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601009_ObtainedShowDescription"
         },
@@ -1229,8 +1645,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601010,
-          "issue": "missing",
           "entry_id": 80601010,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601010_ObtainedShowDescription"
         },
@@ -1238,8 +1656,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601011,
-          "issue": "missing",
           "entry_id": 80601011,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601011_ObtainedShowDescription"
         },
@@ -1247,8 +1667,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601012,
-          "issue": "missing",
           "entry_id": 80601012,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601012_ObtainedShowDescription"
         },
@@ -1256,8 +1678,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601013,
-          "issue": "missing",
           "entry_id": 80601013,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601002_ObtainedShowDescription"
         },
@@ -1265,8 +1689,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601014,
-          "issue": "missing",
           "entry_id": 80601014,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601003_ObtainedShowDescription"
         },
@@ -1274,8 +1700,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601015,
-          "issue": "missing",
           "entry_id": 80601015,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601004_ObtainedShowDescription"
         },
@@ -1283,8 +1711,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601016,
-          "issue": "missing",
           "entry_id": 80601016,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601005_ObtainedShowDescription"
         },
@@ -1292,8 +1722,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601017,
-          "issue": "missing",
           "entry_id": 80601017,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601006_ObtainedShowDescription"
         },
@@ -1301,8 +1733,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601018,
-          "issue": "missing",
           "entry_id": 80601018,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601007_ObtainedShowDescription"
         },
@@ -1310,8 +1744,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601019,
-          "issue": "missing",
           "entry_id": 80601019,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601008_ObtainedShowDescription"
         },
@@ -1319,8 +1755,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601020,
-          "issue": "missing",
           "entry_id": 80601020,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601009_ObtainedShowDescription"
         },
@@ -1328,8 +1766,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601021,
-          "issue": "missing",
           "entry_id": 80601021,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601010_ObtainedShowDescription"
         },
@@ -1337,8 +1777,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601022,
-          "issue": "missing",
           "entry_id": 80601022,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601011_ObtainedShowDescription"
         },
@@ -1346,8 +1788,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80601023,
-          "issue": "missing",
           "entry_id": 80601023,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80601012_ObtainedShowDescription"
         },
@@ -1355,8 +1799,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80900004,
-          "issue": "missing",
           "entry_id": 80900004,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80900004_ObtainedShowDescription"
         },
@@ -1364,8 +1810,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80900005,
-          "issue": "missing",
           "entry_id": 80900005,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80900005_ObtainedShowDescription"
         },
@@ -1373,8 +1821,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80900006,
-          "issue": "missing",
           "entry_id": 80900006,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80900006_ObtainedShowDescription"
         },
@@ -1382,8 +1832,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80900007,
-          "issue": "missing",
           "entry_id": 80900007,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80900007_ObtainedShowDescription"
         },
@@ -1391,8 +1843,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80900008,
-          "issue": "missing",
           "entry_id": 80900008,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80900008_ObtainedShowDescription"
         },
@@ -1400,8 +1854,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80900009,
-          "issue": "missing",
           "entry_id": 80900009,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80900009_ObtainedShowDescription"
         },
@@ -1409,8 +1865,10 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80900010,
-          "issue": "missing",
           "entry_id": 80900010,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80900010_ObtainedShowDescription"
         },
@@ -1418,16 +1876,577 @@
           "file": "db_item.db",
           "table": "iteminfo",
           "id": 80900011,
-          "issue": "missing",
           "entry_id": 80900011,
+          "entry_table": "iteminfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "获得说明",
           "key": "ItemInfo_80900011_ObtainedShowDescription"
+        }
+      ],
+      "recoveries": [
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 51,
+          "entry_id": 51,
+          "entry_table": "iteminfo",
+          "field": "获得说明",
+          "key": "ItemInfo_51._ObtainedShowDescription",
+          "evidence": {
+            "method": "key_variant",
+            "key": "ItemInfo_51_ObtainedShowDescription",
+            "raw": "索拉新旅庆典上积攒的人气值，可凭此在庆典赠礼中积攒进度。"
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 78,
+          "entry_id": 78,
+          "entry_table": "iteminfo",
+          "field": "名称",
+          "key": "ItemInfo_78Name",
+          "evidence": {
+            "method": "key_variant",
+            "key": "ItemInfo_78_Name",
+            "raw": "游历值"
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000051,
+          "entry_id": 50000051,
+          "entry_table": "iteminfo",
+          "field": "用途",
+          "key": "ItemInfo_50000051_AttributesDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000314_AttributesDescription",
+            "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为凝夜白霜。\n2件套：冷凝伤害提升10%。\n5件套：使用普攻或重击后，冷凝伤害提升10%，该效果可叠加三层，持续15秒。",
+            "peer_ids": [
+              50000064,
+              50000073,
+              50001501
+            ],
+            "peer_keys": [
+              "ItemInfo_50000311_AttributesDescription",
+              "ItemInfo_50000314_AttributesDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000051,
+          "entry_id": 50000051,
+          "entry_table": "iteminfo",
+          "field": "背景",
+          "key": "ItemInfo_50000051_BgDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000314_BgDescription",
+            "raw": "裂隙中有阵阵寒气传出……",
+            "peer_ids": [
+              50000064,
+              50000073,
+              50001501
+            ],
+            "peer_keys": [
+              "ItemInfo_50000311_BgDescription",
+              "ItemInfo_50000314_BgDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000052,
+          "entry_id": 50000052,
+          "entry_table": "iteminfo",
+          "field": "用途",
+          "key": "ItemInfo_50000052_AttributesDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000324_AttributesDescription",
+            "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为熔山裂谷。\n2件套：热熔伤害提升10%。\n5件套：使用共鸣技能后，热熔伤害提升30%，持续15秒。",
+            "peer_ids": [
+              50000065,
+              50000074,
+              50001502
+            ],
+            "peer_keys": [
+              "ItemInfo_50000321_AttributesDescription",
+              "ItemInfo_50000324_AttributesDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000052,
+          "entry_id": 50000052,
+          "entry_table": "iteminfo",
+          "field": "背景",
+          "key": "ItemInfo_50000052_BgDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000324_BgDescription",
+            "raw": "裂隙中有火舌在撩拨升腾……",
+            "peer_ids": [
+              50000065,
+              50000074,
+              50001502
+            ],
+            "peer_keys": [
+              "ItemInfo_50000321_BgDescription",
+              "ItemInfo_50000324_BgDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000053,
+          "entry_id": 50000053,
+          "entry_table": "iteminfo",
+          "field": "用途",
+          "key": "ItemInfo_50000053_AttributesDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000334_AttributesDescription",
+            "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为彻空冥雷。\n2件套：导电伤害提升10%。\n5件套：使用重击或共鸣技能后，导电伤害提升15%，该效果可叠加两层，每层各持续15秒。",
+            "peer_ids": [
+              50000066,
+              50000075,
+              50001503
+            ],
+            "peer_keys": [
+              "ItemInfo_50000331_AttributesDescription",
+              "ItemInfo_50000334_AttributesDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000053,
+          "entry_id": 50000053,
+          "entry_table": "iteminfo",
+          "field": "背景",
+          "key": "ItemInfo_50000053_BgDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000334_BgDescription",
+            "raw": "裂隙中的雷鸣震耳欲聋……",
+            "peer_ids": [
+              50000066,
+              50000075,
+              50001503
+            ],
+            "peer_keys": [
+              "ItemInfo_50000331_BgDescription",
+              "ItemInfo_50000334_BgDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000054,
+          "entry_id": 50000054,
+          "entry_table": "iteminfo",
+          "field": "用途",
+          "key": "ItemInfo_50000054_AttributesDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000344_AttributesDescription",
+            "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为啸谷长风。\n2件套：气动伤害提升10%。\n5件套：使用变奏技能登场时，气动伤害提升30%，持续15秒。",
+            "peer_ids": [
+              50000067,
+              50000076,
+              50001504
+            ],
+            "peer_keys": [
+              "ItemInfo_50000341_AttributesDescription",
+              "ItemInfo_50000344_AttributesDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000054,
+          "entry_id": 50000054,
+          "entry_table": "iteminfo",
+          "field": "背景",
+          "key": "ItemInfo_50000054_BgDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000344_BgDescription",
+            "raw": "裂隙中有长风啸谷而过……",
+            "peer_ids": [
+              50000067,
+              50000076,
+              50001504
+            ],
+            "peer_keys": [
+              "ItemInfo_50000341_BgDescription",
+              "ItemInfo_50000344_BgDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000055,
+          "entry_id": 50000055,
+          "entry_table": "iteminfo",
+          "field": "用途",
+          "key": "ItemInfo_50000055_AttributesDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000354_AttributesDescription",
+            "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为浮星祛暗。\n2件套：衍射伤害提升10%。\n5件套：使用变奏技能登场时，衍射伤害提升30%，持续15秒。",
+            "peer_ids": [
+              50000068,
+              50000077,
+              50001505
+            ],
+            "peer_keys": [
+              "ItemInfo_50000351_AttributesDescription",
+              "ItemInfo_50000354_AttributesDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000055,
+          "entry_id": 50000055,
+          "entry_table": "iteminfo",
+          "field": "背景",
+          "key": "ItemInfo_50000055_BgDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000354_BgDescription",
+            "raw": "裂隙中的光芒耀眼夺目……",
+            "peer_ids": [
+              50000068,
+              50000077,
+              50001505
+            ],
+            "peer_keys": [
+              "ItemInfo_50000351_BgDescription",
+              "ItemInfo_50000354_BgDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000056,
+          "entry_id": 50000056,
+          "entry_table": "iteminfo",
+          "field": "用途",
+          "key": "ItemInfo_50000056_AttributesDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000364_AttributesDescription",
+            "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为沉日劫明。\n2件套：湮灭伤害提升10%。\n5件套：使用普攻或重击后，湮灭伤害提升7.5%，该效果可叠加四层，持续15秒。",
+            "peer_ids": [
+              50000069,
+              50000078,
+              50001506
+            ],
+            "peer_keys": [
+              "ItemInfo_50000361_AttributesDescription",
+              "ItemInfo_50000364_AttributesDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000056,
+          "entry_id": 50000056,
+          "entry_table": "iteminfo",
+          "field": "背景",
+          "key": "ItemInfo_50000056_BgDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000364_BgDescription",
+            "raw": "裂隙中的混沌似要吞噬一切……",
+            "peer_ids": [
+              50000069,
+              50000078,
+              50001506
+            ],
+            "peer_keys": [
+              "ItemInfo_50000361_BgDescription",
+              "ItemInfo_50000364_BgDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000057,
+          "entry_id": 50000057,
+          "entry_table": "iteminfo",
+          "field": "用途",
+          "key": "ItemInfo_50000057_AttributesDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000374_AttributesDescription",
+            "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为隐世回光。\n2件套：治疗效果提升10%。\n5件套：为友方提供治疗时，全队共鸣者攻击力提升15%，持续30秒。",
+            "peer_ids": [
+              50000070,
+              50000079,
+              50001507
+            ],
+            "peer_keys": [
+              "ItemInfo_50000371_AttributesDescription",
+              "ItemInfo_50000374_AttributesDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000057,
+          "entry_id": 50000057,
+          "entry_table": "iteminfo",
+          "field": "背景",
+          "key": "ItemInfo_50000057_BgDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000374_BgDescription",
+            "raw": "裂隙中传出的气息让人安心……",
+            "peer_ids": [
+              50000070,
+              50000079,
+              50001507
+            ],
+            "peer_keys": [
+              "ItemInfo_50000371_BgDescription",
+              "ItemInfo_50000374_BgDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000058,
+          "entry_id": 50000058,
+          "entry_table": "iteminfo",
+          "field": "用途",
+          "key": "ItemInfo_50000058_AttributesDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000384_AttributesDescription",
+            "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为轻云出月。\n2件套：共鸣效率提升10%。\n5件套：使用延奏技能后，下一个登场的共鸣者攻击力提升22.5%，持续15秒。",
+            "peer_ids": [
+              50000071,
+              50000080,
+              50001508
+            ],
+            "peer_keys": [
+              "ItemInfo_50000381_AttributesDescription",
+              "ItemInfo_50000384_AttributesDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000058,
+          "entry_id": 50000058,
+          "entry_table": "iteminfo",
+          "field": "背景",
+          "key": "ItemInfo_50000058_BgDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000384_BgDescription",
+            "raw": "裂隙中仿佛有一轮明月……",
+            "peer_ids": [
+              50000071,
+              50000080,
+              50001508
+            ],
+            "peer_keys": [
+              "ItemInfo_50000381_BgDescription",
+              "ItemInfo_50000384_BgDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000059,
+          "entry_id": 50000059,
+          "entry_table": "iteminfo",
+          "field": "用途",
+          "key": "ItemInfo_50000059_AttributesDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50000394_AttributesDescription",
+            "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为不绝余音。\n2件套：攻击力提升10%。\n5件套：在场时，自身攻击力每1.5秒提升5%，该效果最多叠加四层。延奏技能伤害提升60%。",
+            "peer_ids": [
+              50000072,
+              50000081,
+              50001509
+            ],
+            "peer_keys": [
+              "ItemInfo_50000391_AttributesDescription",
+              "ItemInfo_50000394_AttributesDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50020015,
+          "entry_id": 50020015,
+          "entry_table": "iteminfo",
+          "field": "背景",
+          "key": "ItemInfo_50020002_BgDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50010002_BgDescription",
+            "raw": "裂隙中的足迹不可磨灭……",
+            "peer_ids": [
+              50010015
+            ],
+            "peer_keys": [
+              "ItemInfo_50010002_BgDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50020016,
+          "entry_id": 50020016,
+          "entry_table": "iteminfo",
+          "field": "背景",
+          "key": "ItemInfo_50020002_BgDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50010002_BgDescription",
+            "raw": "裂隙中的足迹不可磨灭……",
+            "peer_ids": [
+              50010016
+            ],
+            "peer_keys": [
+              "ItemInfo_50010002_BgDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50032007,
+          "entry_id": 50032007,
+          "entry_table": "iteminfo",
+          "field": "获得说明",
+          "key": "ItemInfo_50032007_ObtainedShowDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50032007_AttributesDescription",
+            "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为血棘权欲之路。\n2件套：热熔伤害提升10%。\n5件套：角色为自身提供治疗时，获得【止战】，持续10秒；角色为敌人添加【恒谐·偏移】时，自身获得【强欲】，持续10秒。自身同时持有【止战】和【强欲】时，施放延奏技能后，将移除【止战】和【强欲】，使下一个变奏技能登场的角色攻击提升40%，持续15秒，若切换至其他角色则该效果提前结束。",
+            "peer_ids": [
+              50033007
+            ],
+            "peer_keys": [
+              "ItemInfo_50032007_AttributesDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50032008,
+          "entry_id": 50032008,
+          "entry_table": "iteminfo",
+          "field": "获得说明",
+          "key": "ItemInfo_50032008_ObtainedShowDescription",
+          "evidence": {
+            "method": "item_variant",
+            "key": "ItemInfo_50032008_AttributesDescription",
+            "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为心怀明日之誓。\n2件套：治疗效果提升10%。\n5件套：为队伍中角色提供治疗时，自身获得【薄暮】，持续3秒；每次扣除自身生命时，自身获得【破晓】，持续3秒。自身同时持有【薄暮】和【破晓】时，将移除【薄暮】和【破晓】，并根据自身每0.1%共鸣效率使附近队伍中角色全属性伤害提升0.01%，上限25%，持续30秒。",
+            "peer_ids": [
+              50033008
+            ],
+            "peer_keys": [
+              "ItemInfo_50032008_AttributesDescription"
+            ]
+          }
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050063,
+          "entry_id": 70050063,
+          "entry_table": "iteminfo",
+          "field": "标题",
+          "key": "InfoDisplay_70050063_Title",
+          "evidence": {
+            "method": "key_variant",
+            "key": "InfoDisplay_70050063_Tittle",
+            "raw": "星空之上"
+          }
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050065,
+          "entry_id": 70050065,
+          "entry_table": "iteminfo",
+          "field": "标题",
+          "key": "InfoDisplay_70050065_Title",
+          "evidence": {
+            "method": "key_variant",
+            "key": "InfoDisplay_70050065_Tittle",
+            "raw": "《沉思的圣女》"
+          }
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050066,
+          "entry_id": 70050066,
+          "entry_table": "iteminfo",
+          "field": "标题",
+          "key": "InfoDisplay_70050063_Title",
+          "evidence": {
+            "method": "key_variant",
+            "key": "InfoDisplay_70050063_Tittle",
+            "raw": "星空之上"
+          }
+        }
+      ],
+      "progress_templates": [
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80131008,
+          "entry_id": 80131008,
+          "entry_table": "iteminfo",
+          "field": "获得说明",
+          "key": "EpithetSourceDesc_3.3DanZhu",
+          "title_source": {
+            "file": "db_PersonalTitle.db",
+            "table": "playertitle",
+            "id": 110003
+          }
         }
       ]
     },
     "handbook": {
       "field_counts": {
-        "ok": 4380,
+        "ok": 4580,
         "unconfigured": 1111,
         "missing": 1
       },
@@ -1436,24 +2455,30 @@
           "file": "db_monster_Info.db",
           "table": "monsterinfo",
           "id": 340000111,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_monster_Info.db",
           "table": "monsterinfo",
           "id": 340000111,
-          "issue": "missing",
           "entry_id": 340000111,
+          "entry_table": "monsterinfo",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "MonsterInfo_340000111_Name"
         }
-      ]
+      ],
+      "recoveries": [],
+      "progress_templates": []
     },
     "records": {
       "field_counts": {
         "empty": 19,
         "ok": 1630,
-        "missing": 7,
+        "missing": 4,
+        "recovered": 3,
         "unconfigured": 8
       },
       "issues": [
@@ -1461,80 +2486,94 @@
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 250201,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 250202,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 250203,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 250204,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 250205,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 250206,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 21010008,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 21010009,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 28050001,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 28050002,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 28050003,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 31000011,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 31000011,
-          "issue": "missing",
           "entry_id": 31000011,
+          "entry_table": "infodisplay",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "InfoDisplay_31000011_Title"
         },
@@ -1542,8 +2581,10 @@
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 31000011,
-          "issue": "missing",
           "entry_id": 31000011,
+          "entry_table": "infodisplay",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "正文",
           "key": "InfoDisplay_31000011_Text"
         },
@@ -1551,101 +2592,66 @@
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 40000001,
-          "issue": "untitled"
-        },
-        {
-          "file": "db_infodisplay.db",
-          "table": "infodisplay",
-          "id": 70050063,
-          "issue": "untitled"
-        },
-        {
-          "file": "db_infodisplay.db",
-          "table": "infodisplay",
-          "id": 70050063,
-          "issue": "missing",
-          "entry_id": 70050063,
-          "field": "名称",
-          "key": "InfoDisplay_70050063_Title"
-        },
-        {
-          "file": "db_infodisplay.db",
-          "table": "infodisplay",
-          "id": 70050065,
-          "issue": "untitled"
-        },
-        {
-          "file": "db_infodisplay.db",
-          "table": "infodisplay",
-          "id": 70050065,
-          "issue": "missing",
-          "entry_id": 70050065,
-          "field": "名称",
-          "key": "InfoDisplay_70050065_Title"
-        },
-        {
-          "file": "db_infodisplay.db",
-          "table": "infodisplay",
-          "id": 70050066,
-          "issue": "untitled"
-        },
-        {
-          "file": "db_infodisplay.db",
-          "table": "infodisplay",
-          "id": 70050066,
-          "issue": "missing",
-          "entry_id": 70050066,
-          "field": "名称",
-          "key": "InfoDisplay_70050063_Title"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 101400013,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "image_only"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 120101036,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "image_only"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 120101048,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "image_only"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 186700015,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "image_only"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 186700016,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 186700017,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 201001005,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "missing"
         },
         {
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 201001005,
-          "issue": "missing",
           "entry_id": 201001005,
+          "entry_table": "infodisplay",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "名称",
           "key": "InfoDisplay_201001005_Title"
         },
@@ -1653,8 +2659,10 @@
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 201001005,
-          "issue": "missing",
           "entry_id": 201001005,
+          "entry_table": "infodisplay",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "正文",
           "key": "InfoDisplay_201001005_Text"
         },
@@ -1662,233 +2670,689 @@
           "file": "db_infodisplay.db",
           "table": "infodisplay",
           "id": 311000002,
-          "issue": "untitled"
+          "issue": "untitled",
+          "reason": "empty"
         }
-      ]
+      ],
+      "recoveries": [
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050063,
+          "entry_id": 70050063,
+          "entry_table": "infodisplay",
+          "field": "名称",
+          "key": "InfoDisplay_70050063_Title",
+          "evidence": {
+            "method": "key_variant",
+            "key": "InfoDisplay_70050063_Tittle",
+            "raw": "星空之上"
+          }
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050065,
+          "entry_id": 70050065,
+          "entry_table": "infodisplay",
+          "field": "名称",
+          "key": "InfoDisplay_70050065_Title",
+          "evidence": {
+            "method": "key_variant",
+            "key": "InfoDisplay_70050065_Tittle",
+            "raw": "《沉思的圣女》"
+          }
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050066,
+          "entry_id": 70050066,
+          "entry_table": "infodisplay",
+          "field": "名称",
+          "key": "InfoDisplay_70050063_Title",
+          "evidence": {
+            "method": "key_variant",
+            "key": "InfoDisplay_70050063_Tittle",
+            "raw": "星空之上"
+          }
+        }
+      ],
+      "progress_templates": []
     },
     "terms": {
       "field_counts": {
         "ok": 1376,
-        "missing": 24
+        "recovered": 24
       },
-      "issues": [
+      "issues": [],
+      "recoveries": [
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853717,
-          "issue": "missing",
           "entry_id": 853717,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853717_Desc"
+          "key": "Term853717_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100127",
+            "raw": "获得{0}点生命值。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 1
+            },
+            "event_key": "DangoBrawlShopEvt_Des_01",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100127
+            },
+            "name_key": "DangoBrawlItemName_100127"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853718,
-          "issue": "missing",
           "entry_id": 853718,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853718_Desc"
+          "key": "Term853718_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100129",
+            "raw": "战斗开始时，我方获得{0}层<te href=853702>迅捷</te>。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 1
+            },
+            "event_key": "DangoBrawlShopEvt_Des_01",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100129
+            },
+            "name_key": "DangoBrawlItemName_100129"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853719,
-          "issue": "missing",
           "entry_id": 853719,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853719_Desc"
+          "key": "Term853719_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100131",
+            "raw": "战斗开始时，给敌方添加{0}个<te href=853712>减益效果</te>。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 1
+            },
+            "event_key": "DangoBrawlShopEvt_Des_01",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100131
+            },
+            "name_key": "DangoBrawlItemName_100131"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853720,
-          "issue": "missing",
           "entry_id": 853720,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853720_Desc"
+          "key": "Term853720_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100133",
+            "raw": "战斗开始时，我方获得{0}层<te href=853705>精准</te>。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 1
+            },
+            "event_key": "DangoBrawlShopEvt_Des_01",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100133
+            },
+            "name_key": "DangoBrawlItemName_100133"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853721,
-          "issue": "missing",
           "entry_id": 853721,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853721_Desc"
+          "key": "Term853721_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100135",
+            "raw": "战斗开始时，我方获得{0}层<te href=853706>幸运</te>。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 1
+            },
+            "event_key": "DangoBrawlShopEvt_Des_01",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100135
+            },
+            "name_key": "DangoBrawlItemName_100135"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853722,
-          "issue": "missing",
           "entry_id": 853722,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853722_Desc"
+          "key": "Term853722_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100136",
+            "raw": "用于合成罕见和史诗品质武器。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 2
+            },
+            "event_key": "DangoBrawlShopEvt_Des_02",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100136
+            },
+            "name_key": "DangoBrawlItemName_100136"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853723,
-          "issue": "missing",
           "entry_id": 853723,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853723_Desc"
+          "key": "Term853723_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100120",
+            "raw": "增加{0}点护盾。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 3
+            },
+            "event_key": "DangoBrawlShopEvt_Des_03",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100120
+            },
+            "name_key": "DangoBrawlItemName_100120"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853724,
-          "issue": "missing",
           "entry_id": 853724,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853724_Desc"
+          "key": "Term853724_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100137",
+            "raw": "商店中出现祝福契石与诅咒契石的概率提升{0}。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 4
+            },
+            "event_key": "DangoBrawlShopEvt_Des_04",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100137
+            },
+            "name_key": "DangoBrawlItemName_100137"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853725,
-          "issue": "missing",
           "entry_id": 853725,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853725_Desc"
+          "key": "Term853725_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100101",
+            "raw": "每次给敌方添加<te href=853712>减益效果</te>时，有{0}概率添加{1}倍层数。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 6
+            },
+            "event_key": "DangoBrawlShopEvt_Des_06",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100101
+            },
+            "name_key": "DangoBrawlItemName_100101"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853726,
-          "issue": "missing",
           "entry_id": 853726,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853726_Desc"
+          "key": "Term853726_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100161",
+            "raw": "战斗开始时，我方获得{0}层<te href=853702>迅捷</te>。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 7
+            },
+            "event_key": "DangoBrawlShopEvt_Des_07",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100161
+            },
+            "name_key": "DangoBrawlItemName_100161"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853727,
-          "issue": "missing",
           "entry_id": 853727,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853727_Desc"
+          "key": "Term853727_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100162",
+            "raw": "战斗开始时，我方获得{0}层<te href=853705>精准</te>。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 7
+            },
+            "event_key": "DangoBrawlShopEvt_Des_07",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100162
+            },
+            "name_key": "DangoBrawlItemName_100162"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853728,
-          "issue": "missing",
           "entry_id": 853728,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853728_Desc"
+          "key": "Term853728_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100163",
+            "raw": "获得{0}点生命值。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 7
+            },
+            "event_key": "DangoBrawlShopEvt_Des_07",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100163
+            },
+            "name_key": "DangoBrawlItemName_100163"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853729,
-          "issue": "missing",
           "entry_id": 853729,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853729_Desc"
+          "key": "Term853729_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100112",
+            "raw": "生命值低于{0}时，回复{1}生命值，每回合只能触发1次。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 8
+            },
+            "event_key": "DangoBrawlShopEvt_Des_08",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100112
+            },
+            "name_key": "DangoBrawlItemName_100112"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853730,
-          "issue": "missing",
           "entry_id": 853730,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853730_Desc"
+          "key": "Term853730_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100113",
+            "raw": "生命值低于{0}时，回复{1}生命值，每回合只能触发1次。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 8
+            },
+            "event_key": "DangoBrawlShopEvt_Des_08",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100113
+            },
+            "name_key": "DangoBrawlItemName_100113"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853731,
-          "issue": "missing",
           "entry_id": 853731,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853731_Desc"
+          "key": "Term853731_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100108",
+            "raw": "唯一：\n生命值耗尽时，复苏一次，并回复{0}生命值。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 9
+            },
+            "event_key": "DangoBrawlShopEvt_Des_09",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100108
+            },
+            "name_key": "DangoBrawlItemName_100108"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853732,
-          "issue": "missing",
           "entry_id": 853732,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853732_Desc"
+          "key": "Term853732_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100116",
+            "raw": "使COST上限提升{0}点。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 10
+            },
+            "event_key": "DangoBrawlShopEvt_Des_10",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100116
+            },
+            "name_key": "DangoBrawlItemName_100116"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853733,
-          "issue": "missing",
           "entry_id": 853733,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853733_Desc"
+          "key": "Term853733_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100114",
+            "raw": "<te href=853715>武器伤害</te>提升{0}。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 11
+            },
+            "event_key": "DangoBrawlShopEvt_Des_11",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100114
+            },
+            "name_key": "DangoBrawlItemName_100114"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853734,
-          "issue": "missing",
           "entry_id": 853734,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853734_Desc"
+          "key": "Term853734_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100115",
+            "raw": "<te href=853714>效果伤害</te>提升{0}。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 12
+            },
+            "event_key": "DangoBrawlShopEvt_Des_12",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100115
+            },
+            "name_key": "DangoBrawlItemName_100115"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853735,
-          "issue": "missing",
           "entry_id": 853735,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853735_Desc"
+          "key": "Term853735_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100121",
+            "raw": "该武器攻击时，我方获得{0}层<te href=853706>幸运</te>。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 14
+            },
+            "event_key": "DangoBrawlShopEvt_Des_14",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100121
+            },
+            "name_key": "DangoBrawlItemName_100121"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853736,
-          "issue": "missing",
           "entry_id": 853736,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853736_Desc"
+          "key": "Term853736_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100122",
+            "raw": "该武器攻击时，根据敌方身上<te href=853709>震谐</te>和<te href=853708>聚爆</te>层数，每层造成{0}武器攻击的<te href=853714>效果伤害</te>。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 14
+            },
+            "event_key": "DangoBrawlShopEvt_Des_14",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100122
+            },
+            "name_key": "DangoBrawlItemName_100122"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853737,
-          "issue": "missing",
           "entry_id": 853737,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853737_Desc"
+          "key": "Term853737_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100123",
+            "raw": "该武器不占COST，攻击时额外造成{0}点<te href=853714>效果伤害</te>。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 14
+            },
+            "event_key": "DangoBrawlShopEvt_Des_14",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100123
+            },
+            "name_key": "DangoBrawlItemName_100123"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853738,
-          "issue": "missing",
           "entry_id": 853738,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853738_Desc"
+          "key": "Term853738_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100124",
+            "raw": "该武器攻击时，额外造成等于我方生命值上限{0}点的<te href=853714>效果伤害</te>。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 14
+            },
+            "event_key": "DangoBrawlShopEvt_Des_14",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100124
+            },
+            "name_key": "DangoBrawlItemName_100124"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853739,
-          "issue": "missing",
           "entry_id": 853739,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853739_Desc"
+          "key": "Term853739_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100125",
+            "raw": "受到武器攻击时，有{0}概率使我方获得{1}层<te href=853705>精准</te>。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 14
+            },
+            "event_key": "DangoBrawlShopEvt_Des_14",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100125
+            },
+            "name_key": "DangoBrawlItemName_100125"
+          }
         },
         {
           "file": "db_Term.db",
           "table": "termconfig",
           "id": 853740,
-          "issue": "missing",
           "entry_id": 853740,
+          "entry_table": "termconfig",
           "field": "释义",
-          "key": "Term853740_Desc"
+          "key": "Term853740_Desc",
+          "evidence": {
+            "method": "shop_item_effect",
+            "key": "DangoBrawlItemEffect_100176",
+            "raw": "每回合第一次刷新免费，该效果不叠加。",
+            "event": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlshopevt",
+              "id": 19
+            },
+            "event_key": "DangoBrawlShopEvt_Des_19",
+            "item": {
+              "file": "db_DangoBrawl.db",
+              "table": "dangobrawlitem",
+              "id": 100176
+            },
+            "name_key": "DangoBrawlItemName_100176"
+          }
         }
-      ]
+      ],
+      "progress_templates": []
     },
     "cards": {
       "field_counts": {
@@ -1896,27 +3360,34 @@
         "unconfigured": 17,
         "empty": 15
       },
-      "issues": []
+      "issues": [],
+      "recoveries": [],
+      "progress_templates": []
     },
     "chains": {
       "field_counts": {
         "ok": 756,
         "empty": 378
       },
-      "issues": []
+      "issues": [],
+      "recoveries": [],
+      "progress_templates": []
     },
     "skills": {
       "field_counts": {
         "ok": 2561,
-        "missing": 7
+        "missing": 2,
+        "recovered": 5
       },
       "issues": [
         {
           "file": "db_skill.db",
           "table": "skill",
           "id": 1000608,
-          "issue": "missing",
           "entry_id": 1000608,
+          "entry_table": "skill",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "技能描述",
           "key": "Skill_1000608_SkillDescribe"
         },
@@ -1924,75 +3395,674 @@
           "file": "db_skill.db",
           "table": "skill",
           "id": 1000608,
-          "issue": "missing",
           "entry_id": 1000608,
+          "entry_table": "skill",
+          "issue": "missing",
+          "reason": "not_in_multitext",
           "field": "补充描述",
           "key": "Skill_1000608_SkillDescribe"
-        },
+        }
+      ],
+      "recoveries": [
         {
           "file": "db_skill.db",
           "table": "skill",
           "id": 1002308,
-          "issue": "untitled"
-        },
-        {
-          "file": "db_skill.db",
-          "table": "skill",
-          "id": 1002308,
-          "issue": "missing",
           "entry_id": 1002308,
+          "entry_table": "skill",
           "field": "名称",
-          "key": "Skill_1002308_SkillName"
+          "key": "Skill_1002308_SkillName",
+          "evidence": {
+            "method": "skill_variant",
+            "key": "Skill_1000308_SkillName",
+            "raw": "巧手烹调",
+            "peer_ids": [
+              1000108,
+              1000208,
+              1000308,
+              1000408,
+              1000508,
+              1000708,
+              1000808,
+              1000908,
+              1001008,
+              1001108,
+              1001208,
+              1001308,
+              1001408,
+              1001508,
+              1001608,
+              1001808,
+              1002108,
+              1002208,
+              1002408,
+              1002508,
+              1002608,
+              1002708,
+              1002808,
+              1002908,
+              1003008,
+              1003208,
+              1003508,
+              1003608,
+              1003708,
+              1004008,
+              1004208,
+              1004308,
+              1004408,
+              1004508,
+              1004608,
+              1004708,
+              1004808,
+              1004908,
+              1005008,
+              1005208,
+              1005308,
+              1005408,
+              1005508,
+              1005708,
+              1005808,
+              1005908,
+              1006108,
+              1006308,
+              1006408,
+              1006508
+            ],
+            "peer_keys": [
+              "Skill_1000308_SkillName",
+              "Skill_1000408_SkillName",
+              "Skill_1000708_SkillName",
+              "Skill_1000808_SkillName",
+              "Skill_1001308_SkillName",
+              "Skill_1001408_SkillName",
+              "Skill_1001608_SkillName",
+              "Skill_1001808_SkillName",
+              "Skill_1002108_SkillName",
+              "Skill_1002208_SkillName",
+              "Skill_1002408_SkillName",
+              "Skill_1002508_SkillName",
+              "Skill_1002608_SkillName",
+              "Skill_1002708_SkillName",
+              "Skill_1002808_SkillName",
+              "Skill_1002908_SkillName",
+              "Skill_1003008_SkillName",
+              "Skill_1003508_SkillName",
+              "Skill_1003608_SkillName",
+              "Skill_1003708_SkillName",
+              "Skill_1004008_SkillName",
+              "Skill_1004208_SkillName",
+              "Skill_1004308_SkillName",
+              "Skill_1004408_SkillName",
+              "Skill_1004508_SkillName",
+              "Skill_1004608_SkillName",
+              "Skill_1004708_SkillName",
+              "Skill_1004808_SkillName",
+              "Skill_1004908_SkillName",
+              "Skill_1005008_SkillName",
+              "Skill_1005208_SkillName",
+              "Skill_1005308_SkillName",
+              "Skill_1005508_SkillName",
+              "Skill_1005708_SkillName",
+              "Skill_1005808_SkillName",
+              "Skill_1005908_SkillName",
+              "Skill_1006008_SkillName",
+              "Skill_1006108_SkillName",
+              "Skill_1006308_SkillName",
+              "Skill_1006408_SkillName",
+              "Skill_1006508_SkillName"
+            ]
+          }
         },
         {
           "file": "db_skill.db",
           "table": "skill",
           "id": 1003108,
-          "issue": "untitled"
-        },
-        {
-          "file": "db_skill.db",
-          "table": "skill",
-          "id": 1003108,
-          "issue": "missing",
           "entry_id": 1003108,
+          "entry_table": "skill",
           "field": "名称",
-          "key": "Skill_1003108_SkillName"
+          "key": "Skill_1003108_SkillName",
+          "evidence": {
+            "method": "skill_variant",
+            "key": "Skill_1000308_SkillName",
+            "raw": "巧手烹调",
+            "peer_ids": [
+              1000108,
+              1000208,
+              1000308,
+              1000408,
+              1000508,
+              1000708,
+              1000808,
+              1000908,
+              1001008,
+              1001108,
+              1001208,
+              1001308,
+              1001408,
+              1001508,
+              1001608,
+              1001808,
+              1002108,
+              1002208,
+              1002408,
+              1002508,
+              1002608,
+              1002708,
+              1002808,
+              1002908,
+              1003008,
+              1003208,
+              1003508,
+              1003608,
+              1003708,
+              1004008,
+              1004208,
+              1004308,
+              1004408,
+              1004508,
+              1004608,
+              1004708,
+              1004808,
+              1004908,
+              1005008,
+              1005208,
+              1005308,
+              1005408,
+              1005508,
+              1005708,
+              1005808,
+              1005908,
+              1006108,
+              1006308,
+              1006408,
+              1006508
+            ],
+            "peer_keys": [
+              "Skill_1000308_SkillName",
+              "Skill_1000408_SkillName",
+              "Skill_1000708_SkillName",
+              "Skill_1000808_SkillName",
+              "Skill_1001308_SkillName",
+              "Skill_1001408_SkillName",
+              "Skill_1001608_SkillName",
+              "Skill_1001808_SkillName",
+              "Skill_1002108_SkillName",
+              "Skill_1002208_SkillName",
+              "Skill_1002408_SkillName",
+              "Skill_1002508_SkillName",
+              "Skill_1002608_SkillName",
+              "Skill_1002708_SkillName",
+              "Skill_1002808_SkillName",
+              "Skill_1002908_SkillName",
+              "Skill_1003008_SkillName",
+              "Skill_1003508_SkillName",
+              "Skill_1003608_SkillName",
+              "Skill_1003708_SkillName",
+              "Skill_1004008_SkillName",
+              "Skill_1004208_SkillName",
+              "Skill_1004308_SkillName",
+              "Skill_1004408_SkillName",
+              "Skill_1004508_SkillName",
+              "Skill_1004608_SkillName",
+              "Skill_1004708_SkillName",
+              "Skill_1004808_SkillName",
+              "Skill_1004908_SkillName",
+              "Skill_1005008_SkillName",
+              "Skill_1005208_SkillName",
+              "Skill_1005308_SkillName",
+              "Skill_1005508_SkillName",
+              "Skill_1005708_SkillName",
+              "Skill_1005808_SkillName",
+              "Skill_1005908_SkillName",
+              "Skill_1006008_SkillName",
+              "Skill_1006108_SkillName",
+              "Skill_1006308_SkillName",
+              "Skill_1006408_SkillName",
+              "Skill_1006508_SkillName"
+            ]
+          }
         },
         {
           "file": "db_skill.db",
           "table": "skill",
           "id": 1003308,
-          "issue": "missing",
           "entry_id": 1003308,
+          "entry_table": "skill",
           "field": "技能简述",
-          "key": "Skill_1003308_SkillResume"
+          "key": "Skill_1003308_SkillResume",
+          "evidence": {
+            "method": "skill_variant",
+            "key": "Skill_1000308_SkillResume",
+            "raw": "当前角色烹饪时有概率产出特色料理",
+            "peer_ids": [
+              1000108,
+              1000208,
+              1000308,
+              1000408,
+              1000508,
+              1000708,
+              1000808,
+              1000908,
+              1001008,
+              1001108,
+              1001208,
+              1001308,
+              1001408,
+              1001508,
+              1001608,
+              1001808,
+              1002108,
+              1002208,
+              1002408,
+              1002508,
+              1002608,
+              1002708,
+              1002808,
+              1002908,
+              1003008,
+              1003208,
+              1003508,
+              1003608,
+              1003708,
+              1004008,
+              1004208,
+              1004308,
+              1004408,
+              1004508,
+              1004608,
+              1004708,
+              1004808,
+              1004908,
+              1005008,
+              1005208,
+              1005308,
+              1005408,
+              1005508,
+              1005708,
+              1005808,
+              1005908,
+              1006108,
+              1006308,
+              1006408,
+              1006508
+            ],
+            "peer_keys": [
+              "Skill_1000308_SkillResume",
+              "Skill_1000408_SkillResume",
+              "Skill_1000708_SkillResume",
+              "Skill_1000808_SkillResume",
+              "Skill_1001308_SkillResume",
+              "Skill_1001408_SkillResume",
+              "Skill_1001608_SkillResume",
+              "Skill_1001808_SkillResume",
+              "Skill_1002108_SkillResume",
+              "Skill_1002208_SkillResume",
+              "Skill_1002408_SkillResume",
+              "Skill_1002508_SkillResume",
+              "Skill_1002608_SkillResume",
+              "Skill_1002708_SkillResume",
+              "Skill_1002808_SkillResume",
+              "Skill_1002908_SkillResume",
+              "Skill_1003008_SkillResume",
+              "Skill_1003208_SkillResume",
+              "Skill_1003508_SkillResume",
+              "Skill_1003608_SkillResume",
+              "Skill_1003708_SkillDescribe",
+              "Skill_1004008_SkillResume",
+              "Skill_1004208_SkillResume",
+              "Skill_1004308_SkillResume",
+              "Skill_1004408_SkillResume",
+              "Skill_1004508_SkillResume",
+              "Skill_1004608_SkillResume",
+              "Skill_1004708_SkillResume",
+              "Skill_1004808_SkillResume",
+              "Skill_1004908_SkillResume",
+              "Skill_1005008_SkillResume",
+              "Skill_1005208_SkillResume",
+              "Skill_1005308_SkillResume",
+              "Skill_1005508_SkillResume",
+              "Skill_1005708_SkillResume",
+              "Skill_1005808_SkillResume",
+              "Skill_1005908_SkillResume",
+              "Skill_1006008_SkillResume",
+              "Skill_1006108_SkillResume",
+              "Skill_1006308_SkillResume",
+              "Skill_1006408_SkillResume",
+              "Skill_1006508_SkillResume"
+            ]
+          }
         },
         {
           "file": "db_skill.db",
           "table": "skill",
           "id": 1005108,
-          "issue": "untitled"
-        },
-        {
-          "file": "db_skill.db",
-          "table": "skill",
-          "id": 1005108,
-          "issue": "missing",
           "entry_id": 1005108,
+          "entry_table": "skill",
           "field": "名称",
-          "key": "Skill_1005108_SkillName"
+          "key": "Skill_1005108_SkillName",
+          "evidence": {
+            "method": "skill_variant",
+            "key": "Skill_1000308_SkillName",
+            "raw": "巧手烹调",
+            "peer_ids": [
+              1000108,
+              1000208,
+              1000308,
+              1000408,
+              1000508,
+              1000708,
+              1000808,
+              1000908,
+              1001008,
+              1001108,
+              1001208,
+              1001308,
+              1001408,
+              1001508,
+              1001608,
+              1001808,
+              1002108,
+              1002208,
+              1002408,
+              1002508,
+              1002608,
+              1002708,
+              1002808,
+              1002908,
+              1003008,
+              1003208,
+              1003508,
+              1003608,
+              1003708,
+              1004008,
+              1004208,
+              1004308,
+              1004408,
+              1004508,
+              1004608,
+              1004708,
+              1004808,
+              1004908,
+              1005008,
+              1005208,
+              1005308,
+              1005408,
+              1005508,
+              1005708,
+              1005808,
+              1005908,
+              1006108,
+              1006308,
+              1006408,
+              1006508
+            ],
+            "peer_keys": [
+              "Skill_1000308_SkillName",
+              "Skill_1000408_SkillName",
+              "Skill_1000708_SkillName",
+              "Skill_1000808_SkillName",
+              "Skill_1001308_SkillName",
+              "Skill_1001408_SkillName",
+              "Skill_1001608_SkillName",
+              "Skill_1001808_SkillName",
+              "Skill_1002108_SkillName",
+              "Skill_1002208_SkillName",
+              "Skill_1002408_SkillName",
+              "Skill_1002508_SkillName",
+              "Skill_1002608_SkillName",
+              "Skill_1002708_SkillName",
+              "Skill_1002808_SkillName",
+              "Skill_1002908_SkillName",
+              "Skill_1003008_SkillName",
+              "Skill_1003508_SkillName",
+              "Skill_1003608_SkillName",
+              "Skill_1003708_SkillName",
+              "Skill_1004008_SkillName",
+              "Skill_1004208_SkillName",
+              "Skill_1004308_SkillName",
+              "Skill_1004408_SkillName",
+              "Skill_1004508_SkillName",
+              "Skill_1004608_SkillName",
+              "Skill_1004708_SkillName",
+              "Skill_1004808_SkillName",
+              "Skill_1004908_SkillName",
+              "Skill_1005008_SkillName",
+              "Skill_1005208_SkillName",
+              "Skill_1005308_SkillName",
+              "Skill_1005508_SkillName",
+              "Skill_1005708_SkillName",
+              "Skill_1005808_SkillName",
+              "Skill_1005908_SkillName",
+              "Skill_1006008_SkillName",
+              "Skill_1006108_SkillName",
+              "Skill_1006308_SkillName",
+              "Skill_1006408_SkillName",
+              "Skill_1006508_SkillName"
+            ]
+          }
         },
         {
           "file": "db_skill.db",
           "table": "skill",
           "id": 1006208,
-          "issue": "missing",
           "entry_id": 1006208,
+          "entry_table": "skill",
           "field": "技能简述",
-          "key": "Skill_1006208_SkillResume"
+          "key": "Skill_1006208_SkillResume",
+          "evidence": {
+            "method": "skill_variant",
+            "key": "Skill_1000308_SkillResume",
+            "raw": "当前角色烹饪时有概率产出特色料理",
+            "peer_ids": [
+              1000108,
+              1000208,
+              1000308,
+              1000408,
+              1000508,
+              1000708,
+              1000808,
+              1000908,
+              1001008,
+              1001108,
+              1001208,
+              1001308,
+              1001408,
+              1001508,
+              1001608,
+              1001808,
+              1002108,
+              1002208,
+              1002408,
+              1002508,
+              1002608,
+              1002708,
+              1002808,
+              1002908,
+              1003008,
+              1003208,
+              1003508,
+              1003608,
+              1003708,
+              1004008,
+              1004208,
+              1004308,
+              1004408,
+              1004508,
+              1004608,
+              1004708,
+              1004808,
+              1004908,
+              1005008,
+              1005208,
+              1005308,
+              1005408,
+              1005508,
+              1005708,
+              1005808,
+              1005908,
+              1006108,
+              1006308,
+              1006408,
+              1006508
+            ],
+            "peer_keys": [
+              "Skill_1000308_SkillResume",
+              "Skill_1000408_SkillResume",
+              "Skill_1000708_SkillResume",
+              "Skill_1000808_SkillResume",
+              "Skill_1001308_SkillResume",
+              "Skill_1001408_SkillResume",
+              "Skill_1001608_SkillResume",
+              "Skill_1001808_SkillResume",
+              "Skill_1002108_SkillResume",
+              "Skill_1002208_SkillResume",
+              "Skill_1002408_SkillResume",
+              "Skill_1002508_SkillResume",
+              "Skill_1002608_SkillResume",
+              "Skill_1002708_SkillResume",
+              "Skill_1002808_SkillResume",
+              "Skill_1002908_SkillResume",
+              "Skill_1003008_SkillResume",
+              "Skill_1003208_SkillResume",
+              "Skill_1003508_SkillResume",
+              "Skill_1003608_SkillResume",
+              "Skill_1003708_SkillDescribe",
+              "Skill_1004008_SkillResume",
+              "Skill_1004208_SkillResume",
+              "Skill_1004308_SkillResume",
+              "Skill_1004408_SkillResume",
+              "Skill_1004508_SkillResume",
+              "Skill_1004608_SkillResume",
+              "Skill_1004708_SkillResume",
+              "Skill_1004808_SkillResume",
+              "Skill_1004908_SkillResume",
+              "Skill_1005008_SkillResume",
+              "Skill_1005208_SkillResume",
+              "Skill_1005308_SkillResume",
+              "Skill_1005508_SkillResume",
+              "Skill_1005708_SkillResume",
+              "Skill_1005808_SkillResume",
+              "Skill_1005908_SkillResume",
+              "Skill_1006008_SkillResume",
+              "Skill_1006108_SkillResume",
+              "Skill_1006308_SkillResume",
+              "Skill_1006408_SkillResume",
+              "Skill_1006508_SkillResume"
+            ]
+          }
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1006602,
+          "entry_id": 1006602,
+          "entry_table": "skill",
+          "field": "补充描述",
+          "evidence": {
+            "method": "shared_skill_template",
+            "slot": 18,
+            "field": "技能描述"
+          }
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1006604,
+          "entry_id": 1006604,
+          "entry_table": "skill",
+          "field": "补充描述",
+          "evidence": {
+            "method": "shared_skill_template",
+            "slot": 18,
+            "field": "技能描述"
+          }
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1006605,
+          "entry_id": 1006605,
+          "entry_table": "skill",
+          "field": "补充描述",
+          "evidence": {
+            "method": "shared_skill_template",
+            "slot": 18,
+            "field": "技能描述"
+          }
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1006606,
+          "entry_id": 1006606,
+          "entry_table": "skill",
+          "field": "补充描述",
+          "evidence": {
+            "method": "shared_skill_template",
+            "slot": 18,
+            "field": "技能描述"
+          }
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1006608,
+          "entry_id": 1006608,
+          "entry_table": "skill",
+          "field": "补充描述",
+          "evidence": {
+            "method": "shared_skill_template",
+            "slot": 18,
+            "field": "技能描述"
+          }
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1006610,
+          "entry_id": 1006610,
+          "entry_table": "skill",
+          "field": "补充描述",
+          "evidence": {
+            "method": "shared_skill_template",
+            "slot": 18,
+            "field": "技能描述"
+          }
         }
-      ]
+      ],
+      "progress_templates": []
+    }
+  },
+  "summary": {
+    "original_missing_references": 181,
+    "original_missing_keys": 147,
+    "missing_references": 115,
+    "missing_keys": 86,
+    "missing_by_field": {
+      "名称": 12,
+      "获得说明": 82,
+      "用途": 10,
+      "背景": 7,
+      "正文": 2,
+      "技能描述": 1,
+      "补充描述": 1
+    },
+    "untitled_by_reason": {
+      "missing": 12,
+      "empty": 17,
+      "unconfigured": 1,
+      "image_only": 4
+    },
+    "unresolved_parameters": 0,
+    "progress_templates": 1,
+    "recoveries_by_method": {
+      "weapon_type": 8,
+      "buff_stack_limit": 1,
+      "key_variant": 8,
+      "item_variant": 21,
+      "shop_item_effect": 24,
+      "skill_variant": 5,
+      "shared_skill_template": 6
     }
   },
   "sources": {
@@ -2003,11 +4073,14 @@
     "db_favor.db": "95937007f57e0c0134d93e0881523e5697f9d306869375b0d4c57a1ed1cfe68d",
     "db_role.db": "e5afd09182da8440221d33cdc691a7ad2941e873b5691f1d4276c4d190978428",
     "db_weapon.db": "2a37575d7eec4a271ae63a4cc83036f1069e4c695b4bcc5cb8e668150b3c10ae",
+    "db_buff.db": "1e7e771b6555f9b7ae049ab8c931f11b458a7e95ac37a2e1b5251790cc129840",
     "db_item.db": "ed920736155b5774320696d75c4c4c76b5273e556c651a5e79ab9186017318da",
+    "db_PersonalTitle.db": "2dbe87242e0b5e0bdd6936656693eb31069062ed3aaf0685c92e932d46b38cdd",
     "db_handbook.db": "571569f70283b634052dff6de7746cc5738a830fe211efbe857d4e5f499f6a09",
     "db_monster_Info.db": "8cd3580717c21d0fa7192a002ada5668e28a98a8322cf49e7f47105b4e3f07ed",
     "db_phantom.db": "d1540fbcf392b5a88ebeefafc3c617a39219b0aa552b0abecc50cf7239e6b3f0",
     "db_Term.db": "db5f24d5394d6ea1d2009fb40d91b02badfd99d6a1397c3b2da268ff2f411e9e",
+    "db_DangoBrawl.db": "6aab2d092fd4b3c17aeeadb558b0dacf251b0a94a1778e8c15052ee7cbcf0da9",
     "db_personal_card.db": "4c2ae11431b74ef01268de34a13b628749f5c2208b9c3f1638591bd3692e5124",
     "db_resonate_chain.db": "d5a161b1c507fa19f6c21b6b68ddffb55868607059d31e239bffe1f414572b0c",
     "db_skill.db": "815c29bd35ff41deb540409fe0e7f3415ae7a3cb3fb28ac011c5c3639040f745"

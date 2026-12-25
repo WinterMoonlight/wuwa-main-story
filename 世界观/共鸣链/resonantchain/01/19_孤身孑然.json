@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_19_AttributesDescription",
               "raw": "施放<color=Highlight>第5段普攻</color>时，散华自身暴击提升{0}，持续{1}秒。",
               "text": "施放第5段普攻时，散华自身暴击提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "15%",
+                "10"
+              ],
+              "rendered": "施放第5段普攻时，散华自身暴击提升15%，持续10秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

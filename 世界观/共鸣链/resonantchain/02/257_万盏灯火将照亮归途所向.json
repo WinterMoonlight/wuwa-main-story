@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_257_AttributesDescription",
               "raw": "共鸣解放<color=Highlight>即刻·归无</color>的伤害加成提升{0}。\n<color=Highlight>命弦·掠行</color>消耗的<color=Highlight>【<te href=150804>命弦·本流</te>】</color>降低{1}。",
               "text": "共鸣解放即刻·归无的伤害加成提升{0}。\n命弦·掠行消耗的【命弦·本流】降低{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%",
+                "50%"
+              ],
+              "rendered": "共鸣解放即刻·归无的伤害加成提升100%。\n命弦·掠行消耗的【命弦·本流】降低50%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

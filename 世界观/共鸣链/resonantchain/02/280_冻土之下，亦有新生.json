@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_280_AttributesDescription",
               "raw": "队伍中的角色造成<color=Highlight><te href=100001>【谐度破坏】</te></color>伤害后，使队伍中所有角色造成的伤害提升{0}，持续{1}秒，无法叠加。",
               "text": "队伍中的角色造成【谐度破坏】伤害后，使队伍中所有角色造成的伤害提升{0}，持续{1}秒，无法叠加。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "20"
+              ],
+              "rendered": "队伍中的角色造成【谐度破坏】伤害后，使队伍中所有角色造成的伤害提升20%，持续20秒，无法叠加。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

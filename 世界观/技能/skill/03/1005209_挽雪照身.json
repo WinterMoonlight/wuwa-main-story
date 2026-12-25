@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,12 @@
               "key": "Skill_1005209_SkillDescribe",
               "raw": "附近队伍中除绯雪以外的角色对拥有<color=Highlight>【<te href=850010>霜渐效应</te>】</color>的敌人造成的冷凝伤害加深{0}，持续{1}秒。",
               "text": "附近队伍中除绯雪以外的角色对拥有【霜渐效应】的敌人造成的冷凝伤害加深{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "20"
+              ],
+              "rendered": "附近队伍中除绯雪以外的角色对拥有【霜渐效应】的敌人造成的冷凝伤害加深20%，持续20秒。"
             },
             "技能简述": {
               "key": "Skill_1005209_SkillResume",
@@ -45,7 +50,12 @@
               "key": "Skill_1005209_MultiSkillDescribe",
               "raw": "附近队伍中除绯雪以外的角色对拥有<color=Highlight>【<te href=850010>霜渐效应</te>】</color>的敌人造成的冷凝伤害加深{0}，持续{1}秒。",
               "text": "附近队伍中除绯雪以外的角色对拥有【霜渐效应】的敌人造成的冷凝伤害加深{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "20"
+              ],
+              "rendered": "附近队伍中除绯雪以外的角色对拥有【霜渐效应】的敌人造成的冷凝伤害加深20%，持续20秒。"
             }
           }
         }

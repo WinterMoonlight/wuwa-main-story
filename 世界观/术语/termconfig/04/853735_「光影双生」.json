@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,32 @@
             "释义": {
               "key": "Term853735_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "该武器攻击时，我方获得{0}层幸运。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100121",
+                "raw": "该武器攻击时，我方获得{0}层<te href=853706>幸运</te>。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 14
+                },
+                "event_key": "DangoBrawlShopEvt_Des_14",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100121
+                },
+                "name_key": "DangoBrawlItemName_100121"
+              }
             }
           },
-          "term": "「光影双生」"
+          "term": "「光影双生」",
+          "arguments": [
+            "2"
+          ],
+          "rendered": "该武器攻击时，我方获得2层幸运。"
         }
       ]
     }

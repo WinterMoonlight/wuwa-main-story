@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_49_AttributesDescription",
               "raw": "共鸣回路<color=Highlight>攻防转换</color>获得的护盾量提升{0}。",
               "text": "共鸣回路攻防转换获得的护盾量提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "40%"
+              ],
+              "rendered": "共鸣回路攻防转换获得的护盾量提升40%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

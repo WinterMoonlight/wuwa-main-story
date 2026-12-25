@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,33 @@
             "释义": {
               "key": "Term853729_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "生命值低于{0}时，回复{1}生命值，每回合只能触发1次。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100112",
+                "raw": "生命值低于{0}时，回复{1}生命值，每回合只能触发1次。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 8
+                },
+                "event_key": "DangoBrawlShopEvt_Des_08",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100112
+                },
+                "name_key": "DangoBrawlItemName_100112"
+              }
             }
           },
-          "term": "「高级营养块」"
+          "term": "「高级营养块」",
+          "arguments": [
+            "50%",
+            "25%"
+          ],
+          "rendered": "生命值低于50%时，回复25%生命值，每回合只能触发1次。"
         }
       ]
     }

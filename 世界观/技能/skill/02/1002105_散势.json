@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,19 +33,34 @@
               "key": "Skill_1002105_SkillDescribe",
               "raw": "施放重击<color=Highlight>焚身以火</color>或共鸣解放<color=Highlight>离火照丹心</color>时，长离的热熔伤害加成提升{0}，攻击造成伤害时忽视目标{1}防御。",
               "text": "施放重击焚身以火或共鸣解放离火照丹心时，长离的热熔伤害加成提升{0}，攻击造成伤害时忽视目标{1}防御。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "15%"
+              ],
+              "rendered": "施放重击焚身以火或共鸣解放离火照丹心时，长离的热熔伤害加成提升20%，攻击造成伤害时忽视目标15%防御。"
             },
             "技能简述": {
               "key": "Skill_1002105_SkillResume",
               "raw": "施放重击<color=Highlight>焚身以火</color>或共鸣解放<color=Highlight>离火照丹心</color>时，热熔伤害加成提升{0}，攻击造成伤害时忽视目标{1}防御。",
               "text": "施放重击焚身以火或共鸣解放离火照丹心时，热熔伤害加成提升{0}，攻击造成伤害时忽视目标{1}防御。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "15%"
+              ],
+              "rendered": "施放重击焚身以火或共鸣解放离火照丹心时，热熔伤害加成提升20%，攻击造成伤害时忽视目标15%防御。"
             },
             "补充描述": {
               "key": "Skill_1002105_SkillDescribe",
               "raw": "施放重击<color=Highlight>焚身以火</color>或共鸣解放<color=Highlight>离火照丹心</color>时，长离的热熔伤害加成提升{0}，攻击造成伤害时忽视目标{1}防御。",
               "text": "施放重击焚身以火或共鸣解放离火照丹心时，长离的热熔伤害加成提升{0}，攻击造成伤害时忽视目标{1}防御。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "15%"
+              ],
+              "rendered": "施放重击焚身以火或共鸣解放离火照丹心时，长离的热熔伤害加成提升20%，攻击造成伤害时忽视目标15%防御。"
             }
           }
         }

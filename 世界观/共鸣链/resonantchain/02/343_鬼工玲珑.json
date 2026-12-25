@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_343_AttributesDescription",
               "raw": "施放<color=Highlight>常态攻击</color>和共鸣技能<color=Highlight>千声翻涌</color>时，获得抗打断提升效果，持续{0}秒。",
               "text": "施放常态攻击和共鸣技能千声翻涌时，获得抗打断提升效果，持续{0}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "0.5"
+              ],
+              "rendered": "施放常态攻击和共鸣技能千声翻涌时，获得抗打断提升效果，持续0.5秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

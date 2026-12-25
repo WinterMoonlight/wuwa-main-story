@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_3_AttributesDescription",
               "raw": "共鸣技能伤害加成提升{0}，风场对周围目标的牵引效果增强，牵引范围增加{1}。",
               "text": "共鸣技能伤害加成提升{0}，风场对周围目标的牵引效果增强，牵引范围增加{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "40%",
+                "33%"
+              ],
+              "rendered": "共鸣技能伤害加成提升40%，风场对周围目标的牵引效果增强，牵引范围增加33%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

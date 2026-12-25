@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_224_AttributesDescription",
               "raw": "队伍中的角色的<color=Highlight><te href=141002>苍白死光的祝颂</te></color>叠加至{0}层时，其额外获得{1}全伤害加深。",
               "text": "队伍中的角色的苍白死光的祝颂叠加至{0}层时，其额外获得{1}全伤害加深。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10",
+                "40%"
+              ],
+              "rendered": "队伍中的角色的苍白死光的祝颂叠加至10层时，其额外获得40%全伤害加深。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

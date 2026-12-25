@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,15 @@
               "key": "Skill_1005109_SkillDescribe",
               "raw": "攻击目标，造成西格莉卡{0}攻击的<color=Wind>气动伤害</color>。西格莉卡给自身叠加{1}层<color=Highlight>凝语</color>，持续{2}秒。\n<size=10></size>\n<size=40><color=Title>凝语</color></size>\n附近队伍中所有角色施放声骸技能时，停滞目标，并减少{3}层<color=Highlight>凝语</color>，<color=Highlight>凝语</color>可叠加的层数上限为{4}层。\n西格莉卡被移出编队时清除全部<color=Highlight>凝语</color>层数。",
               "text": "攻击目标，造成西格莉卡{0}攻击的气动伤害。西格莉卡给自身叠加{1}层凝语，持续{2}秒。\n\n凝语\n附近队伍中所有角色施放声骸技能时，停滞目标，并减少{3}层凝语，凝语可叠加的层数上限为{4}层。\n西格莉卡被移出编队时清除全部凝语层数。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "795%",
+                "2",
+                "30",
+                "1",
+                "2"
+              ],
+              "rendered": "攻击目标，造成西格莉卡795%攻击的气动伤害。西格莉卡给自身叠加2层凝语，持续30秒。\n\n凝语\n附近队伍中所有角色施放声骸技能时，停滞目标，并减少1层凝语，凝语可叠加的层数上限为2层。\n西格莉卡被移出编队时清除全部凝语层数。"
             },
             "技能简述": {
               "key": "Skill_1005109_SkillResume",
@@ -45,7 +53,14 @@
               "key": "Skill_1005109_MultiSkillDescribe",
               "raw": "西格莉卡给自身叠加{0}层<color=Highlight>凝语</color>，持续{1}秒。\n<size=10></size>\n<size=40><color=Title>凝语</color></size>\n附近队伍中所有角色施放声骸技能时，停滞目标，并减少{2}层<color=Highlight>凝语</color>，<color=Highlight>凝语</color>可叠加的层数上限为{3}层。\n西格莉卡被移出编队时清除全部<color=Highlight>凝语</color>层数。",
               "text": "西格莉卡给自身叠加{0}层凝语，持续{1}秒。\n\n凝语\n附近队伍中所有角色施放声骸技能时，停滞目标，并减少{2}层凝语，凝语可叠加的层数上限为{3}层。\n西格莉卡被移出编队时清除全部凝语层数。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "2",
+                "30",
+                "1",
+                "2"
+              ],
+              "rendered": "西格莉卡给自身叠加2层凝语，持续30秒。\n\n凝语\n附近队伍中所有角色施放声骸技能时，停滞目标，并减少1层凝语，凝语可叠加的层数上限为2层。\n西格莉卡被移出编队时清除全部凝语层数。"
             }
           }
         }

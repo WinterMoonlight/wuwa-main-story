@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_152_AttributesDescription",
               "raw": "<color=Highlight>强化·前扑</color>和<color=Highlight>强化·后撤</color>攻击敌人时，无视对方{0}的防御。",
               "text": "强化·前扑和强化·后撤攻击敌人时，无视对方{0}的防御。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%"
+              ],
+              "rendered": "强化·前扑和强化·后撤攻击敌人时，无视对方20%的防御。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,11 @@
               "key": "Skill_1004204_SkillDescribe",
               "raw": "队伍中的角色击败拥有<color=Highlight><te href=150801>虚无绞痕</te></color>的目标时，重置千咲的共鸣技能<color=Highlight>解弦之眼</color>冷却时间，该效果每{0}秒最多触发1次。",
               "text": "队伍中的角色击败拥有虚无绞痕的目标时，重置千咲的共鸣技能解弦之眼冷却时间，该效果每{0}秒最多触发1次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "3"
+              ],
+              "rendered": "队伍中的角色击败拥有虚无绞痕的目标时，重置千咲的共鸣技能解弦之眼冷却时间，该效果每3秒最多触发1次。"
             },
             "技能简述": {
               "key": "Skill_1004204_SkillResume",
@@ -45,7 +49,11 @@
               "key": "Skill_1004204_SkillDescribe",
               "raw": "队伍中的角色击败拥有<color=Highlight><te href=150801>虚无绞痕</te></color>的目标时，重置千咲的共鸣技能<color=Highlight>解弦之眼</color>冷却时间，该效果每{0}秒最多触发1次。",
               "text": "队伍中的角色击败拥有虚无绞痕的目标时，重置千咲的共鸣技能解弦之眼冷却时间，该效果每{0}秒最多触发1次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "3"
+              ],
+              "rendered": "队伍中的角色击败拥有虚无绞痕的目标时，重置千咲的共鸣技能解弦之眼冷却时间，该效果每3秒最多触发1次。"
             }
           }
         }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_9_AttributesDescription",
               "raw": "共鸣解放<color=Highlight>炽烈焰火</color>对生命值低于{0}的目标，伤害提升{1}。",
               "text": "共鸣解放炽烈焰火对生命值低于{0}的目标，伤害提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "50%",
+                "40%"
+              ],
+              "rendered": "共鸣解放炽烈焰火对生命值低于50%的目标，伤害提升40%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

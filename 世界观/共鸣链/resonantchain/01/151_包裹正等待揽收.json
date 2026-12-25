@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_151_AttributesDescription",
               "raw": "施放<color=Highlight>强化·后撤</color>后{0}秒内，逐渐回复{1}点耐力。",
               "text": "施放强化·后撤后{0}秒内，逐渐回复{1}点耐力。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "3",
+                "60"
+              ],
+              "rendered": "施放强化·后撤后3秒内，逐渐回复60点耐力。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

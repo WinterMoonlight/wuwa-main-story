@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,16 @@
               "key": "ResonantChain_311_AttributesDescription",
               "raw": "<color=Highlight>固有技能·幽灵义体</color>中获取的<color=Highlight>光学欺骗</color>层数上限提升至{0}层。\n<color=Highlight>固有技能·幽灵义体</color>获得强化：生命值低于{1}%时，自身受到攻击后获得{2}层<color=Highlight>光学欺骗</color>，该效果有{3}秒的冷却时间。触发<color=Highlight>光学欺骗</color>效果时，获得基于露西自身攻击力{4}%的护盾，持续{5}秒。",
               "text": "固有技能·幽灵义体中获取的光学欺骗层数上限提升至{0}层。\n固有技能·幽灵义体获得强化：生命值低于{1}%时，自身受到攻击后获得{2}层光学欺骗，该效果有{3}秒的冷却时间。触发光学欺骗效果时，获得基于露西自身攻击力{4}%的护盾，持续{5}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "2",
+                "50",
+                "1",
+                "180",
+                "150",
+                "10"
+              ],
+              "rendered": "固有技能·幽灵义体中获取的光学欺骗层数上限提升至2层。\n固有技能·幽灵义体获得强化：生命值低于50%时，自身受到攻击后获得1层光学欺骗，该效果有180秒的冷却时间。触发光学欺骗效果时，获得基于露西自身攻击力150%的护盾，持续10秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

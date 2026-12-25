@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_32_AttributesDescription",
               "raw": "漂泊者的衍射伤害加成提升{0}。",
               "text": "漂泊者的衍射伤害加成提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%"
+              ],
+              "rendered": "漂泊者的衍射伤害加成提升20%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

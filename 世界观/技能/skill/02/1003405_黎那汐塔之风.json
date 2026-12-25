@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,11 @@
               "key": "Skill_1003405_SkillDescribe",
               "raw": "<color=Highlight>重击·四拍重奏</color>造成的伤害提升{0}。",
               "text": "重击·四拍重奏造成的伤害提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30%"
+              ],
+              "rendered": "重击·四拍重奏造成的伤害提升30%。"
             },
             "技能简述": {
               "key": "Skill_1003405_SkillResume",
@@ -45,7 +49,11 @@
               "key": "Skill_1003405_SkillDescribe",
               "raw": "<color=Highlight>重击·四拍重奏</color>造成的伤害提升{0}。",
               "text": "重击·四拍重奏造成的伤害提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30%"
+              ],
+              "rendered": "重击·四拍重奏造成的伤害提升30%。"
             }
           }
         }

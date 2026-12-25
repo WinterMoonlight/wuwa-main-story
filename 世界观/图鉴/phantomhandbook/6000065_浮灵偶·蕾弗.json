@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -100,7 +100,49 @@
               "key": "PhantomSkill_200065_DescriptionEx",
               "raw": "使用声骸技能，召唤浮灵偶·蕾弗攻击，造成{0}的衍射伤害。\n技能冷却：{1}秒",
               "text": "使用声骸技能，召唤浮灵偶·蕾弗攻击，造成{0}的衍射伤害。\n技能冷却：{1}秒",
-              "status": "ok"
+              "status": "ok",
+              "variants": [
+                {
+                  "group": 1,
+                  "arguments": [
+                    "72.00%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤浮灵偶·蕾弗攻击，造成72.00%的衍射伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 2,
+                  "arguments": [
+                    "86.40%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤浮灵偶·蕾弗攻击，造成86.40%的衍射伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 3,
+                  "arguments": [
+                    "100.80%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤浮灵偶·蕾弗攻击，造成100.80%的衍射伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 4,
+                  "arguments": [
+                    "115.20%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤浮灵偶·蕾弗攻击，造成115.20%的衍射伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 5,
+                  "arguments": [
+                    "129.60%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤浮灵偶·蕾弗攻击，造成129.60%的衍射伤害。\n技能冷却：8秒"
+                }
+              ]
             },
             "技能简述": {
               "key": "PhantomSkill_200065_SimplyDescription",

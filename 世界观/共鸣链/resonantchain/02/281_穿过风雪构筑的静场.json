@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_281_AttributesDescription",
               "raw": "变奏技能<color=Highlight>注入黎明以前</color>和延奏技能<color=Highlight>致濒死以答</color>伤害加成提升{0}。\n共鸣技能<color=Highlight>流金回潮</color>伤害倍率提升{1}，冷却时间降低{2}秒，可施放次数增加1次。",
               "text": "变奏技能注入黎明以前和延奏技能致濒死以答伤害加成提升{0}。\n共鸣技能流金回潮伤害倍率提升{1}，冷却时间降低{2}秒，可施放次数增加1次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "80%",
+                "50%",
+                "2"
+              ],
+              "rendered": "变奏技能注入黎明以前和延奏技能致濒死以答伤害加成提升80%。\n共鸣技能流金回潮伤害倍率提升50%，冷却时间降低2秒，可施放次数增加1次。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

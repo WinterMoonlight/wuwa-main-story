@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,32 @@
             "释义": {
               "key": "Term853728_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "获得{0}点生命值。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100163",
+                "raw": "获得{0}点生命值。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 7
+                },
+                "event_key": "DangoBrawlShopEvt_Des_07",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100163
+                },
+                "name_key": "DangoBrawlItemName_100163"
+              }
             }
           },
-          "term": "「血量面包纸页」"
+          "term": "「血量面包纸页」",
+          "arguments": [
+            "10"
+          ],
+          "rendered": "获得10点生命值。"
         }
       ]
     }

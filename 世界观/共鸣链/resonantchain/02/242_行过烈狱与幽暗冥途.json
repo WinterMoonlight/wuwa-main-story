@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_242_AttributesDescription",
               "raw": "<color=Highlight><te href=120807>内燃烧</te></color>提供的攻击加成提升{0}。",
               "text": "内燃烧提供的攻击加成提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "350%"
+              ],
+              "rendered": "内燃烧提供的攻击加成提升350%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_262_AttributesDescription",
               "raw": "<color=Highlight><te href=120908>强谐振场</te></color>的治疗量提升{0}。",
               "text": "强谐振场的治疗量提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30%"
+              ],
+              "rendered": "强谐振场的治疗量提升30%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

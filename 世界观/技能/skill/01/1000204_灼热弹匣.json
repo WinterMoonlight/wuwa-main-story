@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,19 +33,34 @@
               "key": "Skill_1000204_SkillDescribe",
               "raw": "【<te href=850041>热压弹</te>】容量上限扩充{0}发，共鸣技能<color=Highlight>轰轰</color>伤害提升{1}。",
               "text": "【热压弹】容量上限扩充{0}发，共鸣技能轰轰伤害提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10",
+                "50%"
+              ],
+              "rendered": "【热压弹】容量上限扩充10发，共鸣技能轰轰伤害提升50%。"
             },
             "技能简述": {
               "key": "Skill_1000204_SkillResume",
               "raw": "【热压弹】容量上限扩充{0}发，共鸣技能<color=Highlight>轰轰</color>伤害提升{1}。",
               "text": "【热压弹】容量上限扩充{0}发，共鸣技能轰轰伤害提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10",
+                "50%"
+              ],
+              "rendered": "【热压弹】容量上限扩充10发，共鸣技能轰轰伤害提升50%。"
             },
             "补充描述": {
               "key": "Skill_1000204_SkillDescribe",
               "raw": "【<te href=850041>热压弹</te>】容量上限扩充{0}发，共鸣技能<color=Highlight>轰轰</color>伤害提升{1}。",
               "text": "【热压弹】容量上限扩充{0}发，共鸣技能轰轰伤害提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10",
+                "50%"
+              ],
+              "rendered": "【热压弹】容量上限扩充10发，共鸣技能轰轰伤害提升50%。"
             }
           }
         }

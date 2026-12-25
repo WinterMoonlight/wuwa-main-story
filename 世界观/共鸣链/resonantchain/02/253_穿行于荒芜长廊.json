@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,14 @@
               "key": "ResonantChain_253_AttributesDescription",
               "raw": "千咲施放<color=Highlight>锯环·疾攻</color>、<color=Highlight>锯环·终结</color>、<color=Highlight>电锯模式·闪避反击</color>期间，免疫打断。\n\n千咲附加<color=Highlight><te href=150801>虚无绞痕</te></color>时，触发下述效果：\n·自身攻击提升{0}，持续{1}秒。\n·对目标造成{2}点固定<color=Dark>湮灭伤害</color>，最多可将目标生命扣除至{3}，同一目标最多可受到1次该伤害。此次伤害为普攻伤害，不受伤害加成影响。",
               "text": "千咲施放锯环·疾攻、锯环·终结、电锯模式·闪避反击期间，免疫打断。\n\n千咲附加虚无绞痕时，触发下述效果：\n·自身攻击提升{0}，持续{1}秒。\n·对目标造成{2}点固定湮灭伤害，最多可将目标生命扣除至{3}，同一目标最多可受到1次该伤害。此次伤害为普攻伤害，不受伤害加成影响。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30%",
+                "15",
+                "61803",
+                "61.80%"
+              ],
+              "rendered": "千咲施放锯环·疾攻、锯环·终结、电锯模式·闪避反击期间，免疫打断。\n\n千咲附加虚无绞痕时，触发下述效果：\n·自身攻击提升30%，持续15秒。\n·对目标造成61803点固定湮灭伤害，最多可将目标生命扣除至61.80%，同一目标最多可受到1次该伤害。此次伤害为普攻伤害，不受伤害加成影响。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_256_AttributesDescription",
               "raw": "<color=Highlight><te href=150801>虚无绞痕</te></color>效果替换为：\n拥有<color=Highlight><te href=150801>虚无绞痕</te></color>的目标受到角色直接造成的伤害时，千咲为目标附加{0}层<color=Highlight>【<te href=850012>虚湮效应</te>】</color>，该效果每{1}秒最多触发1次。",
               "text": "虚无绞痕效果替换为：\n拥有虚无绞痕的目标受到角色直接造成的伤害时，千咲为目标附加{0}层【虚湮效应】，该效果每{1}秒最多触发1次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1",
+                "1"
+              ],
+              "rendered": "虚无绞痕效果替换为：\n拥有虚无绞痕的目标受到角色直接造成的伤害时，千咲为目标附加1层【虚湮效应】，该效果每1秒最多触发1次。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

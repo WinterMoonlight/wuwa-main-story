@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -66,7 +66,118 @@
               "text": "施放变奏技能时，自身共鸣解放伤害加成提升{0}，持续{1}秒。",
               "status": "ok"
             }
-          }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 184
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_168_Name",
+              "raw": "无衣长歌",
+              "text": "无衣长歌",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "20%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身共鸣解放伤害加成提升20%，持续15秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 185
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_169_Name",
+              "raw": "无衣长歌",
+              "text": "无衣长歌",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "25%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身共鸣解放伤害加成提升25%，持续15秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 186
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_170_Name",
+              "raw": "无衣长歌",
+              "text": "无衣长歌",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "30%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身共鸣解放伤害加成提升30%，持续15秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 187
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_171_Name",
+              "raw": "无衣长歌",
+              "text": "无衣长歌",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "35%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身共鸣解放伤害加成提升35%，持续15秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 188
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_172_Name",
+              "raw": "无衣长歌",
+              "text": "无衣长歌",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "40%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身共鸣解放伤害加成提升40%，持续15秒。"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,32 @@
             "释义": {
               "key": "Term853731_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "唯一：\n生命值耗尽时，复苏一次，并回复{0}生命值。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100108",
+                "raw": "唯一：\n生命值耗尽时，复苏一次，并回复{0}生命值。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 9
+                },
+                "event_key": "DangoBrawlShopEvt_Des_09",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100108
+                },
+                "name_key": "DangoBrawlItemName_100108"
+              }
             }
           },
-          "term": "「特级复苏吸雾」"
+          "term": "「特级复苏吸雾」",
+          "arguments": [
+            "50%"
+          ],
+          "rendered": "唯一：\n生命值耗尽时，复苏一次，并回复50%生命值。"
         }
       ]
     }

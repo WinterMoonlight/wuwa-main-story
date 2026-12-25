@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -66,7 +66,128 @@
               "text": "共鸣效率提升{0}。施放延奏技能后，入场角色攻击提升{1}，可叠加{2}层，持续{3}秒。",
               "status": "ok"
             }
-          }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 41
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_41_Name",
+              "raw": "削肉蚀骨",
+              "text": "削肉蚀骨",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12.8%",
+            "10%",
+            "1",
+            "14"
+          ],
+          "rendered": "共鸣效率提升12.8%。施放延奏技能后，入场角色攻击提升10%，可叠加1层，持续14秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 42
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_42_Name",
+              "raw": "削肉蚀骨",
+              "text": "削肉蚀骨",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "16%",
+            "12.5%",
+            "1",
+            "14"
+          ],
+          "rendered": "共鸣效率提升16%。施放延奏技能后，入场角色攻击提升12.5%，可叠加1层，持续14秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 43
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_43_Name",
+              "raw": "削肉蚀骨",
+              "text": "削肉蚀骨",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "19.2%",
+            "15%",
+            "1",
+            "14"
+          ],
+          "rendered": "共鸣效率提升19.2%。施放延奏技能后，入场角色攻击提升15%，可叠加1层，持续14秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 44
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_44_Name",
+              "raw": "削肉蚀骨",
+              "text": "削肉蚀骨",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "22.4%",
+            "17.5%",
+            "1",
+            "14"
+          ],
+          "rendered": "共鸣效率提升22.4%。施放延奏技能后，入场角色攻击提升17.5%，可叠加1层，持续14秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 45
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_45_Name",
+              "raw": "削肉蚀骨",
+              "text": "削肉蚀骨",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "25.6%",
+            "20%",
+            "1",
+            "14"
+          ],
+          "rendered": "共鸣效率提升25.6%。施放延奏技能后，入场角色攻击提升20%，可叠加1层，持续14秒。"
         }
       ]
     }

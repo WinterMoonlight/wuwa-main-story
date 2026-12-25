@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_340_AttributesDescription",
               "raw": "施放<color=Highlight>变奏技能·羽挟苍空</color>、<color=Highlight>共鸣技能·剑式切换·苍</color>、<color=Highlight>共鸣技能·剑式切换·羽</color>、<color=Highlight>共鸣技能·剑式流转·苍</color>、<color=Highlight>共鸣技能·剑式流转·羽</color>时，队伍中的角色攻击提升{0}，持续{1}秒。",
               "text": "施放变奏技能·羽挟苍空、共鸣技能·剑式切换·苍、共鸣技能·剑式切换·羽、共鸣技能·剑式流转·苍、共鸣技能·剑式流转·羽时，队伍中的角色攻击提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "20"
+              ],
+              "rendered": "施放变奏技能·羽挟苍空、共鸣技能·剑式切换·苍、共鸣技能·剑式切换·羽、共鸣技能·剑式流转·苍、共鸣技能·剑式流转·羽时，队伍中的角色攻击提升20%，持续20秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

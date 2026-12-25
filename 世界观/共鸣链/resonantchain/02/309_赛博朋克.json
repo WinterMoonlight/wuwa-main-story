@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,14 @@
               "key": "ResonantChain_309_AttributesDescription",
               "raw": "<color=Highlight>共鸣解放·网络行者</color>和<color=Highlight>共鸣解放·暗网深潜</color>的覆写篡改的伤害倍率提升{0}%、暴击伤害提升{1}%。\n<color=Highlight>欺骗程式·运动失能</color>的伤害倍率提升{2}%。\n<color=Highlight>骇破响应·数据崩解</color>的伤害倍率提升{3}%。",
               "text": "共鸣解放·网络行者和共鸣解放·暗网深潜的覆写篡改的伤害倍率提升{0}%、暴击伤害提升{1}%。\n欺骗程式·运动失能的伤害倍率提升{2}%。\n骇破响应·数据崩解的伤害倍率提升{3}%。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "50",
+                "100",
+                "65",
+                "65"
+              ],
+              "rendered": "共鸣解放·网络行者和共鸣解放·暗网深潜的覆写篡改的伤害倍率提升50%、暴击伤害提升100%。\n欺骗程式·运动失能的伤害倍率提升65%。\n骇破响应·数据崩解的伤害倍率提升65%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

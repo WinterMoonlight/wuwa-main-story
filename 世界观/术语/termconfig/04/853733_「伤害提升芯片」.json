@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,32 @@
             "释义": {
               "key": "Term853733_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "武器伤害提升{0}。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100114",
+                "raw": "<te href=853715>武器伤害</te>提升{0}。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 11
+                },
+                "event_key": "DangoBrawlShopEvt_Des_11",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100114
+                },
+                "name_key": "DangoBrawlItemName_100114"
+              }
             }
           },
-          "term": "「伤害提升芯片」"
+          "term": "「伤害提升芯片」",
+          "arguments": [
+            "30%"
+          ],
+          "rendered": "武器伤害提升30%。"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_112_AttributesDescription",
               "raw": "施放共鸣回路<color=Highlight>重击·混元气旋</color>时，鉴心共鸣解放<color=Highlight>涤净力场</color>伤害提升{0}，持续{1}秒。",
               "text": "施放共鸣回路重击·混元气旋时，鉴心共鸣解放涤净力场伤害提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "80%",
+                "14"
+              ],
+              "rendered": "施放共鸣回路重击·混元气旋时，鉴心共鸣解放涤净力场伤害提升80%，持续14秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

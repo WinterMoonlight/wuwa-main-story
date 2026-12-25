@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_28_AttributesDescription",
               "raw": "施放共鸣解放<color=Highlight>刹那合弥</color>时，共鸣解放<color=Highlight>频隙回响</color>获得强化：\n·<color=Highlight>频隙回响</color>增加{0}段；\n·<color=Highlight>频隙回响</color>治疗倍率提升{1}；\n·<color=Highlight>频隙回响</color>额外造成白芷{2}生命值上限的<color=Ice>冷凝伤害</color>。",
               "text": "施放共鸣解放刹那合弥时，共鸣解放频隙回响获得强化：\n·频隙回响增加{0}段；\n·频隙回响治疗倍率提升{1}；\n·频隙回响额外造成白芷{2}生命值上限的冷凝伤害。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "2",
+                "20%",
+                "1.20%"
+              ],
+              "rendered": "施放共鸣解放刹那合弥时，共鸣解放频隙回响获得强化：\n·频隙回响增加2段；\n·频隙回响治疗倍率提升20%；\n·频隙回响额外造成白芷1.20%生命值上限的冷凝伤害。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

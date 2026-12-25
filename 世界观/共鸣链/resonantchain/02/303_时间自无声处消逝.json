@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_303_AttributesDescription",
               "raw": "<color=Highlight>断舍离</color>的伤害倍率提升{0}。",
               "text": "断舍离的伤害倍率提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%"
+              ],
+              "rendered": "断舍离的伤害倍率提升100%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

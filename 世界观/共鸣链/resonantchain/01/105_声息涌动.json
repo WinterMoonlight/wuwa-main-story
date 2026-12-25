@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_105_AttributesDescription",
               "raw": "处于<color=Highlight><te href=850034>暗涌</te></color>状态时，<color=Highlight>第5段普攻</color>命中敌人时，可回复已损失生命值{0}的生命值。",
               "text": "处于暗涌状态时，第5段普攻命中敌人时，可回复已损失生命值{0}的生命值。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10%"
+              ],
+              "rendered": "处于暗涌状态时，第5段普攻命中敌人时，可回复已损失生命值10%的生命值。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,32 @@
             "释义": {
               "key": "Term853719_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "战斗开始时，给敌方添加{0}个减益效果。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100131",
+                "raw": "战斗开始时，给敌方添加{0}个<te href=853712>减益效果</te>。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 1
+                },
+                "event_key": "DangoBrawlShopEvt_Des_01",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100131
+                },
+                "name_key": "DangoBrawlItemName_100131"
+              }
             }
           },
-          "term": "「教学音感仪」"
+          "term": "「教学音感仪」",
+          "arguments": [
+            "2"
+          ],
+          "rendered": "战斗开始时，给敌方添加2个减益效果。"
         }
       ]
     }

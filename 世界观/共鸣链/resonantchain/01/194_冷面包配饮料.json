@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_194_AttributesDescription",
               "raw": "暴击提升{0}。\n<color=Highlight>集中压制</color>、<color=Highlight>破袭反击</color>倍率提升{1}。",
               "text": "暴击提升{0}。\n集中压制、破袭反击倍率提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "80%"
+              ],
+              "rendered": "暴击提升20%。\n集中压制、破袭反击倍率提升80%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

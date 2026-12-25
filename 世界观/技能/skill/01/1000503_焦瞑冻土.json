@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,19 +33,34 @@
               "key": "Skill_1000503_SkillDescribe",
               "raw": "造成<color=Ice>冷凝伤害</color>，并形成{0}道【<te href=850037>冰川</te>】。",
               "text": "造成冷凝伤害，并形成{0}道【冰川】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1",
+                "5"
+              ],
+              "rendered": "造成冷凝伤害，并形成1道【冰川】。"
             },
             "技能简述": {
               "key": "Skill_1000503_SkillResume",
               "raw": "造成<color=Ice>冷凝伤害</color>，并形成{0}道【冰川】。",
               "text": "造成冷凝伤害，并形成{0}道【冰川】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1",
+                "5"
+              ],
+              "rendered": "造成冷凝伤害，并形成1道【冰川】。"
             },
             "补充描述": {
               "key": "Skill_1000503_SkillDescribe",
               "raw": "造成<color=Ice>冷凝伤害</color>，并形成{0}道【<te href=850037>冰川</te>】。",
               "text": "造成冷凝伤害，并形成{0}道【冰川】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1",
+                "5"
+              ],
+              "rendered": "造成冷凝伤害，并形成1道【冰川】。"
             }
           }
         }

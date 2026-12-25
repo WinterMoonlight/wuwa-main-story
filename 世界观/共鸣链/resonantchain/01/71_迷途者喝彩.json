@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_71_AttributesDescription",
               "raw": "处于共鸣回路<color=Highlight>迷雾潜行</color>时，秋水的气动伤害加成提升{0}，效果持续{1}秒。",
               "text": "处于共鸣回路迷雾潜行时，秋水的气动伤害加成提升{0}，效果持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "25%",
+                "6"
+              ],
+              "rendered": "处于共鸣回路迷雾潜行时，秋水的气动伤害加成提升25%，效果持续6秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

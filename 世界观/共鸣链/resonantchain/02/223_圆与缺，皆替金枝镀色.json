@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_223_AttributesDescription",
               "raw": "尤诺处于<color=Highlight><te href=141001>月相流转</te></color>状态时，攻击提升{0}。\n尤诺处于<color=Highlight>满月领域</color>中时，自身每秒额外回复{1}点共鸣能量。\n<color=Highlight>共鸣技能·越限的弦引</color>和<color=Highlight>重击·至臻的完满</color>免疫打断。",
               "text": "尤诺处于月相流转状态时，攻击提升{0}。\n尤诺处于满月领域中时，自身每秒额外回复{1}点共鸣能量。\n共鸣技能·越限的弦引和重击·至臻的完满免疫打断。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "40%",
+                "1"
+              ],
+              "rendered": "尤诺处于月相流转状态时，攻击提升40%。\n尤诺处于满月领域中时，自身每秒额外回复1点共鸣能量。\n共鸣技能·越限的弦引和重击·至臻的完满免疫打断。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

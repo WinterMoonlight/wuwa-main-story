@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,32 @@
             "释义": {
               "key": "Term853734_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "效果伤害提升{0}。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100115",
+                "raw": "<te href=853714>效果伤害</te>提升{0}。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 12
+                },
+                "event_key": "DangoBrawlShopEvt_Des_12",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100115
+                },
+                "name_key": "DangoBrawlItemName_100115"
+              }
             }
           },
-          "term": "「效果提升芯片」"
+          "term": "「效果提升芯片」",
+          "arguments": [
+            "30%"
+          ],
+          "rendered": "效果伤害提升30%。"
         }
       ]
     }

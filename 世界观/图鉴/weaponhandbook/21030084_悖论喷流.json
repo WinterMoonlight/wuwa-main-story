@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -66,7 +66,128 @@
               "text": "施放共鸣技能时，获得{0}点共鸣能量，且攻击提升{1}，持续{2}秒。该效果每{3}秒可触发1次。",
               "status": "ok"
             }
-          }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 343
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030084_Name",
+              "raw": "彼岸眼瞳",
+              "text": "彼岸眼瞳",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "6",
+            "10%",
+            "16",
+            "20"
+          ],
+          "rendered": "施放共鸣技能时，获得6点共鸣能量，且攻击提升10%，持续16秒。该效果每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 344
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030084_Name",
+              "raw": "彼岸眼瞳",
+              "text": "彼岸眼瞳",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "7",
+            "12.5%",
+            "16",
+            "20"
+          ],
+          "rendered": "施放共鸣技能时，获得7点共鸣能量，且攻击提升12.5%，持续16秒。该效果每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 345
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030084_Name",
+              "raw": "彼岸眼瞳",
+              "text": "彼岸眼瞳",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "8",
+            "15%",
+            "16",
+            "20"
+          ],
+          "rendered": "施放共鸣技能时，获得8点共鸣能量，且攻击提升15%，持续16秒。该效果每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 346
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030084_Name",
+              "raw": "彼岸眼瞳",
+              "text": "彼岸眼瞳",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "9",
+            "17.5%",
+            "16",
+            "20"
+          ],
+          "rendered": "施放共鸣技能时，获得9点共鸣能量，且攻击提升17.5%，持续16秒。该效果每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 347
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030084_Name",
+              "raw": "彼岸眼瞳",
+              "text": "彼岸眼瞳",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "10",
+            "20%",
+            "16",
+            "20"
+          ],
+          "rendered": "施放共鸣技能时，获得10点共鸣能量，且攻击提升20%，持续16秒。该效果每20秒可触发1次。"
         }
       ]
     }

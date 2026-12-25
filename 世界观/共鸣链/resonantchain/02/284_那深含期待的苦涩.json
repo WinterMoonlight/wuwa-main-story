@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,14 @@
               "key": "ResonantChain_284_AttributesDescription",
               "raw": "<color=Highlight>共鸣回路·我即语义</color>伤害倍率提升{0}。\n西格莉卡处于非战斗状态大于{1}秒时，获得<color=Highlight><te href=141204>专注</te></color>，每{2}秒只生效{3}次。",
               "text": "共鸣回路·我即语义伤害倍率提升{0}。\n西格莉卡处于非战斗状态大于{1}秒时，获得专注，每{2}秒只生效{3}次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "120%",
+                "4",
+                "4",
+                "1"
+              ],
+              "rendered": "共鸣回路·我即语义伤害倍率提升120%。\n西格莉卡处于非战斗状态大于4秒时，获得专注，每4秒只生效1次。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

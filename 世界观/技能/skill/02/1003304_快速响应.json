@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,12 @@
               "key": "Skill_1003304_SkillDescribe",
               "raw": "施放变奏技能<color=Highlight>即刻执行</color>时，衍射伤害加成提升{0}，持续{1}秒。",
               "text": "施放变奏技能即刻执行时，衍射伤害加成提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "12%",
+                "14"
+              ],
+              "rendered": "施放变奏技能即刻执行时，衍射伤害加成提升12%，持续14秒。"
             },
             "技能简述": {
               "key": "Skill_1003304_SkillResume",
@@ -45,7 +50,12 @@
               "key": "Skill_1003304_SkillDescribe",
               "raw": "施放变奏技能<color=Highlight>即刻执行</color>时，衍射伤害加成提升{0}，持续{1}秒。",
               "text": "施放变奏技能即刻执行时，衍射伤害加成提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "12%",
+                "14"
+              ],
+              "rendered": "施放变奏技能即刻执行时，衍射伤害加成提升12%，持续14秒。"
             }
           }
         }

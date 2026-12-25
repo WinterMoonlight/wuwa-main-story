@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,20 @@
               "key": "Skill_1005903_SkillDescribe",
               "raw": "<color=Highlight>共鸣解放·万鬼同葬</color>可在低空施放。\n攻击目标，造成<color=Fire>热熔伤害</color>，本次伤害为重击伤害，施放时获得{0}点【<color=Highlight><te href=121206>命火</te></color>】。\n施放后获得下述效果。\n·若景燃的当前生命值大于生命上限的{1}，将当前生命值降至生命上限的{2}。\n·获得{3}点【<color=Highlight><te href=121202>炁</te></color>】。\n·获得{4}层<color=Highlight>行途</color>。\n·进入<color=Highlight><te href=121203>荧惑</te></color>状态，持续{5}秒。\n<size=10></size>\n<size=40><color=Title>行途</color></size>\n<color=Highlight>行途</color>上限为{6}层，施放<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>时，获得{7}点【<color=Highlight><te href=121202>炁</te></color>】，并减少{8}层<color=Highlight>行途</color>，持续{9}秒。\n<size=10></size>\n<size=40><color=Title>荧惑</color></size>\n·<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>造成伤害时景燃召唤<color=Highlight>魑魅魍魉</color>进行攻击，造成<color=Fire>热熔伤害</color>，本次伤害为重击伤害。每次<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>仅可触发一次。\n·<color=Highlight><te href=121203>荧惑</te></color>状态结束时清空【<color=Highlight><te href=121206>命火</te></color>】。\n<size=10></size>",
               "text": "共鸣解放·万鬼同葬可在低空施放。\n攻击目标，造成热熔伤害，本次伤害为重击伤害，施放时获得{0}点【命火】。\n施放后获得下述效果。\n·若景燃的当前生命值大于生命上限的{1}，将当前生命值降至生命上限的{2}。\n·获得{3}点【炁】。\n·获得{4}层行途。\n·进入荧惑状态，持续{5}秒。\n\n行途\n行途上限为{6}层，施放重击·劫魄或重击·踏罡时，获得{7}点【炁】，并减少{8}层行途，持续{9}秒。\n\n荧惑\n·重击·劫魄或重击·踏罡造成伤害时景燃召唤魑魅魍魉进行攻击，造成热熔伤害，本次伤害为重击伤害。每次重击·劫魄或重击·踏罡仅可触发一次。\n·荧惑状态结束时清空【命火】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100",
+                "50%",
+                "50%",
+                "200",
+                "3",
+                "15",
+                "3",
+                "200",
+                "1",
+                "15"
+              ],
+              "rendered": "共鸣解放·万鬼同葬可在低空施放。\n攻击目标，造成热熔伤害，本次伤害为重击伤害，施放时获得100点【命火】。\n施放后获得下述效果。\n·若景燃的当前生命值大于生命上限的50%，将当前生命值降至生命上限的50%。\n·获得200点【炁】。\n·获得3层行途。\n·进入荧惑状态，持续15秒。\n\n行途\n行途上限为3层，施放重击·劫魄或重击·踏罡时，获得200点【炁】，并减少1层行途，持续15秒。\n\n荧惑\n·重击·劫魄或重击·踏罡造成伤害时景燃召唤魑魅魍魉进行攻击，造成热熔伤害，本次伤害为重击伤害。每次重击·劫魄或重击·踏罡仅可触发一次。\n·荧惑状态结束时清空【命火】。"
             },
             "技能简述": {
               "key": "Skill_1005903_SkillResume",
@@ -45,7 +58,20 @@
               "key": "Skill_1005903_SkillDescribe",
               "raw": "<color=Highlight>共鸣解放·万鬼同葬</color>可在低空施放。\n攻击目标，造成<color=Fire>热熔伤害</color>，本次伤害为重击伤害，施放时获得{0}点【<color=Highlight><te href=121206>命火</te></color>】。\n施放后获得下述效果。\n·若景燃的当前生命值大于生命上限的{1}，将当前生命值降至生命上限的{2}。\n·获得{3}点【<color=Highlight><te href=121202>炁</te></color>】。\n·获得{4}层<color=Highlight>行途</color>。\n·进入<color=Highlight><te href=121203>荧惑</te></color>状态，持续{5}秒。\n<size=10></size>\n<size=40><color=Title>行途</color></size>\n<color=Highlight>行途</color>上限为{6}层，施放<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>时，获得{7}点【<color=Highlight><te href=121202>炁</te></color>】，并减少{8}层<color=Highlight>行途</color>，持续{9}秒。\n<size=10></size>\n<size=40><color=Title>荧惑</color></size>\n·<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>造成伤害时景燃召唤<color=Highlight>魑魅魍魉</color>进行攻击，造成<color=Fire>热熔伤害</color>，本次伤害为重击伤害。每次<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>仅可触发一次。\n·<color=Highlight><te href=121203>荧惑</te></color>状态结束时清空【<color=Highlight><te href=121206>命火</te></color>】。\n<size=10></size>",
               "text": "共鸣解放·万鬼同葬可在低空施放。\n攻击目标，造成热熔伤害，本次伤害为重击伤害，施放时获得{0}点【命火】。\n施放后获得下述效果。\n·若景燃的当前生命值大于生命上限的{1}，将当前生命值降至生命上限的{2}。\n·获得{3}点【炁】。\n·获得{4}层行途。\n·进入荧惑状态，持续{5}秒。\n\n行途\n行途上限为{6}层，施放重击·劫魄或重击·踏罡时，获得{7}点【炁】，并减少{8}层行途，持续{9}秒。\n\n荧惑\n·重击·劫魄或重击·踏罡造成伤害时景燃召唤魑魅魍魉进行攻击，造成热熔伤害，本次伤害为重击伤害。每次重击·劫魄或重击·踏罡仅可触发一次。\n·荧惑状态结束时清空【命火】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100",
+                "50%",
+                "50%",
+                "200",
+                "3",
+                "15",
+                "3",
+                "200",
+                "1",
+                "15"
+              ],
+              "rendered": "共鸣解放·万鬼同葬可在低空施放。\n攻击目标，造成热熔伤害，本次伤害为重击伤害，施放时获得100点【命火】。\n施放后获得下述效果。\n·若景燃的当前生命值大于生命上限的50%，将当前生命值降至生命上限的50%。\n·获得200点【炁】。\n·获得3层行途。\n·进入荧惑状态，持续15秒。\n\n行途\n行途上限为3层，施放重击·劫魄或重击·踏罡时，获得200点【炁】，并减少1层行途，持续15秒。\n\n荧惑\n·重击·劫魄或重击·踏罡造成伤害时景燃召唤魑魅魍魉进行攻击，造成热熔伤害，本次伤害为重击伤害。每次重击·劫魄或重击·踏罡仅可触发一次。\n·荧惑状态结束时清空【命火】。"
             }
           }
         }

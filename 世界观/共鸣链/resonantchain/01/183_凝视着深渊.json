@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_183_AttributesDescription",
               "raw": "共鸣解放<color=Highlight>陷溺</color>的伤害倍率提升{0}。施放共鸣解放陷溺后，直接进入<color=Highlight><te href=850054>蜃境状态</te></color>。若当前已处于<color=Highlight><te href=850054>蜃境状态</te></color>，施放共鸣解放陷溺不会重复进入。",
               "text": "共鸣解放陷溺的伤害倍率提升{0}。施放共鸣解放陷溺后，直接进入蜃境状态。若当前已处于蜃境状态，施放共鸣解放陷溺不会重复进入。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "370%"
+              ],
+              "rendered": "共鸣解放陷溺的伤害倍率提升370%。施放共鸣解放陷溺后，直接进入蜃境状态。若当前已处于蜃境状态，施放共鸣解放陷溺不会重复进入。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

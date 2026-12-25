@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "items",
@@ -77,8 +77,13 @@
             "标题": {
               "key": "InfoDisplay_70050063_Title",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "星空之上",
+              "status": "recovered",
+              "evidence": {
+                "method": "key_variant",
+                "key": "InfoDisplay_70050063_Tittle",
+                "raw": "星空之上"
+              }
             },
             "正文": {
               "key": "InfoDisplay_70050063_Text",

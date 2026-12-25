@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,13 @@
               "key": "Skill_1006604_SkillDescribe",
               "raw": "按住<color=Highlight>共鸣技能</color>进入<color=Highlight>抵力制动</color>。处于<color=Highlight>抵力制动</color>且<color=Highlight>【弧闪能率】</color>至少有{0}点时，若受到敌方目标攻击将消耗{1}点<color=Highlight>【弧闪能率】</color>免疫此次伤害，随后一定时间内免疫打断且受到的伤害降低{2}。期间松开<color=Highlight>共鸣技能</color>施放<color=Highlight>刃震锋破</color>，造成<color=Thunder>导电伤害</color>。",
               "text": "按住共鸣技能进入抵力制动。处于抵力制动且【弧闪能率】至少有{0}点时，若受到敌方目标攻击将消耗{1}点【弧闪能率】免疫此次伤害，随后一定时间内免疫打断且受到的伤害降低{2}。期间松开共鸣技能施放刃震锋破，造成导电伤害。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30",
+                "30",
+                "100%"
+              ],
+              "rendered": "按住共鸣技能进入抵力制动。处于抵力制动且【弧闪能率】至少有30点时，若受到敌方目标攻击将消耗30点【弧闪能率】免疫此次伤害，随后一定时间内免疫打断且受到的伤害降低100%。期间松开共鸣技能施放刃震锋破，造成导电伤害。"
             },
             "技能简述": {
               "key": "Skill_1006604_SkillResume",
@@ -45,7 +51,19 @@
               "key": "Skill_1006604_SkillDescribe",
               "raw": "按住<color=Highlight>共鸣技能</color>进入<color=Highlight>抵力制动</color>。处于<color=Highlight>抵力制动</color>且<color=Highlight>【弧闪能率】</color>至少有{0}点时，若受到敌方目标攻击将消耗{1}点<color=Highlight>【弧闪能率】</color>免疫此次伤害，随后一定时间内免疫打断且受到的伤害降低{2}。期间松开<color=Highlight>共鸣技能</color>施放<color=Highlight>刃震锋破</color>，造成<color=Thunder>导电伤害</color>。",
               "text": "按住共鸣技能进入抵力制动。处于抵力制动且【弧闪能率】至少有{0}点时，若受到敌方目标攻击将消耗{1}点【弧闪能率】免疫此次伤害，随后一定时间内免疫打断且受到的伤害降低{2}。期间松开共鸣技能施放刃震锋破，造成导电伤害。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [],
+              "resolved_arguments": [
+                "30",
+                "30",
+                "100%"
+              ],
+              "parameter_evidence": {
+                "method": "shared_skill_template",
+                "slot": 18,
+                "field": "技能描述"
+              },
+              "rendered": "按住共鸣技能进入抵力制动。处于抵力制动且【弧闪能率】至少有30点时，若受到敌方目标攻击将消耗30点【弧闪能率】免疫此次伤害，随后一定时间内免疫打断且受到的伤害降低100%。期间松开共鸣技能施放刃震锋破，造成导电伤害。"
             }
           }
         }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -66,7 +66,123 @@
               "text": "施放共鸣技能时，回复自身{0}生命值，每{1}秒可触发{2}次。",
               "status": "ok"
             }
-          }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 117
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_117_Name",
+              "raw": "急疗",
+              "text": "急疗",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "3%",
+            "12",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复自身3%生命值，每12秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 118
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_118_Name",
+              "raw": "急疗",
+              "text": "急疗",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "3.75%",
+            "12",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复自身3.75%生命值，每12秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 119
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_119_Name",
+              "raw": "急疗",
+              "text": "急疗",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "4.5%",
+            "12",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复自身4.5%生命值，每12秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 120
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_120_Name",
+              "raw": "急疗",
+              "text": "急疗",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "5.25%",
+            "12",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复自身5.25%生命值，每12秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 121
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_121_Name",
+              "raw": "急疗",
+              "text": "急疗",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "6%",
+            "12",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复自身6%生命值，每12秒可触发1次。"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_136_AttributesDescription",
               "raw": "折枝施放共鸣解放<color=Highlight>虚实境趣</color>时，队伍中角色攻击提升{0}，持续{1}秒。",
               "text": "折枝施放共鸣解放虚实境趣时，队伍中角色攻击提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "30"
+              ],
+              "rendered": "折枝施放共鸣解放虚实境趣时，队伍中角色攻击提升20%，持续30秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_94_AttributesDescription",
               "raw": "施放共鸣解放<color=Highlight>寂土重明</color>时，队伍中在场角色获得渊武自身{0}防御的护盾，持续{1}秒。",
               "text": "施放共鸣解放寂土重明时，队伍中在场角色获得渊武自身{0}防御的护盾，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "200%",
+                "10"
+              ],
+              "rendered": "施放共鸣解放寂土重明时，队伍中在场角色获得渊武自身200%防御的护盾，持续10秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

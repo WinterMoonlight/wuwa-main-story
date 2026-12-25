@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_187_AttributesDescription",
               "raw": "施放空中攻击<color=Highlight>抃风儛润</color>时，获得抗打断提升效果，持续{0}秒。",
               "text": "施放空中攻击抃风儛润时，获得抗打断提升效果，持续{0}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "3"
+              ],
+              "rendered": "施放空中攻击抃风儛润时，获得抗打断提升效果，持续3秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

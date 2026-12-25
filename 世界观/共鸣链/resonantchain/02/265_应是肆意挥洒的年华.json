@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,15 @@
               "key": "ResonantChain_265_AttributesDescription",
               "raw": "<color=Highlight>普攻·幻光折跃</color>的伤害倍率提升{0}。\n<color=Highlight><te href=150904>颜料</te></color>的持续时间提升{1}，每{2}秒将处于<color=Highlight><te href=150904>颜料</te></color>范围内的敌人向<color=Highlight><te href=150904>颜料</te></color>中心进行一次<color=Highlight>牵引</color>。\n施放<color=Highlight>普攻·幻光折跃</color>和<color=Highlight>普攻·视觉冲击</color>期间免疫打断。\n<color=Highlight><te href=150901>「光学取样」阶段</te></color>期间，处于非战斗状态大于{3}秒时，回复{4}点<color=Highlight>【<te href=150905>溢彩</te>】</color>，每{3}秒触发一次。",
               "text": "普攻·幻光折跃的伤害倍率提升{0}。\n颜料的持续时间提升{1}，每{2}秒将处于颜料范围内的敌人向颜料中心进行一次牵引。\n施放普攻·幻光折跃和普攻·视觉冲击期间免疫打断。\n「光学取样」阶段期间，处于非战斗状态大于{3}秒时，回复{4}点【溢彩】，每{3}秒触发一次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "120%",
+                "100%",
+                "6",
+                "2",
+                "120"
+              ],
+              "rendered": "普攻·幻光折跃的伤害倍率提升120%。\n颜料的持续时间提升100%，每6秒将处于颜料范围内的敌人向颜料中心进行一次牵引。\n施放普攻·幻光折跃和普攻·视觉冲击期间免疫打断。\n「光学取样」阶段期间，处于非战斗状态大于2秒时，回复120点【溢彩】，每2秒触发一次。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

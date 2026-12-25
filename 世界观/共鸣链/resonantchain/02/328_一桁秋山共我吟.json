@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_328_AttributesDescription",
               "raw": "<color=Highlight><te href=111001>润物</te></color>和<color=Highlight><te href=111002>春生</te></color>造成的治疗量提升{0}。",
               "text": "润物和春生造成的治疗量提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "50%"
+              ],
+              "rendered": "润物和春生造成的治疗量提升50%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_247_AttributesDescription",
               "raw": "<color=Highlight>共鸣解放·飞雷诀·归一</color>造成伤害时，此次伤害的暴击提升{0}。",
               "text": "共鸣解放·飞雷诀·归一造成伤害时，此次伤害的暴击提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%"
+              ],
+              "rendered": "共鸣解放·飞雷诀·归一造成伤害时，此次伤害的暴击提升20%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

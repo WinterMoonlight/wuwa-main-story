@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,15 @@
               "key": "ResonantChain_264_AttributesDescription",
               "raw": "<color=Highlight>共鸣解放·临界协议</color>造成的伤害提升{0}。\n莫宁处于非战斗状态大于{1}秒后，每{4}秒回复共鸣能量上限{2}的共鸣能量。",
               "text": "共鸣解放·临界协议造成的伤害提升{0}。\n莫宁处于非战斗状态大于{1}秒后，每{4}秒回复共鸣能量上限{2}的共鸣能量。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "400%",
+                "4",
+                "10%",
+                "2",
+                "0.2"
+              ],
+              "rendered": "共鸣解放·临界协议造成的伤害提升400%。\n莫宁处于非战斗状态大于4秒后，每0.2秒回复共鸣能量上限10%的共鸣能量。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_142_AttributesDescription",
               "raw": "每次施放共鸣技能<color=Highlight>匣中问祯</color>时，有{0}概率不进入冷却状态。",
               "text": "每次施放共鸣技能匣中问祯时，有{0}概率不进入冷却状态。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%"
+              ],
+              "rendered": "每次施放共鸣技能匣中问祯时，有20%概率不进入冷却状态。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

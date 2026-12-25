@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_91_AttributesDescription",
               "raw": "渊武处在共鸣回路<color=Highlight>雷厉风行</color>状态时，自身的普攻攻速提升{0}，重击攻速提升{1}。",
               "text": "渊武处在共鸣回路雷厉风行状态时，自身的普攻攻速提升{0}，重击攻速提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "20%"
+              ],
+              "rendered": "渊武处在共鸣回路雷厉风行状态时，自身的普攻攻速提升20%，重击攻速提升20%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

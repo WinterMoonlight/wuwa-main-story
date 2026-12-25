@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,14 @@
               "key": "Skill_1004209_SkillDescribe",
               "raw": "附近队伍中所有角色获得<color=Highlight>拖曳终焉之弦</color>，持续{0}秒。\n<color=Highlight>拖曳终焉之弦</color>状态下：\n·攻击命中后，使目标<color=Highlight>【<te href=850180>异常效应</te>】</color>、<color=Highlight>【<te href=150806>电磁爆发</te>】</color>层数上限增加{1}层，持续{2}秒。该效果无法叠加。\n·附加<color=Highlight>【<te href=850180>异常效应</te>】</color>或造成<color=Highlight><te href=150811>异常效应伤害</te></color>后，获得<color=Highlight><te href=150802>虚湮之线</te></color>，持续{3}秒。",
               "text": "附近队伍中所有角色获得拖曳终焉之弦，持续{0}秒。\n拖曳终焉之弦状态下：\n·攻击命中后，使目标【异常效应】、【电磁爆发】层数上限增加{1}层，持续{2}秒。该效果无法叠加。\n·附加【异常效应】或造成异常效应伤害后，获得虚湮之线，持续{3}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20",
+                "3",
+                "15",
+                "15"
+              ],
+              "rendered": "附近队伍中所有角色获得拖曳终焉之弦，持续20秒。\n拖曳终焉之弦状态下：\n·攻击命中后，使目标【异常效应】、【电磁爆发】层数上限增加3层，持续15秒。该效果无法叠加。\n·附加【异常效应】或造成异常效应伤害后，获得虚湮之线，持续15秒。"
             },
             "技能简述": {
               "key": "Skill_1004209_SkillResume",
@@ -45,7 +52,14 @@
               "key": "Skill_1004208_MultiSkillDescribe",
               "raw": "附近队伍中所有角色获得<color=Highlight>拖曳终焉之弦</color>，持续{0}秒。\n<color=Highlight>拖曳终焉之弦</color>状态下：\n·攻击命中后，使目标<color=Highlight>【<te href=850180>异常效应</te>】</color>、<color=Highlight>【<te href=150806>电磁爆发</te>】</color>层数上限增加{1}层，持续{2}秒。该效果无法叠加。\n·附加<color=Highlight>【<te href=850180>异常效应</te>】</color>或造成<color=Highlight><te href=150811>异常效应伤害</te></color>后，获得<color=Highlight><te href=150802>虚湮之线</te></color>，持续{3}秒。",
               "text": "附近队伍中所有角色获得拖曳终焉之弦，持续{0}秒。\n拖曳终焉之弦状态下：\n·攻击命中后，使目标【异常效应】、【电磁爆发】层数上限增加{1}层，持续{2}秒。该效果无法叠加。\n·附加【异常效应】或造成异常效应伤害后，获得虚湮之线，持续{3}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20",
+                "3",
+                "15",
+                "15"
+              ],
+              "rendered": "附近队伍中所有角色获得拖曳终焉之弦，持续20秒。\n拖曳终焉之弦状态下：\n·攻击命中后，使目标【异常效应】、【电磁爆发】层数上限增加3层，持续15秒。该效果无法叠加。\n·附加【异常效应】或造成异常效应伤害后，获得虚湮之线，持续15秒。"
             }
           }
         }

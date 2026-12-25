@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_165_AttributesDescription",
               "raw": "施放变奏技能<color=Highlight>佩洛，来帮忙</color>时，洛可可暴击提升{0}，暴击伤害提升{1}，持续{2}秒。",
               "text": "施放变奏技能佩洛，来帮忙时，洛可可暴击提升{0}，暴击伤害提升{1}，持续{2}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10%",
+                "30%",
+                "15"
+              ],
+              "rendered": "施放变奏技能佩洛，来帮忙时，洛可可暴击提升10%，暴击伤害提升30%，持续15秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,11 @@
               "key": "Skill_1003305_SkillDescribe",
               "raw": "<color=Highlight><te href=850173>准备架势</te></color>期间，受到伤害降低{0}。",
               "text": "准备架势期间，受到伤害降低{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "40%"
+              ],
+              "rendered": "准备架势期间，受到伤害降低40%。"
             },
             "技能简述": {
               "key": "Skill_1003305_SkillResume",
@@ -45,7 +49,11 @@
               "key": "Skill_1003305_SkillDescribe",
               "raw": "<color=Highlight><te href=850173>准备架势</te></color>期间，受到伤害降低{0}。",
               "text": "准备架势期间，受到伤害降低{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "40%"
+              ],
+              "rendered": "准备架势期间，受到伤害降低40%。"
             }
           }
         }

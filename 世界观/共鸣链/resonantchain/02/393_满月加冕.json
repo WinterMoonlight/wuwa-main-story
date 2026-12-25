@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_393_AttributesDescription",
               "raw": "<color=Highlight>共鸣技能·妄欲·月蚀</color>、<color=Highlight>共鸣技能·妄欲·永夜</color>的伤害倍率提升{0}。\n施放<color=Highlight>普攻·黯月轮舞·终幕</color>时，获得{1}层<color=Highlight><te href=121303>嗜血</te></color>。",
               "text": "共鸣技能·妄欲·月蚀、共鸣技能·妄欲·永夜的伤害倍率提升{0}。\n施放普攻·黯月轮舞·终幕时，获得{1}层嗜血。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "80%",
+                "20"
+              ],
+              "rendered": "共鸣技能·妄欲·月蚀、共鸣技能·妄欲·永夜的伤害倍率提升80%。\n施放普攻·黯月轮舞·终幕时，获得20层嗜血。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

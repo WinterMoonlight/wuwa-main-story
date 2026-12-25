@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_377_AttributesDescription",
               "raw": "莉莉进入<color=Highlight>梦乡</color>期间，队伍中除莉莉以外的角色施放<color=Highlight>变奏技能</color>时，牵引目标的范围扩大{0}。",
               "text": "莉莉进入梦乡期间，队伍中除莉莉以外的角色施放变奏技能时，牵引目标的范围扩大{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "50%"
+              ],
+              "rendered": "莉莉进入梦乡期间，队伍中除莉莉以外的角色施放变奏技能时，牵引目标的范围扩大50%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

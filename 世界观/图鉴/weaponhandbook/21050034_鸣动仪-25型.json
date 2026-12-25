@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -66,7 +66,143 @@
               "text": "施放共鸣技能时，若角色生命低于{0}，回复角色{1}生命值，每{2}秒可触发{3}次；若角色生命高于{4}，则攻击提升{5}，持续{6}秒。",
               "status": "ok"
             }
-          }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 163
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_147_Name",
+              "raw": "创制开先",
+              "text": "创制开先",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "60%",
+            "5%",
+            "8",
+            "1",
+            "60%",
+            "12%",
+            "10"
+          ],
+          "rendered": "施放共鸣技能时，若角色生命低于60%，回复角色5%生命值，每8秒可触发1次；若角色生命高于60%，则攻击提升12%，持续10秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 164
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_148_Name",
+              "raw": "创制开先",
+              "text": "创制开先",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "60%",
+            "6.25%",
+            "8",
+            "1",
+            "60%",
+            "15%",
+            "10"
+          ],
+          "rendered": "施放共鸣技能时，若角色生命低于60%，回复角色6.25%生命值，每8秒可触发1次；若角色生命高于60%，则攻击提升15%，持续10秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 165
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_149_Name",
+              "raw": "创制开先",
+              "text": "创制开先",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "60%",
+            "7.5%",
+            "8",
+            "1",
+            "60%",
+            "18%",
+            "10"
+          ],
+          "rendered": "施放共鸣技能时，若角色生命低于60%，回复角色7.5%生命值，每8秒可触发1次；若角色生命高于60%，则攻击提升18%，持续10秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 166
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_150_Name",
+              "raw": "创制开先",
+              "text": "创制开先",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "60%",
+            "8.75%",
+            "8",
+            "1",
+            "60%",
+            "21%",
+            "10"
+          ],
+          "rendered": "施放共鸣技能时，若角色生命低于60%，回复角色8.75%生命值，每8秒可触发1次；若角色生命高于60%，则攻击提升21%，持续10秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 167
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_151_Name",
+              "raw": "创制开先",
+              "text": "创制开先",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "60%",
+            "10%",
+            "8",
+            "1",
+            "60%",
+            "24%",
+            "10"
+          ],
+          "rendered": "施放共鸣技能时，若角色生命低于60%，回复角色10%生命值，每8秒可触发1次；若角色生命高于60%，则攻击提升24%，持续10秒。"
         }
       ]
     }

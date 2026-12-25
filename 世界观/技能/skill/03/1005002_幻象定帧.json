@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,13 @@
               "key": "Skill_1005002_SkillDescribe",
               "raw": "牵引周围的目标，造成<color=Ice>冷凝伤害</color>。\n施放时，长按<color=Highlight>共鸣技能</color>，展开<color=Highlight>聚焦环</color>，指针将在<color=Highlight>聚焦环</color>上移动。\n·若指针不在<color=Highlight>完美焦距</color>时抬起<color=Highlight>共鸣技能</color>，洛瑟菈将施放<color=Highlight>补光</color>，造成<color=Ice>冷凝伤害</color>并回复<color=Highlight>【<te href=110901>印象</te>】</color>。\n·若指针在<color=Highlight>完美焦距</color>时抬起<color=Highlight>共鸣技能</color>，洛瑟菈则将施放<color=Highlight>追光</color>，造成更高的<color=Ice>冷凝伤害</color>并回复更多的<color=Highlight>【<te href=110901>印象</te>】</color>。\n若施放时未长按<color=Highlight>共鸣技能</color>且洛瑟菈为登场角色时，则不会展开<color=Highlight>聚焦环</color>，并直接施放<color=Highlight>补光</color>。\n\n<size=40><color=Title>补光</color></size>\n攻击目标，造成<color=Ice>冷凝伤害</color>，并使<color=Highlight>共鸣技能</color>的冷却时间减少{0}秒。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第2段</color>。\n\n<size=40><color=Title>追光</color></size>\n攻击目标，造成<color=Ice>冷凝伤害</color>。\n施放<color=Highlight>追光</color>期间，洛瑟菈额外回复自身{1}点协奏能量，且洛瑟菈处于<color=Highlight>共鸣模态·霜渐</color>时将会为命中目标附加{2}层<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n<color=Highlight>追光</color>免疫打断，施放<color=Highlight>追光</color>期间切换至其他角色则提前退出。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第2段</color>。",
               "text": "牵引周围的目标，造成冷凝伤害。\n施放时，长按共鸣技能，展开聚焦环，指针将在聚焦环上移动。\n·若指针不在完美焦距时抬起共鸣技能，洛瑟菈将施放补光，造成冷凝伤害并回复【印象】。\n·若指针在完美焦距时抬起共鸣技能，洛瑟菈则将施放追光，造成更高的冷凝伤害并回复更多的【印象】。\n若施放时未长按共鸣技能且洛瑟菈为登场角色时，则不会展开聚焦环，并直接施放补光。\n\n补光\n攻击目标，造成冷凝伤害，并使共鸣技能的冷却时间减少{0}秒。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。\n\n追光\n攻击目标，造成冷凝伤害。\n施放追光期间，洛瑟菈额外回复自身{1}点协奏能量，且洛瑟菈处于共鸣模态·霜渐时将会为命中目标附加{2}层【霜渐效应】。\n追光免疫打断，施放追光期间切换至其他角色则提前退出。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "8",
+                "20",
+                "1"
+              ],
+              "rendered": "牵引周围的目标，造成冷凝伤害。\n施放时，长按共鸣技能，展开聚焦环，指针将在聚焦环上移动。\n·若指针不在完美焦距时抬起共鸣技能，洛瑟菈将施放补光，造成冷凝伤害并回复【印象】。\n·若指针在完美焦距时抬起共鸣技能，洛瑟菈则将施放追光，造成更高的冷凝伤害并回复更多的【印象】。\n若施放时未长按共鸣技能且洛瑟菈为登场角色时，则不会展开聚焦环，并直接施放补光。\n\n补光\n攻击目标，造成冷凝伤害，并使共鸣技能的冷却时间减少8秒。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。\n\n追光\n攻击目标，造成冷凝伤害。\n施放追光期间，洛瑟菈额外回复自身20点协奏能量，且洛瑟菈处于共鸣模态·霜渐时将会为命中目标附加1层【霜渐效应】。\n追光免疫打断，施放追光期间切换至其他角色则提前退出。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。"
             },
             "技能简述": {
               "key": "Skill_1005002_SkillResume",
@@ -45,7 +51,13 @@
               "key": "Skill_1005002_SkillDescribe",
               "raw": "牵引周围的目标，造成<color=Ice>冷凝伤害</color>。\n施放时，长按<color=Highlight>共鸣技能</color>，展开<color=Highlight>聚焦环</color>，指针将在<color=Highlight>聚焦环</color>上移动。\n·若指针不在<color=Highlight>完美焦距</color>时抬起<color=Highlight>共鸣技能</color>，洛瑟菈将施放<color=Highlight>补光</color>，造成<color=Ice>冷凝伤害</color>并回复<color=Highlight>【<te href=110901>印象</te>】</color>。\n·若指针在<color=Highlight>完美焦距</color>时抬起<color=Highlight>共鸣技能</color>，洛瑟菈则将施放<color=Highlight>追光</color>，造成更高的<color=Ice>冷凝伤害</color>并回复更多的<color=Highlight>【<te href=110901>印象</te>】</color>。\n若施放时未长按<color=Highlight>共鸣技能</color>且洛瑟菈为登场角色时，则不会展开<color=Highlight>聚焦环</color>，并直接施放<color=Highlight>补光</color>。\n\n<size=40><color=Title>补光</color></size>\n攻击目标，造成<color=Ice>冷凝伤害</color>，并使<color=Highlight>共鸣技能</color>的冷却时间减少{0}秒。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第2段</color>。\n\n<size=40><color=Title>追光</color></size>\n攻击目标，造成<color=Ice>冷凝伤害</color>。\n施放<color=Highlight>追光</color>期间，洛瑟菈额外回复自身{1}点协奏能量，且洛瑟菈处于<color=Highlight>共鸣模态·霜渐</color>时将会为命中目标附加{2}层<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n<color=Highlight>追光</color>免疫打断，施放<color=Highlight>追光</color>期间切换至其他角色则提前退出。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第2段</color>。",
               "text": "牵引周围的目标，造成冷凝伤害。\n施放时，长按共鸣技能，展开聚焦环，指针将在聚焦环上移动。\n·若指针不在完美焦距时抬起共鸣技能，洛瑟菈将施放补光，造成冷凝伤害并回复【印象】。\n·若指针在完美焦距时抬起共鸣技能，洛瑟菈则将施放追光，造成更高的冷凝伤害并回复更多的【印象】。\n若施放时未长按共鸣技能且洛瑟菈为登场角色时，则不会展开聚焦环，并直接施放补光。\n\n补光\n攻击目标，造成冷凝伤害，并使共鸣技能的冷却时间减少{0}秒。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。\n\n追光\n攻击目标，造成冷凝伤害。\n施放追光期间，洛瑟菈额外回复自身{1}点协奏能量，且洛瑟菈处于共鸣模态·霜渐时将会为命中目标附加{2}层【霜渐效应】。\n追光免疫打断，施放追光期间切换至其他角色则提前退出。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "8",
+                "20",
+                "1"
+              ],
+              "rendered": "牵引周围的目标，造成冷凝伤害。\n施放时，长按共鸣技能，展开聚焦环，指针将在聚焦环上移动。\n·若指针不在完美焦距时抬起共鸣技能，洛瑟菈将施放补光，造成冷凝伤害并回复【印象】。\n·若指针在完美焦距时抬起共鸣技能，洛瑟菈则将施放追光，造成更高的冷凝伤害并回复更多的【印象】。\n若施放时未长按共鸣技能且洛瑟菈为登场角色时，则不会展开聚焦环，并直接施放补光。\n\n补光\n攻击目标，造成冷凝伤害，并使共鸣技能的冷却时间减少8秒。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。\n\n追光\n攻击目标，造成冷凝伤害。\n施放追光期间，洛瑟菈额外回复自身20点协奏能量，且洛瑟菈处于共鸣模态·霜渐时将会为命中目标附加1层【霜渐效应】。\n追光免疫打断，施放追光期间切换至其他角色则提前退出。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。"
             }
           }
         }

@@ -1,11 +1,11 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "records",
       "kind": "资料正文",
       "id": 70050065,
-      "title": "【名称待核】",
+      "title": "《沉思的圣女》",
       "source": {
         "file": "db_infodisplay.db",
         "table": "infodisplay",
@@ -26,8 +26,13 @@
             "名称": {
               "key": "InfoDisplay_70050065_Title",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "《沉思的圣女》",
+              "status": "recovered",
+              "evidence": {
+                "method": "key_variant",
+                "key": "InfoDisplay_70050065_Tittle",
+                "raw": "《沉思的圣女》"
+              }
             },
             "正文": {
               "key": "InfoDisplay_70050065_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_312_AttributesDescription",
               "raw": "拥有<color=Highlight><te href=151101>【骇破·偏移】</te></color>效果或处于<color=Highlight><te href=151104>【骇破·干涉】</te></color>状态的目标受到露西的重击伤害提升{0}%。\n拥有<color=Highlight><te href=151101>【骇破·偏移】</te></color>效果或处于<color=Highlight><te href=151104>【骇破·干涉】</te></color>状态的目标受到露西的骇破伤害提升{1}%。\n<color=Highlight>骇破响应·数据崩解</color>触发的停滞效果延长至{2}秒。",
               "text": "拥有【骇破·偏移】效果或处于【骇破·干涉】状态的目标受到露西的重击伤害提升{0}%。\n拥有【骇破·偏移】效果或处于【骇破·干涉】状态的目标受到露西的骇破伤害提升{1}%。\n骇破响应·数据崩解触发的停滞效果延长至{2}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "40",
+                "60",
+                "1.5"
+              ],
+              "rendered": "拥有【骇破·偏移】效果或处于【骇破·干涉】状态的目标受到露西的重击伤害提升40%。\n拥有【骇破·偏移】效果或处于【骇破·干涉】状态的目标受到露西的骇破伤害提升60%。\n骇破响应·数据崩解触发的停滞效果延长至1.5秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

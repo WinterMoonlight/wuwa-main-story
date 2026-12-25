@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_68_AttributesDescription",
               "raw": "【雾化分身】继承的生命值提升{0}，秋水攻击被分身嘲讽的目标时，攻击提升{1}。",
               "text": "【雾化分身】继承的生命值提升{0}，秋水攻击被分身嘲讽的目标时，攻击提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%",
+                "15%"
+              ],
+              "rendered": "【雾化分身】继承的生命值提升100%，秋水攻击被分身嘲讽的目标时，攻击提升15%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "items",
@@ -32,14 +32,42 @@
             "用途": {
               "key": "ItemInfo_50000052_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为熔山裂谷。\n2件套：热熔伤害提升10%。\n5件套：使用共鸣技能后，热熔伤害提升30%，持续15秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000324_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为熔山裂谷。\n2件套：热熔伤害提升10%。\n5件套：使用共鸣技能后，热熔伤害提升30%，持续15秒。",
+                "peer_ids": [
+                  50000065,
+                  50000074,
+                  50001502
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000321_AttributesDescription",
+                  "ItemInfo_50000324_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000052_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中有火舌在撩拨升腾……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000324_BgDescription",
+                "raw": "裂隙中有火舌在撩拨升腾……",
+                "peer_ids": [
+                  50000065,
+                  50000074,
+                  50001502
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000321_BgDescription",
+                  "ItemInfo_50000324_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50000052_ObtainedShowDescription",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -100,7 +100,49 @@
               "key": "PhantomSkill_200070_DescriptionEx",
               "raw": "使用声骸技能，召唤魔术先生攻击，造成3段{0}的湮灭伤害。\n技能冷却：{1}秒",
               "text": "使用声骸技能，召唤魔术先生攻击，造成3段{0}的湮灭伤害。\n技能冷却：{1}秒",
-              "status": "ok"
+              "status": "ok",
+              "variants": [
+                {
+                  "group": 1,
+                  "arguments": [
+                    "24.00%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤魔术先生攻击，造成3段24.00%的湮灭伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 2,
+                  "arguments": [
+                    "28.80%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤魔术先生攻击，造成3段28.80%的湮灭伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 3,
+                  "arguments": [
+                    "33.60%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤魔术先生攻击，造成3段33.60%的湮灭伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 4,
+                  "arguments": [
+                    "38.40%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤魔术先生攻击，造成3段38.40%的湮灭伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 5,
+                  "arguments": [
+                    "43.20%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤魔术先生攻击，造成3段43.20%的湮灭伤害。\n技能冷却：8秒"
+                }
+              ]
             },
             "技能简述": {
               "key": "PhantomSkill_200070_SimplyDescription",

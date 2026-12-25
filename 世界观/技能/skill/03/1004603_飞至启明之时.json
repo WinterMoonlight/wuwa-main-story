@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,19 +33,37 @@
               "key": "Skill_1004603_SkillDescribe",
               "raw": "<size=40><color=Title>星辉破界而来·过载</color></size>\n造成<color=Fire>热熔伤害</color>，施放该技能后切换至机兵形态。\n可在低空中施放。\n施放该技能时获得以下效果：\n·<color=Highlight><te href=121002>星屑共振</te></color>状态，持续{0}秒。\n·<color=Highlight><te href=121003>星辉破界而来·于此释放</te></color>状态，持续{1}秒。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·机兵第2段</color>。\n施放该技能后在一定时间内短按<color=Highlight>共鸣技能</color>施放共鸣技能<color=Highlight>构型切换</color>后，将会自动施放<color=Highlight>普攻·爱弥斯第2段</color>。\n施放该技能后{2}秒内，下一次<color=Highlight><te href=121007>光翼共奏</te></color>不消耗<color=Highlight><te href=121012>震谐轨迹</te></color>/<color=Highlight><te href=121013>聚爆轨迹</te></color>。\n<size=10></size>\n<size=40><color=Title>星屑共振</color></size>\n提升<color=Highlight><te href=121007>光翼共奏</te></color>效果。\n施放{3}次<color=Highlight><te href=121007>光翼共奏</te></color>后，移除该状态。\n<size=10></size>\n<size=40><color=Title>星辉破界而来·于此释放</color></size>\n<color=Highlight>星辉破界而来·过载</color>替换为<color=Highlight>星辉破界而来·终结</color>。\n处于<color=Highlight>星辉破界而来·于此释放</color>状态，<color=Highlight>【<te href=121005>共鸣率</te>】</color>达到上限时，获得<color=Highlight><te href=121001>即刻响应</te></color>状态。<color=Highlight>星辉破界而来·于此释放</color>状态结束时，移除<color=Highlight><te href=121001>即刻响应</te></color>。\n<size=10></size>\n<size=40><color=Title>星辉破界而来·终结</color></size>\n同时满足以下条件时，短按<color=Highlight>共鸣技能</color>或<color=Highlight>共鸣解放</color>可施放<color=Highlight>星辉破界而来·终结</color>：\n·处于<color=Highlight><te href=121003>星辉破界而来·于此释放</te></color>状态。\n·<color=Highlight>【<te href=121004>同步率</te>】</color>达到上限。\n·<color=Highlight>【<te href=121005>共鸣率</te>】</color>达到上限。\n施放该技能造成<color=Fire>热熔伤害</color>，消耗全部<color=Highlight>【<te href=121004>同步率</te>】</color>、<color=Highlight>【<te href=121005>共鸣率</te>】</color>，移除<color=Highlight><te href=121003>星辉破界而来·于此释放</te></color>状态与<color=Highlight>光翼共奏之时</color>状态。\n施放该技能后切换至爱弥斯形态。\n可在低空中施放。",
               "text": "星辉破界而来·过载\n造成热熔伤害，施放该技能后切换至机兵形态。\n可在低空中施放。\n施放该技能时获得以下效果：\n·星屑共振状态，持续{0}秒。\n·星辉破界而来·于此释放状态，持续{1}秒。\n施放该技能后在一定时间内短按普攻，将会施放普攻·机兵第2段。\n施放该技能后在一定时间内短按共鸣技能施放共鸣技能构型切换后，将会自动施放普攻·爱弥斯第2段。\n施放该技能后{2}秒内，下一次光翼共奏不消耗震谐轨迹/聚爆轨迹。\n\n星屑共振\n提升光翼共奏效果。\n施放{3}次光翼共奏后，移除该状态。\n\n星辉破界而来·于此释放\n星辉破界而来·过载替换为星辉破界而来·终结。\n处于星辉破界而来·于此释放状态，【共鸣率】达到上限时，获得即刻响应状态。星辉破界而来·于此释放状态结束时，移除即刻响应。\n\n星辉破界而来·终结\n同时满足以下条件时，短按共鸣技能或共鸣解放可施放星辉破界而来·终结：\n·处于星辉破界而来·于此释放状态。\n·【同步率】达到上限。\n·【共鸣率】达到上限。\n施放该技能造成热熔伤害，消耗全部【同步率】、【共鸣率】，移除星辉破界而来·于此释放状态与光翼共奏之时状态。\n施放该技能后切换至爱弥斯形态。\n可在低空中施放。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30",
+                "60",
+                "30",
+                "2"
+              ],
+              "rendered": "星辉破界而来·过载\n造成热熔伤害，施放该技能后切换至机兵形态。\n可在低空中施放。\n施放该技能时获得以下效果：\n·星屑共振状态，持续30秒。\n·星辉破界而来·于此释放状态，持续60秒。\n施放该技能后在一定时间内短按普攻，将会施放普攻·机兵第2段。\n施放该技能后在一定时间内短按共鸣技能施放共鸣技能构型切换后，将会自动施放普攻·爱弥斯第2段。\n施放该技能后30秒内，下一次光翼共奏不消耗震谐轨迹/聚爆轨迹。\n\n星屑共振\n提升光翼共奏效果。\n施放2次光翼共奏后，移除该状态。\n\n星辉破界而来·于此释放\n星辉破界而来·过载替换为星辉破界而来·终结。\n处于星辉破界而来·于此释放状态，【共鸣率】达到上限时，获得即刻响应状态。星辉破界而来·于此释放状态结束时，移除即刻响应。\n\n星辉破界而来·终结\n同时满足以下条件时，短按共鸣技能或共鸣解放可施放星辉破界而来·终结：\n·处于星辉破界而来·于此释放状态。\n·【同步率】达到上限。\n·【共鸣率】达到上限。\n施放该技能造成热熔伤害，消耗全部【同步率】、【共鸣率】，移除星辉破界而来·于此释放状态与光翼共奏之时状态。\n施放该技能后切换至爱弥斯形态。\n可在低空中施放。"
             },
             "技能简述": {
               "key": "Skill_1004603_SkillResume",
               "raw": "<size=40><color=Title>共鸣解放</color></size>\n造成<color=Fire>热熔伤害</color>，施放该技能后切换至机兵形态，并解锁<color=Highlight>终结共鸣解放</color>。\n施放该技能时获得<color=Highlight>强化合击增强</color>状态。\n<size=10></size>\n解锁<color=Highlight>终结共鸣解放</color>后，<color=Highlight>【共鸣率】</color>达到上限时，获得<color=Highlight>重击增强</color>状态，此时施放<color=Highlight>重击</color>可快速完成蓄力并充满<color=Highlight>【同步率】</color>。\n<size=10></size>\n<size=40><color=Title>强化合击增强</color></size>\n接下来{0}次<color=Highlight>强化合击</color>获得以下效果。\n·处于<color=Highlight>共鸣模态·震谐</color>时，<color=Highlight>强化合击</color>额外造成的<color=Highlight>震谐伤害</color>次数提升。\n·处于<color=Highlight>共鸣模态·聚爆</color>时，<color=Highlight>强化合击</color>主动引爆的<color=Highlight>【聚爆效应】</color>对主目标伤害倍率额外提升。\n<size=10></size>\n<size=40><color=Title>终结共鸣解放</color></size>\n<color=Highlight>【同步率】</color>、<color=Highlight>【共鸣率】</color>同时达到上限时，可施放<color=Highlight>终结共鸣解放</color>，造成高额<color=Fire>热熔伤害</color>并切换至爱弥斯形态。",
               "text": "共鸣解放\n造成热熔伤害，施放该技能后切换至机兵形态，并解锁终结共鸣解放。\n施放该技能时获得强化合击增强状态。\n\n解锁终结共鸣解放后，【共鸣率】达到上限时，获得重击增强状态，此时施放重击可快速完成蓄力并充满【同步率】。\n\n强化合击增强\n接下来{0}次强化合击获得以下效果。\n·处于共鸣模态·震谐时，强化合击额外造成的震谐伤害次数提升。\n·处于共鸣模态·聚爆时，强化合击主动引爆的【聚爆效应】对主目标伤害倍率额外提升。\n\n终结共鸣解放\n【同步率】、【共鸣率】同时达到上限时，可施放终结共鸣解放，造成高额热熔伤害并切换至爱弥斯形态。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "2"
+              ],
+              "rendered": "共鸣解放\n造成热熔伤害，施放该技能后切换至机兵形态，并解锁终结共鸣解放。\n施放该技能时获得强化合击增强状态。\n\n解锁终结共鸣解放后，【共鸣率】达到上限时，获得重击增强状态，此时施放重击可快速完成蓄力并充满【同步率】。\n\n强化合击增强\n接下来2次强化合击获得以下效果。\n·处于共鸣模态·震谐时，强化合击额外造成的震谐伤害次数提升。\n·处于共鸣模态·聚爆时，强化合击主动引爆的【聚爆效应】对主目标伤害倍率额外提升。\n\n终结共鸣解放\n【同步率】、【共鸣率】同时达到上限时，可施放终结共鸣解放，造成高额热熔伤害并切换至爱弥斯形态。"
             },
             "补充描述": {
               "key": "Skill_1004603_SkillDescribe",
               "raw": "<size=40><color=Title>星辉破界而来·过载</color></size>\n造成<color=Fire>热熔伤害</color>，施放该技能后切换至机兵形态。\n可在低空中施放。\n施放该技能时获得以下效果：\n·<color=Highlight><te href=121002>星屑共振</te></color>状态，持续{0}秒。\n·<color=Highlight><te href=121003>星辉破界而来·于此释放</te></color>状态，持续{1}秒。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·机兵第2段</color>。\n施放该技能后在一定时间内短按<color=Highlight>共鸣技能</color>施放共鸣技能<color=Highlight>构型切换</color>后，将会自动施放<color=Highlight>普攻·爱弥斯第2段</color>。\n施放该技能后{2}秒内，下一次<color=Highlight><te href=121007>光翼共奏</te></color>不消耗<color=Highlight><te href=121012>震谐轨迹</te></color>/<color=Highlight><te href=121013>聚爆轨迹</te></color>。\n<size=10></size>\n<size=40><color=Title>星屑共振</color></size>\n提升<color=Highlight><te href=121007>光翼共奏</te></color>效果。\n施放{3}次<color=Highlight><te href=121007>光翼共奏</te></color>后，移除该状态。\n<size=10></size>\n<size=40><color=Title>星辉破界而来·于此释放</color></size>\n<color=Highlight>星辉破界而来·过载</color>替换为<color=Highlight>星辉破界而来·终结</color>。\n处于<color=Highlight>星辉破界而来·于此释放</color>状态，<color=Highlight>【<te href=121005>共鸣率</te>】</color>达到上限时，获得<color=Highlight><te href=121001>即刻响应</te></color>状态。<color=Highlight>星辉破界而来·于此释放</color>状态结束时，移除<color=Highlight><te href=121001>即刻响应</te></color>。\n<size=10></size>\n<size=40><color=Title>星辉破界而来·终结</color></size>\n同时满足以下条件时，短按<color=Highlight>共鸣技能</color>或<color=Highlight>共鸣解放</color>可施放<color=Highlight>星辉破界而来·终结</color>：\n·处于<color=Highlight><te href=121003>星辉破界而来·于此释放</te></color>状态。\n·<color=Highlight>【<te href=121004>同步率</te>】</color>达到上限。\n·<color=Highlight>【<te href=121005>共鸣率</te>】</color>达到上限。\n施放该技能造成<color=Fire>热熔伤害</color>，消耗全部<color=Highlight>【<te href=121004>同步率</te>】</color>、<color=Highlight>【<te href=121005>共鸣率</te>】</color>，移除<color=Highlight><te href=121003>星辉破界而来·于此释放</te></color>状态与<color=Highlight>光翼共奏之时</color>状态。\n施放该技能后切换至爱弥斯形态。\n可在低空中施放。",
               "text": "星辉破界而来·过载\n造成热熔伤害，施放该技能后切换至机兵形态。\n可在低空中施放。\n施放该技能时获得以下效果：\n·星屑共振状态，持续{0}秒。\n·星辉破界而来·于此释放状态，持续{1}秒。\n施放该技能后在一定时间内短按普攻，将会施放普攻·机兵第2段。\n施放该技能后在一定时间内短按共鸣技能施放共鸣技能构型切换后，将会自动施放普攻·爱弥斯第2段。\n施放该技能后{2}秒内，下一次光翼共奏不消耗震谐轨迹/聚爆轨迹。\n\n星屑共振\n提升光翼共奏效果。\n施放{3}次光翼共奏后，移除该状态。\n\n星辉破界而来·于此释放\n星辉破界而来·过载替换为星辉破界而来·终结。\n处于星辉破界而来·于此释放状态，【共鸣率】达到上限时，获得即刻响应状态。星辉破界而来·于此释放状态结束时，移除即刻响应。\n\n星辉破界而来·终结\n同时满足以下条件时，短按共鸣技能或共鸣解放可施放星辉破界而来·终结：\n·处于星辉破界而来·于此释放状态。\n·【同步率】达到上限。\n·【共鸣率】达到上限。\n施放该技能造成热熔伤害，消耗全部【同步率】、【共鸣率】，移除星辉破界而来·于此释放状态与光翼共奏之时状态。\n施放该技能后切换至爱弥斯形态。\n可在低空中施放。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30",
+                "60",
+                "30",
+                "2"
+              ],
+              "rendered": "星辉破界而来·过载\n造成热熔伤害，施放该技能后切换至机兵形态。\n可在低空中施放。\n施放该技能时获得以下效果：\n·星屑共振状态，持续30秒。\n·星辉破界而来·于此释放状态，持续60秒。\n施放该技能后在一定时间内短按普攻，将会施放普攻·机兵第2段。\n施放该技能后在一定时间内短按共鸣技能施放共鸣技能构型切换后，将会自动施放普攻·爱弥斯第2段。\n施放该技能后30秒内，下一次光翼共奏不消耗震谐轨迹/聚爆轨迹。\n\n星屑共振\n提升光翼共奏效果。\n施放2次光翼共奏后，移除该状态。\n\n星辉破界而来·于此释放\n星辉破界而来·过载替换为星辉破界而来·终结。\n处于星辉破界而来·于此释放状态，【共鸣率】达到上限时，获得即刻响应状态。星辉破界而来·于此释放状态结束时，移除即刻响应。\n\n星辉破界而来·终结\n同时满足以下条件时，短按共鸣技能或共鸣解放可施放星辉破界而来·终结：\n·处于星辉破界而来·于此释放状态。\n·【同步率】达到上限。\n·【共鸣率】达到上限。\n施放该技能造成热熔伤害，消耗全部【同步率】、【共鸣率】，移除星辉破界而来·于此释放状态与光翼共奏之时状态。\n施放该技能后切换至爱弥斯形态。\n可在低空中施放。"
             }
           }
         }

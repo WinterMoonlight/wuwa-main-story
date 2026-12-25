@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,11 @@
               "key": "Skill_1001003_SkillDescribe",
               "raw": "在面前生成【<te href=850049>虚实之门</te>】，造成<color=Wind>气动伤害</color>且当攻击穿过【<te href=850049>虚实之门</te>】时攻击提升，【<te href=850049>虚实之门</te>】持续{0}秒。",
               "text": "在面前生成【虚实之门】，造成气动伤害且当攻击穿过【虚实之门】时攻击提升，【虚实之门】持续{0}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10"
+              ],
+              "rendered": "在面前生成【虚实之门】，造成气动伤害且当攻击穿过【虚实之门】时攻击提升，【虚实之门】持续10秒。"
             },
             "技能简述": {
               "key": "Skill_1001003_SkillResume",
@@ -45,7 +49,11 @@
               "key": "Skill_1001003_SkillDescribe",
               "raw": "在面前生成【<te href=850049>虚实之门</te>】，造成<color=Wind>气动伤害</color>且当攻击穿过【<te href=850049>虚实之门</te>】时攻击提升，【<te href=850049>虚实之门</te>】持续{0}秒。",
               "text": "在面前生成【虚实之门】，造成气动伤害且当攻击穿过【虚实之门】时攻击提升，【虚实之门】持续{0}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10"
+              ],
+              "rendered": "在面前生成【虚实之门】，造成气动伤害且当攻击穿过【虚实之门】时攻击提升，【虚实之门】持续10秒。"
             }
           }
         }

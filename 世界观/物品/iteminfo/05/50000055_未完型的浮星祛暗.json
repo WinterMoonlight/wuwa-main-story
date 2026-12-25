@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "items",
@@ -32,14 +32,42 @@
             "用途": {
               "key": "ItemInfo_50000055_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为浮星祛暗。\n2件套：衍射伤害提升10%。\n5件套：使用变奏技能登场时，衍射伤害提升30%，持续15秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000354_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为浮星祛暗。\n2件套：衍射伤害提升10%。\n5件套：使用变奏技能登场时，衍射伤害提升30%，持续15秒。",
+                "peer_ids": [
+                  50000068,
+                  50000077,
+                  50001505
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000351_AttributesDescription",
+                  "ItemInfo_50000354_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000055_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中的光芒耀眼夺目……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000354_BgDescription",
+                "raw": "裂隙中的光芒耀眼夺目……",
+                "peer_ids": [
+                  50000068,
+                  50000077,
+                  50001505
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000351_BgDescription",
+                  "ItemInfo_50000354_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50000055_ObtainedShowDescription",

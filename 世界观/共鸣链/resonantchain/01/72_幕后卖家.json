@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_72_AttributesDescription",
               "raw": "共鸣解放<color=Highlight>雾里观花</color>的效果会使暴击额外提升{0}，秋水的重击穿过【<te href=850049>虚实之门</te>】时，伤害额外提升{1}。",
               "text": "共鸣解放雾里观花的效果会使暴击额外提升{0}，秋水的重击穿过【虚实之门】时，伤害额外提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "8%",
+                "50%"
+              ],
+              "rendered": "共鸣解放雾里观花的效果会使暴击额外提升8%，秋水的重击穿过【虚实之门】时，伤害额外提升50%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

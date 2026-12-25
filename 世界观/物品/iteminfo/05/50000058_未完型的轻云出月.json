@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "items",
@@ -32,14 +32,42 @@
             "用途": {
               "key": "ItemInfo_50000058_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为轻云出月。\n2件套：共鸣效率提升10%。\n5件套：使用延奏技能后，下一个登场的共鸣者攻击力提升22.5%，持续15秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000384_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为轻云出月。\n2件套：共鸣效率提升10%。\n5件套：使用延奏技能后，下一个登场的共鸣者攻击力提升22.5%，持续15秒。",
+                "peer_ids": [
+                  50000071,
+                  50000080,
+                  50001508
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000381_AttributesDescription",
+                  "ItemInfo_50000384_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000058_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中仿佛有一轮明月……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000384_BgDescription",
+                "raw": "裂隙中仿佛有一轮明月……",
+                "peer_ids": [
+                  50000071,
+                  50000080,
+                  50001508
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000381_BgDescription",
+                  "ItemInfo_50000384_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50000058_ObtainedShowDescription",

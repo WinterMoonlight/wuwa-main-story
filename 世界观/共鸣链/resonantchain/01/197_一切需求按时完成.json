@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_197_AttributesDescription",
               "raw": "共鸣解放<color=Highlight>重燃</color>倍率提升{0}。",
               "text": "共鸣解放重燃倍率提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "120%"
+              ],
+              "rendered": "共鸣解放重燃倍率提升120%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

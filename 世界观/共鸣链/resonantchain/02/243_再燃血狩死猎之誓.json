@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_243_AttributesDescription",
               "raw": "共鸣解放的伤害倍率提升{0}。",
               "text": "共鸣解放的伤害倍率提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "130%"
+              ],
+              "rendered": "共鸣解放的伤害倍率提升130%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

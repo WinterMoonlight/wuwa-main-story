@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "items",
@@ -38,8 +38,19 @@
             "背景": {
               "key": "ItemInfo_50020002_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中的足迹不可磨灭……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50010002_BgDescription",
+                "raw": "裂隙中的足迹不可磨灭……",
+                "peer_ids": [
+                  50010016
+                ],
+                "peer_keys": [
+                  "ItemInfo_50010002_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50020030_ObtainedShowDescription",

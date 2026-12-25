@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,15 @@
               "key": "ResonantChain_362_AttributesDescription",
               "raw": "暴击伤害提升{0}。\n施放<color=Highlight>延奏技能</color>时，下一位登场的角色暴击伤害提升{1}，每拥有一层<color=Highlight>【<te href=131111>同奏增益</te>】</color>，暴击伤害额外提升{2}，最多额外提升{3}，持续{4}秒。若切换至其他角色则该效果提前结束。",
               "text": "暴击伤害提升{0}。\n施放延奏技能时，下一位登场的角色暴击伤害提升{1}，每拥有一层【同奏增益】，暴击伤害额外提升{2}，最多额外提升{3}，持续{4}秒。若切换至其他角色则该效果提前结束。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "40%",
+                "10%",
+                "6%",
+                "24%",
+                "30"
+              ],
+              "rendered": "暴击伤害提升40%。\n施放延奏技能时，下一位登场的角色暴击伤害提升10%，每拥有一层【同奏增益】，暴击伤害额外提升6%，最多额外提升24%，持续30秒。若切换至其他角色则该效果提前结束。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

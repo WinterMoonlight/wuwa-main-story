@@ -40,9 +40,9 @@
 | 40009901 | [港口快讯](infodisplay/03/40009901_港口快讯.txt) | [JSON](infodisplay/03/40009901_港口快讯.json) |
 | 40009902 | [港口快讯](infodisplay/03/40009902_港口快讯.txt) | [JSON](infodisplay/03/40009902_港口快讯.json) |
 | 40009903 | [港口快讯](infodisplay/03/40009903_港口快讯.txt) | [JSON](infodisplay/03/40009903_港口快讯.json) |
-| 70050063 | [【名称待核】](infodisplay/03/70050063_【名称待核】.txt) | [JSON](infodisplay/03/70050063_【名称待核】.json) |
-| 70050065 | [【名称待核】](infodisplay/03/70050065_【名称待核】.txt) | [JSON](infodisplay/03/70050065_【名称待核】.json) |
-| 70050066 | [【名称待核】](infodisplay/03/70050066_【名称待核】.txt) | [JSON](infodisplay/03/70050066_【名称待核】.json) |
+| 70050063 | [星空之上](infodisplay/03/70050063_星空之上.txt) | [JSON](infodisplay/03/70050063_星空之上.json) |
+| 70050065 | [《沉思的圣女》](infodisplay/03/70050065_《沉思的圣女》.txt) | [JSON](infodisplay/03/70050065_《沉思的圣女》.json) |
+| 70050066 | [星空之上](infodisplay/03/70050066_星空之上.txt) | [JSON](infodisplay/03/70050066_星空之上.json) |
 | 70130014 | [岁末剧场留影](infodisplay/03/70130014_岁末剧场留影.txt) | [JSON](infodisplay/03/70130014_岁末剧场留影.json) |
 | 70130015 | [岁末剧场留影](infodisplay/03/70130015_岁末剧场留影.txt) | [JSON](infodisplay/03/70130015_岁末剧场留影.json) |
 | 70130016 | [首届小团快跑留念](infodisplay/03/70130016_首届小团快跑留念.txt) | [JSON](infodisplay/03/70130016_首届小团快跑留念.json) |

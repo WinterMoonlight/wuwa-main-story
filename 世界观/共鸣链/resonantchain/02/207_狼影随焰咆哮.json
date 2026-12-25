@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,15 @@
               "key": "ResonantChain_207_AttributesDescription",
               "raw": "·变奏技能<color=Highlight>你无法逃离！</color>的伤害倍率提升{0}。\n·共鸣解放<color=Highlight><te href=850176>追猎</te></color>额外效果不再需要队伍中的热熔属性角色达到{3}名。\n·共鸣解放<color=Highlight><te href=850178>荣光</te></color>效果替换为：\n施放共鸣解放<color=Highlight>荣光欢酣于火</color>时，额外获得<color=Highlight><te href=850178>荣光</te></color>效果，{1}秒内：队伍中的角色攻击时无视{2}热熔抗性。",
               "text": "·变奏技能你无法逃离！的伤害倍率提升{0}。\n·共鸣解放追猎额外效果不再需要队伍中的热熔属性角色达到{3}名。\n·共鸣解放荣光效果替换为：\n施放共鸣解放荣光欢酣于火时，额外获得荣光效果，{1}秒内：队伍中的角色攻击时无视{2}热熔抗性。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%",
+                "35",
+                "15%",
+                "3",
+                "1"
+              ],
+              "rendered": "·变奏技能你无法逃离！的伤害倍率提升100%。\n·共鸣解放追猎额外效果不再需要队伍中的热熔属性角色达到3名。\n·共鸣解放荣光效果替换为：\n施放共鸣解放荣光欢酣于火时，额外获得荣光效果，35秒内：队伍中的角色攻击时无视15%热熔抗性。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "items",
@@ -44,8 +44,19 @@
             "获得说明": {
               "key": "ItemInfo_50032007_ObtainedShowDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为血棘权欲之路。\n2件套：热熔伤害提升10%。\n5件套：角色为自身提供治疗时，获得【止战】，持续10秒；角色为敌人添加【恒谐·偏移】时，自身获得【强欲】，持续10秒。自身同时持有【止战】和【强欲】时，施放延奏技能后，将移除【止战】和【强欲】，使下一个变奏技能登场的角色攻击提升40%，持续15秒，若切换至其他角色则该效果提前结束。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50032007_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为血棘权欲之路。\n2件套：热熔伤害提升10%。\n5件套：角色为自身提供治疗时，获得【止战】，持续10秒；角色为敌人添加【恒谐·偏移】时，自身获得【强欲】，持续10秒。自身同时持有【止战】和【强欲】时，施放延奏技能后，将移除【止战】和【强欲】，使下一个变奏技能登场的角色攻击提升40%，持续15秒，若切换至其他角色则该效果提前结束。",
+                "peer_ids": [
+                  50033007
+                ],
+                "peer_keys": [
+                  "ItemInfo_50032007_AttributesDescription"
+                ]
+              }
             }
           },
           "item_type": 11

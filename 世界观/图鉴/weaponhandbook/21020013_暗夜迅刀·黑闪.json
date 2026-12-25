@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -66,7 +66,118 @@
               "text": "施放变奏技能时，攻击提升{0}，持续{1}秒。",
               "status": "ok"
             }
-          }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 91
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_91_Name",
+              "raw": "无归",
+              "text": "无归",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "8%",
+            "10"
+          ],
+          "rendered": "施放变奏技能时，攻击提升8%，持续10秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 92
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_92_Name",
+              "raw": "无归",
+              "text": "无归",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "10%",
+            "10"
+          ],
+          "rendered": "施放变奏技能时，攻击提升10%，持续10秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 93
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_93_Name",
+              "raw": "无归",
+              "text": "无归",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "12%",
+            "10"
+          ],
+          "rendered": "施放变奏技能时，攻击提升12%，持续10秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 94
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_94_Name",
+              "raw": "无归",
+              "text": "无归",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "14%",
+            "10"
+          ],
+          "rendered": "施放变奏技能时，攻击提升14%，持续10秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 95
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_95_Name",
+              "raw": "无归",
+              "text": "无归",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "16%",
+            "10"
+          ],
+          "rendered": "施放变奏技能时，攻击提升16%，持续10秒。"
         }
       ]
     }

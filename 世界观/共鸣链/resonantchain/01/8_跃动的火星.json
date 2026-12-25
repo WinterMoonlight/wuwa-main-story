@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_8_AttributesDescription",
               "raw": "施放共鸣解放<color=Highlight>炽烈焰火</color>期间，每击败{0}个目标，回复{1}点共鸣能量，每次最多可回复{2}点。",
               "text": "施放共鸣解放炽烈焰火期间，每击败{0}个目标，回复{1}点共鸣能量，每次最多可回复{2}点。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1",
+                "5",
+                "20"
+              ],
+              "rendered": "施放共鸣解放炽烈焰火期间，每击败1个目标，回复5点共鸣能量，每次最多可回复20点。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

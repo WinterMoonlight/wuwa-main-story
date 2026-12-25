@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -66,7 +66,118 @@
               "text": "施放变奏技能时，自身攻击提升{0}。持续{1}秒。",
               "status": "ok"
             }
-          }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 174
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_158_Name",
+              "raw": "一往无前",
+              "text": "一往无前",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "15%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升15%。持续15秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 175
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_159_Name",
+              "raw": "一往无前",
+              "text": "一往无前",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "18.75%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升18.75%。持续15秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 176
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_160_Name",
+              "raw": "一往无前",
+              "text": "一往无前",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "22.5%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升22.5%。持续15秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 177
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_161_Name",
+              "raw": "一往无前",
+              "text": "一往无前",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "26.25%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升26.25%。持续15秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 178
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_162_Name",
+              "raw": "一往无前",
+              "text": "一往无前",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "30%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升30%。持续15秒。"
         }
       ]
     }

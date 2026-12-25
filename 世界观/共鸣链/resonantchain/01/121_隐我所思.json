@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_121_AttributesDescription",
               "raw": "施放共鸣技能<color=Highlight>赫羽三相</color>或重击<color=Highlight>焚身以火</color>时，长离的抗打断能力提升，且造成的伤害提升{0}。",
               "text": "施放共鸣技能赫羽三相或重击焚身以火时，长离的抗打断能力提升，且造成的伤害提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10%"
+              ],
+              "rendered": "施放共鸣技能赫羽三相或重击焚身以火时，长离的抗打断能力提升，且造成的伤害提升10%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_96_AttributesDescription",
               "raw": "处在共鸣技能<color=Highlight>雷之楔</color>范围内的附近队伍中所有角色将持续获得效果：防御提升{0}，该效果持续时间{1}秒。",
               "text": "处在共鸣技能雷之楔范围内的附近队伍中所有角色将持续获得效果：防御提升{0}，该效果持续时间{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "32%",
+                "3"
+              ],
+              "rendered": "处在共鸣技能雷之楔范围内的附近队伍中所有角色将持续获得效果：防御提升32%，该效果持续时间3秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

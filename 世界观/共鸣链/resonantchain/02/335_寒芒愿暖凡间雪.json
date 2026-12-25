@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_335_AttributesDescription",
               "raw": "<color=Highlight>共鸣技能·浮声一刹·行罚</color>伤害倍率提升{0}。\n<size=10></size>\n<color=Highlight><te href=141306>御剑飞行</te></color>移动时，<color=Highlight>【御剑气劲】</color>消耗降低{1}。",
               "text": "共鸣技能·浮声一刹·行罚伤害倍率提升{0}。\n\n御剑飞行移动时，【御剑气劲】消耗降低{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%",
+                "30%"
+              ],
+              "rendered": "共鸣技能·浮声一刹·行罚伤害倍率提升100%。\n\n御剑飞行移动时，【御剑气劲】消耗降低30%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

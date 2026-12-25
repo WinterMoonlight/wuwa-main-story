@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_89_AttributesDescription",
               "raw": "共鸣解放<color=Highlight>破天雷灭击</color>命中带有共鸣回路<color=Highlight>缚罪标记</color>、<color=Highlight>惩罚印记</color>的目标时，伤害提升{0}。",
               "text": "共鸣解放破天雷灭击命中带有共鸣回路缚罪标记、惩罚印记的目标时，伤害提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%"
+              ],
+              "rendered": "共鸣解放破天雷灭击命中带有共鸣回路缚罪标记、惩罚印记的目标时，伤害提升100%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

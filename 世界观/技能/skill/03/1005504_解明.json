@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,11 @@
               "key": "Skill_1005504_SkillDescribe",
               "raw": "共鸣技能<color=Highlight>超负荷</color>对目标造成伤害后附加{0}层<color=Highlight>【<te href=850013>电磁效应</te>】</color>。",
               "text": "共鸣技能超负荷对目标造成伤害后附加{0}层【电磁效应】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10"
+              ],
+              "rendered": "共鸣技能超负荷对目标造成伤害后附加10层【电磁效应】。"
             },
             "技能简述": {
               "key": "Skill_1005504_SkillResume",
@@ -45,7 +49,11 @@
               "key": "Skill_1005504_SkillDescribe",
               "raw": "共鸣技能<color=Highlight>超负荷</color>对目标造成伤害后附加{0}层<color=Highlight>【<te href=850013>电磁效应</te>】</color>。",
               "text": "共鸣技能超负荷对目标造成伤害后附加{0}层【电磁效应】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10"
+              ],
+              "rendered": "共鸣技能超负荷对目标造成伤害后附加10层【电磁效应】。"
             }
           }
         }

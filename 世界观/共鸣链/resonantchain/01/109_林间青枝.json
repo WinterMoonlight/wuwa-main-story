@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_109_AttributesDescription",
               "raw": "施放变奏技能<color=Highlight>掌息之要</color>后，<color=Highlight>普攻</color>获得的【<te href=850042>气</te>】额外增加{0}，持续{1}秒。",
               "text": "施放变奏技能掌息之要后，普攻获得的【气】额外增加{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%",
+                "10"
+              ],
+              "rendered": "施放变奏技能掌息之要后，普攻获得的【气】额外增加100%，持续10秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

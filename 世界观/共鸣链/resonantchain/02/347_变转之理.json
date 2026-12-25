@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_347_AttributesDescription",
               "raw": "<color=Highlight>临界共鸣</color>状态期间暴击伤害提升{0}。",
               "text": "临界共鸣状态期间暴击伤害提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%"
+              ],
+              "rendered": "临界共鸣状态期间暴击伤害提升20%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

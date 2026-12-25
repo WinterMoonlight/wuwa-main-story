@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,11 @@
               "key": "Skill_1004506_SkillDescribe",
               "raw": "造成<color=Light>衍射伤害</color>，命中时为目标附加<color=Highlight><te href=150903>光致变染</te></color>。\n施放时，如果处于<color=Highlight><te href=150901>「光学取样」阶段</te></color>，回复{0}点<color=Highlight>【<te href=150905>溢彩</te>】</color>。",
               "text": "造成衍射伤害，命中时为目标附加光致变染。\n施放时，如果处于「光学取样」阶段，回复{0}点【溢彩】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100"
+              ],
+              "rendered": "造成衍射伤害，命中时为目标附加光致变染。\n施放时，如果处于「光学取样」阶段，回复100点【溢彩】。"
             },
             "技能简述": {
               "key": "Skill_1004506_SkillResume",
@@ -45,7 +49,11 @@
               "key": "Skill_1004506_SkillDescribe",
               "raw": "造成<color=Light>衍射伤害</color>，命中时为目标附加<color=Highlight><te href=150903>光致变染</te></color>。\n施放时，如果处于<color=Highlight><te href=150901>「光学取样」阶段</te></color>，回复{0}点<color=Highlight>【<te href=150905>溢彩</te>】</color>。",
               "text": "造成衍射伤害，命中时为目标附加光致变染。\n施放时，如果处于「光学取样」阶段，回复{0}点【溢彩】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100"
+              ],
+              "rendered": "造成衍射伤害，命中时为目标附加光致变染。\n施放时，如果处于「光学取样」阶段，回复100点【溢彩】。"
             }
           }
         }

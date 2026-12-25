@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_76_AttributesDescription",
               "raw": "施放变奏技能<color=Highlight>八千春秋</color>后，队伍中的角色普攻伤害加成提升{0}，持续{1}秒。",
               "text": "施放变奏技能八千春秋后，队伍中的角色普攻伤害加成提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "25%",
+                "30"
+              ],
+              "rendered": "施放变奏技能八千春秋后，队伍中的角色普攻伤害加成提升25%，持续30秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

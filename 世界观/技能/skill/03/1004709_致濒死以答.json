@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,11 @@
               "key": "Skill_1004709_SkillDescribe",
               "raw": "造成陆·赫斯{0}攻击的<color=Light>衍射伤害</color>。",
               "text": "造成陆·赫斯{0}攻击的衍射伤害。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "500%"
+              ],
+              "rendered": "造成陆·赫斯500%攻击的衍射伤害。"
             },
             "技能简述": {
               "key": "Skill_1004709_SkillResume",
@@ -45,7 +49,11 @@
               "key": "Skill_1004709_SkillDescribe",
               "raw": "造成陆·赫斯{0}攻击的<color=Light>衍射伤害</color>。",
               "text": "造成陆·赫斯{0}攻击的衍射伤害。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "500%"
+              ],
+              "rendered": "造成陆·赫斯500%攻击的衍射伤害。"
             }
           }
         }

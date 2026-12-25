@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_204_AttributesDescription",
               "raw": "夏空或<color=Highlight><te href=850059>合奏音影</te></color>在进入<color=Highlight><te href=850060>音律独奏</te></color>状态时可以对周围目标造成{0}的<color=Wind>气动伤害</color>，该伤害视为共鸣解放伤害。",
               "text": "夏空或合奏音影在进入音律独奏状态时可以对周围目标造成{0}的气动伤害，该伤害视为共鸣解放伤害。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "220%",
+                "10"
+              ],
+              "rendered": "夏空或合奏音影在进入音律独奏状态时可以对周围目标造成220%的气动伤害，该伤害视为共鸣解放伤害。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

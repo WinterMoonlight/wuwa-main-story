@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -66,7 +66,123 @@
               "text": "施放变奏技能时，回复自身{0}生命值，每{1}秒可触发{2}次。",
               "status": "ok"
             }
-          }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 137
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_129_Name",
+              "raw": "扶助",
+              "text": "扶助",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "5%",
+            "20",
+            "1"
+          ],
+          "rendered": "施放变奏技能时，回复自身5%生命值，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 138
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_130_Name",
+              "raw": "扶助",
+              "text": "扶助",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "6.25%",
+            "20",
+            "1"
+          ],
+          "rendered": "施放变奏技能时，回复自身6.25%生命值，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 139
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_131_Name",
+              "raw": "扶助",
+              "text": "扶助",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "7.5%",
+            "20",
+            "1"
+          ],
+          "rendered": "施放变奏技能时，回复自身7.5%生命值，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 140
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_132_Name",
+              "raw": "扶助",
+              "text": "扶助",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "8.75%",
+            "20",
+            "1"
+          ],
+          "rendered": "施放变奏技能时，回复自身8.75%生命值，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 141
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_133_Name",
+              "raw": "扶助",
+              "text": "扶助",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "10%",
+            "20",
+            "1"
+          ],
+          "rendered": "施放变奏技能时，回复自身10%生命值，每20秒可触发1次。"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,19 +33,34 @@
               "key": "Skill_1003204_SkillDescribe",
               "raw": "施放变奏技能<color=Highlight>狂岚未尽</color>时，攻击提升{0}，持续{1}秒。",
               "text": "施放变奏技能狂岚未尽时，攻击提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "10"
+              ],
+              "rendered": "施放变奏技能狂岚未尽时，攻击提升20%，持续10秒。"
             },
             "技能简述": {
               "key": "Skill_1003204_SkillResume",
               "raw": "施放变奏技能时，攻击提升{0}，持续{1}秒。",
               "text": "施放变奏技能时，攻击提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "10"
+              ],
+              "rendered": "施放变奏技能时，攻击提升20%，持续10秒。"
             },
             "补充描述": {
               "key": "Skill_1003204_SkillDescribe",
               "raw": "施放变奏技能<color=Highlight>狂岚未尽</color>时，攻击提升{0}，持续{1}秒。",
               "text": "施放变奏技能狂岚未尽时，攻击提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "10"
+              ],
+              "rendered": "施放变奏技能狂岚未尽时，攻击提升20%，持续10秒。"
             }
           }
         }

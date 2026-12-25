@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_45_AttributesDescription",
               "raw": "重击<color=Highlight>白咩·失控之炎</color>、重击<color=Highlight>黑咩·暴走之炎</color>的伤害倍率提升{0}。",
               "text": "重击白咩·失控之炎、重击黑咩·暴走之炎的伤害倍率提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "40%"
+              ],
+              "rendered": "重击白咩·失控之炎、重击黑咩·暴走之炎的伤害倍率提升40%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

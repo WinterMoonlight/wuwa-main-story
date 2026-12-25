@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,12 @@
               "key": "Skill_1004805_SkillDescribe",
               "raw": "<color=Highlight>重击·哒哒哒！·猎手</color>和<color=Highlight>重击·砰砰砰！·铁胆</color>抗打断能力提升。\n丽贝卡施放<color=Highlight>共鸣解放·狂欢时间！</color>时，附近队伍中所有角色攻击提升{0}，持续{1}秒。",
               "text": "重击·哒哒哒！·猎手和重击·砰砰砰！·铁胆抗打断能力提升。\n丽贝卡施放共鸣解放·狂欢时间！时，附近队伍中所有角色攻击提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "30"
+              ],
+              "rendered": "重击·哒哒哒！·猎手和重击·砰砰砰！·铁胆抗打断能力提升。\n丽贝卡施放共鸣解放·狂欢时间！时，附近队伍中所有角色攻击提升20%，持续30秒。"
             },
             "技能简述": {
               "key": "Skill_1004805_SkillResume",
@@ -45,7 +50,12 @@
               "key": "Skill_1004805_SkillDescribe",
               "raw": "<color=Highlight>重击·哒哒哒！·猎手</color>和<color=Highlight>重击·砰砰砰！·铁胆</color>抗打断能力提升。\n丽贝卡施放<color=Highlight>共鸣解放·狂欢时间！</color>时，附近队伍中所有角色攻击提升{0}，持续{1}秒。",
               "text": "重击·哒哒哒！·猎手和重击·砰砰砰！·铁胆抗打断能力提升。\n丽贝卡施放共鸣解放·狂欢时间！时，附近队伍中所有角色攻击提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "30"
+              ],
+              "rendered": "重击·哒哒哒！·猎手和重击·砰砰砰！·铁胆抗打断能力提升。\n丽贝卡施放共鸣解放·狂欢时间！时，附近队伍中所有角色攻击提升20%，持续30秒。"
             }
           }
         }

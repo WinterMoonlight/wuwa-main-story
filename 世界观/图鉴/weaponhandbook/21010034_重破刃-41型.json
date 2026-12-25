@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -66,7 +66,138 @@
               "text": "生命大于{0}时，攻击提升{1}。生命低于{2}时，造成普攻或重击伤害时回复角色{3}生命值，每{4}秒可触发{5}次。",
               "status": "ok"
             }
-          }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 143
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_135_Name",
+              "raw": "兼收并蓄",
+              "text": "兼收并蓄",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "80%",
+            "12%",
+            "40%",
+            "5%",
+            "8",
+            "1"
+          ],
+          "rendered": "生命大于80%时，攻击提升12%。生命低于40%时，造成普攻或重击伤害时回复角色5%生命值，每8秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 144
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_136_Name",
+              "raw": "兼收并蓄",
+              "text": "兼收并蓄",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "80%",
+            "15%",
+            "50%",
+            "6.25%",
+            "8",
+            "1"
+          ],
+          "rendered": "生命大于80%时，攻击提升15%。生命低于50%时，造成普攻或重击伤害时回复角色6.25%生命值，每8秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 145
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_137_Name",
+              "raw": "兼收并蓄",
+              "text": "兼收并蓄",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "80%",
+            "18%",
+            "60%",
+            "7.5%",
+            "8",
+            "1"
+          ],
+          "rendered": "生命大于80%时，攻击提升18%。生命低于60%时，造成普攻或重击伤害时回复角色7.5%生命值，每8秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 146
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_138_Name",
+              "raw": "兼收并蓄",
+              "text": "兼收并蓄",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "80%",
+            "21%",
+            "70%",
+            "8.75%",
+            "8",
+            "1"
+          ],
+          "rendered": "生命大于80%时，攻击提升21%。生命低于70%时，造成普攻或重击伤害时回复角色8.75%生命值，每8秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 147
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_139_Name",
+              "raw": "兼收并蓄",
+              "text": "兼收并蓄",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "80%",
+            "24%",
+            "80%",
+            "10%",
+            "8",
+            "1"
+          ],
+          "rendered": "生命大于80%时，攻击提升24%。生命低于80%时，造成普攻或重击伤害时回复角色10%生命值，每8秒可触发1次。"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,11 @@
               "key": "Skill_1000609_SkillDescribe",
               "raw": "以下一位登场角色为中心，生成停滞区域，持续{0}秒。",
               "text": "以下一位登场角色为中心，生成停滞区域，持续{0}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "3"
+              ],
+              "rendered": "以下一位登场角色为中心，生成停滞区域，持续3秒。"
             },
             "技能简述": {
               "key": "Skill_1000609_SkillResume",
@@ -45,7 +49,11 @@
               "key": "Skill_1000609_MultiSkillDescribe_1.1",
               "raw": "以附近队伍中激活漂泊者延奏技能的角色为中心，生成停滞区域，持续{0}秒。",
               "text": "以附近队伍中激活漂泊者延奏技能的角色为中心，生成停滞区域，持续{0}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "3"
+              ],
+              "rendered": "以附近队伍中激活漂泊者延奏技能的角色为中心，生成停滞区域，持续3秒。"
             }
           }
         }

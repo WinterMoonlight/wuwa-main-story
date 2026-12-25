@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,19 +33,31 @@
               "key": "Skill_1000502_SkillDescribe",
               "raw": "造成<color=Ice>冷凝伤害</color>，剑气会留下{0}道【<te href=850035>冰棱</te>】。",
               "text": "造成冷凝伤害，剑气会留下{0}道【冰棱】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1"
+              ],
+              "rendered": "造成冷凝伤害，剑气会留下1道【冰棱】。"
             },
             "技能简述": {
               "key": "Skill_1000502_SkillResume",
               "raw": "造成<color=Ice>冷凝伤害</color>，剑气会留下{0}道【冰棱】。",
               "text": "造成冷凝伤害，剑气会留下{0}道【冰棱】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1"
+              ],
+              "rendered": "造成冷凝伤害，剑气会留下1道【冰棱】。"
             },
             "补充描述": {
               "key": "Skill_1000502_SkillDescribe",
               "raw": "造成<color=Ice>冷凝伤害</color>，剑气会留下{0}道【<te href=850035>冰棱</te>】。",
               "text": "造成冷凝伤害，剑气会留下{0}道【冰棱】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1"
+              ],
+              "rendered": "造成冷凝伤害，剑气会留下1道【冰棱】。"
             }
           }
         }

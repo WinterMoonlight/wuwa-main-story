@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_146_AttributesDescription",
               "raw": "<color=Highlight><te href=850024>浅析星域</te></color>新增额外效果：附近队伍中的角色攻击提升{0}。",
               "text": "浅析星域新增额外效果：附近队伍中的角色攻击提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "40%"
+              ],
+              "rendered": "浅析星域新增额外效果：附近队伍中的角色攻击提升40%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

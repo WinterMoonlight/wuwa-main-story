@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_14_AttributesDescription",
               "raw": "施放共鸣技能<color=Highlight>扩繁试验</color>时，额外获得{0}点【<te href=850005>光合能量</te>】和{1}点协奏能量。",
               "text": "施放共鸣技能扩繁试验时，额外获得{0}点【光合能量】和{1}点协奏能量。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1",
+                "10"
+              ],
+              "rendered": "施放共鸣技能扩繁试验时，额外获得1点【光合能量】和10点协奏能量。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

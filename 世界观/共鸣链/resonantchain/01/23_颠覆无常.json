@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_23_AttributesDescription",
               "raw": "共鸣回路<color=Highlight>冰绽</color>的暴击伤害提升{0}。\n即使没有成功引爆，【<te href=850036>冰棘</te>】、【<te href=850035>冰棱</te>】、【<te href=850037>冰川</te>】也会在消失时直接爆炸。",
               "text": "共鸣回路冰绽的暴击伤害提升{0}。\n即使没有成功引爆，【冰棘】、【冰棱】、【冰川】也会在消失时直接爆炸。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%"
+              ],
+              "rendered": "共鸣回路冰绽的暴击伤害提升100%。\n即使没有成功引爆，【冰棘】、【冰棱】、【冰川】也会在消失时直接爆炸。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

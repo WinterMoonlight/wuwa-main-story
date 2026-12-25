@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,18 @@
               "key": "ResonantChain_331_AttributesDescription",
               "raw": "暴击提升{0}。\n<size=10></size>\n<color=Highlight><te href=141308>护体剑光</te></color>层数上限提升至{1}层，施放<color=Highlight>重击·弦剑</color>时，可额外获得{2}层<color=Highlight><te href=141308>护体剑光</te></color>。\n<size=10></size>\n进入战斗后，获得{3}层的<color=Highlight>清邪剑诀</color>。\n<color=Highlight>普攻·弦剑</color>、<color=Highlight>空中攻击·弦剑</color>、<color=Highlight>普攻·昙体仙身</color>造成伤害后，若拥有<color=Highlight>清邪剑诀</color>，将移除<color=Highlight>清邪剑诀</color>，触发<color=Highlight>巨阙灭迹</color>，造成清宵攻击{4}的<color=Wind>气动伤害</color>，本次伤害为普攻伤害，该效果每秒最多触发1次。每移除一层<color=Highlight>清邪剑诀</color>，使目标受到<color=Highlight>巨阙灭迹</color>伤害提升{5}，该效果持续{6}秒。\n<color=Highlight>清邪剑诀</color>层数上限为{7}。",
               "text": "暴击提升{0}。\n\n护体剑光层数上限提升至{1}层，施放重击·弦剑时，可额外获得{2}层护体剑光。\n\n进入战斗后，获得{3}层的清邪剑诀。\n普攻·弦剑、空中攻击·弦剑、普攻·昙体仙身造成伤害后，若拥有清邪剑诀，将移除清邪剑诀，触发巨阙灭迹，造成清宵攻击{4}的气动伤害，本次伤害为普攻伤害，该效果每秒最多触发1次。每移除一层清邪剑诀，使目标受到巨阙灭迹伤害提升{5}，该效果持续{6}秒。\n清邪剑诀层数上限为{7}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "16%",
+                "2",
+                "1",
+                "25",
+                "400%",
+                "4%",
+                "2",
+                "25"
+              ],
+              "rendered": "暴击提升16%。\n\n护体剑光层数上限提升至2层，施放重击·弦剑时，可额外获得1层护体剑光。\n\n进入战斗后，获得25层的清邪剑诀。\n普攻·弦剑、空中攻击·弦剑、普攻·昙体仙身造成伤害后，若拥有清邪剑诀，将移除清邪剑诀，触发巨阙灭迹，造成清宵攻击400%的气动伤害，本次伤害为普攻伤害，该效果每秒最多触发1次。每移除一层清邪剑诀，使目标受到巨阙灭迹伤害提升4%，该效果持续2秒。\n清邪剑诀层数上限为25。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,32 @@
             "释义": {
               "key": "Term853737_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "该武器不占COST，攻击时额外造成{0}点效果伤害。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100123",
+                "raw": "该武器不占COST，攻击时额外造成{0}点<te href=853714>效果伤害</te>。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 14
+                },
+                "event_key": "DangoBrawlShopEvt_Des_14",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100123
+                },
+                "name_key": "DangoBrawlItemName_100123"
+              }
             }
           },
-          "term": "「渊海回声」"
+          "term": "「渊海回声」",
+          "arguments": [
+            "40"
+          ],
+          "rendered": "该武器不占COST，攻击时额外造成40点效果伤害。"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,12 @@
               "key": "Skill_1003409_SkillDescribe",
               "raw": "队伍中登场角色周围的目标受到<color=Highlight>【<te href=850009>风蚀效应</te>】</color>的伤害加深{0}，持续{1}秒。",
               "text": "队伍中登场角色周围的目标受到【风蚀效应】的伤害加深{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%",
+                "30"
+              ],
+              "rendered": "队伍中登场角色周围的目标受到【风蚀效应】的伤害加深100%，持续30秒。"
             },
             "技能简述": {
               "key": "Skill_1003409_SkillResume",
@@ -45,7 +50,12 @@
               "key": "Skill_1003409_SkillDescribe",
               "raw": "队伍中登场角色周围的目标受到<color=Highlight>【<te href=850009>风蚀效应</te>】</color>的伤害加深{0}，持续{1}秒。",
               "text": "队伍中登场角色周围的目标受到【风蚀效应】的伤害加深{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%",
+                "30"
+              ],
+              "rendered": "队伍中登场角色周围的目标受到【风蚀效应】的伤害加深100%，持续30秒。"
             }
           }
         }

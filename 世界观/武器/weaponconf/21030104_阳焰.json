@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "weapons",
@@ -186,7 +186,26 @@
             "1",
             "1"
           ],
-          "rendered": "造成普攻或重击伤害时，攻击和重击伤害加成提升7.2%，可叠加{1}层，持续7秒，每1秒可触发1次。"
+          "parameter_evidence": {
+            "method": "buff_stack_limit",
+            "index": 1,
+            "value": "4",
+            "source": "db_buff.db/buff",
+            "trigger": 110031005,
+            "buffs": [
+              110031010,
+              110031015
+            ],
+            "slot": 19
+          },
+          "resolved_arguments": [
+            "7.2%",
+            "4",
+            "7",
+            "1",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，攻击和重击伤害加成提升7.2%，可叠加4层，持续7秒，每1秒可触发1次。"
         }
       ]
     }

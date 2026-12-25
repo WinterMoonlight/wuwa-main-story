@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,17 @@
               "key": "ResonantChain_350_AttributesDescription",
               "raw": "<color=Highlight>重击·劫魄</color>和<color=Highlight>重击·踏罡</color>伤害倍率提升{0}。<color=Highlight><te href=121203>荧惑</te></color>状态下【<color=Highlight><te href=121206>命火</te></color>】对<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>的倍率增加效果提升{1}。\n<size=10></size>\n每次进入战斗时，景燃获得下述效果，每{2}秒可触发1次。\n·获得{3}点【<color=Highlight><te href=121202>炁</te></color>】。\n·景燃获得<color=Highlight>通幽</color>。\n<size=10></size>\n<size=40><color=Title>通幽</color></size>\n施放<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>时，回复共鸣能量上限{4}的共鸣能量且<color=Highlight>重击·劫魄</color>和<color=Highlight>重击·踏罡</color>造成的伤害加深{5}，持续{6}秒。",
               "text": "重击·劫魄和重击·踏罡伤害倍率提升{0}。荧惑状态下【命火】对重击·劫魄或重击·踏罡的倍率增加效果提升{1}。\n\n每次进入战斗时，景燃获得下述效果，每{2}秒可触发1次。\n·获得{3}点【炁】。\n·景燃获得通幽。\n\n通幽\n施放重击·劫魄或重击·踏罡时，回复共鸣能量上限{4}的共鸣能量且重击·劫魄和重击·踏罡造成的伤害加深{5}，持续{6}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "46%",
+                "46%",
+                "4",
+                "300",
+                "25%",
+                "180%",
+                "4"
+              ],
+              "rendered": "重击·劫魄和重击·踏罡伤害倍率提升46%。荧惑状态下【命火】对重击·劫魄或重击·踏罡的倍率增加效果提升46%。\n\n每次进入战斗时，景燃获得下述效果，每4秒可触发1次。\n·获得300点【炁】。\n·景燃获得通幽。\n\n通幽\n施放重击·劫魄或重击·踏罡时，回复共鸣能量上限25%的共鸣能量且重击·劫魄和重击·踏罡造成的伤害加深180%，持续4秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

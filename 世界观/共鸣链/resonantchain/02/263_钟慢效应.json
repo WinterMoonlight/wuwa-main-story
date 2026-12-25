@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_263_AttributesDescription",
               "raw": "<color=Highlight>共鸣解放·临界协议</color>伤害倍率提升{0}。\n<color=Highlight>震谐响应·粒子射流</color>伤害倍率提升{1}。",
               "text": "共鸣解放·临界协议伤害倍率提升{0}。\n震谐响应·粒子射流伤害倍率提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "40%",
+                "160%"
+              ],
+              "rendered": "共鸣解放·临界协议伤害倍率提升40%。\n震谐响应·粒子射流伤害倍率提升160%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

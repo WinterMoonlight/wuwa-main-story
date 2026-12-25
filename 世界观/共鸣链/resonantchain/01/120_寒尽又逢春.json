@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_120_AttributesDescription",
               "raw": "共鸣技能<color=Highlight>惊龙破空</color>伤害倍率提升{0}，消耗【<te href=850002>韶光</te>】时带来的倍率增加效果额外提升{1}。",
               "text": "共鸣技能惊龙破空伤害倍率提升{0}，消耗【韶光】时带来的倍率增加效果额外提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "45%",
+                "45%"
+              ],
+              "rendered": "共鸣技能惊龙破空伤害倍率提升45%，消耗【韶光】时带来的倍率增加效果额外提升45%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

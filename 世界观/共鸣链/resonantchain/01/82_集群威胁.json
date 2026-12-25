@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_82_AttributesDescription",
               "raw": "施放延奏技能<color=Highlight>掠影奇袭</color>时，队伍中的角色导电伤害加成提升{0}，持续{1}秒。",
               "text": "施放延奏技能掠影奇袭时，队伍中的角色导电伤害加成提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "30"
+              ],
+              "rendered": "施放延奏技能掠影奇袭时，队伍中的角色导电伤害加成提升20%，持续30秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

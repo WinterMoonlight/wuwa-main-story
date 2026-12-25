@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,19 +33,34 @@
               "key": "Skill_1002605_SkillDescribe",
               "raw": "施放<color=Highlight>强化·前扑</color>或<color=Highlight>强化·后撤</color>时，{0}秒内灯灯攻击力提升{1}。",
               "text": "施放强化·前扑或强化·后撤时，{0}秒内灯灯攻击力提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "5",
+                "10%"
+              ],
+              "rendered": "施放强化·前扑或强化·后撤时，5秒内灯灯攻击力提升10%。"
             },
             "技能简述": {
               "key": "Skill_1002605_SkillResume",
               "raw": "施放<color=Highlight>强化·前扑</color>或<color=Highlight>强化·后撤</color>时，{0}秒内灯灯攻击力提升{1}。",
               "text": "施放强化·前扑或强化·后撤时，{0}秒内灯灯攻击力提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "5",
+                "10%"
+              ],
+              "rendered": "施放强化·前扑或强化·后撤时，5秒内灯灯攻击力提升10%。"
             },
             "补充描述": {
               "key": "Skill_1002605_SkillDescribe",
               "raw": "施放<color=Highlight>强化·前扑</color>或<color=Highlight>强化·后撤</color>时，{0}秒内灯灯攻击力提升{1}。",
               "text": "施放强化·前扑或强化·后撤时，{0}秒内灯灯攻击力提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "5",
+                "10%"
+              ],
+              "rendered": "施放强化·前扑或强化·后撤时，5秒内灯灯攻击力提升10%。"
             }
           }
         }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,15 @@
               "key": "ResonantChain_164_AttributesDescription",
               "raw": "施放普攻<color=Highlight>幻想照进现实</color>时，队伍中的角色湮灭伤害加成提升{0}，可叠加{1}层，持续{2}秒。满层时，队伍中的角色湮灭伤害加成额外提升{3}，持续{4}秒。",
               "text": "施放普攻幻想照进现实时，队伍中的角色湮灭伤害加成提升{0}，可叠加{1}层，持续{2}秒。满层时，队伍中的角色湮灭伤害加成额外提升{3}，持续{4}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10%",
+                "3",
+                "30",
+                "10%",
+                "30"
+              ],
+              "rendered": "施放普攻幻想照进现实时，队伍中的角色湮灭伤害加成提升10%，可叠加3层，持续30秒。满层时，队伍中的角色湮灭伤害加成额外提升10%，持续30秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

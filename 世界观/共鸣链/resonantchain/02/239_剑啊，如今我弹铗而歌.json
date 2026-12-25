@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_239_AttributesDescription",
               "raw": "仇远无视目标{0}的防御。",
               "text": "仇远无视目标{0}的防御。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "15%"
+              ],
+              "rendered": "仇远无视目标15%的防御。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

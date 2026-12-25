@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,11 @@
               "key": "Skill_1001603_SkillDescribe",
               "raw": "唤醒雷电之力，为附近队伍中所有角色提供共鸣回路<color=Highlight>雷厉风行</color>状态，持续{0}秒，并全力攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>",
               "text": "唤醒雷电之力，为附近队伍中所有角色提供共鸣回路雷厉风行状态，持续{0}秒，并全力攻击目标，造成导电伤害。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10"
+              ],
+              "rendered": "唤醒雷电之力，为附近队伍中所有角色提供共鸣回路雷厉风行状态，持续10秒，并全力攻击目标，造成导电伤害。"
             },
             "技能简述": {
               "key": "Skill_1001603_SkillResume",
@@ -45,7 +49,11 @@
               "key": "Skill_1001603_SkillDescribe",
               "raw": "唤醒雷电之力，为附近队伍中所有角色提供共鸣回路<color=Highlight>雷厉风行</color>状态，持续{0}秒，并全力攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>",
               "text": "唤醒雷电之力，为附近队伍中所有角色提供共鸣回路雷厉风行状态，持续{0}秒，并全力攻击目标，造成导电伤害。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10"
+              ],
+              "rendered": "唤醒雷电之力，为附近队伍中所有角色提供共鸣回路雷厉风行状态，持续10秒，并全力攻击目标，造成导电伤害。"
             }
           }
         }

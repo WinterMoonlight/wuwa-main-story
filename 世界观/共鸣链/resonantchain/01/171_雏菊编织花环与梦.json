@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_171_AttributesDescription",
               "raw": "<color=Highlight>赦罪</color>状态下，重击<color=Highlight>星辉</color>伤害倍率提升{0}。\n<color=Highlight>告解</color>状态下，重击<color=Highlight>星辉</color>伤害倍率提升{1}。",
               "text": "赦罪状态下，重击星辉伤害倍率提升{0}。\n告解状态下，重击星辉伤害倍率提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "91%",
+                "249%"
+              ],
+              "rendered": "赦罪状态下，重击星辉伤害倍率提升91%。\n告解状态下，重击星辉伤害倍率提升249%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

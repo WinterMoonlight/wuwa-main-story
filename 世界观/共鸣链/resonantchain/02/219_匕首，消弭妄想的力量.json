@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,14 @@
               "key": "ResonantChain_219_AttributesDescription",
               "raw": "声骸技能伤害加深{0}。\n施放<color=Highlight>谱曲终末</color>期间，所有<color=Highlight>【<te href=160801>乐声</te>】</color>将依次转化为<color=Highlight>【乐声·彩乐】</color>。\n被<color=Highlight>强化攻击·彩乐·赫卡忒</color>命中的目标，攻击降低{2}，持续{3}秒。",
               "text": "声骸技能伤害加深{0}。\n施放谱曲终末期间，所有【乐声】将依次转化为【乐声·彩乐】。\n被强化攻击·彩乐·赫卡忒命中的目标，攻击降低{2}，持续{3}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "80%",
+                "80%",
+                "20%",
+                "15"
+              ],
+              "rendered": "声骸技能伤害加深80%。\n施放谱曲终末期间，所有【乐声】将依次转化为【乐声·彩乐】。\n被强化攻击·彩乐·赫卡忒命中的目标，攻击降低20%，持续15秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

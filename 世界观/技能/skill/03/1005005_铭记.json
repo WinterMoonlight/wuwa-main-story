@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,14 @@
               "key": "Skill_1005005_SkillDescribe",
               "raw": "<color=Highlight><te href=110903>胶卷</te></color>的可叠加层数上限增加至{0}层，<color=Highlight><te href=110904>变焦</te></color>的可叠加层数上限增加至{1}层。\n洛瑟菈每次消耗<color=Highlight>【<te href=110902>照片</te>】</color>时，若处于<color=Highlight>共鸣模态·霜渐</color>/<color=Highlight>共鸣模态·声骸</color>，获得{2}层<color=Highlight><te href=110903>胶卷</te></color>/{3}层<color=Highlight><te href=110904>变焦</te></color>。",
               "text": "胶卷的可叠加层数上限增加至{0}层，变焦的可叠加层数上限增加至{1}层。\n洛瑟菈每次消耗【照片】时，若处于共鸣模态·霜渐/共鸣模态·声骸，获得{2}层胶卷/{3}层变焦。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10",
+                "4",
+                "2",
+                "1"
+              ],
+              "rendered": "胶卷的可叠加层数上限增加至10层，变焦的可叠加层数上限增加至4层。\n洛瑟菈每次消耗【照片】时，若处于共鸣模态·霜渐/共鸣模态·声骸，获得2层胶卷/1层变焦。"
             },
             "技能简述": {
               "key": "Skill_1005005_SkillResume",
@@ -45,7 +52,14 @@
               "key": "Skill_1005005_SkillDescribe",
               "raw": "<color=Highlight><te href=110903>胶卷</te></color>的可叠加层数上限增加至{0}层，<color=Highlight><te href=110904>变焦</te></color>的可叠加层数上限增加至{1}层。\n洛瑟菈每次消耗<color=Highlight>【<te href=110902>照片</te>】</color>时，若处于<color=Highlight>共鸣模态·霜渐</color>/<color=Highlight>共鸣模态·声骸</color>，获得{2}层<color=Highlight><te href=110903>胶卷</te></color>/{3}层<color=Highlight><te href=110904>变焦</te></color>。",
               "text": "胶卷的可叠加层数上限增加至{0}层，变焦的可叠加层数上限增加至{1}层。\n洛瑟菈每次消耗【照片】时，若处于共鸣模态·霜渐/共鸣模态·声骸，获得{2}层胶卷/{3}层变焦。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10",
+                "4",
+                "2",
+                "1"
+              ],
+              "rendered": "胶卷的可叠加层数上限增加至10层，变焦的可叠加层数上限增加至4层。\n洛瑟菈每次消耗【照片】时，若处于共鸣模态·霜渐/共鸣模态·声骸，获得2层胶卷/1层变焦。"
             }
           }
         }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "items",
@@ -44,8 +44,13 @@
             "获得说明": {
               "key": "ItemInfo_51._ObtainedShowDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "索拉新旅庆典上积攒的人气值，可凭此在庆典赠礼中积攒进度。",
+              "status": "recovered",
+              "evidence": {
+                "method": "key_variant",
+                "key": "ItemInfo_51_ObtainedShowDescription",
+                "raw": "索拉新旅庆典上积攒的人气值，可凭此在庆典赠礼中积攒进度。"
+              }
             }
           },
           "item_type": 13

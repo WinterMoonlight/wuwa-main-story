@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,14 @@
               "key": "ResonantChain_157_AttributesDescription",
               "raw": "珂莱塔对拥有<color=Highlight><te href=850019>解离</te></color>效果的目标攻击造成伤害时，该次伤害的暴击提升{1}。对处于<color=Highlight><te href=850020>变彩</te></color>状态下的目标施放共鸣技能<color=Highlight>示我璀璨</color>并命中时，额外回复{3}点【<te href=850018>灵萃</te>】。",
               "text": "珂莱塔对拥有解离效果的目标攻击造成伤害时，该次伤害的暴击提升{1}。对处于变彩状态下的目标施放共鸣技能示我璀璨并命中时，额外回复{3}点【灵萃】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "3",
+                "12.5%",
+                "15",
+                "30"
+              ],
+              "rendered": "珂莱塔对拥有解离效果的目标攻击造成伤害时，该次伤害的暴击提升12.5%。对处于变彩状态下的目标施放共鸣技能示我璀璨并命中时，额外回复30点【灵萃】。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -100,7 +100,49 @@
               "key": "PhantomSkill_200084_DescriptionEx",
               "raw": "使用声骸技能，召唤慈悲节使，造成两次每次{0}的气动伤害。\n技能冷却：{1}秒",
               "text": "使用声骸技能，召唤慈悲节使，造成两次每次{0}的气动伤害。\n技能冷却：{1}秒",
-              "status": "ok"
+              "status": "ok",
+              "variants": [
+                {
+                  "group": 1,
+                  "arguments": [
+                    "36.00%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤慈悲节使，造成两次每次36.00%的气动伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 2,
+                  "arguments": [
+                    "43.20%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤慈悲节使，造成两次每次43.20%的气动伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 3,
+                  "arguments": [
+                    "50.40%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤慈悲节使，造成两次每次50.40%的气动伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 4,
+                  "arguments": [
+                    "57.60%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤慈悲节使，造成两次每次57.60%的气动伤害。\n技能冷却：8秒"
+                },
+                {
+                  "group": 5,
+                  "arguments": [
+                    "64.80%",
+                    "8"
+                  ],
+                  "rendered": "使用声骸技能，召唤慈悲节使，造成两次每次64.80%的气动伤害。\n技能冷却：8秒"
+                }
+              ]
             },
             "技能简述": {
               "key": "PhantomSkill_200084_SimplyDescription",

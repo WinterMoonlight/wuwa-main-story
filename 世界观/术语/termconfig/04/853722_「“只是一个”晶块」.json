@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,8 +30,25 @@
             "释义": {
               "key": "Term853722_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "用于合成罕见和史诗品质武器。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100136",
+                "raw": "用于合成罕见和史诗品质武器。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 2
+                },
+                "event_key": "DangoBrawlShopEvt_Des_02",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100136
+                },
+                "name_key": "DangoBrawlItemName_100136"
+              }
             }
           },
           "term": "「“只是一个”晶块」"

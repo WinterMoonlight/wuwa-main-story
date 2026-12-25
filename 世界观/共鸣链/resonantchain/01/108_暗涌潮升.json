@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_108_AttributesDescription",
               "raw": "处于<color=Highlight><te href=850034>暗涌</te></color>状态时，漂泊者的暴击提升{0}。",
               "text": "处于暗涌状态时，漂泊者的暴击提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "25%"
+              ],
+              "rendered": "处于暗涌状态时，漂泊者的暴击提升25%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

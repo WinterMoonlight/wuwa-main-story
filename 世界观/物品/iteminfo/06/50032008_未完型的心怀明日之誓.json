@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "items",
@@ -44,8 +44,19 @@
             "获得说明": {
               "key": "ItemInfo_50032008_ObtainedShowDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为心怀明日之誓。\n2件套：治疗效果提升10%。\n5件套：为队伍中角色提供治疗时，自身获得【薄暮】，持续3秒；每次扣除自身生命时，自身获得【破晓】，持续3秒。自身同时持有【薄暮】和【破晓】时，将移除【薄暮】和【破晓】，并根据自身每0.1%共鸣效率使附近队伍中角色全属性伤害提升0.01%，上限25%，持续30秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50032008_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为心怀明日之誓。\n2件套：治疗效果提升10%。\n5件套：为队伍中角色提供治疗时，自身获得【薄暮】，持续3秒；每次扣除自身生命时，自身获得【破晓】，持续3秒。自身同时持有【薄暮】和【破晓】时，将移除【薄暮】和【破晓】，并根据自身每0.1%共鸣效率使附近队伍中角色全属性伤害提升0.01%，上限25%，持续30秒。",
+                "peer_ids": [
+                  50033008
+                ],
+                "peer_keys": [
+                  "ItemInfo_50032008_AttributesDescription"
+                ]
+              }
             }
           },
           "item_type": 11

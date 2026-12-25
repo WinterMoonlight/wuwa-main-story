@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_34_AttributesDescription",
               "raw": "施放共鸣解放<color=Highlight>回响奏鸣</color>时，为队伍中的角色持续回复生命值，每秒回复量相当于自身攻击的{0}，持续{1}秒。",
               "text": "施放共鸣解放回响奏鸣时，为队伍中的角色持续回复生命值，每秒回复量相当于自身攻击的{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "5"
+              ],
+              "rendered": "施放共鸣解放回响奏鸣时，为队伍中的角色持续回复生命值，每秒回复量相当于自身攻击的20%，持续5秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_11_AttributesDescription",
               "raw": "固有技能<color=Highlight>加麻加辣</color>叠加至满层时，攻击额外提升{0}。",
               "text": "固有技能加麻加辣叠加至满层时，攻击额外提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30%"
+              ],
+              "rendered": "固有技能加麻加辣叠加至满层时，攻击额外提升30%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

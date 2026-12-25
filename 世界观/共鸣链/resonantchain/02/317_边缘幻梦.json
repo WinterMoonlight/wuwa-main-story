@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_317_AttributesDescription",
               "raw": "丽贝卡附加<color=Highlight><te href=151101>【骇破·偏移】</te></color>时，自身普攻伤害加成提升{0}，持续{1}秒。",
               "text": "丽贝卡附加【骇破·偏移】时，自身普攻伤害加成提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "8"
+              ],
+              "rendered": "丽贝卡附加【骇破·偏移】时，自身普攻伤害加成提升20%，持续8秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

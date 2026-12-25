@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_30_AttributesDescription",
               "raw": "角色拾取固有技能<color=Highlight><te href=850057>天籁</te></color>时，附近队伍中所有角色的冷凝伤害加成提升{0}，持续{1}秒。",
               "text": "角色拾取固有技能天籁时，附近队伍中所有角色的冷凝伤害加成提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "12%",
+                "20"
+              ],
+              "rendered": "角色拾取固有技能天籁时，附近队伍中所有角色的冷凝伤害加成提升12%，持续20秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

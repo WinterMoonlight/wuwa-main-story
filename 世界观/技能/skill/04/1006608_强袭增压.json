@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,12 @@
               "key": "Skill_1006608_SkillDescribe",
               "raw": "下一位登场角色声骸技能伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。",
               "text": "下一位登场角色声骸技能伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "38%",
+                "14"
+              ],
+              "rendered": "下一位登场角色声骸技能伤害加深38%，持续14秒。若切换至其他角色则该效果提前结束。"
             },
             "技能简述": {
               "key": "Skill_1006608_SkillResume",
@@ -45,7 +50,18 @@
               "key": "Skill_1006608_SkillDescribe",
               "raw": "下一位登场角色声骸技能伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。",
               "text": "下一位登场角色声骸技能伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [],
+              "resolved_arguments": [
+                "38%",
+                "14"
+              ],
+              "parameter_evidence": {
+                "method": "shared_skill_template",
+                "slot": 18,
+                "field": "技能描述"
+              },
+              "rendered": "下一位登场角色声骸技能伤害加深38%，持续14秒。若切换至其他角色则该效果提前结束。"
             }
           }
         }

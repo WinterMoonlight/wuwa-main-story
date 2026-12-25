@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_214_AttributesDescription",
               "raw": "<color=Highlight>【卡提希娅】</color>或<color=Highlight>【芙露德莉斯】</color>受到致命伤害时，此次伤害不会使<color=Highlight>【卡提希娅】</color>或<color=Highlight>【芙露德莉斯】</color>倒下，并获得<color=Highlight>【卡提希娅】</color>{0}生命上限的护盾，持续{1}秒，该效果每10分钟可触发1次。\n施放<color=Highlight>共鸣解放·听骑士从心祈愿</color>消耗的自身生命值降至生命上限的{2}。",
               "text": "【卡提希娅】或【芙露德莉斯】受到致命伤害时，此次伤害不会使【卡提希娅】或【芙露德莉斯】倒下，并获得【卡提希娅】{0}生命上限的护盾，持续{1}秒，该效果每10分钟可触发1次。\n施放共鸣解放·听骑士从心祈愿消耗的自身生命值降至生命上限的{2}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "10",
+                "25%"
+              ],
+              "rendered": "【卡提希娅】或【芙露德莉斯】受到致命伤害时，此次伤害不会使【卡提希娅】或【芙露德莉斯】倒下，并获得【卡提希娅】20%生命上限的护盾，持续10秒，该效果每10分钟可触发1次。\n施放共鸣解放·听骑士从心祈愿消耗的自身生命值降至生命上限的25%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

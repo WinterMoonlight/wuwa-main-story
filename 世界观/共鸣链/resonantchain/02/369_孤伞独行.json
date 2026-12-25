@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,15 @@
               "key": "ResonantChain_363_AttributesDescription",
               "raw": "施放<color=Highlight>变奏技能·拢伞形·闪裂</color>或<color=Highlight>变奏技能·解伞形·碎霆</color>时，获得{0}层<color=Highlight>【<te href=131111>同奏增益</te>】</color>，持续{1}秒，该效果每{2}秒生效一次。\n· 若锁暝提供过<color=Highlight>【<te href=131111>同奏增益</te>】</color>，在<color=Highlight>【<te href=131111>同奏增益</te>】</color>存在期间内则仅刷新持续时间。\n\n施放<color=Highlight>共鸣解放</color>时，锁暝自身普攻伤害加深{3}，持续{4}秒。",
               "text": "施放变奏技能·拢伞形·闪裂或变奏技能·解伞形·碎霆时，获得{0}层【同奏增益】，持续{1}秒，该效果每{2}秒生效一次。\n· 若锁暝提供过【同奏增益】，在【同奏增益】存在期间内则仅刷新持续时间。\n\n施放共鸣解放时，锁暝自身普攻伤害加深{3}，持续{4}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1",
+                "30",
+                "25",
+                "30%",
+                "25"
+              ],
+              "rendered": "施放变奏技能·拢伞形·闪裂或变奏技能·解伞形·碎霆时，获得1层【同奏增益】，持续30秒，该效果每25秒生效一次。\n· 若锁暝提供过【同奏增益】，在【同奏增益】存在期间内则仅刷新持续时间。\n\n施放共鸣解放时，锁暝自身普攻伤害加深30%，持续25秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

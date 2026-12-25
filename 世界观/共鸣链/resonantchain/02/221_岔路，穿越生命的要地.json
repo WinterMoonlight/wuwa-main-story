@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_221_AttributesDescription",
               "raw": "进入<color=Highlight><te href=160804>指挥状态</te></color>时，生成领域停滞周围的目标，领域持续{1}秒。结束<color=Highlight>指挥状态</color>或切换至其他角色时，将提前清除停滞效果。\n处于<color=Highlight>指挥状态</color>时，受到伤害降低{0}。",
               "text": "进入指挥状态时，生成领域停滞周围的目标，领域持续{1}秒。结束指挥状态或切换至其他角色时，将提前清除停滞效果。\n处于指挥状态时，受到伤害降低{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30%",
+                "4"
+              ],
+              "rendered": "进入指挥状态时，生成领域停滞周围的目标，领域持续4秒。结束指挥状态或切换至其他角色时，将提前清除停滞效果。\n处于指挥状态时，受到伤害降低30%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,15 @@
               "key": "ResonantChain_217_AttributesDescription",
               "raw": "<color=Highlight>亡与死的乐章</color>伤害倍率提升{0}。\n<color=Highlight>永不消逝的梦呓</color>伤害倍率提升{1}。\n弗洛洛不处于<color=Highlight><te href=160804>指挥状态</te></color>且不处于战斗状态{2}秒后，若<color=Highlight>【<te href=160801>乐声</te>】</color>少于{3}枚，获得<color=Highlight>【乐声·彩乐】</color>，直至<color=Highlight>【乐声】</color>不少于{4}枚。",
               "text": "亡与死的乐章伤害倍率提升{0}。\n永不消逝的梦呓伤害倍率提升{1}。\n弗洛洛不处于指挥状态且不处于战斗状态{2}秒后，若【乐声】少于{3}枚，获得【乐声·彩乐】，直至【乐声】不少于{4}枚。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "80%",
+                "80%",
+                "4",
+                "2",
+                "2"
+              ],
+              "rendered": "亡与死的乐章伤害倍率提升80%。\n永不消逝的梦呓伤害倍率提升80%。\n弗洛洛不处于指挥状态且不处于战斗状态4秒后，若【乐声】少于2枚，获得【乐声·彩乐】，直至【乐声】不少于2枚。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

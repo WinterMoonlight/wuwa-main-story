@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,15 @@
               "key": "Skill_1005304_SkillDescribe",
               "raw": "处于<color=Highlight>布景之形</color>进入战斗时，<color=Highlight>【<te href=121101>黯核</te>】</color>不足{0}枚则回复至{1}枚，<color=Highlight>【<te href=121102>虚质粒子</te>】</color>不足{2}点则回复至{3}点。该效果每{4}秒可触发1次。",
               "text": "处于布景之形进入战斗时，【黯核】不足{0}枚则回复至{1}枚，【虚质粒子】不足{2}点则回复至{3}点。该效果每{4}秒可触发1次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "2",
+                "2",
+                "20",
+                "20",
+                "12"
+              ],
+              "rendered": "处于布景之形进入战斗时，【黯核】不足2枚则回复至2枚，【虚质粒子】不足20点则回复至20点。该效果每12秒可触发1次。"
             },
             "技能简述": {
               "key": "Skill_1005304_SkillResume",
@@ -45,7 +53,15 @@
               "key": "Skill_1005304_SkillDescribe",
               "raw": "处于<color=Highlight>布景之形</color>进入战斗时，<color=Highlight>【<te href=121101>黯核</te>】</color>不足{0}枚则回复至{1}枚，<color=Highlight>【<te href=121102>虚质粒子</te>】</color>不足{2}点则回复至{3}点。该效果每{4}秒可触发1次。",
               "text": "处于布景之形进入战斗时，【黯核】不足{0}枚则回复至{1}枚，【虚质粒子】不足{2}点则回复至{3}点。该效果每{4}秒可触发1次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "2",
+                "2",
+                "20",
+                "20",
+                "12"
+              ],
+              "rendered": "处于布景之形进入战斗时，【黯核】不足2枚则回复至2枚，【虚质粒子】不足20点则回复至20点。该效果每12秒可触发1次。"
             }
           }
         }

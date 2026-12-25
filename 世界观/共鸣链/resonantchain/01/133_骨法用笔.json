@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_134_AttributesDescription",
               "raw": "折枝施放共鸣技能<color=Highlight>极意·神来之笔</color>时，回复{0}点共鸣能量，且自身暴击提升{1}，持续{2}秒。",
               "text": "折枝施放共鸣技能极意·神来之笔时，回复{0}点共鸣能量，且自身暴击提升{1}，持续{2}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "15",
+                "10%",
+                "27"
+              ],
+              "rendered": "折枝施放共鸣技能极意·神来之笔时，回复15点共鸣能量，且自身暴击提升10%，持续27秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_203_AttributesDescription",
               "raw": "夏空共鸣解放伤害加成提升{0}；\n夏空共鸣解放<color=Highlight>歌者的三重华彩</color>附近范围内的角色受到的伤害降低{1}。",
               "text": "夏空共鸣解放伤害加成提升{0}；\n夏空共鸣解放歌者的三重华彩附近范围内的角色受到的伤害降低{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "40%",
+                "30%"
+              ],
+              "rendered": "夏空共鸣解放伤害加成提升40%；\n夏空共鸣解放歌者的三重华彩附近范围内的角色受到的伤害降低30%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

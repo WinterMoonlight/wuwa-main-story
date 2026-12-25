@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_329_AttributesDescription",
               "raw": "<color=Highlight>普攻·濯雨时</color>和<color=Highlight>重击·濯雨时</color>的伤害倍率提升{0}。",
               "text": "普攻·濯雨时和重击·濯雨时的伤害倍率提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%"
+              ],
+              "rendered": "普攻·濯雨时和重击·濯雨时的伤害倍率提升100%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,32 @@
             "释义": {
               "key": "Term853736_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "该武器攻击时，根据敌方身上震谐和聚爆层数，每层造成{0}武器攻击的效果伤害。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100122",
+                "raw": "该武器攻击时，根据敌方身上<te href=853709>震谐</te>和<te href=853708>聚爆</te>层数，每层造成{0}武器攻击的<te href=853714>效果伤害</te>。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 14
+                },
+                "event_key": "DangoBrawlShopEvt_Des_14",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100122
+                },
+                "name_key": "DangoBrawlItemName_100122"
+              }
             }
           },
-          "term": "「灼霜」"
+          "term": "「灼霜」",
+          "arguments": [
+            "1.5%"
+          ],
+          "rendered": "该武器攻击时，根据敌方身上震谐和聚爆层数，每层造成1.5%武器攻击的效果伤害。"
         }
       ]
     }

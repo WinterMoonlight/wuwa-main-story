@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,12 @@
               "key": "Skill_1005806_SkillDescribe",
               "raw": "造成<color=Wind>气动伤害</color>，施放时获得{0}点<color=Highlight>【<te href=141302>剑韵</te>】</color>，并获得<color=Highlight><te href=141305>金声玉振</te></color>。\n<size=10></size>\n<size=40><color=Title>金声玉振</color></size>\n施放<color=Highlight>共鸣技能·浮声一刹·行罚</color>时，可获得{1}点<color=Highlight>【<te href=141301>琴心</te>】</color>并移除<color=Highlight>金声玉振</color>。",
               "text": "造成气动伤害，施放时获得{0}点【剑韵】，并获得金声玉振。\n\n金声玉振\n施放共鸣技能·浮声一刹·行罚时，可获得{1}点【琴心】并移除金声玉振。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30",
+                "30"
+              ],
+              "rendered": "造成气动伤害，施放时获得30点【剑韵】，并获得金声玉振。\n\n金声玉振\n施放共鸣技能·浮声一刹·行罚时，可获得30点【琴心】并移除金声玉振。"
             },
             "技能简述": {
               "key": "Skill_1005806_SkillResume",
@@ -45,7 +50,12 @@
               "key": "Skill_1005806_SkillDescribe",
               "raw": "造成<color=Wind>气动伤害</color>，施放时获得{0}点<color=Highlight>【<te href=141302>剑韵</te>】</color>，并获得<color=Highlight><te href=141305>金声玉振</te></color>。\n<size=10></size>\n<size=40><color=Title>金声玉振</color></size>\n施放<color=Highlight>共鸣技能·浮声一刹·行罚</color>时，可获得{1}点<color=Highlight>【<te href=141301>琴心</te>】</color>并移除<color=Highlight>金声玉振</color>。",
               "text": "造成气动伤害，施放时获得{0}点【剑韵】，并获得金声玉振。\n\n金声玉振\n施放共鸣技能·浮声一刹·行罚时，可获得{1}点【琴心】并移除金声玉振。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30",
+                "30"
+              ],
+              "rendered": "造成气动伤害，施放时获得30点【剑韵】，并获得金声玉振。\n\n金声玉振\n施放共鸣技能·浮声一刹·行罚时，可获得30点【琴心】并移除金声玉振。"
             }
           }
         }

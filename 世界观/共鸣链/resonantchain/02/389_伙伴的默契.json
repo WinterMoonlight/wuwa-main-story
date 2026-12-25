@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,15 @@
               "key": "ResonantChain_389_AttributesDescription",
               "raw": "露希尔自身共鸣效率大于{0}时，每超过1%的共鸣效率使<color=Highlight>普攻·逐浪同行</color>造成伤害的暴击提升{1}，上限{2}，并使造成的衍射伤害提升{3}，上限{4}。",
               "text": "露希尔自身共鸣效率大于{0}时，每超过1%的共鸣效率使普攻·逐浪同行造成伤害的暴击提升{1}，上限{2}，并使造成的衍射伤害提升{3}，上限{4}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%",
+                "0.5%",
+                "80%",
+                "0.25%",
+                "40%"
+              ],
+              "rendered": "露希尔自身共鸣效率大于100%时，每超过1%的共鸣效率使普攻·逐浪同行造成伤害的暴击提升0.5%，上限80%，并使造成的衍射伤害提升0.25%，上限40%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

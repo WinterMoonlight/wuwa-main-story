@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_180_AttributesDescription",
               "raw": "<color=Highlight>空中攻击</color>的倍率提升{0}。\n施放<color=Highlight>火焰归亡曲</color>后，会在原地产生一次再燃，造成等同于<color=Highlight>火焰归亡曲</color>{1}的<color=Fire>热熔伤害</color>，此次伤害为普攻伤害。",
               "text": "空中攻击的倍率提升{0}。\n施放火焰归亡曲后，会在原地产生一次再燃，造成等同于火焰归亡曲{1}的热熔伤害，此次伤害为普攻伤害。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30%",
+                "30%"
+              ],
+              "rendered": "空中攻击的倍率提升30%。\n施放火焰归亡曲后，会在原地产生一次再燃，造成等同于火焰归亡曲30%的热熔伤害，此次伤害为普攻伤害。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

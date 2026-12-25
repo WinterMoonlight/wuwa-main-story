@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,19 +33,33 @@
               "key": "Skill_1004305_SkillDescribe",
               "raw": "<color=Highlight>变奏技能·召劾鬼神</color>造成伤害时为目标附加{0}层<color=Highlight>【<te href=850013>电磁效应</te>】</color>，该效果每{1}秒可生效1次。",
               "text": "变奏技能·召劾鬼神造成伤害时为目标附加{0}层【电磁效应】，该效果每{1}秒可生效1次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "4",
+                "10"
+              ],
+              "rendered": "变奏技能·召劾鬼神造成伤害时为目标附加4层【电磁效应】，该效果每10秒可生效1次。"
             },
             "技能简述": {
               "key": "Skill_1004305_SkillResume",
               "raw": "<color=Highlight>变奏技能·召劾鬼神</color>造成伤害时为目标附加{0}层<color=Highlight>【<te href=850013>电磁效应</te>】</color>。",
               "text": "变奏技能·召劾鬼神造成伤害时为目标附加{0}层【电磁效应】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "4"
+              ],
+              "rendered": "变奏技能·召劾鬼神造成伤害时为目标附加4层【电磁效应】。"
             },
             "补充描述": {
               "key": "Skill_1004305_SkillDescribe",
               "raw": "<color=Highlight>变奏技能·召劾鬼神</color>造成伤害时为目标附加{0}层<color=Highlight>【<te href=850013>电磁效应</te>】</color>，该效果每{1}秒可生效1次。",
               "text": "变奏技能·召劾鬼神造成伤害时为目标附加{0}层【电磁效应】，该效果每{1}秒可生效1次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "4",
+                "10"
+              ],
+              "rendered": "变奏技能·召劾鬼神造成伤害时为目标附加4层【电磁效应】，该效果每10秒可生效1次。"
             }
           }
         }

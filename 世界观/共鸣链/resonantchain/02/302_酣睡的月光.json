@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_302_AttributesDescription",
               "raw": "施放<color=Highlight>共鸣解放·历历在目</color>时，洛瑟菈将根据<color=Highlight>共鸣模态</color>提供额外的强化效果：\n·处于<color=Highlight>共鸣模态·霜渐</color>时，队伍中登场角色一定范围内的目标受到<color=Highlight>【<te href=850010>霜渐效应</te>】</color>的伤害加深{0}。\n·处于<color=Highlight>共鸣模态·声骸</color>时，队伍中角色的声骸技能伤害加成提升{1}。\n<color=Highlight><te href=110905>追忆状态</te></color>持续期间，上述效果持续存在。退出<color=Highlight><te href=110905>追忆状态</te></color>后，上述效果保留{2}秒。\n洛瑟菈切换模态时，上述效果提前结束。",
               "text": "施放共鸣解放·历历在目时，洛瑟菈将根据共鸣模态提供额外的强化效果：\n·处于共鸣模态·霜渐时，队伍中登场角色一定范围内的目标受到【霜渐效应】的伤害加深{0}。\n·处于共鸣模态·声骸时，队伍中角色的声骸技能伤害加成提升{1}。\n追忆状态持续期间，上述效果持续存在。退出追忆状态后，上述效果保留{2}秒。\n洛瑟菈切换模态时，上述效果提前结束。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "80%",
+                "40%",
+                "30"
+              ],
+              "rendered": "施放共鸣解放·历历在目时，洛瑟菈将根据共鸣模态提供额外的强化效果：\n·处于共鸣模态·霜渐时，队伍中登场角色一定范围内的目标受到【霜渐效应】的伤害加深80%。\n·处于共鸣模态·声骸时，队伍中角色的声骸技能伤害加成提升40%。\n追忆状态持续期间，上述效果持续存在。退出追忆状态后，上述效果保留30秒。\n洛瑟菈切换模态时，上述效果提前结束。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

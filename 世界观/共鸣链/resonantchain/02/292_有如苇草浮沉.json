@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_292_AttributesDescription",
               "raw": "施放<color=Highlight>共鸣技能·常世身</color>、<color=Highlight>霜罚·白玉切</color>、<color=Highlight>霜罚·落华</color>时，使附近队伍中所有角色造成的伤害提升{0}，持续{1}秒。\n<size=10></size>\n每次施放<color=Highlight>霜罚·白玉切</color>、<color=Highlight>霜罚·落华</color>时，回复自身生命上限{2}的生命值。",
               "text": "施放共鸣技能·常世身、霜罚·白玉切、霜罚·落华时，使附近队伍中所有角色造成的伤害提升{0}，持续{1}秒。\n\n每次施放霜罚·白玉切、霜罚·落华时，回复自身生命上限{2}的生命值。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "30",
+                "18%"
+              ],
+              "rendered": "施放共鸣技能·常世身、霜罚·白玉切、霜罚·落华时，使附近队伍中所有角色造成的伤害提升20%，持续30秒。\n\n每次施放霜罚·白玉切、霜罚·落华时，回复自身生命上限18%的生命值。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

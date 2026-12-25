@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_195_AttributesDescription",
               "raw": "处于<color=Highlight><te href=850064>灼焰形态</te></color>时每消耗{0}点【<te href=850065>焰光</te>】，本次共鸣解放<color=Highlight>终绝将至之刻</color>最后一段伤害倍率增加{1}，最多增加{2}。",
               "text": "处于灼焰形态时每消耗{0}点【焰光】，本次共鸣解放终绝将至之刻最后一段伤害倍率增加{1}，最多增加{2}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1",
+                "8%",
+                "1200%"
+              ],
+              "rendered": "处于灼焰形态时每消耗1点【焰光】，本次共鸣解放终绝将至之刻最后一段伤害倍率增加8%，最多增加1200%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

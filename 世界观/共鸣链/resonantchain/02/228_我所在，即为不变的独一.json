@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_228_AttributesDescription",
               "raw": "<color=Highlight>重击·至臻的完满</color>伤害倍率增加{0}。\n尤诺施放<color=Highlight>重击·至臻的完满</color>时，会再次进入<color=Highlight><te href=141001>月相流转</te>·新月</color>状态，获得{1}点<color=Highlight>【<te href=141003>灵性</te>】</color>并重置<color=Highlight>共鸣技能·越限的弦引</color>的全部冷却。",
               "text": "重击·至臻的完满伤害倍率增加{0}。\n尤诺施放重击·至臻的完满时，会再次进入月相流转·新月状态，获得{1}点【灵性】并重置共鸣技能·越限的弦引的全部冷却。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1600%",
+                "100"
+              ],
+              "rendered": "重击·至臻的完满伤害倍率增加1600%。\n尤诺施放重击·至臻的完满时，会再次进入月相流转·新月状态，获得100点【灵性】并重置共鸣技能·越限的弦引的全部冷却。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

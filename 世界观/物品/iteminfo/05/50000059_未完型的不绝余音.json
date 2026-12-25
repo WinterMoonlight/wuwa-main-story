@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "items",
@@ -32,8 +32,22 @@
             "用途": {
               "key": "ItemInfo_50000059_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为不绝余音。\n2件套：攻击力提升10%。\n5件套：在场时，自身攻击力每1.5秒提升5%，该效果最多叠加四层。延奏技能伤害提升60%。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000394_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为不绝余音。\n2件套：攻击力提升10%。\n5件套：在场时，自身攻击力每1.5秒提升5%，该效果最多叠加四层。延奏技能伤害提升60%。",
+                "peer_ids": [
+                  50000072,
+                  50000081,
+                  50001509
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000391_AttributesDescription",
+                  "ItemInfo_50000394_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000059_BgDescription",

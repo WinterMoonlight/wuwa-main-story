@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,33 @@
             "释义": {
               "key": "Term853725_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "每次给敌方添加减益效果时，有{0}概率添加{1}倍层数。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100101",
+                "raw": "每次给敌方添加<te href=853712>减益效果</te>时，有{0}概率添加{1}倍层数。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 6
+                },
+                "event_key": "DangoBrawlShopEvt_Des_06",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100101
+                },
+                "name_key": "DangoBrawlItemName_100101"
+              }
             }
           },
-          "term": "「咒紫项链」"
+          "term": "「咒紫项链」",
+          "arguments": [
+            "20%",
+            "2"
+          ],
+          "rendered": "每次给敌方添加减益效果时，有20%概率添加2倍层数。"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_225_AttributesDescription",
               "raw": "尤诺处于<color=Highlight><te href=141001>月相流转</te></color>状态时，<color=Highlight>月弓·普攻</color>、<color=Highlight>共鸣技能·越限的弦引</color>、<color=Highlight>月弓·闪避反击</color>造成的伤害加深{0}。\n施放<color=Highlight>月弓·普攻</color>或<color=Highlight>月弓·闪避反击</color>后一定时间内，施放<color=Highlight>共鸣技能·越限的弦引</color>将不会重置<color=Highlight>月弓·普攻</color>的连段。",
               "text": "尤诺处于月相流转状态时，月弓·普攻、共鸣技能·越限的弦引、月弓·闪避反击造成的伤害加深{0}。\n施放月弓·普攻或月弓·闪避反击后一定时间内，施放共鸣技能·越限的弦引将不会重置月弓·普攻的连段。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "65%"
+              ],
+              "rendered": "尤诺处于月相流转状态时，月弓·普攻、共鸣技能·越限的弦引、月弓·闪避反击造成的伤害加深65%。\n施放月弓·普攻或月弓·闪避反击后一定时间内，施放共鸣技能·越限的弦引将不会重置月弓·普攻的连段。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

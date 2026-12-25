@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_327_AttributesDescription",
               "raw": "施放<color=Highlight>共鸣技能·濯雨时</color>后的一定时间内，短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·濯雨时第4段</color>。\n<size=10></size>\n施放<color=Highlight>共鸣技能·濯雨时</color>时，获得<color=Highlight>点翠</color>，切换至其他角色时移除。施放<color=Highlight>普攻·濯雨时第4段</color>时，会消耗<color=Highlight>点翠</color>，回复自身{0}点协奏，并回复{1}点<color=Highlight>【<te href=111008>芳菲信</te>】</color>。每{2}秒最多消耗1次<color=Highlight>点翠</color>。",
               "text": "施放共鸣技能·濯雨时后的一定时间内，短按普攻，将会施放普攻·濯雨时第4段。\n\n施放共鸣技能·濯雨时时，获得点翠，切换至其他角色时移除。施放普攻·濯雨时第4段时，会消耗点翠，回复自身{0}点协奏，并回复{1}点【芳菲信】。每{2}秒最多消耗1次点翠。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20",
+                "350",
+                "25"
+              ],
+              "rendered": "施放共鸣技能·濯雨时后的一定时间内，短按普攻，将会施放普攻·濯雨时第4段。\n\n施放共鸣技能·濯雨时时，获得点翠，切换至其他角色时移除。施放普攻·濯雨时第4段时，会消耗点翠，回复自身20点协奏，并回复350点【芳菲信】。每25秒最多消耗1次点翠。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

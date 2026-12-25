@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -66,7 +66,138 @@
               "text": "共鸣效率提升{0}。造成普攻伤害时，普攻伤害加成提升{1}，可叠加{2}层，持续{3}秒，每{4}秒可触发{5}次。",
               "status": "ok"
             }
-          }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 51
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_51_Name",
+              "raw": "浮波万顷",
+              "text": "浮波万顷",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12.8%",
+            "3.2%",
+            "5",
+            "8",
+            "0.5",
+            "1"
+          ],
+          "rendered": "共鸣效率提升12.8%。造成普攻伤害时，普攻伤害加成提升3.2%，可叠加5层，持续8秒，每0.5秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 52
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_52_Name",
+              "raw": "浮波万顷",
+              "text": "浮波万顷",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "16%",
+            "4%",
+            "5",
+            "8",
+            "0.5",
+            "1"
+          ],
+          "rendered": "共鸣效率提升16%。造成普攻伤害时，普攻伤害加成提升4%，可叠加5层，持续8秒，每0.5秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 53
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_53_Name",
+              "raw": "浮波万顷",
+              "text": "浮波万顷",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "19.2%",
+            "4.8%",
+            "5",
+            "8",
+            "0.5",
+            "1"
+          ],
+          "rendered": "共鸣效率提升19.2%。造成普攻伤害时，普攻伤害加成提升4.8%，可叠加5层，持续8秒，每0.5秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 54
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_54_Name",
+              "raw": "浮波万顷",
+              "text": "浮波万顷",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "22.4%",
+            "5.6%",
+            "5",
+            "8",
+            "0.5",
+            "1"
+          ],
+          "rendered": "共鸣效率提升22.4%。造成普攻伤害时，普攻伤害加成提升5.6%，可叠加5层，持续8秒，每0.5秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 55
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_55_Name",
+              "raw": "浮波万顷",
+              "text": "浮波万顷",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "25.6%",
+            "6.4%",
+            "5",
+            "8",
+            "0.5",
+            "1"
+          ],
+          "rendered": "共鸣效率提升25.6%。造成普攻伤害时，普攻伤害加成提升6.4%，可叠加5层，持续8秒，每0.5秒可触发1次。"
         }
       ]
     }

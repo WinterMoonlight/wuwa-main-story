@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,13 @@
               "key": "ResonantChain_175_AttributesDescription",
               "raw": "<color=Highlight>火焰归亡曲</color>施放期间会短暂停滞周围的目标，若在此期间切换至其他角色则提前结束停滞效果。\n施放变奏技能<color=Highlight>为我！</color>后或每次<color=Highlight>空中攻击空翻</color>时，布兰特造成伤害提升{0}，持续{1}秒，可叠加{2}层。",
               "text": "火焰归亡曲施放期间会短暂停滞周围的目标，若在此期间切换至其他角色则提前结束停滞效果。\n施放变奏技能为我！后或每次空中攻击空翻时，布兰特造成伤害提升{0}，持续{1}秒，可叠加{2}层。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "20%",
+                "5",
+                "3"
+              ],
+              "rendered": "火焰归亡曲施放期间会短暂停滞周围的目标，若在此期间切换至其他角色则提前结束停滞效果。\n施放变奏技能为我！后或每次空中攻击空翻时，布兰特造成伤害提升20%，持续5秒，可叠加3层。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -2,21 +2,21 @@
 
 《鸣潮》4.0.0 简体中文文本，收录从《万象新声》到第五章第一幕《锈骨的挽歌》的 **46 节、85 个主线任务**，以及 **9 类、6,498 条世界观资料**。包含剧情剧透。
 
-[从序幕读起](TXT版/00_序幕/01_万象新声/001_139000025_万象新声·上.txt) · [主线分块索引](主线分块索引.md) · [跳到第五章](主线分块索引.md#第五章) · [世界观总索引](世界观/README.md) · [最新发布](https://github.com/WinterMoonlight/wuwa-main-story/releases/tag/snapshot-4.0.0-lore)
+[从序幕读起](TXT版/00_序幕/01_万象新声/001_139000025_万象新声·上.txt) · [主线分块索引](主线分块索引.md) · [跳到第五章](主线分块索引.md#第五章) · [世界观总索引](世界观/README.md) · [最新发布](https://github.com/WinterMoonlight/wuwa-main-story/releases/tag/snapshot-4.0.0-lore-2)
 
 ## 下载与阅读
 
 | 想要的内容 | 下载 |
 | --- | --- |
-| 主线与世界观全部分条、合集和索引 | [完整 ZIP](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore/wuwa-story-and-lore-4.0.0.zip) |
-| 九类世界观文本 | [分条 ZIP](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore/wuwa-lore-4.0.0.zip) · [单文件 TXT](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore/wuwa-lore-full-4.0.0.txt) · [单文件 JSON](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore/wuwa-lore-full-4.0.0.json) |
-| 主线阅读稿 | [主线分块 ZIP](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0/wuwa-main-story-4.0.0.zip) · [连读 TXT](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore/wuwa-main-story-full-4.0.0.txt) · [全集 JSON](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore/wuwa-main-story-full-4.0.0.json) |
+| 主线与世界观全部分条、合集和索引 | [完整 ZIP](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore-2/wuwa-story-and-lore-4.0.0.zip) |
+| 九类世界观文本 | [分条 ZIP](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore-2/wuwa-lore-4.0.0.zip) · [单文件 TXT](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore-2/wuwa-lore-full-4.0.0.txt) · [单文件 JSON](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore-2/wuwa-lore-full-4.0.0.json) |
+| 主线阅读稿 | [主线分块 ZIP](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0/wuwa-main-story-4.0.0.zip) · [连读 TXT](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore-2/wuwa-main-story-full-4.0.0.txt) · [全集 JSON](https://github.com/WinterMoonlight/wuwa-main-story/releases/download/snapshot-4.0.0-lore-2/wuwa-main-story-full-4.0.0.json) |
 
 解压完整包后，从 `主线分块索引.md` 按章阅读，或打开 `世界观/README.md` 按分类查找资料。全部文本使用 UTF-8。想查一句话出现在哪里，可以直接下载对应的单文件 TXT 搜索。
 
 ## 世界观资料
 
-本次使用 [Wuwa Story Parser v0.2.0](https://github.com/WinterMoonlight/wuwa-story-parser/releases/tag/v0.2.0) 增补世界观文本。原有主线分块路径、任务编号、连读全文和全集 JSON 均保留。点击分类名可查看分条索引。
+本次使用 [Wuwa Story Parser v0.2.1](https://github.com/WinterMoonlight/wuwa-story-parser/releases/tag/v0.2.1) 重新导出世界观文本。原有主线分块路径、任务编号、连读全文和全集 JSON 均保留。点击分类名可查看分条索引。
 
 | 分类 | 条目 | 收录内容 |
 | --- | ---: | --- |
@@ -32,9 +32,13 @@
 
 **试读**　[秧秧的档案](世界观/角色档案/favorroleinfo/1402_秧秧.txt) · [纹秋的武器背景](世界观/武器/weaponconf/21010074_纹秋.txt) · [黑海岸](世界观/图鉴/nounhandbook/133001001_黑海岸.txt) · [夜归](世界观/术语/termconfig/03/850086_夜归.txt)
 
-按顶层配置行计数，同一段文字可能出现在不同分类。角色档案包含 8 个不同属性与性别的漂泊者配置。静态文本可能包括未解锁、测试或未展示内容。24 条术语只有标题，部分条目缺少简中键或参数，详见[核对报告](世界观/核对报告.json)。
+按顶层配置行计数，同一段文字可能出现在不同分类。角色档案包含 8 个不同属性与性别的漂泊者配置。静态文本可能包括未解锁、测试或未展示内容。
 
-世界观 JSON 使用 `4.0-lore-1` 格式。每个文件的 `records` 数组保存条目，按 `source.table` 和 `id` 组合定位。每个条目的 `sections[].fields` 保留文本键、原文、阅读文本和字段状态。详见[字段说明](https://github.com/WinterMoonlight/wuwa-story-parser/blob/v0.2.0/docs/lore.md)。
+本次修订展开了共鸣链、技能、声骸和武器的静态参数。阳焰第五阶已补为 4 层。称号进度保留玩家变量。
+
+原配置有 181 处缺键引用。8 处匹配到异写键，24 处术语附上关联活动道具效果，34 处由同类配置推定。仍有 115 处缺文，涉及 86 个简中键。详见[核对报告](世界观/核对报告.json)。
+
+世界观 JSON 使用 `4.0-lore-2` 格式。每个文件的 `records` 数组保存条目，按 `source.table` 和 `id` 组合定位。每个条目的 `sections[].fields` 保留文本键、原文、阅读文本和字段状态。TXT 用〔〕标明补充依据。遇到 `recovered` 时，原始 `raw` 仍为 `null`，补充来源见 `evidence`。参数展开结果见 `rendered` 或 `variants`。详见[字段说明](https://github.com/WinterMoonlight/wuwa-story-parser/blob/v0.2.1/docs/lore.md)。
 
 ## 主线剧情
 

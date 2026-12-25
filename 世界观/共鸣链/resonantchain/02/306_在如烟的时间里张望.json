@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,16 @@
               "key": "ResonantChain_306_AttributesDescription",
               "raw": "<color=Highlight><te href=110905>追忆状态</te></color>持续期间，洛瑟菈每次消耗<color=Highlight>【<te href=110902>照片</te>】</color>将获得{0}层<color=Highlight>铭记</color>，可叠加{1}层。每层<color=Highlight>铭记</color>使<color=Highlight>断舍离</color>造成的伤害提升{2}，至多提升{5}。施放<color=Highlight>断舍离</color>后清除全部的<color=Highlight>铭记</color>层数。\n若洛瑟菈在<color=Highlight><te href=110905>追忆状态</te></color>持续期间击败了任意目标，将获得<color=Highlight>怀恋</color>：退出<color=Highlight><te href=110905>追忆状态</te></color>且处于非战斗状态时，消耗<color=Highlight>怀恋</color>，洛瑟菈回复{4}点<color=Highlight>【<te href=110901>印象</te>】</color>。",
               "text": "追忆状态持续期间，洛瑟菈每次消耗【照片】将获得{0}层铭记，可叠加{1}层。每层铭记使断舍离造成的伤害提升{2}，至多提升{5}。施放断舍离后清除全部的铭记层数。\n若洛瑟菈在追忆状态持续期间击败了任意目标，将获得怀恋：退出追忆状态且处于非战斗状态时，消耗怀恋，洛瑟菈回复{4}点【印象】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "1",
+                "3",
+                "200%",
+                "100%",
+                "150",
+                "600%"
+              ],
+              "rendered": "追忆状态持续期间，洛瑟菈每次消耗【照片】将获得1层铭记，可叠加3层。每层铭记使断舍离造成的伤害提升200%，至多提升600%。施放断舍离后清除全部的铭记层数。\n若洛瑟菈在追忆状态持续期间击败了任意目标，将获得怀恋：退出追忆状态且处于非战斗状态时，消耗怀恋，洛瑟菈回复150点【印象】。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_233_AttributesDescription",
               "raw": "<color=Highlight>固有技能·荣誉的加护</color>获得护盾量提升{0}。",
               "text": "固有技能·荣誉的加护获得护盾量提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "50%"
+              ],
+              "rendered": "固有技能·荣誉的加护获得护盾量提升50%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

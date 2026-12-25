@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_252_AttributesDescription",
               "raw": "<color=Highlight>【<te href=130704>雷法·三才合一</te>】</color>状态持续期间，队伍中登场的角色获得的<color=Highlight>共鸣技能</color>伤害加成效果提升至{0}。",
               "text": "【雷法·三才合一】状态持续期间，队伍中登场的角色获得的共鸣技能伤害加成效果提升至{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "50%"
+              ],
+              "rendered": "【雷法·三才合一】状态持续期间，队伍中登场的角色获得的共鸣技能伤害加成效果提升至50%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

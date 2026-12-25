@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "items",
@@ -3327,8 +3327,13 @@
             "获得说明": {
               "key": "ItemInfo_51._ObtainedShowDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "索拉新旅庆典上积攒的人气值，可凭此在庆典赠礼中积攒进度。",
+              "status": "recovered",
+              "evidence": {
+                "method": "key_variant",
+                "key": "ItemInfo_51_ObtainedShowDescription",
+                "raw": "索拉新旅庆典上积攒的人气值，可凭此在庆典赠礼中积攒进度。"
+              }
             }
           },
           "item_type": 13
@@ -5097,7 +5102,7 @@
       "category": "items",
       "kind": "物品",
       "id": 78,
-      "title": "【名称待核】",
+      "title": "游历值",
       "source": {
         "file": "db_item.db",
         "table": "iteminfo",
@@ -5118,8 +5123,13 @@
             "名称": {
               "key": "ItemInfo_78Name",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "游历值",
+              "status": "recovered",
+              "evidence": {
+                "method": "key_variant",
+                "key": "ItemInfo_78_Name",
+                "raw": "游历值"
+              }
             },
             "用途": {
               "key": "ItemInfo_9_AttributesDescription",
@@ -54337,14 +54347,42 @@
             "用途": {
               "key": "ItemInfo_50000051_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为凝夜白霜。\n2件套：冷凝伤害提升10%。\n5件套：使用普攻或重击后，冷凝伤害提升10%，该效果可叠加三层，持续15秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000314_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为凝夜白霜。\n2件套：冷凝伤害提升10%。\n5件套：使用普攻或重击后，冷凝伤害提升10%，该效果可叠加三层，持续15秒。",
+                "peer_ids": [
+                  50000064,
+                  50000073,
+                  50001501
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000311_AttributesDescription",
+                  "ItemInfo_50000314_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000051_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中有阵阵寒气传出……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000314_BgDescription",
+                "raw": "裂隙中有阵阵寒气传出……",
+                "peer_ids": [
+                  50000064,
+                  50000073,
+                  50001501
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000311_BgDescription",
+                  "ItemInfo_50000314_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50000051_ObtainedShowDescription",
@@ -54420,14 +54458,42 @@
             "用途": {
               "key": "ItemInfo_50000052_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为熔山裂谷。\n2件套：热熔伤害提升10%。\n5件套：使用共鸣技能后，热熔伤害提升30%，持续15秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000324_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为熔山裂谷。\n2件套：热熔伤害提升10%。\n5件套：使用共鸣技能后，热熔伤害提升30%，持续15秒。",
+                "peer_ids": [
+                  50000065,
+                  50000074,
+                  50001502
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000321_AttributesDescription",
+                  "ItemInfo_50000324_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000052_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中有火舌在撩拨升腾……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000324_BgDescription",
+                "raw": "裂隙中有火舌在撩拨升腾……",
+                "peer_ids": [
+                  50000065,
+                  50000074,
+                  50001502
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000321_BgDescription",
+                  "ItemInfo_50000324_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50000052_ObtainedShowDescription",
@@ -54503,14 +54569,42 @@
             "用途": {
               "key": "ItemInfo_50000053_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为彻空冥雷。\n2件套：导电伤害提升10%。\n5件套：使用重击或共鸣技能后，导电伤害提升15%，该效果可叠加两层，每层各持续15秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000334_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为彻空冥雷。\n2件套：导电伤害提升10%。\n5件套：使用重击或共鸣技能后，导电伤害提升15%，该效果可叠加两层，每层各持续15秒。",
+                "peer_ids": [
+                  50000066,
+                  50000075,
+                  50001503
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000331_AttributesDescription",
+                  "ItemInfo_50000334_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000053_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中的雷鸣震耳欲聋……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000334_BgDescription",
+                "raw": "裂隙中的雷鸣震耳欲聋……",
+                "peer_ids": [
+                  50000066,
+                  50000075,
+                  50001503
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000331_BgDescription",
+                  "ItemInfo_50000334_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50000053_ObtainedShowDescription",
@@ -54586,14 +54680,42 @@
             "用途": {
               "key": "ItemInfo_50000054_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为啸谷长风。\n2件套：气动伤害提升10%。\n5件套：使用变奏技能登场时，气动伤害提升30%，持续15秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000344_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为啸谷长风。\n2件套：气动伤害提升10%。\n5件套：使用变奏技能登场时，气动伤害提升30%，持续15秒。",
+                "peer_ids": [
+                  50000067,
+                  50000076,
+                  50001504
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000341_AttributesDescription",
+                  "ItemInfo_50000344_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000054_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中有长风啸谷而过……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000344_BgDescription",
+                "raw": "裂隙中有长风啸谷而过……",
+                "peer_ids": [
+                  50000067,
+                  50000076,
+                  50001504
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000341_BgDescription",
+                  "ItemInfo_50000344_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50000054_ObtainedShowDescription",
@@ -54669,14 +54791,42 @@
             "用途": {
               "key": "ItemInfo_50000055_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为浮星祛暗。\n2件套：衍射伤害提升10%。\n5件套：使用变奏技能登场时，衍射伤害提升30%，持续15秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000354_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为浮星祛暗。\n2件套：衍射伤害提升10%。\n5件套：使用变奏技能登场时，衍射伤害提升30%，持续15秒。",
+                "peer_ids": [
+                  50000068,
+                  50000077,
+                  50001505
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000351_AttributesDescription",
+                  "ItemInfo_50000354_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000055_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中的光芒耀眼夺目……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000354_BgDescription",
+                "raw": "裂隙中的光芒耀眼夺目……",
+                "peer_ids": [
+                  50000068,
+                  50000077,
+                  50001505
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000351_BgDescription",
+                  "ItemInfo_50000354_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50000055_ObtainedShowDescription",
@@ -54752,14 +54902,42 @@
             "用途": {
               "key": "ItemInfo_50000056_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为沉日劫明。\n2件套：湮灭伤害提升10%。\n5件套：使用普攻或重击后，湮灭伤害提升7.5%，该效果可叠加四层，持续15秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000364_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为沉日劫明。\n2件套：湮灭伤害提升10%。\n5件套：使用普攻或重击后，湮灭伤害提升7.5%，该效果可叠加四层，持续15秒。",
+                "peer_ids": [
+                  50000069,
+                  50000078,
+                  50001506
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000361_AttributesDescription",
+                  "ItemInfo_50000364_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000056_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中的混沌似要吞噬一切……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000364_BgDescription",
+                "raw": "裂隙中的混沌似要吞噬一切……",
+                "peer_ids": [
+                  50000069,
+                  50000078,
+                  50001506
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000361_BgDescription",
+                  "ItemInfo_50000364_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50000056_ObtainedShowDescription",
@@ -54835,14 +55013,42 @@
             "用途": {
               "key": "ItemInfo_50000057_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为隐世回光。\n2件套：治疗效果提升10%。\n5件套：为友方提供治疗时，全队共鸣者攻击力提升15%，持续30秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000374_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为隐世回光。\n2件套：治疗效果提升10%。\n5件套：为友方提供治疗时，全队共鸣者攻击力提升15%，持续30秒。",
+                "peer_ids": [
+                  50000070,
+                  50000079,
+                  50001507
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000371_AttributesDescription",
+                  "ItemInfo_50000374_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000057_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中传出的气息让人安心……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000374_BgDescription",
+                "raw": "裂隙中传出的气息让人安心……",
+                "peer_ids": [
+                  50000070,
+                  50000079,
+                  50001507
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000371_BgDescription",
+                  "ItemInfo_50000374_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50000057_ObtainedShowDescription",
@@ -54918,14 +55124,42 @@
             "用途": {
               "key": "ItemInfo_50000058_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为轻云出月。\n2件套：共鸣效率提升10%。\n5件套：使用延奏技能后，下一个登场的共鸣者攻击力提升22.5%，持续15秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000384_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为轻云出月。\n2件套：共鸣效率提升10%。\n5件套：使用延奏技能后，下一个登场的共鸣者攻击力提升22.5%，持续15秒。",
+                "peer_ids": [
+                  50000071,
+                  50000080,
+                  50001508
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000381_AttributesDescription",
+                  "ItemInfo_50000384_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000058_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中仿佛有一轮明月……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000384_BgDescription",
+                "raw": "裂隙中仿佛有一轮明月……",
+                "peer_ids": [
+                  50000071,
+                  50000080,
+                  50001508
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000381_BgDescription",
+                  "ItemInfo_50000384_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50000058_ObtainedShowDescription",
@@ -55001,8 +55235,22 @@
             "用途": {
               "key": "ItemInfo_50000059_AttributesDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为不绝余音。\n2件套：攻击力提升10%。\n5件套：在场时，自身攻击力每1.5秒提升5%，该效果最多叠加四层。延奏技能伤害提升60%。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50000394_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为不绝余音。\n2件套：攻击力提升10%。\n5件套：在场时，自身攻击力每1.5秒提升5%，该效果最多叠加四层。延奏技能伤害提升60%。",
+                "peer_ids": [
+                  50000072,
+                  50000081,
+                  50001509
+                ],
+                "peer_keys": [
+                  "ItemInfo_50000391_AttributesDescription",
+                  "ItemInfo_50000394_AttributesDescription"
+                ]
+              }
             },
             "背景": {
               "key": "ItemInfo_50000059_BgDescription",
@@ -72841,8 +73089,19 @@
             "背景": {
               "key": "ItemInfo_50020002_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中的足迹不可磨灭……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50010002_BgDescription",
+                "raw": "裂隙中的足迹不可磨灭……",
+                "peer_ids": [
+                  50010015
+                ],
+                "peer_keys": [
+                  "ItemInfo_50010002_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50020029_ObtainedShowDescription",
@@ -72924,8 +73183,19 @@
             "背景": {
               "key": "ItemInfo_50020002_BgDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "裂隙中的足迹不可磨灭……",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50010002_BgDescription",
+                "raw": "裂隙中的足迹不可磨灭……",
+                "peer_ids": [
+                  50010016
+                ],
+                "peer_keys": [
+                  "ItemInfo_50010002_BgDescription"
+                ]
+              }
             },
             "获得说明": {
               "key": "ItemInfo_50020030_ObtainedShowDescription",
@@ -78146,8 +78416,19 @@
             "获得说明": {
               "key": "ItemInfo_50032007_ObtainedShowDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为血棘权欲之路。\n2件套：热熔伤害提升10%。\n5件套：角色为自身提供治疗时，获得【止战】，持续10秒；角色为敌人添加【恒谐·偏移】时，自身获得【强欲】，持续10秒。自身同时持有【止战】和【强欲】时，施放延奏技能后，将移除【止战】和【强欲】，使下一个变奏技能登场的角色攻击提升40%，持续15秒，若切换至其他角色则该效果提前结束。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50032007_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为血棘权欲之路。\n2件套：热熔伤害提升10%。\n5件套：角色为自身提供治疗时，获得【止战】，持续10秒；角色为敌人添加【恒谐·偏移】时，自身获得【强欲】，持续10秒。自身同时持有【止战】和【强欲】时，施放延奏技能后，将移除【止战】和【强欲】，使下一个变奏技能登场的角色攻击提升40%，持续15秒，若切换至其他角色则该效果提前结束。",
+                "peer_ids": [
+                  50033007
+                ],
+                "peer_keys": [
+                  "ItemInfo_50032007_AttributesDescription"
+                ]
+              }
             }
           },
           "item_type": 11
@@ -78229,8 +78510,19 @@
             "获得说明": {
               "key": "ItemInfo_50032008_ObtainedShowDescription",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为心怀明日之誓。\n2件套：治疗效果提升10%。\n5件套：为队伍中角色提供治疗时，自身获得【薄暮】，持续3秒；每次扣除自身生命时，自身获得【破晓】，持续3秒。自身同时持有【薄暮】和【破晓】时，将移除【薄暮】和【破晓】，并根据自身每0.1%共鸣效率使附近队伍中角色全属性伤害提升0.01%，上限25%，持续30秒。",
+              "status": "recovered",
+              "evidence": {
+                "method": "item_variant",
+                "key": "ItemInfo_50032008_AttributesDescription",
+                "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为心怀明日之誓。\n2件套：治疗效果提升10%。\n5件套：为队伍中角色提供治疗时，自身获得【薄暮】，持续3秒；每次扣除自身生命时，自身获得【破晓】，持续3秒。自身同时持有【薄暮】和【破晓】时，将移除【薄暮】和【破晓】，并根据自身每0.1%共鸣效率使附近队伍中角色全属性伤害提升0.01%，上限25%，持续30秒。",
+                "peer_ids": [
+                  50033008
+                ],
+                "peer_keys": [
+                  "ItemInfo_50032008_AttributesDescription"
+                ]
+              }
             }
           },
           "item_type": 11
@@ -84019,6 +84311,12 @@
               "text": "",
               "status": "unconfigured"
             }
+          },
+          "image_only": true,
+          "linked_item": {
+            "id": 70010080,
+            "key": "ItemInfo_70010080_Name",
+            "name": "亚哈的日记本"
           }
         }
       ]
@@ -87806,8 +88104,13 @@
             "标题": {
               "key": "InfoDisplay_70050063_Title",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "星空之上",
+              "status": "recovered",
+              "evidence": {
+                "method": "key_variant",
+                "key": "InfoDisplay_70050063_Tittle",
+                "raw": "星空之上"
+              }
             },
             "正文": {
               "key": "InfoDisplay_70050063_Text",
@@ -87962,8 +88265,13 @@
             "标题": {
               "key": "InfoDisplay_70050065_Title",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "《沉思的圣女》",
+              "status": "recovered",
+              "evidence": {
+                "method": "key_variant",
+                "key": "InfoDisplay_70050065_Tittle",
+                "raw": "《沉思的圣女》"
+              }
             },
             "正文": {
               "key": "InfoDisplay_70050065_Text",
@@ -88051,8 +88359,13 @@
             "标题": {
               "key": "InfoDisplay_70050063_Title",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "星空之上",
+              "status": "recovered",
+              "evidence": {
+                "method": "key_variant",
+                "key": "InfoDisplay_70050063_Tittle",
+                "raw": "星空之上"
+              }
             },
             "正文": {
               "key": "InfoDisplay_70050063_Text",
@@ -95735,6 +96048,12 @@
               "text": "",
               "status": "unconfigured"
             }
+          },
+          "image_only": true,
+          "linked_item": {
+            "id": 70139319,
+            "key": "ItemInfo_70139319_Name",
+            "name": "一张泛黄的简笔画"
           }
         }
       ]
@@ -119825,6 +120144,12 @@
               "text": "",
               "status": "unconfigured"
             }
+          },
+          "image_only": true,
+          "linked_item": {
+            "id": 71600002,
+            "key": "ItemInfo_71600002_Name",
+            "name": "岁主真身石板"
           }
         }
       ]
@@ -168207,7 +168532,12 @@
               "key": "EpithetSourceDesc_3.3DanZhu",
               "raw": "「银河无尽航道」最高挑战关卡达到{0}。",
               "text": "「银河无尽航道」最高挑战关卡达到{0}。",
-              "status": "ok"
+              "status": "ok",
+              "progress_template": {
+                "file": "db_PersonalTitle.db",
+                "table": "playertitle",
+                "id": 110003
+              }
             }
           },
           "item_type": 22

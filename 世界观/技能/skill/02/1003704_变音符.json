@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,12 @@
               "key": "Skill_1003704_SkillDescribe",
               "raw": "施放<color=Highlight>声骸技能</color>时，抗打断能力提升，受到伤害降低{0}，持续{1}秒。\n施放<color=Highlight>致命组歌</color>、<color=Highlight>永生组歌</color>、<color=Highlight>声骸技能</color>时，下一枚获得的<color=Highlight>【<te href=160801>乐声</te>】</color>会变为<color=Highlight>【乐声·彩乐】</color>。",
               "text": "施放声骸技能时，抗打断能力提升，受到伤害降低{0}，持续{1}秒。\n施放致命组歌、永生组歌、声骸技能时，下一枚获得的【乐声】会变为【乐声·彩乐】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30%",
+                "15"
+              ],
+              "rendered": "施放声骸技能时，抗打断能力提升，受到伤害降低30%，持续15秒。\n施放致命组歌、永生组歌、声骸技能时，下一枚获得的【乐声】会变为【乐声·彩乐】。"
             },
             "技能简述": {
               "key": "Skill_1003704_SkillResume",
@@ -45,7 +50,12 @@
               "key": "Skill_1003704_SkillDescribe",
               "raw": "施放<color=Highlight>声骸技能</color>时，抗打断能力提升，受到伤害降低{0}，持续{1}秒。\n施放<color=Highlight>致命组歌</color>、<color=Highlight>永生组歌</color>、<color=Highlight>声骸技能</color>时，下一枚获得的<color=Highlight>【<te href=160801>乐声</te>】</color>会变为<color=Highlight>【乐声·彩乐】</color>。",
               "text": "施放声骸技能时，抗打断能力提升，受到伤害降低{0}，持续{1}秒。\n施放致命组歌、永生组歌、声骸技能时，下一枚获得的【乐声】会变为【乐声·彩乐】。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "30%",
+                "15"
+              ],
+              "rendered": "施放声骸技能时，抗打断能力提升，受到伤害降低30%，持续15秒。\n施放致命组歌、永生组歌、声骸技能时，下一枚获得的【乐声】会变为【乐声·彩乐】。"
             }
           }
         }

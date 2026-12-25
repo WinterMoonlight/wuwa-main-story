@@ -80,7 +80,7 @@
 | 75 | [探历札记](iteminfo/01/75_探历札记.txt) | [JSON](iteminfo/01/75_探历札记.json) |
 | 76 | [虚质数芯](iteminfo/01/76_虚质数芯.txt) | [JSON](iteminfo/01/76_虚质数芯.json) |
 | 77 | [演习数据](iteminfo/01/77_演习数据.txt) | [JSON](iteminfo/01/77_演习数据.json) |
-| 78 | [【名称待核】](iteminfo/01/78_【名称待核】.txt) | [JSON](iteminfo/01/78_【名称待核】.json) |
+| 78 | [游历值](iteminfo/01/78_游历值.txt) | [JSON](iteminfo/01/78_游历值.json) |
 | 79 | [信用芯片](iteminfo/01/79_信用芯片.txt) | [JSON](iteminfo/01/79_信用芯片.json) |
 | 80 | [汽水拉环](iteminfo/01/80_汽水拉环.txt) | [JSON](iteminfo/01/80_汽水拉环.json) |
 | 81 | [一隙玄方](iteminfo/01/81_一隙玄方.txt) | [JSON](iteminfo/01/81_一隙玄方.json) |

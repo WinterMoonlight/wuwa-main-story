@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_27_AttributesDescription",
               "raw": "施放变奏技能<color=Highlight>覆雪流盈</color>时，白芷的生命上限提升{0}，持续{1}秒。",
               "text": "施放变奏技能覆雪流盈时，白芷的生命上限提升{0}，持续{1}秒。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "12%",
+                "10"
+              ],
+              "rendered": "施放变奏技能覆雪流盈时，白芷的生命上限提升12%，持续10秒。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

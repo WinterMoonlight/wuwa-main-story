@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_44_AttributesDescription",
               "raw": "施放普攻<color=Highlight>咩咩</color>或共鸣技能<color=Highlight>热情欢迎式</color>时，额外回复{0}点共鸣能量，每{1}秒可触发1次。",
               "text": "施放普攻咩咩或共鸣技能热情欢迎式时，额外回复{0}点共鸣能量，每{1}秒可触发1次。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10",
+                "10"
+              ],
+              "rendered": "施放普攻咩咩或共鸣技能热情欢迎式时，额外回复10点共鸣能量，每10秒可触发1次。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

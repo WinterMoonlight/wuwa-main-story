@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_17_AttributesDescription",
               "raw": "治疗生命值低于{0}的角色时，维里奈的治疗效果加成提升{1}。",
               "text": "治疗生命值低于{0}的角色时，维里奈的治疗效果加成提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "50%",
+                "20%"
+              ],
+              "rendered": "治疗生命值低于50%的角色时，维里奈的治疗效果加成提升20%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

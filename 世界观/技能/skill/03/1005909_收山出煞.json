@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "skills",
@@ -33,7 +33,11 @@
               "key": "Skill_1005909_SkillDescribe",
               "raw": "造成景燃{0}攻击的<color=Fire>热熔伤害</color>。",
               "text": "造成景燃{0}攻击的热熔伤害。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "795%"
+              ],
+              "rendered": "造成景燃795%攻击的热熔伤害。"
             },
             "技能简述": {
               "key": "Skill_1005909_SkillResume",
@@ -45,7 +49,11 @@
               "key": "Skill_1005909_SkillDescribe",
               "raw": "造成景燃{0}攻击的<color=Fire>热熔伤害</color>。",
               "text": "造成景燃{0}攻击的热熔伤害。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "795%"
+              ],
+              "rendered": "造成景燃795%攻击的热熔伤害。"
             }
           }
         }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_139_AttributesDescription",
               "raw": "施放<color=Highlight><te href=850045>问祯</te></color>时，釉瑚有{0}概率免疫伤害和受击，持续{1}秒，若切换至其他角色则该效果提前结束。",
               "text": "施放问祯时，釉瑚有{0}概率免疫伤害和受击，持续{1}秒，若切换至其他角色则该效果提前结束。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "10%",
+                "5"
+              ],
+              "rendered": "施放问祯时，釉瑚有10%概率免疫伤害和受击，持续5秒，若切换至其他角色则该效果提前结束。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

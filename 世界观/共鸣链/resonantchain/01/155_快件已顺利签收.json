@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_155_AttributesDescription",
               "raw": "【光能】充满时，<color=Highlight>强光穿射</color>造成的伤害倍率提升{0}。",
               "text": "【光能】充满时，强光穿射造成的伤害倍率提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%"
+              ],
+              "rendered": "【光能】充满时，强光穿射造成的伤害倍率提升100%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

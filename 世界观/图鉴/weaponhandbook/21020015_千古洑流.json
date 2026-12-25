@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "handbook",
@@ -66,7 +66,128 @@
               "text": "共鸣效率提升{0}。施放共鸣技能时，攻击提升{1}，可叠加{2}层，持续{3}秒。",
               "status": "ok"
             }
-          }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 36
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_36_Name",
+              "raw": "流涡无垠",
+              "text": "流涡无垠",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12.8%",
+            "6%",
+            "2",
+            "10"
+          ],
+          "rendered": "共鸣效率提升12.8%。施放共鸣技能时，攻击提升6%，可叠加2层，持续10秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 37
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_37_Name",
+              "raw": "流涡无垠",
+              "text": "流涡无垠",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "16%",
+            "7.5%",
+            "2",
+            "10"
+          ],
+          "rendered": "共鸣效率提升16%。施放共鸣技能时，攻击提升7.5%，可叠加2层，持续10秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 38
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_38_Name",
+              "raw": "流涡无垠",
+              "text": "流涡无垠",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "19.2%",
+            "9%",
+            "2",
+            "10"
+          ],
+          "rendered": "共鸣效率提升19.2%。施放共鸣技能时，攻击提升9%，可叠加2层，持续10秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 39
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_39_Name",
+              "raw": "流涡无垠",
+              "text": "流涡无垠",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "22.4%",
+            "10.5%",
+            "2",
+            "10"
+          ],
+          "rendered": "共鸣效率提升22.4%。施放共鸣技能时，攻击提升10.5%，可叠加2层，持续10秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 40
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_40_Name",
+              "raw": "流涡无垠",
+              "text": "流涡无垠",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "25.6%",
+            "12%",
+            "2",
+            "10"
+          ],
+          "rendered": "共鸣效率提升25.6%。施放共鸣技能时，攻击提升12%，可叠加2层，持续10秒。"
         }
       ]
     }

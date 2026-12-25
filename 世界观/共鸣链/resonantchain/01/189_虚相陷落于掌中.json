@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,11 @@
               "key": "ResonantChain_189_AttributesDescription",
               "raw": "气动伤害加成提升{0}。",
               "text": "气动伤害加成提升{0}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "15%"
+              ],
+              "rendered": "气动伤害加成提升15%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",

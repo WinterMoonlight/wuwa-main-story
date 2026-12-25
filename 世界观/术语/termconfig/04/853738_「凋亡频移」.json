@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "terms",
@@ -30,11 +30,32 @@
             "释义": {
               "key": "Term853738_Desc",
               "raw": null,
-              "text": "",
-              "status": "missing"
+              "text": "该武器攻击时，额外造成等于我方生命值上限{0}点的效果伤害。",
+              "status": "recovered",
+              "evidence": {
+                "method": "shop_item_effect",
+                "key": "DangoBrawlItemEffect_100124",
+                "raw": "该武器攻击时，额外造成等于我方生命值上限{0}点的<te href=853714>效果伤害</te>。",
+                "event": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlshopevt",
+                  "id": 14
+                },
+                "event_key": "DangoBrawlShopEvt_Des_14",
+                "item": {
+                  "file": "db_DangoBrawl.db",
+                  "table": "dangobrawlitem",
+                  "id": 100124
+                },
+                "name_key": "DangoBrawlItemName_100124"
+              }
             }
           },
-          "term": "「凋亡频移」"
+          "term": "「凋亡频移」",
+          "arguments": [
+            "5%"
+          ],
+          "rendered": "该武器攻击时，额外造成等于我方生命值上限5%点的效果伤害。"
         }
       ]
     }

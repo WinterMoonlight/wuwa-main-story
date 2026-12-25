@@ -1,5 +1,5 @@
 {
-  "schema_version": "4.0-lore-1",
+  "schema_version": "4.0-lore-2",
   "records": [
     {
       "category": "chains",
@@ -35,7 +35,12 @@
               "key": "ResonantChain_378_AttributesDescription",
               "raw": "<color=Highlight>重击·梦之童话的落幕</color>、<color=Highlight>重击·梦之魇影的终结</color>造成的<color=Light>衍射伤害</color>提升{0}，<color=Highlight>变奏技能·永绽</color>造成的<color=Light>衍射伤害</color>提升{1}。",
               "text": "重击·梦之童话的落幕、重击·梦之魇影的终结造成的衍射伤害提升{0}，变奏技能·永绽造成的衍射伤害提升{1}。",
-              "status": "ok"
+              "status": "ok",
+              "arguments": [
+                "100%",
+                "700%"
+              ],
+              "rendered": "重击·梦之童话的落幕、重击·梦之魇影的终结造成的衍射伤害提升100%，变奏技能·永绽造成的衍射伤害提升700%。"
             },
             "背景": {
               "key": "PrefabTextItem_Empty_Text",
