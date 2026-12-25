@@ -1,0 +1,5145 @@
+{
+  "schema_version": 1,
+  "title": "锈骨的挽歌",
+  "language": "zh-Hans",
+  "configdb_version": "4.0.0",
+  "source_index": "主线分块索引.md",
+  "stats": {
+    "chapter_count": 1,
+    "section_count": 1,
+    "task_count": 1,
+    "events_by_kind": {
+      "choice": 25,
+      "dialogue": 517,
+      "marker": 6,
+      "subtitle": 27
+    }
+  },
+  "chapters": [
+    {
+      "number": 5,
+      "title": "第五章",
+      "sections": [
+        {
+          "number": 2,
+          "title": "锈骨的挽歌",
+          "act": "第一幕",
+          "notes": [],
+          "tasks": [
+            {
+              "sequence": 84,
+              "quest_id": 159000002,
+              "title": "锈骨的挽歌",
+              "reading_status": "ordered_draft",
+              "notes": [],
+              "events": [
+                {
+                  "sequence": 1,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "现在出发吗？",
+                  "text_id": "Main_XLB_1_1_708_1",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 2,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "好。",
+                  "choice_key": "剧情_4_0_新联邦主线2_1_19:1",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_708_2",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_708_2",
+                      "text": "好。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_708_3",
+                      "text": "再等等。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 3,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "走吧。",
+                  "text_id": "Main_XLB_1_1_708_4",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 4,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "看到那边的弹坑了吗？它就是原爆点，也就是我们的拍品————波莱莫斯所在的地方。",
+                  "text_id": "Main_XLB_1_1_89_1",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 5,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "哇！",
+                  "text_id": "Main_XLB_1_1_89_2",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 6,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "关于波莱莫斯，还有一件令我比较在意的事情。",
+                  "text_id": "Main_XLB_1_1_89_3",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 7,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "三个月前，波莱莫斯被人为启动，开始对周遭进行破坏。",
+                  "text_id": "Main_XLB_1_1_89_4",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 8,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "根据现场遗留的频率来看，引起这一切的人正是拉比卢。",
+                  "text_id": "Main_XLB_1_1_89_5",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 9,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "这也是我插手调查拉比卢的原因之一。坐稳了。",
+                  "text_id": "Main_XLB_1_1_89_6",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 10,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "去下城需要一些时间，小笨猫，我劝你最好先眯一会。",
+                  "text_id": "Main_XLB_1_1_89_7",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 11,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "放心啦，我早就不是当初的小鬼了，就这点路我……",
+                  "text_id": "Main_XLB_1_1_89_8",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 12,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "……还是和小时候一个样啊。",
+                  "text_id": "Main_XLB_1_1_89_9",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 13,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "……好，我明白了。",
+                  "text_id": "Main_XLB_1_1_89_10",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 14,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "怎么了？",
+                  "text_id": "Main_XLB_1_1_89_11",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 15,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "计划临时有变。有人约我明天在鹰派聚集地见面。",
+                  "text_id": "Main_XLB_1_1_89_12",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 16,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "为了不绕远路，我们必须要在外面过上一夜了。",
+                  "text_id": "Main_XLB_1_1_89_13",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 17,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "对了，你喜欢看西部电影吗？",
+                  "text_id": "Main_XLB_1_1_89_14",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 18,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……呼哈。",
+                  "text_id": "Main_XLB_1_1_90_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 19,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "没睡醒吗？",
+                  "text_id": "Main_XLB_1_1_90_2",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 20,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "嗯。回来得太急，时差……呼啊……还没缓过来呢。",
+                  "text_id": "Main_XLB_1_1_90_3",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 21,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "哈啊……话说回来，我们不是要去无法地带吗？怎么突然跑汽车影院了？",
+                  "text_id": "Main_XLB_1_1_90_4",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 22,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我临时更改了计划。先前你睡着时我接到线人的联络，关于拉比卢的事情，她掌握了一些线索。",
+                  "text_id": "Main_XLB_1_1_90_5",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 23,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "她约我明天在附近的鹰派聚集地碰面。在那之前，我想先稍作休息。",
+                  "text_id": "Main_XLB_1_1_90_6",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 24,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "哦哦，不过既然要休息的话，直接去鹰派聚集地过夜不是更好吗？",
+                  "text_id": "Main_XLB_1_1_90_7",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 25,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "眼下鸽派与鹰派关系紧张，身为鸽派淘金客的你出现在那边有些不合时宜。",
+                  "text_id": "Main_XLB_1_1_90_8",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 26,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……也是啊。我没有考虑到这一层。",
+                  "text_id": "Main_XLB_1_1_90_9",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 27,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "嗯~好久没来电影院了，我打算今天晚上看个通宵！",
+                  "text_id": "Main_XLB_1_1_90_10",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 28,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "你们有什么想看的电影吗？我一起去把票买了。",
+                  "text_id": "Main_XLB_1_1_90_11",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 29,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "我都可以，安娜有想看的电影吗？",
+                  "text_id": "Main_XLB_1_1_90_12",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 30,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……我随意，只要不是战争题材的就行。",
+                  "text_id": "Main_XLB_1_1_90_13",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 31,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "了解，那我们先去排队，我一会看看今天晚上都排了哪些片！",
+                  "text_id": "Main_XLB_1_1_90_14",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 32,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "今天排了西部片，喜剧片，战争纪录片……既然安娜姐不想看战争题材的，那就把《未完成的战役》去掉吧。",
+                  "text_id": "Main_XLB_1_1_91_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 33,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "还剩下《荒野淘金客3》和《三把左轮枪》……漂泊者，你有感兴趣的吗？",
+                  "text_id": "Main_XLB_1_1_91_2",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 34,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "《荒野淘金客3》？",
+                  "choice_key": "剧情_4_0_新联邦主线2_1_12:2",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_91_3",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_91_3",
+                      "text": "《荒野淘金客3》？",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_91_4",
+                      "text": "《三把左轮枪》？",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 35,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "西部片好啊，我最喜欢看淘金客用枪和勇气惩戒坏蛋的故事了！",
+                  "text_id": "Main_XLB_1_1_91_5",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 36,
+                  "kind": "dialogue",
+                  "speaker": "愤怒的吼叫声",
+                  "text": "……凭什么？凭什么要取消电影的放映？",
+                  "text_id": "Main_XLB_1_1_91_7",
+                  "speaker_id": 50350
+                },
+                {
+                  "sequence": 37,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "嗯？前面这是有人吵起来了吗？",
+                  "text_id": "Main_XLB_1_1_91_8",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 38,
+                  "kind": "dialogue",
+                  "speaker": "电影放映员",
+                  "text": "我只能按照规定退您一张票的钱。至于下次排片是什么时候，还请您耐心等候我们的通知。",
+                  "text_id": "Main_XLB_1_1_92_1",
+                  "speaker_id": 50351
+                },
+                {
+                  "sequence": 39,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "你叫我怎么冷静？",
+                  "text_id": "Main_XLB_1_1_92_2",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 40,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "发生什么事了？",
+                  "choice_key": "剧情_4_0_新联邦主线2_1_13:2",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_92_3",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_92_3",
+                      "text": "发生什么事了？",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 41,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "我今天专程来这里就是为了看《未完成的战役》，结果排到我的时候，这位年轻人突然和我说电影不放映了。",
+                  "text_id": "Main_XLB_1_1_92_4",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 42,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "这……这怎么能叫人不生气呢？",
+                  "text_id": "Main_XLB_1_1_92_5",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 43,
+                  "kind": "dialogue",
+                  "speaker": "电影放映员",
+                  "text": "我和您说实话吧。您想看的电影没卖出几张票，我们就这么播放的话，可是会亏本的。",
+                  "text_id": "Main_XLB_1_1_92_6",
+                  "speaker_id": 50351
+                },
+                {
+                  "sequence": 44,
+                  "kind": "dialogue",
+                  "speaker": "电影放映员",
+                  "text": "为了及时止损，我们只能临时取消了电影的场次……这也是无奈之举，希望您能理解。",
+                  "text_id": "Main_XLB_1_1_92_7",
+                  "speaker_id": 50351
+                },
+                {
+                  "sequence": 45,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "但……这部电影必须今天看才有意义……",
+                  "text_id": "Main_XLB_1_1_92_8",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 46,
+                  "kind": "marker",
+                  "speaker": null,
+                  "text": "【交互或演出节点】"
+                },
+                {
+                  "sequence": 47,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "唉，你和我说吧，还差多少张票，你们才能把电影改回来？",
+                  "text_id": "Main_XLB_1_1_92_9",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 48,
+                  "kind": "dialogue",
+                  "speaker": "电影放映员",
+                  "text": "您还真是执着啊……那我也算您友情价，再买八张票就好。",
+                  "text_id": "Main_XLB_1_1_92_10",
+                  "speaker_id": 50351
+                },
+                {
+                  "sequence": 49,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "我……只带了三张票的钱。",
+                  "text_id": "Main_XLB_1_1_92_11",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 50,
+                  "kind": "marker",
+                  "speaker": null,
+                  "text": "【交互或演出节点】"
+                },
+                {
+                  "sequence": 51,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "拜托了，能不能再宽限我几分钟？我再给朋友打个电话，拜托他想想办法。",
+                  "text_id": "Main_XLB_1_1_92_12",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 52,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "《未完成的战役》是一部讲铁鲸落战役的纪录片，现在的年轻人，应该很少喜欢看这种类型的老片。",
+                  "text_id": "Main_XLB_1_1_93_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 53,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……老爷爷的票，应该很难卖出去了。",
+                  "text_id": "Main_XLB_1_1_93_2",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 54,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……",
+                  "text_id": "Main_XLB_1_1_93_3",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 55,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "你想帮他吗？",
+                  "text_id": "Main_XLB_1_1_93_4",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 56,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "那当然！但安娜姐那边……",
+                  "text_id": "Main_XLB_1_1_93_5",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 57,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "我们只卖票不买票，如果真的惹安娜不开心了，我会和你一起想办法。",
+                  "text_id": "Main_XLB_1_1_93_6",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 58,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "眼下，先去做你认为正确的事情吧。",
+                  "text_id": "Main_XLB_1_1_93_7",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 59,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……嗯！",
+                  "text_id": "Main_XLB_1_1_93_8",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 60,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "你好！请问你对《未完成的战役》感兴趣吗？",
+                  "text_id": "Main_XLB_1_1_94_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 61,
+                  "kind": "dialogue",
+                  "speaker": "年轻的电影爱好者",
+                  "text": "怎么，你们在帮那位老爷爷卖票吗？",
+                  "text_id": "Main_XLB_1_1_94_2",
+                  "speaker_id": 50394
+                },
+                {
+                  "sequence": 62,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "你怎么知道？",
+                  "text_id": "Main_XLB_1_1_94_3",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 63,
+                  "kind": "dialogue",
+                  "speaker": "年轻的电影爱好者",
+                  "text": "我之前就看见他了……但一直拿不定主意要不要帮他。",
+                  "text_id": "Main_XLB_1_1_94_4",
+                  "speaker_id": 50394
+                },
+                {
+                  "sequence": 64,
+                  "kind": "dialogue",
+                  "speaker": "年轻的电影爱好者",
+                  "text": "既然你们伸出援手，那我也买一张票，尽一份力吧。",
+                  "text_id": "Main_XLB_1_1_94_5",
+                  "speaker_id": 50394
+                },
+                {
+                  "sequence": 65,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "太好了！谢谢你！",
+                  "text_id": "Main_XLB_1_1_94_6",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 66,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "你好！请问你对《未完成的战役》感兴趣吗？",
+                  "text_id": "Main_XLB_1_1_515_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 67,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "我们正好有活动，现在买票的话附送拔枪射击的表演哦！",
+                  "text_id": "Main_XLB_1_1_515_2",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 68,
+                  "kind": "dialogue",
+                  "speaker": "忙碌的打工人",
+                  "text": "不看不看！这年头谁还看战争片啊！",
+                  "text_id": "Main_XLB_1_1_515_3",
+                  "speaker_id": 50393
+                },
+                {
+                  "sequence": 69,
+                  "kind": "dialogue",
+                  "speaker": "忙碌的打工人",
+                  "text": "我喜欢看职场爽剧，下次有那种小人物推翻大领导的片子再喊我看！",
+                  "text_id": "Main_XLB_1_1_515_4",
+                  "speaker_id": 50393
+                },
+                {
+                  "sequence": 70,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "呃……好吧。",
+                  "text_id": "Main_XLB_1_1_515_5",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 71,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "晚上好！请问你们……欸？奈皮尔叔叔！好巧啊！",
+                  "text_id": "Main_XLB_1_1_514_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 72,
+                  "kind": "dialogue",
+                  "speaker": "奈皮尔",
+                  "text": "嗯？你这是在……打工卖票？",
+                  "text_id": "Main_XLB_1_1_514_2",
+                  "speaker_id": 50310
+                },
+                {
+                  "sequence": 73,
+                  "kind": "dialogue",
+                  "speaker": "奈皮尔",
+                  "text": "我和你说这里打工可太黑了！你要想多赚点，我可以推荐你些更好的委托，别在这受气！",
+                  "text_id": "Main_XLB_1_1_514_3",
+                  "speaker_id": 50310
+                },
+                {
+                  "sequence": 74,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "呃……一两句很难解释。总之你看电影吗？我这边在帮忙卖《未完成的战役》的票……",
+                  "text_id": "Main_XLB_1_1_514_4",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 75,
+                  "kind": "dialogue",
+                  "speaker": "奈皮尔",
+                  "text": "那个战争片？我倒是挺想看的，但是……",
+                  "text_id": "Main_XLB_1_1_514_5",
+                  "speaker_id": 50310
+                },
+                {
+                  "sequence": 76,
+                  "kind": "dialogue",
+                  "speaker": "萨沙",
+                  "text": "没关系，我陪你看。",
+                  "text_id": "Main_XLB_1_1_514_6",
+                  "speaker_id": 50392
+                },
+                {
+                  "sequence": 77,
+                  "kind": "dialogue",
+                  "speaker": "萨沙",
+                  "text": "钱的事你不用担心，我们今天赚了不少，看场电影还是够的。",
+                  "text_id": "Main_XLB_1_1_514_7",
+                  "speaker_id": 50392
+                },
+                {
+                  "sequence": 78,
+                  "kind": "dialogue",
+                  "speaker": "奈皮尔",
+                  "text": "……我这种人，真配不上你这样的老婆啊。",
+                  "text_id": "Main_XLB_1_1_514_8",
+                  "speaker_id": 50310
+                },
+                {
+                  "sequence": 79,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "欸？你俩结婚了？什么时候的事？",
+                  "text_id": "Main_XLB_1_1_514_9",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 80,
+                  "kind": "dialogue",
+                  "speaker": "萨沙",
+                  "text": "差不多去年这个时候吧……再过八个月，我们的孩子就要出生了。",
+                  "text_id": "Main_XLB_1_1_514_10",
+                  "speaker_id": 50392
+                },
+                {
+                  "sequence": 81,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "这……我都不知道……",
+                  "text_id": "Main_XLB_1_1_514_11",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 82,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "这两张票我送你们吧！就当是给你俩的新婚礼物！",
+                  "text_id": "Main_XLB_1_1_514_12",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 83,
+                  "kind": "dialogue",
+                  "speaker": "奈皮尔",
+                  "text": "哦哦哦！谢谢！等下次你来我家，我请你喝酒！",
+                  "text_id": "Main_XLB_1_1_514_13",
+                  "speaker_id": 50310
+                },
+                {
+                  "sequence": 84,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "老爷爷，你的票卖出去了吗？",
+                  "text_id": "Main_XLB_1_1_96_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 85,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "虽然我一半卖，一半送……但现在，还差三张的钱没有凑够。",
+                  "text_id": "Main_XLB_1_1_96_2",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 86,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "我们帮你卖了些票……但还差一点……",
+                  "text_id": "Main_XLB_1_1_96_3",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 87,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "……谢谢你们的好意。不过，还是算了吧。",
+                  "text_id": "Main_XLB_1_1_96_4",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 88,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "怎么就算了啊！距离电影开始前还有点时间，运气好的话，说不定还来得及！",
+                  "text_id": "Main_XLB_1_1_96_5",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 89,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "我可以等明年再看，小姑娘，没关系的。",
+                  "text_id": "Main_XLB_1_1_96_6",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 90,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "……为什么要隔这么久？",
+                  "text_id": "Main_XLB_1_1_96_7",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 91,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "因为……我想让这部电影拥有意义。",
+                  "text_id": "Main_XLB_1_1_96_8",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 92,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "今天是我妻子的忌日，也是铁鲸落战役爆发的日子。",
+                  "text_id": "Main_XLB_1_1_96_9",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 93,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "《未完成的战役》虽然很短，但里面有几个镜头拍到了她的模样。",
+                  "text_id": "Main_XLB_1_1_96_10",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 94,
+                  "kind": "dialogue",
+                  "speaker": "年迈的老兵",
+                  "text": "我想在还没糊涂前多看她几眼……唉……你们就当是我这个偏执的老头在逞强吧。",
+                  "text_id": "Main_XLB_1_1_96_11",
+                  "speaker_id": 50352
+                },
+                {
+                  "sequence": 95,
+                  "kind": "marker",
+                  "speaker": null,
+                  "text": "【交互或演出节点】"
+                },
+                {
+                  "sequence": 96,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "安娜姐？",
+                  "text_id": "Main_XLB_1_1_96_12",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 97,
+                  "kind": "dialogue",
+                  "speaker": "电影放映员",
+                  "text": "您好女士，有什么我可以帮您的吗？",
+                  "text_id": "Main_XLB_1_1_97_1",
+                  "speaker_id": 50351
+                },
+                {
+                  "sequence": 98,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我想要买《未完成的战役》的电影票。",
+                  "text_id": "Main_XLB_1_1_97_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 99,
+                  "kind": "dialogue",
+                  "speaker": "电影放映员",
+                  "text": "抱歉女士，今天的场次已经取消了。",
+                  "text_id": "Main_XLB_1_1_97_3",
+                  "speaker_id": 50351
+                },
+                {
+                  "sequence": 100,
+                  "kind": "dialogue",
+                  "speaker": "电影放映员",
+                  "text": "您要是实在想看的话可以和那位先生一起凑票，我自掏腰包再贴你们一张，你们只要买够七张票就行了。",
+                  "text_id": "Main_XLB_1_1_97_4",
+                  "speaker_id": 50351
+                },
+                {
+                  "sequence": 101,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我全包了。",
+                  "text_id": "Main_XLB_1_1_97_5",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 102,
+                  "kind": "dialogue",
+                  "speaker": "电影放映员",
+                  "text": "您……还真是位好人啊。那七张票的钱……",
+                  "text_id": "Main_XLB_1_1_97_6",
+                  "speaker_id": 50351
+                },
+                {
+                  "sequence": 103,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "你误会了。整场电影的票，我全包了。",
+                  "text_id": "Main_XLB_1_1_97_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 104,
+                  "kind": "dialogue",
+                  "speaker": "电影放映员",
+                  "text": "您认真的吗？那可是一笔不小的费用……",
+                  "text_id": "Main_XLB_1_1_97_8",
+                  "speaker_id": 50351
+                },
+                {
+                  "sequence": 105,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "没关系。多的那些票，谁要是想要就拿走吧。",
+                  "text_id": "Main_XLB_1_1_97_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 106,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我先回位置上了。",
+                  "text_id": "Main_XLB_1_1_97_10",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 107,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "唉……",
+                  "text_id": "Main_XLB_1_1_97_11",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 108,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "安娜她……好像有什么心事？",
+                  "text_id": "Main_XLB_1_1_97_12",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 109,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "多半是想起她在共鸣者战争时期的经历了吧……",
+                  "text_id": "Main_XLB_1_1_97_13",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 110,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "现在我去找她不太合适……漂泊者，你能去帮我看看她的状况吗？",
+                  "text_id": "Main_XLB_1_1_97_14",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 111,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "前面还有很多位置，不坐得离银幕更近一点吗？",
+                  "text_id": "Main_XLB_1_1_98_1",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 112,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "让我猜猜，那个小笨猫是不是让你来关心我？",
+                  "text_id": "Main_XLB_1_1_98_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 113,
+                  "kind": "dialogue",
+                  "speaker": "阿布",
+                  "text": "你怎么知道的？哦，难不成是你刚刚使用了共鸣能力？可我也没看到你的声痕发光啊……",
+                  "text_id": "Main_XLB_1_1_98_3",
+                  "speaker_id": 1316
+                },
+                {
+                  "sequence": 114,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我看着她从小长大，又怎么会不知道她在想些什么？",
+                  "text_id": "Main_XLB_1_1_98_4",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 115,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "再加上……",
+                  "text_id": "Main_XLB_1_1_98_5",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 116,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "小笨猫，你的尾巴露出来咯。",
+                  "text_id": "Main_XLB_1_1_98_6",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 117,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "票发得还顺利吗？",
+                  "text_id": "Main_XLB_1_1_98_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 118,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "莫德，菈妮，贝多琦他们三个也对电影很感兴趣，所以一起帮我把票派发给大家了！",
+                  "text_id": "Main_XLB_1_1_98_8",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 119,
+                  "kind": "dialogue",
+                  "speaker": "阿布",
+                  "text": "等等！怎么人数突然变多了啊？",
+                  "text_id": "Main_XLB_1_1_98_9",
+                  "speaker_id": 1316
+                },
+                {
+                  "sequence": 120,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "那几个孩子是我新交的朋友啦。",
+                  "text_id": "Main_XLB_1_1_98_10",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 121,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "他们瞒着爸爸妈妈溜出来看电影，但钱却没有带够……作为一名成熟且富有善心的大人，这个时候自然应该出手相助啦。",
+                  "text_id": "Main_XLB_1_1_98_11",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 122,
+                  "kind": "dialogue",
+                  "speaker": "阿布",
+                  "text": "但这笔钱不是安娜出的吗？",
+                  "text_id": "Main_XLB_1_1_98_12",
+                  "speaker_id": 1316
+                },
+                {
+                  "sequence": 123,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "是啊，所以我很认真地和他们解释，让他们有机会好好感谢这位金头发尖耳朵的大姐姐。",
+                  "text_id": "Main_XLB_1_1_98_13",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 124,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "哦？可我不是记得某只小笨猫在旧伊甸的时候说过，千万千万不要和这位大姐姐搭话，以免上她的当吗？",
+                  "text_id": "Main_XLB_1_1_98_14",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 125,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "这个……那个……",
+                  "text_id": "Main_XLB_1_1_98_15",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 126,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "要试试看吗？",
+                  "text_id": "Main_XLB_1_1_98_16",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 127,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……这泥巴水是什么？",
+                  "text_id": "Main_XLB_1_1_98_17",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 128,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "作为军用补给品的咖啡。现在已经全面停产，只有很少一部分还在市面上流通……你要再来点吗？",
+                  "text_id": "Main_XLB_1_1_98_18",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 129,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "不了不了。唔，老爹说过不能浪费食物……",
+                  "text_id": "Main_XLB_1_1_98_19",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 130,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "咳咳！我先去陪孩子们了，你们慢聊！",
+                  "text_id": "Main_XLB_1_1_98_20",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 131,
+                  "kind": "dialogue",
+                  "speaker": "阿布",
+                  "text": "本、本布也跟她一起去！",
+                  "text_id": "Main_XLB_1_1_98_21",
+                  "speaker_id": 1316
+                },
+                {
+                  "sequence": 132,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……也没有到难喝的程度吧？",
+                  "text_id": "Main_XLB_1_1_98_22",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 133,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……以前在战场的时候，能喝到这样的咖啡已实属幸运了。",
+                  "text_id": "Main_XLB_1_1_98_23",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 134,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "你知道吗？过去的我曾经和露希尔很像。",
+                  "text_id": "Main_XLB_1_1_98_24",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 135,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "你是指……",
+                  "choice_key": "剧情_4_0_新联邦主线2_1_5:24",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_98_25",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_98_25",
+                      "text": "你是指……",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_98_26",
+                      "text": "你也有耳朵和尾巴？",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 136,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "性格，还有经历……我也曾拥有一切，失去一切。",
+                  "text_id": "Main_XLB_1_1_98_27",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 137,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "我先前在心之集域中目睹过共鸣者战争的一隅。无数人的命运因它而改变，他们为了活下去，不得不投入到这场战争。",
+                  "text_id": "Main_XLB_1_1_98_29",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 138,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "是啊。不过与其他人不同，我是主动加入到共鸣者战争之中的。",
+                  "text_id": "Main_XLB_1_1_98_30",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 139,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "那时的我和露希尔一样热血、冲动，也一样天真、烂漫。",
+                  "text_id": "Main_XLB_1_1_98_31",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 140,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "为了帮助他人，我加入了克洛瑞德医师联盟，以一名战地医生的身份主动奔赴前线。",
+                  "text_id": "Main_XLB_1_1_98_32",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 141,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "在宣读誓言时，我还幻想着在战壕里替同伴缝补性命，靠着一己之力改变僵持的战局。",
+                  "text_id": "Main_XLB_1_1_98_33",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 142,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "直到枪声划过耳畔，子弹粉碎正义……孩提时憧憬的梦想，烂在了混杂着血与泪的泥沼。",
+                  "text_id": "Main_XLB_1_1_98_34",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 143,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "都过生日了，安娜也不肯给自己放天假吗？",
+                  "text_id": "Main_XLB_1_1_99_1",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 144,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "考虑到她的性格，恐怕是忙忘了吧",
+                  "text_id": "Main_XLB_1_1_99_2",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 145,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "还好我们烤了这个苹果派，等贝蒂回来……",
+                  "text_id": "Main_XLB_1_1_99_3",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 146,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "那是什……",
+                  "text_id": "Main_XLB_1_1_99_4",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 147,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "别担心……贝蒂……",
+                  "text_id": "Main_XLB_1_1_99_11",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 148,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "你会没事的……",
+                  "text_id": "Main_XLB_1_1_99_12",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 149,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "别担心……",
+                  "text_id": "Main_XLB_1_1_99_15",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 150,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "所有人——立刻撤离！！！",
+                  "text_id": "Main_XLB_1_1_99_13",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 151,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "安娜……",
+                  "text_id": "Main_XLB_1_1_99_16",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 152,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "拜托……了……",
+                  "text_id": "Main_XLB_1_1_99_17",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 153,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "我不想……死在他们……手里……",
+                  "text_id": "Main_XLB_1_1_99_18",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 154,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "……好",
+                  "text_id": "Main_XLB_1_1_99_19",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 155,
+                  "kind": "subtitle",
+                  "speaker": null,
+                  "text": "我答应你",
+                  "text_id": "Main_XLB_1_1_99_20",
+                  "display_label": "字幕"
+                },
+                {
+                  "sequence": 156,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "那场战役被后人称为「铁鲸落战役」。",
+                  "text_id": "Main_XLB_1_1_100_1",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 157,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "逆相黑石武器初次投入战场便出色地完成了任务，一并扭曲了那场战争的走向。",
+                  "text_id": "Main_XLB_1_1_100_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 158,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "在那之后，我用贝蒂的血暂时抑制了嗜血症的冲动，重新返回前线挽救了另外四十二条生命。",
+                  "text_id": "Main_XLB_1_1_100_3",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 159,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "以一人的牺牲换来四十二条生命的存续……无论怎么看，这都是一笔划算的交易。",
+                  "text_id": "Main_XLB_1_1_100_4",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 160,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "只是时至今日，它所留下的疼痛依然如影随形。",
+                  "text_id": "Main_XLB_1_1_100_5",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 161,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……真意外，我还以为你会指责我，说着什么像是“生命不该以数量去衡量”之类的话。",
+                  "text_id": "Main_XLB_1_1_100_6",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 162,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "我没有那么说的立场。",
+                  "text_id": "Main_XLB_1_1_100_7",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 163,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "指责你，等于否定了贝蒂的意志，也否定了那些被你救下的生命。",
+                  "text_id": "Main_XLB_1_1_100_8",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 164,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……依旧如他们所描述的那般耀眼。",
+                  "text_id": "Main_XLB_1_1_100_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 165,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "在联邦政府手术之后，这份痛苦已与我融为一体，成为我共鸣能力的一部分。",
+                  "text_id": "Main_XLB_1_1_100_10",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 166,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……比起那些直接死在逆相黑石武器下的人，我已经很幸运了。",
+                  "text_id": "Main_XLB_1_1_100_11",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 167,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "以我目前对新联邦的了解，我不觉得他们会那么好心。",
+                  "text_id": "Main_XLB_1_1_100_12",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 168,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "和我获得的回报相比，那些代价不值一提。",
+                  "text_id": "Main_XLB_1_1_100_13",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 169,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我知道，再多的正当性也粉饰不了我犯下的过错……",
+                  "text_id": "Main_XLB_1_1_100_14",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 170,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "但好在如今的我拥有了赎罪的机会……类似的悲剧，我不会再让它上演了。",
+                  "text_id": "Main_XLB_1_1_100_15",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 171,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……睡不着吗？",
+                  "text_id": "Main_XLB_1_1_101_1",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 172,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "有些事，我还想找你聊聊……",
+                  "text_id": "Main_XLB_1_1_101_2",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 173,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "嗜血症。",
+                  "choice_key": "剧情_4_0_新联邦主线2_1_11:2",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_101_3",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_101_3",
+                      "text": "嗜血症。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_101_4",
+                      "text": "关于你的手术。",
+                      "available": true
+                    },
+                    {
+                      "index": 2,
+                      "text_id": "Main_XLB_1_1_101_5",
+                      "text": "关于普罗梅斯坩埚事故。",
+                      "available": true
+                    },
+                    {
+                      "index": 3,
+                      "text_id": "Main_XLB_1_1_101_6",
+                      "text": "我先去睡了，你也早点休息。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 174,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "这是一种极为罕见也极为特殊的疾病。",
+                  "text_id": "Main_XLB_1_1_101_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 175,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "感染后的患者会不定期地陷入痛苦，并且在发病期间对血液产生生理性的极端渴望。",
+                  "text_id": "Main_XLB_1_1_101_8",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 176,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "具体的病因还没有明晰的结论……但根据目前的研究，它多半是逆相黑石爆炸的后遗症。",
+                  "text_id": "Main_XLB_1_1_101_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 177,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "有些事，我还想找你聊聊……",
+                  "text_id": "Main_XLB_1_1_101_2",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 178,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "关于你的手术。",
+                  "choice_key": "剧情_4_0_新联邦主线2_1_11:2",
+                  "selected_index": 1,
+                  "text_id": "Main_XLB_1_1_101_4",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_101_3",
+                      "text": "嗜血症。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_101_4",
+                      "text": "关于你的手术。",
+                      "available": true
+                    },
+                    {
+                      "index": 2,
+                      "text_id": "Main_XLB_1_1_101_5",
+                      "text": "关于普罗梅斯坩埚事故。",
+                      "available": true
+                    },
+                    {
+                      "index": 3,
+                      "text_id": "Main_XLB_1_1_101_6",
+                      "text": "我先去睡了，你也早点休息。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 179,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "那是由新联邦政府牵头的治疗，意在治疗逆相黑石武器下的受害者。",
+                  "text_id": "Main_XLB_1_1_101_10",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 180,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "虽然从结果上来看没能彻底将其根治，但手术转化了我的共鸣能力，让我能以他人的欲望作为血液的代偿。",
+                  "text_id": "Main_XLB_1_1_101_11",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 181,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "不用再担心因为嗜血的冲动而伤害他人……对我来说已经足够了。",
+                  "text_id": "Main_XLB_1_1_101_12",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 182,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "有些事，我还想找你聊聊……",
+                  "text_id": "Main_XLB_1_1_101_2",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 183,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "关于普罗梅斯坩埚事故。",
+                  "choice_key": "剧情_4_0_新联邦主线2_1_11:2",
+                  "selected_index": 2,
+                  "text_id": "Main_XLB_1_1_101_5",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_101_3",
+                      "text": "嗜血症。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_101_4",
+                      "text": "关于你的手术。",
+                      "available": true
+                    },
+                    {
+                      "index": 2,
+                      "text_id": "Main_XLB_1_1_101_5",
+                      "text": "关于普罗梅斯坩埚事故。",
+                      "available": true
+                    },
+                    {
+                      "index": 3,
+                      "text_id": "Main_XLB_1_1_101_6",
+                      "text": "我先去睡了，你也早点休息。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 184,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "拉比卢曾经跟我说过，那同样是一起因为逆相黑石爆炸而引发的惨剧。",
+                  "text_id": "Main_XLB_1_1_101_13",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 185,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "最近灰岭能源的人正在寻找坩埚事件的幸存者，声称要为他们提供治疗……",
+                  "text_id": "Main_XLB_1_1_101_14",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 186,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "可事情已经过去那么久了，以我对他们的了解，这不太像是一场因良心发现而展开的救赎。",
+                  "text_id": "Main_XLB_1_1_101_15",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 187,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "有些事，我还想找你聊聊……",
+                  "text_id": "Main_XLB_1_1_101_2",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 188,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "我先去睡了，你也早点休息。",
+                  "choice_key": "剧情_4_0_新联邦主线2_1_11:2",
+                  "selected_index": 3,
+                  "text_id": "Main_XLB_1_1_101_6",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_101_3",
+                      "text": "嗜血症。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_101_4",
+                      "text": "关于你的手术。",
+                      "available": true
+                    },
+                    {
+                      "index": 2,
+                      "text_id": "Main_XLB_1_1_101_5",
+                      "text": "关于普罗梅斯坩埚事故。",
+                      "available": true
+                    },
+                    {
+                      "index": 3,
+                      "text_id": "Main_XLB_1_1_101_6",
+                      "text": "我先去睡了，你也早点休息。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 189,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "嗯。晚安。",
+                  "text_id": "Main_XLB_1_1_101_16",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 190,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "看样子，你们休息得似乎还不错。",
+                  "text_id": "Main_XLB_1_1_102_1",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 191,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "我第一次见到「暴雨季」的时候，和你们现在的表情一模一样。",
+                  "text_id": "Main_XLB_1_1_102_2",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 192,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "暴雨季？",
+                  "choice_key": "剧情_4_0_新联邦主线2_2_1:2",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_102_3",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_102_3",
+                      "text": "暴雨季？",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_102_4",
+                      "text": "这算是在下雨吗？",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 193,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "是啊，它是一种新联邦特有的海蚀现象。",
+                  "text_id": "Main_XLB_1_1_102_5",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 194,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "每到这个时候我的毛发就湿漉漉的，怎么打理都很难受。",
+                  "text_id": "Main_XLB_1_1_102_7",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 195,
+                  "kind": "dialogue",
+                  "speaker": "阿布",
+                  "text": "你这么一说我也感觉到了……总感觉，我的耳朵比平时重了好多，都快飞不动了。",
+                  "text_id": "Main_XLB_1_1_102_8",
+                  "speaker_id": 1316
+                },
+                {
+                  "sequence": 196,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "对吧对吧？我现在甩个尾巴都嫌累！",
+                  "text_id": "Main_XLB_1_1_102_9",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 197,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……不过话说回来，暴雨季也是有值得夸奖的地方的！",
+                  "text_id": "Main_XLB_1_1_102_10",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 198,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "多亏这些雨水影响了频率，像小莫比这样的回音生物才能再度出现。",
+                  "text_id": "Main_XLB_1_1_102_11",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 199,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "阿布。",
+                  "text_id": "Main_XLB_1_1_102_12",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 200,
+                  "kind": "dialogue",
+                  "speaker": "阿布",
+                  "text": "……鸣式？不对，怎么那里面还混了些机械的味道？",
+                  "text_id": "Main_XLB_1_1_102_13",
+                  "speaker_id": 1316
+                },
+                {
+                  "sequence": 201,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "很灵的鼻子，小家伙。",
+                  "text_id": "Main_XLB_1_1_102_14",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 202,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "那条裂缝是鸣式的残响体。在新联邦政府的档案中，它被称作「洛施密特的丧钟」。",
+                  "text_id": "Main_XLB_1_1_102_15",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 203,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "数百年前，洛施密特突然出现在联邦城的上空。所到之处，文明的痕迹被祂尽数「衰退」。",
+                  "text_id": "Main_XLB_1_1_102_16",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 204,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "在漫长的斗争中，联邦人意识到洛施密特的权能无法令人类的欲望衰退——但仅凭这一点，远不足以将祂击败。",
+                  "text_id": "Main_XLB_1_1_102_17",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 205,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "为避免国家被摧毁，普罗米厄分享智识，协助联邦人制造出先进武器，最终将其击杀。",
+                  "text_id": "Main_XLB_1_1_102_18",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 206,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "……可鸣式不死不灭，不存在击杀的说法。",
+                  "text_id": "Main_XLB_1_1_102_19",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 207,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "在普罗维亚大人物们的眼中，只要洛施密特不在他们的有生之年再次出现，那祂就是死了。",
+                  "text_id": "Main_XLB_1_1_102_20",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 208,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "总不能为了排除虚无缥缈的危险，就把本可以装进口袋的税金白白浪费掉吧？",
+                  "text_id": "Main_XLB_1_1_102_21",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 209,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "如果真有什么意外……他们也早就准备好了“保险”，不会让火烧到自己的身上。",
+                  "text_id": "Main_XLB_1_1_102_22",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 210,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……裂缝的影响扩大了？为什么？",
+                  "text_id": "Main_XLB_1_1_102_23",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 211,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "这些复杂的事待会再说！小莫比，我们上！",
+                  "text_id": "Main_XLB_1_1_102_24",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 212,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "这样下去，不知道会拖到什么时候",
+                  "text_id": "Main_XLB_1_1_103_1",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 213,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "交给我吧！看我一起收拾掉它们！",
+                  "text_id": "Main_XLB_1_1_103_2",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 214,
+                  "kind": "marker",
+                  "speaker": null,
+                  "text": "【过场演出】"
+                },
+                {
+                  "sequence": 215,
+                  "kind": "dialogue",
+                  "speaker": "阿布",
+                  "text": "嗯？那条裂缝消失了吗？",
+                  "text_id": "Main_XLB_1_1_104_1",
+                  "speaker_id": 1316
+                },
+                {
+                  "sequence": 216,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……它本就是残存的频率，只有在暴雨季中才能吞噬能量，短暂显现。",
+                  "text_id": "Main_XLB_1_1_104_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 217,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "刚才的踉跄……",
+                  "choice_key": "剧情_4_0_新联邦主线2_2_2:2",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_104_3",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_104_3",
+                      "text": "刚才的踉跄……",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_104_4",
+                      "text": "你没事吧？",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 218,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "只是一些手术的副作用。没关系，不会影响后续的行程。",
+                  "text_id": "Main_XLB_1_1_104_5",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 219,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "眼下我们有更为棘手的麻烦。",
+                  "text_id": "Main_XLB_1_1_104_6",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 220,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "暴雨季尚未消退，如果贸然驾驶飞车，引擎散发的频率容易惊扰到这群回音生物，成为它们攻击的对象。",
+                  "text_id": "Main_XLB_1_1_104_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 221,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "换句话说，我们被困在这里了。",
+                  "text_id": "Main_XLB_1_1_104_8",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 222,
+                  "kind": "dialogue",
+                  "speaker": "阿布",
+                  "text": "漂泊者倒是可以通过隧铠移动，但你和露希尔……",
+                  "text_id": "Main_XLB_1_1_104_9",
+                  "speaker_id": 1316
+                },
+                {
+                  "sequence": 223,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "哼……哼哼哼哼！这个时候就该轮到小莫比大展身手了！",
+                  "text_id": "Main_XLB_1_1_104_10",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 224,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "你的意思是……",
+                  "text_id": "Main_XLB_1_1_104_11",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 225,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "没错！就是让小莫比……",
+                  "text_id": "Main_XLB_1_1_104_12",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 226,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……我拒绝。",
+                  "text_id": "Main_XLB_1_1_104_13",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 227,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "我话还没说完呢！",
+                  "text_id": "Main_XLB_1_1_104_14",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 228,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "反正你的方案肯定是让小莫比载着我们赶路吧？从安全的角度考虑，恕我拒绝。",
+                  "text_id": "Main_XLB_1_1_104_15",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 229,
+                  "kind": "dialogue",
+                  "speaker": "隧铠",
+                  "text": "监测到对高空开放环境的恐惧。这份数据现已被记录。",
+                  "text_id": "Main_XLB_1_1_104_16",
+                  "speaker_id": 50296
+                },
+                {
+                  "sequence": 230,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "你的隧铠是不是坏了？",
+                  "text_id": "Main_XLB_1_1_104_17",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 231,
+                  "kind": "dialogue",
+                  "speaker": "隧铠",
+                  "text": "自检完毕，一切正常。",
+                  "text_id": "Main_XLB_1_1_104_18",
+                  "speaker_id": 50296
+                },
+                {
+                  "sequence": 232,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……有的时候，我真恨自己的能力不能对机械生效。",
+                  "text_id": "Main_XLB_1_1_104_19",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 233,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "嘿嘿，我这次会骑慢一点，保证不颠！",
+                  "text_id": "Main_XLB_1_1_104_20",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 234,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "骑乘小莫比的感觉怎么样？",
+                  "text_id": "Main_XLB_1_1_106_1",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 235,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "你试过不系安全带坐过山车吗？",
+                  "text_id": "Main_XLB_1_1_106_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 236,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "真是野蛮又危险……很难想象那些淘金客是怎么习惯的。",
+                  "text_id": "Main_XLB_1_1_106_3",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 237,
+                  "kind": "dialogue",
+                  "speaker": "看守的鹰派淘金客",
+                  "text": "你们两位可以进去，但露希尔，你恐怕得留在这里。",
+                  "text_id": "Main_XLB_1_1_107_1",
+                  "speaker_id": 50365
+                },
+                {
+                  "sequence": 238,
+                  "kind": "dialogue",
+                  "speaker": "看守的鹰派淘金客",
+                  "text": "……原谅我，现在是非常时期。",
+                  "text_id": "Main_XLB_1_1_107_2",
+                  "speaker_id": 50365
+                },
+                {
+                  "sequence": 239,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "嘿嘿，我明白的。现在我出现在鹰派聚集地会造成一些不必要的麻烦吧？",
+                  "text_id": "Main_XLB_1_1_107_3",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 240,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "露希尔……",
+                  "text_id": "Main_XLB_1_1_107_4",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 241,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "别担心，我一个人没事的！正事要紧，你们还是赶紧去和线人接头吧！",
+                  "text_id": "Main_XLB_1_1_107_5",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 242,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "那我先去这附近逛逛，待会见！",
+                  "text_id": "Main_XLB_1_1_107_6",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 243,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "阿布，你去陪陪露希尔吧。我有点担心她。",
+                  "text_id": "Main_XLB_1_1_107_7",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 244,
+                  "kind": "dialogue",
+                  "speaker": "阿布",
+                  "text": "收到，交给我吧。",
+                  "text_id": "Main_XLB_1_1_107_8",
+                  "speaker_id": 1316
+                },
+                {
+                  "sequence": 245,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "没想到会在这里遇到你……你认识安娜？",
+                  "text_id": "Main_XLB_1_1_108_1",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 246,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "这点上，我也抱有相同的疑问。",
+                  "text_id": "Main_XLB_1_1_108_2",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 247,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "在第五战区时，我和沙多里斯曾短暂当过一阵队友。",
+                  "text_id": "Main_XLB_1_1_108_3",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 248,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "她包扎手法不错，但医术……实在不敢恭维。",
+                  "text_id": "Main_XLB_1_1_108_4",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 249,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "少在那儿挑三拣四。当时物资缺乏，能救活你个老东西就已经不错了。",
+                  "text_id": "Main_XLB_1_1_108_5",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 250,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "为什么你会出现在这里？先前你不是和我说过，你因为灰岭能源的事没办法离开水牛岩吗？",
+                  "text_id": "Main_XLB_1_1_108_6",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 251,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "……我的人跑这闯祸了，还闹得很大。不得已之下，只能由我来进行调停。",
+                  "text_id": "Main_XLB_1_1_108_7",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 252,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "你对本杰明——就是先前在水牛岩嚷嚷着要决斗的那个刺头——还有印象吗？",
+                  "text_id": "Main_XLB_1_1_108_8",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 253,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "他虽属鸽派，但言行做派与鹰派无异。在拉比卢的事上，本杰明一直主张是灰岭能源所为，怂恿其他人和他一起去偷袭灰岭能源的设施。",
+                  "text_id": "Main_XLB_1_1_108_9",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 254,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "见鸽派无法调动，他私下里无视我的命令，偷偷换了鹰派的衣服来到这里召集人手。",
+                  "text_id": "Main_XLB_1_1_108_10",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 255,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "……但因为过激的举止，那个笨蛋最终被人识破身份，随后以讹传讹，演变成了鸽派要向鹰派公然宣战。",
+                  "text_id": "Main_XLB_1_1_108_11",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 256,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "怎么会变成这样？",
+                  "choice_key": "剧情_4_0_新联邦主线2_2_4:11",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_108_12",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_108_12",
+                      "text": "怎么会变成这样？",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_108_13",
+                      "text": "已经打起来了吗？",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 257,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "现如今人心惶惶，任何行为和话语都会被解读成背后势力的作祟。",
+                  "text_id": "Main_XLB_1_1_108_14",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 258,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "咳咳……在鹰派淘金客的影响下，鸽派淘金客的戾气也逐渐加重。迟早有一天，双方的矛盾将变得不可调和。",
+                  "text_id": "Main_XLB_1_1_108_16",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 259,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "咳咳、咳咳咳！",
+                  "text_id": "Main_XLB_1_1_108_17",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 260,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "你的情况比之前更恶化了。发生了什么？",
+                  "text_id": "Main_XLB_1_1_108_18",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 261,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "……你的线人因为刚才枪战受伤，离开前，她拜托我转告你调查的结果。",
+                  "text_id": "Main_XLB_1_1_108_19",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 262,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "拉比卢的确雇佣了那批雇佣兵劫持潜艇，但扮成淘金客的事，却并非出自她的本意。",
+                  "text_id": "Main_XLB_1_1_108_20",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 263,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "有人假借拉比卢的名义，在佣兵们出发前追加了佣金，并命令他们扮成淘金客的模样。",
+                  "text_id": "Main_XLB_1_1_108_21",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 264,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "经过调查，那笔资金的确出自灰岭能源旗下的账户……",
+                  "text_id": "Main_XLB_1_1_108_22",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 265,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "……他们利用了拉比卢的计划，反过来嫁祸给淘金客吗？",
+                  "text_id": "Main_XLB_1_1_108_23",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 266,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "从结果来看他们成功了。淘金客劫持潜艇的报道被柯林奇迅速传出，逐渐让水牛岩成为众矢之的。",
+                  "text_id": "Main_XLB_1_1_108_24",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 267,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "灰岭能源正在申请它的接管权……恐怕要不了多久，他们就有正式搜查水牛岩的权力。",
+                  "text_id": "Main_XLB_1_1_108_25",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 268,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "但劫持潜艇的事，灰岭能源不也参与其中吗？",
+                  "text_id": "Main_XLB_1_1_108_26",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 269,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "联邦政府不会接受我们的证词，更何况，打款的那个账户已经在不久前注销了……我们死无对证。",
+                  "text_id": "Main_XLB_1_1_108_27",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 270,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "咳咳……我所掌握的就是这么多了。",
+                  "text_id": "Main_XLB_1_1_108_28",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 271,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "总之辛苦你了。接下来你打算做些什么？",
+                  "text_id": "Main_XLB_1_1_108_29",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 272,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……都来到这里了，不去见见老朋友吗？",
+                  "text_id": "Main_XLB_1_1_108_30",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 273,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "下次吧。我刚维护完阿德米托炮的状态，已经没有力气再出一趟远门了。",
+                  "text_id": "Main_XLB_1_1_108_31",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 274,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "阿德米托炮？",
+                  "text_id": "Main_XLB_1_1_108_32",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 275,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "它是共鸣者战争时期留下的武器。过去它曾靠着装填逆相黑石导弹，一举扭转了胜负的天平。",
+                  "text_id": "Main_XLB_1_1_108_33",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 276,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "战争过后，新联邦已认定它毫无价值，将其废弃。我用了三年的时间，才终于将它修到了能够操控的程度。",
+                  "text_id": "Main_XLB_1_1_108_34",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 277,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "为什么要做这种事？",
+                  "choice_key": "剧情_4_0_新联邦主线2_2_4:32",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_108_35",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_108_35",
+                      "text": "为什么要做这种事？",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 278,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "……可能是我在害怕吧。",
+                  "text_id": "Main_XLB_1_1_108_36",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 279,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "我们能放下枪，但，我们不能失去枪……",
+                  "text_id": "Main_XLB_1_1_108_37",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 280,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "……哼，你就权当是我这个老东西还活在过去吧。",
+                  "text_id": "Main_XLB_1_1_108_38",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 281,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "我还要给这里的淘金客送药，先走一步了。",
+                  "text_id": "Main_XLB_1_1_108_39",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 282,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我知道哈默韦医疗拒绝向淘金客提供药物的事。沙多里斯，如果你需要帮助……",
+                  "text_id": "Main_XLB_1_1_108_40",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 283,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "这是我们淘金客的事。",
+                  "text_id": "Main_XLB_1_1_108_41",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 284,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "旧伊甸的老板，你为我们做的已经够多了。",
+                  "text_id": "Main_XLB_1_1_108_42",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 285,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "别把时间浪费在我这糟老头子身上。走吧，去做你们该做的事。",
+                  "text_id": "Main_XLB_1_1_108_43",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 286,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "沙多里斯。",
+                  "text_id": "Main_XLB_1_1_108_44",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 287,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "别忘了，你还欠我一杯酒。",
+                  "text_id": "Main_XLB_1_1_108_45",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 288,
+                  "kind": "dialogue",
+                  "speaker": "阿布",
+                  "text": "怎么了？",
+                  "text_id": "Main_XLB_1_1_109_1",
+                  "speaker_id": 1316
+                },
+                {
+                  "sequence": 289,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "嗯……就是突然想起来以前的一些事了。",
+                  "text_id": "Main_XLB_1_1_109_2",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 290,
+                  "kind": "dialogue",
+                  "speaker": "过去的拉比卢",
+                  "text": "怎么今天就你一个人？老爷子呢？",
+                  "text_id": "Main_XLB_1_1_109_3",
+                  "speaker_id": 50383
+                },
+                {
+                  "sequence": 291,
+                  "kind": "dialogue",
+                  "speaker": "过去的露希尔",
+                  "text": "哼！我不想理那个坏蛋！最好一辈子都不要和他说话！",
+                  "text_id": "Main_XLB_1_1_109_4",
+                  "speaker_id": 50384
+                },
+                {
+                  "sequence": 292,
+                  "kind": "dialogue",
+                  "speaker": "过去的拉比卢",
+                  "text": "怎么，老爷子他又惹你生气了？",
+                  "text_id": "Main_XLB_1_1_109_5",
+                  "speaker_id": 50383
+                },
+                {
+                  "sequence": 293,
+                  "kind": "dialogue",
+                  "speaker": "过去的露希尔",
+                  "text": "是啊！他真是个大坏蛋！",
+                  "text_id": "Main_XLB_1_1_109_6",
+                  "speaker_id": 50384
+                },
+                {
+                  "sequence": 294,
+                  "kind": "dialogue",
+                  "speaker": "过去的露希尔",
+                  "text": "昨天他神秘兮兮地跑过来，和我说什么打听到了钓鱼秘籍，说什么按照他的方法执行肯定能钓到大鱼什么的……",
+                  "text_id": "Main_XLB_1_1_109_7",
+                  "speaker_id": 50384
+                },
+                {
+                  "sequence": 295,
+                  "kind": "dialogue",
+                  "speaker": "过去的露希尔",
+                  "text": "我看他那么认真就傻乎乎地信了。直到把失航机鲨引来，看着他在一旁大笑我才意识到自己上了他的当……",
+                  "text_id": "Main_XLB_1_1_109_8",
+                  "speaker_id": 50384
+                },
+                {
+                  "sequence": 296,
+                  "kind": "dialogue",
+                  "speaker": "过去的露希尔",
+                  "text": "老爹是个笨蛋！大笨蛋！",
+                  "text_id": "Main_XLB_1_1_109_9",
+                  "speaker_id": 50384
+                },
+                {
+                  "sequence": 297,
+                  "kind": "dialogue",
+                  "speaker": "过去的拉比卢",
+                  "text": "像是他会干的事。虽然这么问有点晚了，但我还是很好奇他所说的钓鱼秘籍是什么，怎么还能把失航机鲨引来……",
+                  "text_id": "Main_XLB_1_1_109_10",
+                  "speaker_id": 50383
+                },
+                {
+                  "sequence": 298,
+                  "kind": "dialogue",
+                  "speaker": "过去的露希尔",
+                  "text": "……飞弹犬。",
+                  "text_id": "Main_XLB_1_1_109_11",
+                  "speaker_id": 50384
+                },
+                {
+                  "sequence": 299,
+                  "kind": "dialogue",
+                  "speaker": "过去的拉比卢",
+                  "text": "什么？",
+                  "text_id": "Main_XLB_1_1_109_12",
+                  "speaker_id": 50383
+                },
+                {
+                  "sequence": 300,
+                  "kind": "dialogue",
+                  "speaker": "过去的露希尔",
+                  "text": "他让我在飞弹犬上涂上蜂蜜，然后把鱼线系在它的末端甩出去。",
+                  "text_id": "Main_XLB_1_1_109_13",
+                  "speaker_id": 50384
+                },
+                {
+                  "sequence": 301,
+                  "kind": "dialogue",
+                  "speaker": "过去的拉比卢",
+                  "text": "你真的这么做了？",
+                  "text_id": "Main_XLB_1_1_109_14",
+                  "speaker_id": 50383
+                },
+                {
+                  "sequence": 302,
+                  "kind": "dialogue",
+                  "speaker": "过去的拉比卢",
+                  "text": "噗哈哈哈哈！",
+                  "text_id": "Main_XLB_1_1_109_15",
+                  "speaker_id": 50383
+                },
+                {
+                  "sequence": 303,
+                  "kind": "dialogue",
+                  "speaker": "过去的露希尔",
+                  "text": "怎么连你都这样笑我！",
+                  "text_id": "Main_XLB_1_1_109_16",
+                  "speaker_id": 50384
+                },
+                {
+                  "sequence": 304,
+                  "kind": "dialogue",
+                  "speaker": "过去的拉比卢",
+                  "text": "因、因为正常人思考一下都不会相信啊……哈哈……",
+                  "text_id": "Main_XLB_1_1_109_17",
+                  "speaker_id": 50383
+                },
+                {
+                  "sequence": 305,
+                  "kind": "dialogue",
+                  "speaker": "阿布",
+                  "text": "所以你真的这么干了？",
+                  "text_id": "Main_XLB_1_1_109_18",
+                  "speaker_id": 1316
+                },
+                {
+                  "sequence": 306,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "是啊，她不仅干了，还干了两次。",
+                  "text_id": "Main_XLB_1_1_109_19",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 307,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "……我现在还记得那天晚上的烤肉特别好吃。可惜后来你长大了，也就没那么好骗了。",
+                  "text_id": "Main_XLB_1_1_109_20",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 308,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "明明拉比卢阿姨烧烤的手艺那么差，但现在回想起来，却总觉得怀念呢。",
+                  "text_id": "Main_XLB_1_1_109_21",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 309,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……我很想她。",
+                  "text_id": "Main_XLB_1_1_109_22",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 310,
+                  "kind": "dialogue",
+                  "speaker": "沙多里斯",
+                  "text": "我也是。但是……眼下我还有必须要做的事。",
+                  "text_id": "Main_XLB_1_1_109_23",
+                  "speaker_id": 50272
+                },
+                {
+                  "sequence": 311,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "嗯。我也一样。",
+                  "text_id": "Main_XLB_1_1_109_24",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 312,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "准备好去无法地带了吗？",
+                  "text_id": "Main_XLB_1_1_709_1",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 313,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "嗯。",
+                  "choice_key": "剧情_4_0_新联邦主线2_2_9:1",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_709_2",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_709_2",
+                      "text": "嗯。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_709_3",
+                      "text": "再等我一下。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 314,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "好的，走吧。",
+                  "text_id": "Main_XLB_1_1_709_4",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 315,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "再往前走就是无法地带了，“幽灵猎犬”佣兵团的老窝就在那里。",
+                  "text_id": "Main_XLB_1_1_110_1",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 316,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "……这个名字，我好像在哪里听过。",
+                  "text_id": "Main_XLB_1_1_110_2",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 317,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "看来我们的接待员已经就位了。",
+                  "text_id": "Main_XLB_1_1_111_1",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 318,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "走吧，我们别让它等太久。",
+                  "text_id": "Main_XLB_1_1_111_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 319,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "有什么事吗？",
+                  "text_id": "Main_XLB_1_1_112_1",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 320,
+                  "kind": "dialogue",
+                  "speaker": "找茬的佣兵",
+                  "text": "还请回吧，旧伊甸的老板，我们这可容不下你这个大人物。",
+                  "text_id": "Main_XLB_1_1_112_2",
+                  "speaker_id": 50366
+                },
+                {
+                  "sequence": 321,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "就算来谈生意，也不行？",
+                  "text_id": "Main_XLB_1_1_112_3",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 322,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "来到这里的事，我也不想太过声张。如果你们的需求是钱，大可以随意开价。",
+                  "text_id": "Main_XLB_1_1_112_4",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 323,
+                  "kind": "dialogue",
+                  "speaker": "找茬的佣兵",
+                  "text": "哦？看不出来你还挺懂规矩的。那算你友情价，通行费就要你三千黑金好了。",
+                  "text_id": "Main_XLB_1_1_112_5",
+                  "speaker_id": 50366
+                },
+                {
+                  "sequence": 324,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……既然这样，那就没得谈了。",
+                  "text_id": "Main_XLB_1_1_112_6",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 325,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "难得回来一趟，你不教教他们无法地带的规矩吗？",
+                  "text_id": "Main_XLB_1_1_112_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 326,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "再胡搅蛮缠，“幽灵猎犬”会亲自教你规矩。",
+                  "text_id": "Main_XLB_1_1_112_8",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 327,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "看它迟迟未到，我就猜到出了什么麻烦……只是没想到，会在这里遇到你。",
+                  "text_id": "Main_XLB_1_1_112_9",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 328,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "嗯？你和漂泊者之前认识？",
+                  "text_id": "Main_XLB_1_1_112_10",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 329,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "七丘的时候，我曾协助过她，连同黑海岸一同抵抗黑潮。",
+                  "text_id": "Main_XLB_1_1_112_11",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 330,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "好久不见。",
+                  "choice_key": "剧情_4_0_新联邦主线2_3_2:11",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_112_12",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_112_12",
+                      "text": "好久不见。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_112_13",
+                      "text": "上次的事，多谢了。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 331,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "安娜女士，你要的东西我已经准备好，放在指定的地点了。",
+                  "text_id": "Main_XLB_1_1_112_19",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 332,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "辛苦了。在验货前我还有点私事要处理，麻烦再等我一会儿。",
+                  "text_id": "Main_XLB_1_1_112_20",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 333,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……那孩子在今州过得还好吗？",
+                  "text_id": "Main_XLB_1_1_112_21",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 334,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "她很好，先行公约的人也都很照顾她。",
+                  "text_id": "Main_XLB_1_1_112_22",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 335,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "为了不打扰她的生活，我没有和她过多接触。临走前，她把花环给了我，委托我带给她的父母。",
+                  "text_id": "Main_XLB_1_1_112_23",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 336,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "那孩子很聪明，应该什么都知道了。",
+                  "text_id": "Main_XLB_1_1_112_24",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 337,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "哎呀！突然感觉有些口渴了！这附近我记得有个酒吧，怎么样，要不要去那边喝一杯？",
+                  "text_id": "Main_XLB_1_1_112_25",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 338,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "不，我就不用了。",
+                  "text_id": "Main_XLB_1_1_112_26",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 339,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "咳。我也……突然感觉有点渴了。",
+                  "text_id": "Main_XLB_1_1_112_27",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 340,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "对吧对吧？那我们先去酒吧了，你们慢聊。",
+                  "text_id": "Main_XLB_1_1_112_28",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 341,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……能抽出点时间陪我吗？有两位朋友，我想带你去见一眼。",
+                  "text_id": "Main_XLB_1_1_112_29",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 342,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "这个花环……是维里奈编织的吗？",
+                  "text_id": "Main_XLB_1_1_113_1",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 343,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "那孩子和我说了很多有关你的事。",
+                  "text_id": "Main_XLB_1_1_113_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 344,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "还记得先前你看到的那两朵黑花吗？它们的主人——德克尔夫妇，就长眠于此。",
+                  "text_id": "Main_XLB_1_1_113_3",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 345,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "德克尔夫妇是维里奈的父母，也是新联邦最后的两位执花。",
+                  "text_id": "Main_XLB_1_1_113_4",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 346,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我和拉比卢都曾受助于他们。作为少数敢于公开执花身份的人，他们身上抱有的信念与你一样坚定，耀眼。",
+                  "text_id": "Main_XLB_1_1_113_5",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 347,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "但……新联邦并不允许这样的光芒存在。",
+                  "text_id": "Main_XLB_1_1_113_6",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 348,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "不久之后，他们的遗体在山上被发现，成为了柯林奇报道中，一场令人惋惜的意外。",
+                  "text_id": "Main_XLB_1_1_113_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 349,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我说这些并不是想让你讨厌这个国家，只是想让你知道，他们的努力并未白费。",
+                  "text_id": "Main_XLB_1_1_113_8",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 350,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我和拉比卢继承了他们的遗志。虽然我们信念相同，但走上的却是两条截然不同的道路。",
+                  "text_id": "Main_XLB_1_1_113_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 351,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我与权贵周旋，利用旧伊甸老板的身份开凿废楼区，为那些想要离开新联邦的人提供庇护和帮助。",
+                  "text_id": "Main_XLB_1_1_113_10",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 352,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "她带领鹰派淘金客发起反抗，用手中的武器保护好她的领地与家人。",
+                  "text_id": "Main_XLB_1_1_113_11",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 353,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "直到她唤醒波莱莫斯之前，我以为这样的合作将一直持续下去。",
+                  "text_id": "Main_XLB_1_1_113_12",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 354,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "波莱莫斯？",
+                  "choice_key": "剧情_4_0_新联邦主线2_3_3:12",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_113_13",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_113_13",
+                      "text": "波莱莫斯？",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 355,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……它和我有些渊源。长久以来，我一直在用共鸣能力束缚着它，阻止它对周围产生破坏的欲望。",
+                  "text_id": "Main_XLB_1_1_113_14",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 356,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "但在三个月前，这份束缚突然被它挣脱。当我赶去原爆点的时候，现场只留下了暴走的残象和拉比卢残留的频率。",
+                  "text_id": "Main_XLB_1_1_113_15",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 357,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "不得已之下，我只能使用更多的共鸣力牵制住波莱莫斯，同时寻找阻止它的方法。",
+                  "text_id": "Main_XLB_1_1_113_16",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 358,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "路过原爆点的时候我曾感受到它的频率……它的确很强。",
+                  "text_id": "Main_XLB_1_1_113_17",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 359,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "考虑到拉比卢派人劫持潜艇的行为，她唤醒波莱莫斯，是为了利用它向灰岭能源复仇吗？",
+                  "text_id": "Main_XLB_1_1_113_18",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 360,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……的确有这个可能。只是，整件事有些蹊跷。",
+                  "text_id": "Main_XLB_1_1_113_19",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 361,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "波莱莫斯无法被操控或是使用，即使是我的共鸣能力，也只能勉强束缚住它的行动。",
+                  "text_id": "Main_XLB_1_1_113_20",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 362,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "如果拉比卢所做的一切都是为了向灰岭能源复仇，这么做，似乎有些得不偿失。",
+                  "text_id": "Main_XLB_1_1_113_21",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 363,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……越是调查，越是感觉整件事比我想的还要复杂。拉比卢的身上，究竟发生了什么？",
+                  "text_id": "Main_XLB_1_1_113_22",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 364,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "我们还需要更多的线索。眼下还是先和露希尔会合，优先解决波莱莫斯的事情吧。",
+                  "text_id": "Main_XLB_1_1_113_23",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 365,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……灰岭能源的那群混蛋也太坏了吧！",
+                  "text_id": "Main_XLB_1_1_114_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 366,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "你们刚刚在聊什么？",
+                  "text_id": "Main_XLB_1_1_114_2",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 367,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "聊了一些关于灰岭能源的不满。",
+                  "text_id": "Main_XLB_1_1_114_3",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 368,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "不久前，有群陌生的鹰派淘金客来到这里，接近附近的佣兵团并试图挑起矛盾。",
+                  "text_id": "Main_XLB_1_1_114_4",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 369,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "虽然最后将他们赶走，但因为这件事，我和沙多里斯发生了一些不必要的误会。",
+                  "text_id": "Main_XLB_1_1_114_5",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 370,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "后来调查得知，这些人的确是淘金客不假，但在加入鹰派之前，他们曾是灰岭能源的员工。",
+                  "text_id": "Main_XLB_1_1_114_6",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 371,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……没想到鹰派内部会被他们渗透成这个样子。",
+                  "text_id": "Main_XLB_1_1_114_7",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 372,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "这倒是符合我对灰岭能源的认知。",
+                  "text_id": "Main_XLB_1_1_114_8",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 373,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "他们往往隐居幕后，不在明面上留下任何痕迹。",
+                  "text_id": "Main_XLB_1_1_114_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 374,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "即使抓住尾巴，他们也能立刻切割，绝不让火烧到自己身上。",
+                  "text_id": "Main_XLB_1_1_114_10",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 375,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "上次听到你消息的时候你还在瑝珑，怎么突然跑来新联邦了？",
+                  "text_id": "Main_XLB_1_1_114_11",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 376,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "各种各样的原因吧。不过，眼下我正在调查拉比卢的事情。",
+                  "text_id": "Main_XLB_1_1_114_12",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 377,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "淘金客拉比卢吗？大约一年前，我曾经见过她，并接下了她的私人安保委托。",
+                  "text_id": "Main_XLB_1_1_114_13",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 378,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "这、这么重要的事你怎么不早说！",
+                  "text_id": "Main_XLB_1_1_114_14",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 379,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "“幽灵猎犬”向来拿钱办事，客户的隐私，我们绝口不提。",
+                  "text_id": "Main_XLB_1_1_114_15",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 380,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "但这次……情况特殊。安娜女士，你这次找我，一半是为了委托，另一半，就是为了来问我拉比卢的事情吧？",
+                  "text_id": "Main_XLB_1_1_114_16",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 381,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "怎么，就不能把它视为一个意外的巧合吗？",
+                  "text_id": "Main_XLB_1_1_114_17",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 382,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "随你怎么说，旧伊甸的女王。不过既然漂泊者相信你，那我也信你。",
+                  "text_id": "Main_XLB_1_1_114_18",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 383,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "一年前我收到拉比卢的私人安保委托，需要我在一天内，将她从鹰派聚集地护送至梦路。",
+                  "text_id": "Main_XLB_1_1_114_19",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 384,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "她看上去很虚弱，身上的共鸣力也所剩无几。我了解那种状态——那是共鸣者从超频中脱离后，必然会陷入的虚弱期。",
+                  "text_id": "Main_XLB_1_1_114_20",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 385,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "结合她身上的伤口，我判断她应该刚刚将自己的共鸣力注入了共鸣拷贝之中。",
+                  "text_id": "Main_XLB_1_1_114_21",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 386,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "除此之外，她似乎还患有其他某种我不认识的疾病，在前往梦路的路上。她的嘴中还不断重复着相同的呓语。",
+                  "text_id": "Main_XLB_1_1_114_22",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 387,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "详细的内容我不记得了，但她反复提起一个名字——弗卡拉。",
+                  "text_id": "Main_XLB_1_1_114_23",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 388,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "详细的情况你可以去问那些捕梦者。作为接待了她的人，之后发生了什么，他们远比我清楚。",
+                  "text_id": "Main_XLB_1_1_114_24",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 389,
+                  "kind": "dialogue",
+                  "speaker": "卡卡罗",
+                  "text": "我和灰岭能源还有笔旧账要算，先走了。漂泊者，我们后会有期。",
+                  "text_id": "Main_XLB_1_1_114_25",
+                  "speaker_id": 449
+                },
+                {
+                  "sequence": 390,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "弗卡拉……那是拉比卢阿姨弟弟的名字。",
+                  "text_id": "Main_XLB_1_1_114_26",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 391,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我记得他死于十年前普罗梅斯坩埚的事故，是被爆炸卷入的直接受害人之一。",
+                  "text_id": "Main_XLB_1_1_114_27",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 392,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "突然去调查十年前的事……拉比卢，你究竟是注意到了什么？",
+                  "text_id": "Main_XLB_1_1_114_28",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 393,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "怎么了？你没事吧？",
+                  "text_id": "Main_XLB_1_1_114_29",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 394,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……稍微有点喘不过气。抱歉，我离开一下。",
+                  "text_id": "Main_XLB_1_1_114_30",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 395,
+                  "kind": "dialogue",
+                  "speaker": "困倦的捕梦者",
+                  "text": "……拉比卢？哦，你是指那个疯女人啊。",
+                  "text_id": "Main_XLB_1_1_401_1",
+                  "speaker_id": 50385
+                },
+                {
+                  "sequence": 396,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "疯？",
+                  "choice_key": "剧情_4_0_新联邦主线2_3_5:1",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_401_2",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_401_2",
+                      "text": "疯？",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_401_3",
+                      "text": "是指拉比卢的精神状态不稳定吗？",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 397,
+                  "kind": "dialogue",
+                  "speaker": "困倦的捕梦者",
+                  "text": "是啊，那天她突然跑过来，要我们进入她死去弟弟的梦境，帮她寻找某样东西。",
+                  "text_id": "Main_XLB_1_1_401_4",
+                  "speaker_id": 50385
+                },
+                {
+                  "sequence": 398,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "进入他人的梦境……这听上去像是进入了心之集域？",
+                  "text_id": "Main_XLB_1_1_401_5",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 399,
+                  "kind": "dialogue",
+                  "speaker": "困倦的捕梦者",
+                  "text": "呼啊……梦路就是通往心之集域的道路。",
+                  "text_id": "Main_XLB_1_1_401_6",
+                  "speaker_id": 50385
+                },
+                {
+                  "sequence": 400,
+                  "kind": "dialogue",
+                  "speaker": "困倦的捕梦者",
+                  "text": "只不过别的地方进入心之集域的条件是睡去，但我们这的梦路，呼啊……却可以让人在清醒的条件下自由进入。",
+                  "text_id": "Main_XLB_1_1_401_7",
+                  "speaker_id": 50385
+                },
+                {
+                  "sequence": 401,
+                  "kind": "dialogue",
+                  "speaker": "困倦的捕梦者",
+                  "text": "我们捕梦者就是依靠它进入梦境，从里面捞个一两件可以拿回现实倒卖的值钱货，以此来混口饭吃。",
+                  "text_id": "Main_XLB_1_1_401_8",
+                  "speaker_id": 50385
+                },
+                {
+                  "sequence": 402,
+                  "kind": "dialogue",
+                  "speaker": "困倦的捕梦者",
+                  "text": "不过她那单我并没有接。这种说不清楚自己想要什么的需求最麻烦了，我可不想陪她浪费时间。",
+                  "text_id": "Main_XLB_1_1_401_9",
+                  "speaker_id": 50385
+                },
+                {
+                  "sequence": 403,
+                  "kind": "dialogue",
+                  "speaker": "年长的捕梦者",
+                  "text": "我也没想到鹰派淘金客的首领和灰岭能源之间的矛盾会那么深。",
+                  "text_id": "Main_XLB_1_1_402_1",
+                  "speaker_id": 50386
+                },
+                {
+                  "sequence": 404,
+                  "kind": "dialogue",
+                  "speaker": "年长的捕梦者",
+                  "text": "听拉比卢说，她的弟弟就是死在了灰岭能源的手里，所以希望我们找到能证明这点的证据。",
+                  "text_id": "Main_XLB_1_1_402_2",
+                  "speaker_id": 50386
+                },
+                {
+                  "sequence": 405,
+                  "kind": "dialogue",
+                  "speaker": "年长的捕梦者",
+                  "text": "这样的需求无异于大海捞针。其他的捕梦者本打算拒绝，但没办法……那家伙给的实在是太多了。",
+                  "text_id": "Main_XLB_1_1_402_3",
+                  "speaker_id": 50386
+                },
+                {
+                  "sequence": 406,
+                  "kind": "dialogue",
+                  "speaker": "年长的捕梦者",
+                  "text": "最终马蒂奇和杰凯德接下了这个活。至于结果如何，你就得问他们了。",
+                  "text_id": "Main_XLB_1_1_402_4",
+                  "speaker_id": 50386
+                },
+                {
+                  "sequence": 407,
+                  "kind": "dialogue",
+                  "speaker": "年轻的捕梦者",
+                  "text": "我有印象，那个活是杰凯德接下来的！",
+                  "text_id": "Main_XLB_1_1_403_1",
+                  "speaker_id": 50387
+                },
+                {
+                  "sequence": 408,
+                  "kind": "dialogue",
+                  "speaker": "年轻的捕梦者",
+                  "text": "不知是运气傍身还是执念作祟，总之他确实给拉比卢带回来了她想要的东西。",
+                  "text_id": "Main_XLB_1_1_403_2",
+                  "speaker_id": 50387
+                },
+                {
+                  "sequence": 409,
+                  "kind": "dialogue",
+                  "speaker": "年轻的捕梦者",
+                  "text": "我印象中，她所要的证据好像是张报纸？",
+                  "text_id": "Main_XLB_1_1_403_3",
+                  "speaker_id": 50387
+                },
+                {
+                  "sequence": 410,
+                  "kind": "dialogue",
+                  "speaker": "年轻的捕梦者",
+                  "text": "具体的我也记不清了……详细的情况，你可以问问马蒂奇先生。",
+                  "text_id": "Main_XLB_1_1_403_4",
+                  "speaker_id": 50387
+                },
+                {
+                  "sequence": 411,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "我面子什么时候变那么大了？怎么旧伊甸的老板都亲自跑来见我了？",
+                  "text_id": "Main_XLB_1_1_116_1",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 412,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "关于拉比卢的事，我想找你确认一下。",
+                  "text_id": "Main_XLB_1_1_116_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 413,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "可以倒是可以，但是这个情报费……？",
+                  "text_id": "Main_XLB_1_1_116_3",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 414,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我已经让手下把钱转你账户上了。",
+                  "text_id": "Main_XLB_1_1_116_4",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 415,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "……好、好！那我一定知无不言！",
+                  "text_id": "Main_XLB_1_1_116_5",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 416,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "我们从梦里搬回了不少垃圾。拉比卢跪在那不停找，最后在一份灰岭能源出示的死亡证明前沉默了很久。",
+                  "text_id": "Main_XLB_1_1_116_6",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 417,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "我不知道它有什么特殊的。但从她的表情来看，那张纸，大概就是她一直在寻找的答案。",
+                  "text_id": "Main_XLB_1_1_116_7",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 418,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "出于好奇，我瞥了一眼那份死亡证明……别的我都看不懂，唯独看懂了最下方那句话……",
+                  "text_id": "Main_XLB_1_1_116_8",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 419,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "“经检测，该实验样品未患有嗜血症，已做销毁处理。”",
+                  "text_id": "Main_XLB_1_1_116_9",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 420,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "实验样品？",
+                  "choice_key": "剧情_4_0_新联邦主线2_3_12:9",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_116_10",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_116_10",
+                      "text": "实验样品？",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_116_11",
+                      "text": "销毁处理？难道说……",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 421,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "对……从那份报告来看，灰岭能源的人在他的身上偷偷做了些什么实验。",
+                  "text_id": "Main_XLB_1_1_116_12",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 422,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "至于具体发生了什么，我就不知道了，但总之，他们干的肯定不是什么好事！",
+                  "text_id": "Main_XLB_1_1_116_13",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 423,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "报告里还写了哪些内容？有提到普罗梅斯坩埚事故的信息吗？",
+                  "text_id": "Main_XLB_1_1_116_14",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 424,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "……好像有，但我没怎么看清楚。",
+                  "text_id": "Main_XLB_1_1_116_15",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 425,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "我当时也想要去问拉比卢详情，可那会她已经听不进去话，头也不回地就出发去了普罗维亚。",
+                  "text_id": "Main_XLB_1_1_116_16",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 426,
+                  "kind": "dialogue",
+                  "speaker": "马蒂奇",
+                  "text": "……我知道的就那么多了，希望能对你们有所帮助。",
+                  "text_id": "Main_XLB_1_1_116_17",
+                  "speaker_id": 50306
+                },
+                {
+                  "sequence": 427,
+                  "kind": "marker",
+                  "speaker": null,
+                  "text": "【交互或演出节点】"
+                },
+                {
+                  "sequence": 428,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "在想拉比卢的事？",
+                  "text_id": "Main_XLB_1_1_117_1",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 429,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "从现状来看，拉比卢所做的一切都是为了向灰岭能源复仇。",
+                  "text_id": "Main_XLB_1_1_117_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 430,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "而这一切，都是从她得知十年前普罗梅斯坩埚事故的真相开始。",
+                  "text_id": "Main_XLB_1_1_117_3",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 431,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "我记得你曾经说过，你的嗜血症就是在战场上，近距离接触逆相黑石导弹的爆炸而引起的。",
+                  "text_id": "Main_XLB_1_1_117_4",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 432,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "而普罗梅斯坩埚事故的源头，恰好就是逆相黑石的爆炸……",
+                  "text_id": "Main_XLB_1_1_117_5",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 433,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "这么说，灰岭能源是有意盯上这批普罗梅斯坩埚事故的受害者？",
+                  "text_id": "Main_XLB_1_1_117_6",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 434,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "不过，距离那次事故已经过去了近十年之久，为什么直到最近他们才开始行动？",
+                  "text_id": "Main_XLB_1_1_117_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 435,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "死亡证明显示，他们似乎是在寻找患有嗜血症的幸存者……",
+                  "text_id": "Main_XLB_1_1_117_8",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 436,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "但据我所知，拉比卢她……",
+                  "text_id": "Main_XLB_1_1_117_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 437,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "不，她有……",
+                  "text_id": "Main_XLB_1_1_117_10",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 438,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "只是拉比卢阿姨她……不想安娜姐你想起以前的事，所以刻意隐瞒。",
+                  "text_id": "Main_XLB_1_1_117_11",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 439,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……这件事，我都不知道。",
+                  "text_id": "Main_XLB_1_1_117_12",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 440,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "作为普罗梅斯坩埚事故的幸存者，拉比卢阿姨的身上一直留有当时爆炸的后遗症。",
+                  "text_id": "Main_XLB_1_1_117_13",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 441,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "三年前，她的嗜血症初现端倪，只是症状没有安娜姐你那么严重，所以一直靠着药物维持治疗。",
+                  "text_id": "Main_XLB_1_1_117_14",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 442,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "这样就能解释得通了……难怪灰岭能源突然接近水牛岩，他们的目的就是为了找到拉比卢。",
+                  "text_id": "Main_XLB_1_1_117_15",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 443,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "怎么了？",
+                  "text_id": "Main_XLB_1_1_117_16",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 444,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "还记得我说过我一直在调查波莱莫斯的事吗？",
+                  "text_id": "Main_XLB_1_1_117_17",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 445,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "此前我始终不解为何现场会残留拉比卢的频率。毕竟从她的共鸣能力来看，她是没办法唤醒波莱莫斯，让它挣脱束缚的……",
+                  "text_id": "Main_XLB_1_1_117_18",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 446,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "但如果拉比卢阿姨接受了手术，拥有了和安娜姐类似的能力……那一切就都解释得通了。",
+                  "text_id": "Main_XLB_1_1_117_19",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 447,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "不过，这也诞生了新的问题。",
+                  "text_id": "Main_XLB_1_1_117_20",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 448,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "如果灰岭能源的目的是获得拉比卢的力量，杀了她，似乎和他们的目的相悖。",
+                  "text_id": "Main_XLB_1_1_117_21",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 449,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "这也是我没想清楚的地方。",
+                  "text_id": "Main_XLB_1_1_117_22",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 450,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我对波莱莫斯的束缚已经快到极限了，眼下也只能顺着这条线索继续调查下去了。",
+                  "text_id": "Main_XLB_1_1_117_23",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 451,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "小笨猫你就留在这里休息吧，这件事交给我和漂泊者就好。",
+                  "text_id": "Main_XLB_1_1_117_24",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 452,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……我也要一起去。",
+                  "text_id": "Main_XLB_1_1_117_25",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 453,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "但你的身体……",
+                  "text_id": "Main_XLB_1_1_117_26",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 454,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "拉比卢阿姨犯下的错，我会负起责任，全部承担。",
+                  "text_id": "Main_XLB_1_1_117_27",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 455,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "遇到危险，我会保护好露希尔的。",
+                  "text_id": "Main_XLB_1_1_117_28",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 456,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……出去三年还真是长大了呢，小笨猫。",
+                  "text_id": "Main_XLB_1_1_117_29",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 457,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "既然这样，那就准备出发吧。",
+                  "text_id": "Main_XLB_1_1_117_30",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 458,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "漂泊者，你和露希尔准备好前往原爆点了吗？",
+                  "text_id": "Main_XLB_1_1_118_1",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 459,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "准备好了。",
+                  "choice_key": "剧情_4_0_新联邦主线2_3_7:1",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_118_2",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_118_2",
+                      "text": "准备好了。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_118_3",
+                      "text": "再等等。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 460,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "好，我们走吧。",
+                  "text_id": "Main_XLB_1_1_118_4",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 461,
+                  "kind": "marker",
+                  "speaker": null,
+                  "text": "【过场演出】"
+                },
+                {
+                  "sequence": 462,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "在现存的历史之中，联邦政府将原爆点的惨剧，归咎于战时共鸣者们对胜利的贪婪。",
+                  "text_id": "Main_XLB_1_1_120_1",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 463,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "为了赢下共鸣者战争，共鸣者们创造了波莱莫斯，并且在尚未完工的情况下将它启动。",
+                  "text_id": "Main_XLB_1_1_120_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 464,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "最终波莱莫斯陷入暴走，将所有的一切碾为齑粉……「原爆点」，便是它留下的伤痕。",
+                  "text_id": "Main_XLB_1_1_120_3",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 465,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……听上去，这像是个好战者咎由自取的悲剧，不是吗？",
+                  "text_id": "Main_XLB_1_1_120_4",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 466,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "你话里有话。",
+                  "choice_key": "剧情_4_0_新联邦主线2_4_1:4",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_120_5",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_120_5",
+                      "text": "你话里有话。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_120_6",
+                      "text": "这并非真相，对吧？",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 467,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "在揭示真相之前，你先得明白那些所谓的宣传究竟有多虚伪。",
+                  "text_id": "Main_XLB_1_1_120_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 468,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "这里是南汀格，我曾经的故乡。在内战时，它被称作第四战区，承担着后勤与治疗伤员的职责。",
+                  "text_id": "Main_XLB_1_1_120_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 469,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我的战友们从前方退下后就在这里疗养。虽然这里偶有战事，但因为远离前线，它依然笼罩在祥和的氛围之中。",
+                  "text_id": "Main_XLB_1_1_120_10",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 470,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……直到，那声尖啸划破长空。",
+                  "text_id": "Main_XLB_1_1_120_11",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 471,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "尖啸……难道说，是逆相黑石武器吗？",
+                  "text_id": "Main_XLB_1_1_120_12",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 472,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "铁鲸落的惨剧不过是毁灭的序曲。他们真正想要抹除的目标，自始至终都是这里。",
+                  "text_id": "Main_XLB_1_1_120_13",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 473,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "痛苦，不甘，憎恨……随着逆相黑石的爆炸，所有的负面频率都在那个瞬间凝滞，以实体化的形式扭曲在一起。",
+                  "text_id": "Main_XLB_1_1_120_14",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 474,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "当硝烟散去时，「它」，便出现在了那里……",
+                  "text_id": "Main_XLB_1_1_120_15",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 475,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……失落的兵器〔遗恨的葬列〕波莱莫斯。",
+                  "text_id": "Main_XLB_1_1_120_16",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 476,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "你的存在，从一开始就是错谬。",
+                  "text_id": "Main_XLB_1_1_120_17",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 477,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "安娜姐是个笨蛋！大笨蛋！",
+                  "text_id": "Main_XLB_1_1_123_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 478,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "别担心，伤口没有看上去那么严重。",
+                  "text_id": "Main_XLB_1_1_123_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 479,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我的车上有医疗箱。露希尔，能帮我把绷带拿来吗？",
+                  "text_id": "Main_XLB_1_1_123_3",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 480,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "我这就去！",
+                  "text_id": "Main_XLB_1_1_123_4",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 481,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "为什么要做这么危险的事？",
+                  "choice_key": "剧情_4_0_新联邦主线2_4_3:4",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_123_5",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_123_5",
+                      "text": "为什么要做这么危险的事？",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_123_6",
+                      "text": "这件事，你原本可以交给我来做。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 482,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……这是我欠下的债，也是我必须要做的事情。",
+                  "text_id": "Main_XLB_1_1_123_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 483,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "在刚获得这份力量的时候，我曾试过用它操控波莱莫斯，强迫这个负面情绪的集合体消散。",
+                  "text_id": "Main_XLB_1_1_123_8",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 484,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "但我失算了，我的天真与傲慢彻底激怒了它，险些丧命。不得已之下，我只能用共鸣力使它陷入沉睡。",
+                  "text_id": "Main_XLB_1_1_123_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 485,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "从那时起，我就一直在寻找能安抚它的方法……",
+                  "text_id": "Main_XLB_1_1_123_10",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 486,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "维里奈的花……就是你找到的方法吗？",
+                  "text_id": "Main_XLB_1_1_123_11",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 487,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "在这之前，我并不确定它是否有效。所以我阻止了你们，把自己的性命作为筹码押上了牌桌。",
+                  "text_id": "Main_XLB_1_1_123_12",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 488,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……从结果来看，我赌赢了。",
+                  "text_id": "Main_XLB_1_1_123_13",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 489,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "那个时候，我没能拯救他们。但这一次，我亲手完成了这场迟来的葬礼。",
+                  "text_id": "Main_XLB_1_1_123_14",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 490,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "你还好吗？",
+                  "text_id": "Main_XLB_1_1_123_15",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 491,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……只是力量有点使用过度了。没关系，我休息一会儿就好。",
+                  "text_id": "Main_XLB_1_1_123_16",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 492,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "如果实在担心，可以把你的血液分我一些？那样的话，也许我的痛苦可以得到稍许的缓解……",
+                  "text_id": "Main_XLB_1_1_123_17",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 493,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……我并不值得你这么做。",
+                  "text_id": "Main_XLB_1_1_123_18",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 494,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "如果没有你，那些百合花和星星花将会被新联邦的欲望所沾污。",
+                  "text_id": "Main_XLB_1_1_123_19",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 495,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "为了守护而绽放的花朵……绝不会是污秽。",
+                  "text_id": "Main_XLB_1_1_123_20",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 496,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "我们真的要把它当作拍卖品吗？我，不太希望那么做。",
+                  "text_id": "Main_XLB_1_1_124_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 497,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "真是个小笨猫啊……波莱莫斯仅仅是个鱼饵，我所需要的，是证明自己掌握了控制波莱莫斯的方法。",
+                  "text_id": "Main_XLB_1_1_124_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 498,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "而这种事……一张照片就够了。",
+                  "text_id": "Main_XLB_1_1_124_3",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 499,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "准备好了的话，就用你的相机帮我拍张照吧。",
+                  "text_id": "Main_XLB_1_1_124_4",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 500,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "因为要登在柯林奇的报纸上，所以尽量把我拍得好看点吧。",
+                  "text_id": "Main_XLB_1_1_124_5",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 501,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "你就这么相信我的拍照技术？",
+                  "text_id": "Main_XLB_1_1_124_6",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 502,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "当然。而且在给我拍照之前，你应该也给不少人拍过了吧？",
+                  "text_id": "Main_XLB_1_1_124_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 503,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "……没错。",
+                  "text_id": "Main_XLB_1_1_124_8",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 504,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "看你的表情，似乎还有什么在意的事？",
+                  "text_id": "Main_XLB_1_1_124_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 505,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "关于那朵星星花……",
+                  "choice_key": "剧情_4_0_新联邦主线2_4_4:9",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_124_10",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_124_10",
+                      "text": "关于那朵星星花……",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_124_11",
+                      "text": "关于百合花……",
+                      "available": true
+                    },
+                    {
+                      "index": 2,
+                      "text_id": "Main_XLB_1_1_124_12",
+                      "text": "我来拍照吧。",
+                      "available": true
+                    },
+                    {
+                      "index": 3,
+                      "text_id": "Main_XLB_1_1_124_13",
+                      "text": "再等等我。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 506,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "这样无瑕美好的花，是无法在新联邦的阴霾下生长的。",
+                  "text_id": "Main_XLB_1_1_124_14",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 507,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "在德克尔夫妇死后，我送维里奈离开了这里，让她去寻找可以孕育这朵花的沃土。",
+                  "text_id": "Main_XLB_1_1_124_15",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 508,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……看来，她找到了。",
+                  "text_id": "Main_XLB_1_1_124_16",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 509,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "看你的表情，似乎还有什么在意的事？",
+                  "text_id": "Main_XLB_1_1_124_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 510,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "关于百合花……",
+                  "choice_key": "剧情_4_0_新联邦主线2_4_4:9",
+                  "selected_index": 1,
+                  "text_id": "Main_XLB_1_1_124_11",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_124_10",
+                      "text": "关于那朵星星花……",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_124_11",
+                      "text": "关于百合花……",
+                      "available": true
+                    },
+                    {
+                      "index": 2,
+                      "text_id": "Main_XLB_1_1_124_12",
+                      "text": "我来拍照吧。",
+                      "available": true
+                    },
+                    {
+                      "index": 3,
+                      "text_id": "Main_XLB_1_1_124_13",
+                      "text": "再等等我。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 511,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "先前你提到见过它的时候我很惊讶。那孩子……莉莉她还好吗？",
+                  "text_id": "Main_XLB_1_1_124_17",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 512,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "嗯。她找到了活下去的意义。",
+                  "text_id": "Main_XLB_1_1_124_18",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 513,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "那就好。那孩子太过善良，我一直很担心她。",
+                  "text_id": "Main_XLB_1_1_124_19",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 514,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "看你的表情，似乎还有什么在意的事？",
+                  "text_id": "Main_XLB_1_1_124_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 515,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "我来拍照吧。",
+                  "choice_key": "剧情_4_0_新联邦主线2_4_4:9",
+                  "selected_index": 2,
+                  "text_id": "Main_XLB_1_1_124_12",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_124_10",
+                      "text": "关于那朵星星花……",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_124_11",
+                      "text": "关于百合花……",
+                      "available": true
+                    },
+                    {
+                      "index": 2,
+                      "text_id": "Main_XLB_1_1_124_12",
+                      "text": "我来拍照吧。",
+                      "available": true
+                    },
+                    {
+                      "index": 3,
+                      "text_id": "Main_XLB_1_1_124_13",
+                      "text": "再等等我。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 516,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "嗯，那就拜托你了。",
+                  "text_id": "Main_XLB_1_1_124_20",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 517,
+                  "kind": "dialogue",
+                  "speaker": "贝迪厄",
+                  "text": "克拉多先生再度出价，将价格抬到了七千万黑金！",
+                  "text_id": "Main_XLB_1_1_126_1",
+                  "speaker_id": 50375
+                },
+                {
+                  "sequence": 518,
+                  "kind": "dialogue",
+                  "speaker": "贝迪厄",
+                  "text": "还有没有哪位愿意出价？",
+                  "text_id": "Main_XLB_1_1_126_2",
+                  "speaker_id": 50375
+                },
+                {
+                  "sequence": 519,
+                  "kind": "dialogue",
+                  "speaker": "贝迪厄",
+                  "text": "七千万黑金一次！七千万黑金两次！七千万黑金三次！",
+                  "text_id": "Main_XLB_1_1_126_3",
+                  "speaker_id": 50375
+                },
+                {
+                  "sequence": 520,
+                  "kind": "dialogue",
+                  "speaker": "贝迪厄",
+                  "text": "成交……安娜老板？",
+                  "text_id": "Main_XLB_1_1_126_4",
+                  "speaker_id": 50375
+                },
+                {
+                  "sequence": 521,
+                  "kind": "dialogue",
+                  "speaker": "克拉多",
+                  "text": "安娜小姐，您是对这场拍卖有什么异议吗？",
+                  "text_id": "Main_XLB_1_1_126_5",
+                  "speaker_id": 50307
+                },
+                {
+                  "sequence": 522,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "没有。灯光，气氛，金额……今晚的一切都很完美。",
+                  "text_id": "Main_XLB_1_1_126_6",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 523,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "尤其是您，克拉多先生。您的表现令人叹服，出乎我的意料。",
+                  "text_id": "Main_XLB_1_1_126_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 524,
+                  "kind": "dialogue",
+                  "speaker": "克拉多",
+                  "text": "能获得您的夸奖是我的荣幸。既然如此，能否请您落槌，为拍卖会画上一个完美的句号？",
+                  "text_id": "Main_XLB_1_1_126_8",
+                  "speaker_id": 50307
+                },
+                {
+                  "sequence": 525,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "可以。但在结束前，我还需要收取些手续费。",
+                  "text_id": "Main_XLB_1_1_126_9",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 526,
+                  "kind": "dialogue",
+                  "speaker": "克拉多",
+                  "text": "……认清楚你的身份，安娜。你不过是被那些老家伙们架上来的棋子。",
+                  "text_id": "Main_XLB_1_1_126_10",
+                  "speaker_id": 50307
+                },
+                {
+                  "sequence": 527,
+                  "kind": "dialogue",
+                  "speaker": "克拉多",
+                  "text": "我知道你的共鸣能力很棘手。为了保障赴会的安全，我特意买通了你的手下，在拍卖行附近布置了大量的逆相黑石。",
+                  "text_id": "Main_XLB_1_1_126_11",
+                  "speaker_id": 50307
+                },
+                {
+                  "sequence": 528,
+                  "kind": "dialogue",
+                  "speaker": "克拉多",
+                  "text": "当然，为了防止意外发生，我还特意准备了后手。",
+                  "text_id": "Main_XLB_1_1_126_12",
+                  "speaker_id": 50307
+                },
+                {
+                  "sequence": 529,
+                  "kind": "dialogue",
+                  "speaker": "克拉多",
+                  "text": "这些保镖也是我特意买通的。如果你乖乖投降，或许，我还能让你体面地从这里离开？",
+                  "text_id": "Main_XLB_1_1_126_13",
+                  "speaker_id": 50307
+                },
+                {
+                  "sequence": 530,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "你所提到的保镖，就是他们吗？",
+                  "text_id": "Main_XLB_1_1_126_14",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 531,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "看起来，是我的后手更加高明啊。",
+                  "text_id": "Main_XLB_1_1_126_15",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 532,
+                  "kind": "dialogue",
+                  "speaker": "克拉多",
+                  "text": "……这怎么可能！怎么可能会有共鸣者能抵抗逆相黑石！",
+                  "text_id": "Main_XLB_1_1_126_16",
+                  "speaker_id": 50307
+                },
+                {
+                  "sequence": 533,
+                  "kind": "dialogue",
+                  "speaker": "克拉多",
+                  "text": "你这家伙究竟是谁！",
+                  "text_id": "Main_XLB_1_1_126_17",
+                  "speaker_id": 50307
+                },
+                {
+                  "sequence": 534,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "……",
+                  "choice_key": "剧情_4_0_新联邦主线2_4_5:17",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_126_18",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_126_18",
+                      "text": "……",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_126_19",
+                      "text": "我谁也不是。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 535,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "很好。看来你学会隐藏名字了，值得表扬。",
+                  "text_id": "Main_XLB_1_1_126_20",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 536,
+                  "kind": "dialogue",
+                  "speaker": "克拉多",
+                  "text": "可以各退一步吗？你想要金钱？还是权力？只要我能满足的，我都会尽数给你！",
+                  "text_id": "Main_XLB_1_1_126_21",
+                  "speaker_id": 50307
+                },
+                {
+                  "sequence": 537,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "恐怕你搞错了什么，克拉多先生。",
+                  "text_id": "Main_XLB_1_1_126_22",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 538,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "你所拥有的金钱与权力对我毫无意义。这里是旧伊甸，一切，皆由我来支配。",
+                  "text_id": "Main_XLB_1_1_126_23",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 539,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "审讯的过程会比较漫长。剩下的事情，交给我就好，你先回我房间休息吧。",
+                  "text_id": "Main_XLB_1_1_126_24",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 540,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……呜哇，刚刚我真的是紧张得要死，没想到那些寡头真的准备了后手。",
+                  "text_id": "Main_XLB_1_1_127_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 541,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "还好你和安娜姐有提前准备。不过，你是怎么找到那些保镖的？",
+                  "text_id": "Main_XLB_1_1_127_2",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 542,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "我利用隧铠的能力，比对了浮士德拍卖行的人员和进出旧伊甸的记录。",
+                  "text_id": "Main_XLB_1_1_127_3",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 543,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "那些多出来的面孔，恐怕就是冲我们来的打手。",
+                  "text_id": "Main_XLB_1_1_127_4",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 544,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "真好啊，什么时候我也能拥有一套隧铠……啊，不过我有尾巴的话是不是穿起来会比较麻烦？",
+                  "text_id": "Main_XLB_1_1_127_5",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 545,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "这个问题我的确没想过……",
+                  "text_id": "Main_XLB_1_1_127_6",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 546,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "这个引擎声……是安娜姐回来了！",
+                  "text_id": "Main_XLB_1_1_128_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 547,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "审讯的结果应该出来了。走吧，我们去问问她。",
+                  "text_id": "Main_XLB_1_1_128_2",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 548,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "拍卖会的过程还算顺利吗？",
+                  "text_id": "Main_XLB_1_1_129_1",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 549,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "他们的欲望太过繁杂，为了找到我想要的结果，比预想的多费了些时间。",
+                  "text_id": "Main_XLB_1_1_129_2",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 550,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "经过审问，在场的五位与拉比卢的死亡并无关联。",
+                  "text_id": "Main_XLB_1_1_129_3",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 551,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "但另一方面，我也得到了新的情报：灰岭能源的人也正在调查拉比卢的死亡。",
+                  "text_id": "Main_XLB_1_1_129_4",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 552,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "并且……他们所掌握的线索比我们更进一步。",
+                  "text_id": "Main_XLB_1_1_129_5",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 553,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "这是灰岭能源在拉比卢死亡现场所找到的火药残留。我手中的这个，是它的复制品。",
+                  "text_id": "Main_XLB_1_1_129_6",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 554,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "根据灰岭能源的调查，这份火药不属于已知的任何一个企业。",
+                  "text_id": "Main_XLB_1_1_129_7",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 555,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "从子弹的完成度来看，它很有可能是来自淘金客试制品。",
+                  "text_id": "Main_XLB_1_1_129_8",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 556,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "淘金客……对自己的人动手？",
+                  "text_id": "Main_XLB_1_1_129_9",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 557,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "这一定是在开玩笑，对吧？",
+                  "text_id": "Main_XLB_1_1_129_10",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 558,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……我明白了！会不会和先前我们遇到的情况一样，这件事也是有人假扮成淘金客做的？",
+                  "text_id": "Main_XLB_1_1_129_11",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 559,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "漂泊者，你也是这么觉得的吧？",
+                  "text_id": "Main_XLB_1_1_129_12",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 560,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我打算退出这场调查。",
+                  "text_id": "Main_XLB_1_1_129_13",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 561,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "小笨猫，听我一句劝，在这里停止调查是最好的选择。",
+                  "text_id": "Main_XLB_1_1_129_14",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 562,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "但是……",
+                  "text_id": "Main_XLB_1_1_129_15",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 563,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "我知道你很重视淘金客，将他们都视为自己的家人。但如果，凶手真的是他们中的一员……",
+                  "text_id": "Main_XLB_1_1_129_16",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 564,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "到那时，你有亲手制裁凶手的勇气吗？",
+                  "text_id": "Main_XLB_1_1_129_17",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 565,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "……真是个无可救药的小笨猫。漂泊者，你打算接下来做些什么？",
+                  "text_id": "Main_XLB_1_1_129_18",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 566,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "如果是调查普罗米厄的事情，我可以为你提供协助。",
+                  "text_id": "Main_XLB_1_1_129_19",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 567,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "……",
+                  "choice_key": "剧情_4_0_新联邦主线2_5_2:19",
+                  "selected_index": 0,
+                  "text_id": "Main_XLB_1_1_129_20",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_XLB_1_1_129_20",
+                      "text": "……",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_XLB_1_1_129_21",
+                      "text": "（保持沉默）",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 568,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "原来笨蛋不止一个啊。",
+                  "text_id": "Main_XLB_1_1_129_22",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 569,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "这份火药残留你拿去……想用的话，就随便用吧。",
+                  "text_id": "Main_XLB_1_1_129_23",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 570,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "谢谢。",
+                  "text_id": "Main_XLB_1_1_129_24",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 571,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "她虽然没有察觉，但下意识里，已经想到了那个最有可能的人选，因此才会极力否认。",
+                  "text_id": "Main_XLB_1_1_129_25",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 572,
+                  "kind": "dialogue",
+                  "speaker": "安娜",
+                  "text": "没错，那个能同时行走在鸽派和鹰派之间，轻易接近拉比卢却不会引起怀疑的人……",
+                  "text_id": "Main_XLB_1_1_129_26",
+                  "speaker_id": 1735
+                },
+                {
+                  "sequence": 573,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……漂泊者，我也许并没有自己想的那么坚强。",
+                  "text_id": "Main_XLB_1_1_130_1",
+                  "speaker_id": 50269
+                },
+                {
+                  "sequence": 574,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "嗯，我知道。",
+                  "text_id": "Main_XLB_1_1_130_2",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 575,
+                  "kind": "dialogue",
+                  "speaker": "露希尔",
+                  "text": "……谢谢。",
+                  "text_id": "Main_XLB_1_1_130_3",
+                  "speaker_id": 50269
+                }
+              ],
+              "route_basis": "handbook",
+              "gaps": [],
+              "unordered_attachments": [
+                {
+                  "placement": "unplaced",
+                  "state_key": "剧情_4_0_新联邦主线2_3_9",
+                  "events": [
+                    {
+                      "sequence": 1,
+                      "kind": "dialogue",
+                      "speaker": "漂泊者",
+                      "text": "你没事吧？",
+                      "text_id": "Main_XLB_1_1_115_1",
+                      "speaker_id": 750088
+                    },
+                    {
+                      "sequence": 2,
+                      "kind": "dialogue",
+                      "speaker": "露希尔",
+                      "text": "没事，只是一些手术的后遗症而已。",
+                      "text_id": "Main_XLB_1_1_115_2",
+                      "speaker_id": 50269
+                    },
+                    {
+                      "sequence": 3,
+                      "kind": "choice",
+                      "speaker": "漂泊者",
+                      "text": "手术？",
+                      "choice_key": "剧情_4_0_新联邦主线2_3_9:2",
+                      "selected_index": 0,
+                      "text_id": "Main_XLB_1_1_115_3",
+                      "options": [
+                        {
+                          "index": 0,
+                          "text_id": "Main_XLB_1_1_115_3",
+                          "text": "手术？",
+                          "available": true
+                        },
+                        {
+                          "index": 1,
+                          "text_id": "Main_XLB_1_1_115_4",
+                          "text": "后遗症？",
+                          "available": true
+                        }
+                      ]
+                    },
+                    {
+                      "sequence": 4,
+                      "kind": "dialogue",
+                      "speaker": "露希尔",
+                      "text": "嗯。我的心脏不是很好。",
+                      "text_id": "Main_XLB_1_1_115_5",
+                      "speaker_id": 50269
+                    },
+                    {
+                      "sequence": 5,
+                      "kind": "dialogue",
+                      "speaker": "露希尔",
+                      "text": "虽然经历了手术，但平时还需要依靠药物才能稳定状态。",
+                      "text_id": "Main_XLB_1_1_115_6",
+                      "speaker_id": 50269
+                    },
+                    {
+                      "sequence": 6,
+                      "kind": "dialogue",
+                      "speaker": "露希尔",
+                      "text": "我喘口气就没事了。你先和安娜姐继续调查吧，我过会儿就去找你们。",
+                      "text_id": "Main_XLB_1_1_115_7",
+                      "speaker_id": 50269
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

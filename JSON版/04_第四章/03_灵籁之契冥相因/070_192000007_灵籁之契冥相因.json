@@ -2,15 +2,15 @@
   "schema_version": 1,
   "title": "灵籁之契冥相因",
   "language": "zh-Hans",
-  "configdb_version": "3.8.11",
+  "configdb_version": "4.0.0",
   "source_index": "主线分块索引.md",
   "stats": {
     "chapter_count": 1,
     "section_count": 1,
     "task_count": 1,
     "events_by_kind": {
-      "choice": 3,
-      "dialogue": 100
+      "choice": 4,
+      "dialogue": 107
     }
   },
   "chapters": [
@@ -34,833 +34,1038 @@
                 {
                   "sequence": 1,
                   "kind": "dialogue",
-                  "speaker": "旁白",
-                  "text": "在华胥院工作人员的带领下，秧秧接受了一系列测试。",
-                  "text_id": "Main_HuangLong_LLZQMXY_10_52"
+                  "speaker": "洛倾",
+                  "text": "漂泊者，之前你托我们做的数据分析……很遗憾，那枚「宿镜」上做了很复杂的加密，我们怎么也没办法破译其中的信息。",
+                  "text_id": "Main_HuangLong_LLZQMXY_1_2",
+                  "speaker_id": 350178
                 },
                 {
                   "sequence": 2,
-                  "kind": "dialogue",
-                  "speaker": "洛倾",
-                  "text": "测试结束了，不过结果还需要一段时间才能出来，麻烦你稍等一会儿吧。",
-                  "speaker_id": 350179,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_51"
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "没关系。",
+                  "choice_key": "剧情_3_5_后日谈_1_1:1",
+                  "selected_index": 0,
+                  "text_id": "Main_HuangLong_LLZQMXY_1_3",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_HuangLong_LLZQMXY_1_3",
+                      "text": "没关系。",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 3,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "姐姐？",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_3"
+                  "speaker": "漂泊者",
+                  "text": "没关系。",
+                  "text_id": "Main_HuangLong_LLZQMXY_1_9",
+                  "speaker_id": 701052
                 },
                 {
                   "sequence": 4,
                   "kind": "dialogue",
-                  "speaker": "穗穗",
-                  "text": "刚才在城里遇到了漂泊者，她告诉我你在这里，我就来啦。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_4"
+                  "speaker": "漂泊者",
+                  "text": "看来只能靠自己去找线索了。",
+                  "text_id": "Main_HuangLong_LLZQMXY_1_10",
+                  "speaker_id": 701052
                 },
                 {
                   "sequence": 5,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "嗯，我在等我的频谱检验结果。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_5"
+                  "speaker": "洛倾",
+                  "text": "对了，秧秧在你身边么？",
+                  "text_id": "Main_HuangLong_LLZQMXY_1_5",
+                  "speaker_id": 350178
                 },
                 {
                   "sequence": 6,
                   "kind": "dialogue",
-                  "speaker": "穗穗",
-                  "text": "你和漂泊者回来的时候突然变了一个样，可把我吓得不轻……",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_6"
+                  "speaker": "洛倾",
+                  "text": "华胥研究院现在的人手已经空出来了，她有没有空来一趟呢？",
+                  "text_id": "Main_HuangLong_LLZQMXY_1_6",
+                  "speaker_id": 350178
                 },
                 {
                   "sequence": 7,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "哈哈……我也不知道为什么……回过神来的时候，就已经变成这副样子了。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_8"
+                  "speaker": "洛倾",
+                  "text": "她当初在咎庭中发生了疑似超频的现象，体征和能力在那之后也有明显改变，按照军策府的规矩，需要对她重新做一次频谱测试和超频诊断。",
+                  "text_id": "Main_HuangLong_LLZQMXY_1_7",
+                  "speaker_id": 350178
                 },
                 {
                   "sequence": 8,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "不过，我还是我，姐姐不用太担心啦。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_9"
+                  "speaker": "洛倾",
+                  "text": "否则，我们也无法放心让她上战场。",
+                  "text_id": "Main_HuangLong_LLZQMXY_1_8",
+                  "speaker_id": 350178
                 },
                 {
                   "sequence": 9,
                   "kind": "dialogue",
-                  "speaker": "穗穗",
-                  "text": "等哪年过年回家，父亲母亲肯定会大吃一惊吧。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_10"
+                  "speaker": "旁白",
+                  "text": "在华胥院工作人员的带领下，秧秧接受了一系列测试。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_52",
+                  "speaker_id": 0
                 },
                 {
                   "sequence": 10,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "……说起来，确实很久没回去了，不知道父亲母亲，还有明庭现在是什么样子。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_11"
+                  "speaker": "洛倾",
+                  "text": "测试结束了，不过结果还需要一段时间才能出来，麻烦你稍等一会儿吧。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_51",
+                  "speaker_id": 350179
                 },
                 {
                   "sequence": 11,
                   "kind": "dialogue",
-                  "speaker": "穗穗",
-                  "text": "我前段时间顺道回去看望过了，他们精力可好啦，听说下个月还要去重州旅游呢。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_12"
+                  "speaker": "秧秧",
+                  "text": "姐姐？",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_3",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 12,
                   "kind": "dialogue",
                   "speaker": "穗穗",
-                  "text": "对了……母亲还托我给你带一样东西，本来想去今州交到你手上的，没想到中途出了那么多岔子，差点给忘了。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_13"
+                  "text": "刚才在城里遇到了漂泊者，她告诉我你在这里，我就来啦。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_4",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 13,
                   "kind": "dialogue",
-                  "speaker": "穗穗",
-                  "text": "收下吧，秧秧。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_14"
+                  "speaker": "秧秧",
+                  "text": "嗯，我在等我的频谱检验结果。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_5",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 14,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "这是……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_16"
+                  "speaker": "穗穗",
+                  "text": "你和漂泊者回来的时候突然变了一个样，可把我吓得不轻……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_6",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 15,
                   "kind": "dialogue",
-                  "speaker": "穗穗",
-                  "text": "你忘了吗？我们家里的传统，每当子女成年的时候，父母就会送他们一样乐器。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_17"
+                  "speaker": "秧秧",
+                  "text": "哈哈……我也不知道为什么……回过神来的时候，就已经变成这副样子了。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_8",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 16,
                   "kind": "dialogue",
-                  "speaker": "穗穗",
-                  "text": "父亲母亲给我们选的，就是「海螺」啦。该说是有寓意呢，还是说耍了个小聪明呢……",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_18"
+                  "speaker": "秧秧",
+                  "text": "不过，我还是我，姐姐不用太担心啦。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_9",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 17,
                   "kind": "dialogue",
                   "speaker": "穗穗",
-                  "text": "我之前已经从父亲那里收到过了，这只海螺，是母亲到海边，走了整整一天，特地为你选的。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_19"
+                  "text": "等哪年过年回家，父亲母亲肯定会大吃一惊吧。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_10",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 18,
                   "kind": "dialogue",
-                  "speaker": "穗穗",
-                  "text": "恭喜你长大成人，秧秧。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_20"
+                  "speaker": "秧秧",
+                  "text": "……说起来，确实很久没回去了，不知道父亲母亲，还有明庭现在是什么样子。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_11",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 19,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "我……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_21"
+                  "speaker": "穗穗",
+                  "text": "我前段时间顺道回去看望过了，他们精力可好啦，听说下个月还要去重州旅游呢。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_12",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 20,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "总觉得，没什么真实感……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_22"
+                  "speaker": "穗穗",
+                  "text": "对了……母亲还托我给你带一样东西，本来想去今州交到你手上的，没想到中途出了那么多岔子，差点给忘了。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_13",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 21,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "我比起离开家的时候，到底成长了多少呢？",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_23"
+                  "speaker": "穗穗",
+                  "text": "收下吧，秧秧。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_14",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 22,
                   "kind": "dialogue",
-                  "speaker": "穗穗",
-                  "text": "肯定啊，都快成长到爸妈要认不出来的程度了。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_24"
+                  "speaker": "秧秧",
+                  "text": "这是……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_16",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 23,
                   "kind": "dialogue",
                   "speaker": "穗穗",
-                  "text": "不过，很认真地说，秧秧，可能你自己感觉不出来。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_25"
+                  "text": "你忘了吗？我们家里的传统，每当子女成年的时候，父母就会送他们一样乐器。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_17",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 24,
                   "kind": "dialogue",
                   "speaker": "穗穗",
-                  "text": "但再见到你后，我虽然很——不愿意承认——",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_26"
+                  "text": "父亲母亲给我们选的，就是「海螺」啦。该说是有寓意呢，还是说耍了个小聪明呢……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_18",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 25,
                   "kind": "dialogue",
                   "speaker": "穗穗",
-                  "text": "我心爱的妹妹，已经长大到，再也不需要她的姐姐去保护了。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_27"
+                  "text": "我之前已经从父亲那里收到过了，这只海螺，是母亲到海边，走了整整一天，特地为你选的。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_19",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 26,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "姐姐……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_28"
+                  "speaker": "穗穗",
+                  "text": "恭喜你长大成人，秧秧。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_20",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 27,
                   "kind": "dialogue",
                   "speaker": "秧秧",
-                  "text": "不管怎样，我是姐姐的妹妹。这件事，无论如何也不会改变的。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_29"
+                  "text": "我……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_21",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 28,
                   "kind": "dialogue",
-                  "speaker": "穗穗",
-                  "text": "是吗？嘿嘿，这样姐姐就安心啦。不过，姐姐觉得，还是有一些东西是可以改变的。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_30"
+                  "speaker": "秧秧",
+                  "text": "总觉得，没什么真实感……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_22",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 29,
                   "kind": "dialogue",
-                  "speaker": "穗穗",
-                  "text": "比如，那些你在给我的信里的话，要不要对真正想说的那个人说出来呢？",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_31"
+                  "speaker": "秧秧",
+                  "text": "我比起离开家的时候，到底成长了多少呢？",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_23",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 30,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "姐姐——！",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_32"
+                  "speaker": "穗穗",
+                  "text": "肯定啊，都快成长到爸妈要认不出来的程度了。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_24",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 31,
                   "kind": "dialogue",
                   "speaker": "穗穗",
-                  "text": "好啦，不逗你了。商会的人就要到四鸣井了，我还得去和他们谈一些物资的接洽。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_33"
+                  "text": "不过，很认真地说，秧秧，可能你自己感觉不出来。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_25",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 32,
                   "kind": "dialogue",
                   "speaker": "穗穗",
-                  "text": "有空也给老家回个信哦，秧秧。",
-                  "speaker_id": 350099,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_34"
+                  "text": "但再见到你后，我虽然很——不愿意承认——",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_26",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 33,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "姐姐真是……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_36"
+                  "speaker": "穗穗",
+                  "text": "我心爱的妹妹，已经长大到，再也不需要她的姐姐去保护了。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_27",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 34,
                   "kind": "dialogue",
                   "speaker": "秧秧",
-                  "text": "母亲……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_38"
+                  "text": "姐姐……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_28",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 35,
                   "kind": "dialogue",
                   "speaker": "秧秧",
-                  "text": "听说，海螺会记录浪潮的声音……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_39"
+                  "text": "不管怎样，我是姐姐的妹妹。这件事，无论如何也不会改变的。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_29",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 36,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_41"
+                  "speaker": "穗穗",
+                  "text": "是吗？嘿嘿，这样姐姐就安心啦。不过，姐姐觉得，还是有一些东西是可以改变的。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_30",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 37,
                   "kind": "dialogue",
-                  "speaker": "？？？",
-                  "text": "祀声之人……",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_42"
+                  "speaker": "穗穗",
+                  "text": "比如，那些你在给我的信里的话，要不要对真正想说的那个人说出来呢？",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_31",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 38,
                   "kind": "dialogue",
-                  "speaker": "？？？",
-                  "text": "你还是……做出了自己的选择……",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_43"
+                  "speaker": "秧秧",
+                  "text": "姐姐——！",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_32",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 39,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "你是……之前在咎庭里出现的……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_46"
+                  "speaker": "穗穗",
+                  "text": "好啦，不逗你了。商会的人就要到四鸣井了，我还得去和他们谈一些物资的接洽。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_33",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 40,
                   "kind": "dialogue",
-                  "speaker": "？？？",
-                  "text": "走吧，我带你到……让一切开始的地方。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_48"
+                  "speaker": "穗穗",
+                  "text": "有空也给老家回个信哦，秧秧。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_34",
+                  "speaker_id": 350099
                 },
                 {
                   "sequence": 41,
                   "kind": "dialogue",
                   "speaker": "秧秧",
-                  "text": "……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_10_49"
+                  "text": "姐姐真是……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_36",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 42,
                   "kind": "dialogue",
-                  "speaker": "？？？",
-                  "text": "快快快，秧秧，白芷，我们就要到云陵谷啦！",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_11_52"
+                  "speaker": "秧秧",
+                  "text": "母亲……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_38",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 43,
                   "kind": "dialogue",
-                  "speaker": "？？？",
-                  "text": "不要走那么急，炽霞，我们是来勘查地况，不是来旅游的。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_11_53"
+                  "speaker": "秧秧",
+                  "text": "听说，海螺会记录浪潮的声音……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_39",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 44,
                   "kind": "dialogue",
-                  "speaker": "？？？",
-                  "text": "但是秧秧的流息不是预感到这里会有无音区形成嘛？不快点的话，万一这儿有人被困在无音区了怎么办？",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_11_54"
+                  "speaker": "秧秧",
+                  "text": "……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_41",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 45,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "此处人迹罕至，想必不用太担心——",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_11_55"
+                  "text": "祀声之人……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_42",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 46,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "……炽霞，白芷，流息里……好像有新的讯息……",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_11_56"
+                  "text": "你还是……做出了自己的选择……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_43",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 47,
                   "kind": "dialogue",
-                  "speaker": "？？？",
-                  "text": "前面不远处……似乎有谁……",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_11_57"
+                  "speaker": "秧秧",
+                  "text": "你是……之前在咎庭里出现的……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_46",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 48,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "这里是……云陵谷……？",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_60"
+                  "speaker": "？？？",
+                  "text": "走吧，我带你到……让一切开始的地方。",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_48",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 49,
                   "kind": "dialogue",
-                  "speaker": "？？？",
-                  "text": "她是最原始的那个变量，是让世界跳出注定因果的「混沌系统」。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_62"
+                  "speaker": "秧秧",
+                  "text": "……",
+                  "text_id": "Main_HuangLong_LLZQMXY_10_49",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 50,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "你与■■■的相遇，可以说是必然，也可以说，是重复千百万次都不一定会发生的「奇迹」。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_63"
+                  "text": "快快快，秧秧，白芷，我们就要到云陵谷啦！",
+                  "text_id": "Main_HuangLong_LLZQMXY_11_52",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 51,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "一成不变的结局或许已然崩溃，在此之后，天上的雨滴将落在哪个方向，便是连我也不知道的事情了。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_64"
+                  "text": "不要走那么急，炽霞，我们是来勘查地况，不是来旅游的。",
+                  "text_id": "Main_HuangLong_LLZQMXY_11_53",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 52,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "但唯有一点，是我由衷的期许——",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_65"
+                  "text": "但是秧秧的流息不是预感到这里会有无音区形成嘛？不快点的话，万一这儿有人被困在无音区了怎么办？",
+                  "text_id": "Main_HuangLong_LLZQMXY_11_54",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 53,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "在世界迎来下一个清晨的同时，希望也会随之诞生。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_74"
+                  "text": "此处人迹罕至，想必不用太担心——",
+                  "text_id": "Main_HuangLong_LLZQMXY_11_55",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 54,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "你……究竟是……谁？",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_66"
+                  "speaker": "？？？",
+                  "text": "……炽霞，白芷，流息里……好像有新的讯息……",
+                  "text_id": "Main_HuangLong_LLZQMXY_11_56",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 55,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "……只是一阵风声的残留。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_67"
+                  "text": "前面不远处……似乎有谁……",
+                  "text_id": "Main_HuangLong_LLZQMXY_11_57",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 56,
                   "kind": "dialogue",
-                  "speaker": "？？？",
-                  "text": "只是……你已听过无数遍的那道声音。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_68"
+                  "speaker": "秧秧",
+                  "text": "这里是……云陵谷……？",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_60",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 57,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "抱歉，现在，「我」还无从告诉你更多。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_69"
+                  "text": "她是最原始的那个变量，是让世界跳出注定因果的「混沌系统」。",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_62",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 58,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "祀声之人……不，秧秧，再过不久，你的旅途〔巡礼〕就即将开始，今后，还请你依旧——",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_70"
+                  "text": "你与■■■的相遇，可以说是必然，也可以说，是重复千百万次都不一定会发生的「奇迹」。",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_63",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 59,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "且听风吟。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_71"
+                  "text": "一成不变的结局或许已然崩溃，在此之后，天上的雨滴将落在哪个方向，便是连我也不知道的事情了。",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_64",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 60,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "我的……旅途……？",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_12_73"
+                  "speaker": "？？？",
+                  "text": "但唯有一点，是我由衷的期许——",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_65",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 61,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "……喂，秧秧，那边！好像有人！",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_20_2"
+                  "text": "在世界迎来下一个清晨的同时，希望也会随之诞生。",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_74",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 62,
                   "kind": "dialogue",
-                  "speaker": "？？？",
-                  "text": "生命体征似乎还算平稳……应该暂无大碍……",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_20_3"
+                  "speaker": "秧秧",
+                  "text": "你……究竟是……谁？",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_66",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 63,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "此地不宜久留，我去原定的地方采集数据，秧秧，炽霞，你们留下来照看她吧。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_20_4"
+                  "text": "……只是一阵风声的残留。",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_67",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 64,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "等她醒来后，我们就在■■■■汇合。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_20_5"
+                  "text": "只是……你已听过无数遍的那道声音。",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_68",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 65,
                   "kind": "dialogue",
                   "speaker": "？？？",
-                  "text": "嗯，交给我们吧。",
-                  "speaker_id": 178,
-                  "text_id": "Main_HuangLong_LLZQMXY_20_6"
+                  "text": "抱歉，现在，「我」还无从告诉你更多。",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_69",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 66,
                   "kind": "dialogue",
-                  "speaker": "旁白",
-                  "text": "你……醒了？",
-                  "text_id": "Main_HuangLong_LLZQMXY_21_1"
+                  "speaker": "？？？",
+                  "text": "祀声之人……不，秧秧，再过不久，你的旅途〔巡礼〕就即将开始，今后，还请你依旧——",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_70",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 67,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "（刚才……那是……）",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_2"
+                  "speaker": "？？？",
+                  "text": "且听风吟。",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_71",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 68,
                   "kind": "dialogue",
                   "speaker": "秧秧",
-                  "text": "（奇怪……脑海里只有模糊的印象……）",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_3"
+                  "text": "我的……旅途……？",
+                  "text_id": "Main_HuangLong_LLZQMXY_12_73",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 69,
-                  "kind": "choice",
-                  "speaker": "漂泊者",
-                  "text": "怎么了，秧秧？",
-                  "text_id": "Main_HuangLong_LLZQMXY_30_4",
-                  "choice_key": "剧情_3_5_后日谈_7_1:2",
-                  "selected_index": 0
+                  "kind": "dialogue",
+                  "speaker": "？？？",
+                  "text": "……喂，秧秧，那边！好像有人！",
+                  "text_id": "Main_HuangLong_LLZQMXY_20_2",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 70,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "漂泊者……？",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_6"
+                  "speaker": "？？？",
+                  "text": "生命体征似乎还算平稳……应该暂无大碍……",
+                  "text_id": "Main_HuangLong_LLZQMXY_20_3",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 71,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "……没什么，只是出了会儿神。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_7"
+                  "speaker": "？？？",
+                  "text": "此地不宜久留，我去原定的地方采集数据，秧秧，炽霞，你们留下来照看她吧。",
+                  "text_id": "Main_HuangLong_LLZQMXY_20_4",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 72,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "漂泊者，还记得我们的初遇吗？",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_8"
+                  "speaker": "？？？",
+                  "text": "等她醒来后，我们就在■■■■汇合。",
+                  "text_id": "Main_HuangLong_LLZQMXY_20_5",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 73,
-                  "kind": "choice",
-                  "speaker": "漂泊者",
-                  "text": "当然了。",
-                  "text_id": "Main_HuangLong_LLZQMXY_30_9",
-                  "choice_key": "剧情_3_5_后日谈_7_1:5",
-                  "selected_index": 0
+                  "kind": "dialogue",
+                  "speaker": "？？？",
+                  "text": "嗯，交给我们吧。",
+                  "text_id": "Main_HuangLong_LLZQMXY_20_6",
+                  "speaker_id": 178
                 },
                 {
                   "sequence": 74,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "其实，在你醒来之前……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_11"
+                  "speaker": "旁白",
+                  "text": "你……醒了？",
+                  "text_id": "Main_HuangLong_LLZQMXY_21_1",
+                  "speaker_id": 0
                 },
                 {
                   "sequence": 75,
                   "kind": "dialogue",
-                  "speaker": "洛倾",
-                  "text": "秧秧，你的检验报告已经出来了，需要现在就过目吗？",
-                  "speaker_id": 350179,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_13"
+                  "speaker": "秧秧",
+                  "text": "（刚才……那是……）",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_2",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 76,
                   "kind": "dialogue",
-                  "speaker": "漂泊者",
-                  "text": "结果怎样？",
-                  "speaker_id": 750088,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_14"
+                  "speaker": "秧秧",
+                  "text": "（奇怪……脑海里只有模糊的印象……）",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_3",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 77,
-                  "kind": "dialogue",
-                  "speaker": "洛倾",
-                  "text": "……很正常，却也很奇怪。",
-                  "speaker_id": 350179,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_15"
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "怎么了，秧秧？",
+                  "choice_key": "剧情_3_5_后日谈_7_1:2",
+                  "selected_index": 0,
+                  "text_id": "Main_HuangLong_LLZQMXY_30_4",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_HuangLong_LLZQMXY_30_4",
+                      "text": "怎么了，秧秧？",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_HuangLong_LLZQMXY_30_5",
+                      "text": "怎么站在这一动不动的？",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 78,
                   "kind": "dialogue",
                   "speaker": "秧秧",
-                  "text": "与以往报告相比，频谱检验图拟合程度极高，拉贝尔曲线亦无明显变化……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_16"
+                  "text": "漂泊者……？",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_6",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 79,
                   "kind": "dialogue",
                   "speaker": "秧秧",
-                  "text": "这是指……和之前没什么两样吗？",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_17"
+                  "text": "……没什么，只是出了会儿神。",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_7",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 80,
                   "kind": "dialogue",
-                  "speaker": "漂泊者",
-                  "text": "但是，秧秧获得了新的共鸣能力……",
-                  "speaker_id": 750088,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_18"
+                  "speaker": "秧秧",
+                  "text": "漂泊者，还记得我们的初遇吗？",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_8",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 81,
-                  "kind": "dialogue",
+                  "kind": "choice",
                   "speaker": "漂泊者",
-                  "text": "按理来说，这应该是与玄翎雀共鸣的结果才对。",
-                  "speaker_id": 750088,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_19"
+                  "text": "当然了。",
+                  "choice_key": "剧情_3_5_后日谈_7_1:5",
+                  "selected_index": 0,
+                  "text_id": "Main_HuangLong_LLZQMXY_30_9",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_HuangLong_LLZQMXY_30_9",
+                      "text": "当然了。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_HuangLong_LLZQMXY_30_10",
+                      "text": "一辈子也不会忘。",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 82,
                   "kind": "dialogue",
-                  "speaker": "洛倾",
-                  "text": "这就不清楚了，但报告不可能出错。",
-                  "speaker_id": 350179,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_20"
+                  "speaker": "秧秧",
+                  "text": "其实，在你醒来之前……",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_11",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 83,
                   "kind": "dialogue",
                   "speaker": "洛倾",
-                  "text": "玄翎雀是很久以前就已经灭绝的回音生物，如今也不可能去比对秧秧和它的频率。",
-                  "speaker_id": 350179,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_21"
+                  "text": "秧秧，你的检验报告已经出来了，需要现在就过目吗？",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_13",
+                  "speaker_id": 350179
                 },
                 {
                   "sequence": 84,
                   "kind": "dialogue",
-                  "speaker": "洛倾",
-                  "text": "或许还有一种可能，那就是发生在秧秧身上的变化，以华胥研究院现在的检验手段，没办法验明它到底是什么。",
-                  "speaker_id": 350179,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_22"
+                  "speaker": "漂泊者",
+                  "text": "结果怎样？",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_14",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 85,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "连华胥研究院都不知道吗……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_23"
+                  "speaker": "洛倾",
+                  "text": "……很正常，却也很奇怪。",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_15",
+                  "speaker_id": 350179
                 },
                 {
                   "sequence": 86,
                   "kind": "dialogue",
-                  "speaker": "洛倾",
-                  "text": "华胥研究院的技术各地互通，即便到明庭去，应该也只能得出一样的结果。",
-                  "speaker_id": 350179,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_24"
+                  "speaker": "秧秧",
+                  "text": "与以往报告相比，频谱检验图拟合程度极高，拉贝尔曲线亦无明显变化……",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_16",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 87,
                   "kind": "dialogue",
-                  "speaker": "洛倾",
-                  "text": "据我所知，也就只有新联邦对共鸣者的研究比瑝珑更深入，他们或许会对这种现象有眉目吧。",
-                  "speaker_id": 350179,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_25"
+                  "speaker": "秧秧",
+                  "text": "这是指……和之前没什么两样吗？",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_17",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 88,
                   "kind": "dialogue",
-                  "speaker": "洛倾",
-                  "text": "不过，总的来说，指标一切正常，对日常的生活和战斗应该没什么影响。",
-                  "speaker_id": 350179,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_26"
+                  "speaker": "漂泊者",
+                  "text": "但是，秧秧获得了新的共鸣能力……",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_18",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 89,
                   "kind": "dialogue",
-                  "speaker": "洛倾",
-                  "text": "拿着这份报告，就能去军策府报到了。祝你顺利，秧秧骑使。",
-                  "speaker_id": 350179,
-                  "text_id": "Main_HuangLong_LLZQMXY_30_27"
+                  "speaker": "漂泊者",
+                  "text": "按理来说，这应该是与玄翎雀共鸣的结果才对。",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_19",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 90,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "……看来这个问题只能暂时搁置了。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_26"
+                  "speaker": "洛倾",
+                  "text": "这就不清楚了，但报告不可能出错。",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_20",
+                  "speaker_id": 350179
                 },
                 {
                   "sequence": 91,
                   "kind": "dialogue",
-                  "speaker": "漂泊者",
-                  "text": "不要紧吗？",
-                  "speaker_id": 750088,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_27"
+                  "speaker": "洛倾",
+                  "text": "玄翎雀是很久以前就已经灭绝的回音生物，如今也不可能去比对秧秧和它的频率。",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_21",
+                  "speaker_id": 350179
                 },
                 {
                   "sequence": 92,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "嗯，毕竟，现在玄方城的事件还没解决。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_28"
+                  "speaker": "洛倾",
+                  "text": "或许还有一种可能，那就是发生在秧秧身上的变化，以华胥研究院现在的检验手段，没办法验明它到底是什么。",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_22",
+                  "speaker_id": 350179
                 },
                 {
                   "sequence": 93,
                   "kind": "dialogue",
                   "speaker": "秧秧",
-                  "text": "而且，漂泊者身上，不也有一堆自己也不清楚的谜团吗？",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_29"
+                  "text": "连华胥研究院都不知道吗……",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_23",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 94,
-                  "kind": "choice",
-                  "speaker": "漂泊者",
-                  "text": "还真是……",
-                  "text_id": "Main_HuangLong_LLZQMXY_31_30",
-                  "choice_key": "剧情_3_5_后日谈_8_1:4",
-                  "selected_index": 0
+                  "kind": "dialogue",
+                  "speaker": "洛倾",
+                  "text": "华胥研究院的技术各地互通，即便到明庭去，应该也只能得出一样的结果。",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_24",
+                  "speaker_id": 350179
                 },
                 {
                   "sequence": 95,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "这份力量……虽然还不清楚它到底是什么……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_32"
+                  "speaker": "洛倾",
+                  "text": "据我所知，也就只有新联邦对共鸣者的研究比瑝珑更深入，他们或许会对这种现象有眉目吧。",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_25",
+                  "speaker_id": 350179
                 },
                 {
                   "sequence": 96,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "但有了它之后，我感觉……自己能保护的人，似乎比以前要更多一点了。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_33"
+                  "speaker": "洛倾",
+                  "text": "不过，总的来说，指标一切正常，对日常的生活和战斗应该没什么影响。",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_26",
+                  "speaker_id": 350179
                 },
                 {
                   "sequence": 97,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "或许……终有一天，我可以……",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_34"
+                  "speaker": "洛倾",
+                  "text": "拿着这份报告，就能去军策府报到了。祝你顺利，秧秧骑使。",
+                  "text_id": "Main_HuangLong_LLZQMXY_30_27",
+                  "speaker_id": 350179
                 },
                 {
                   "sequence": 98,
                   "kind": "dialogue",
                   "speaker": "秧秧",
-                  "text": "不，我不想这个愿望，变成寄托给「终有一天」的幻想，所以，我现在就要说。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_36"
+                  "text": "……看来这个问题只能暂时搁置了。",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_26",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 99,
                   "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "漂泊者，我想站在你的身旁，无论开心或悲伤，无论顺境或逆境，我都希望和你一起面对。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_37"
+                  "speaker": "漂泊者",
+                  "text": "不要紧吗？",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_27",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 100,
                   "kind": "dialogue",
                   "speaker": "秧秧",
-                  "text": "如果你是那阵漂泊无定的风，那么，我想做一只随风飘游的鸟儿。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_38"
+                  "text": "嗯，毕竟，现在玄方城的事件还没解决。",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_28",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 101,
                   "kind": "dialogue",
                   "speaker": "秧秧",
-                  "text": "也许现在我的羽翼还不够丰满，也许，我还要走很长一段路，才能追上你的步伐。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_39"
+                  "text": "而且，漂泊者身上，不也有一堆自己也不清楚的谜团吗？",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_29",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 102,
-                  "kind": "dialogue",
-                  "speaker": "秧秧",
-                  "text": "但这份誓言不会改变，这份情感，会成为指引我的信标——",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_40"
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "还真是……",
+                  "choice_key": "剧情_3_5_后日谈_8_1:4",
+                  "selected_index": 0,
+                  "text_id": "Main_HuangLong_LLZQMXY_31_30",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_HuangLong_LLZQMXY_31_30",
+                      "text": "还真是……",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_HuangLong_LLZQMXY_31_31",
+                      "text": "看来，我们有共同的烦恼了。",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 103,
                   "kind": "dialogue",
                   "speaker": "秧秧",
+                  "text": "这份力量……虽然还不清楚它到底是什么……",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_32",
+                  "speaker_id": 108
+                },
+                {
+                  "sequence": 104,
+                  "kind": "dialogue",
+                  "speaker": "秧秧",
+                  "text": "但有了它之后，我感觉……自己能保护的人，似乎比以前要更多一点了。",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_33",
+                  "speaker_id": 108
+                },
+                {
+                  "sequence": 105,
+                  "kind": "dialogue",
+                  "speaker": "秧秧",
+                  "text": "或许……终有一天，我可以……",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_34",
+                  "speaker_id": 108
+                },
+                {
+                  "sequence": 106,
+                  "kind": "dialogue",
+                  "speaker": "秧秧",
+                  "text": "不，我不想这个愿望，变成寄托给「终有一天」的幻想，所以，我现在就要说。",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_36",
+                  "speaker_id": 108
+                },
+                {
+                  "sequence": 107,
+                  "kind": "dialogue",
+                  "speaker": "秧秧",
+                  "text": "漂泊者，我想站在你的身旁，无论开心或悲伤，无论顺境或逆境，我都希望和你一起面对。",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_37",
+                  "speaker_id": 108
+                },
+                {
+                  "sequence": 108,
+                  "kind": "dialogue",
+                  "speaker": "秧秧",
+                  "text": "如果你是那阵漂泊无定的风，那么，我想做一只随风飘游的鸟儿。",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_38",
+                  "speaker_id": 108
+                },
+                {
+                  "sequence": 109,
+                  "kind": "dialogue",
+                  "speaker": "秧秧",
+                  "text": "也许现在我的羽翼还不够丰满，也许，我还要走很长一段路，才能追上你的步伐。",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_39",
+                  "speaker_id": 108
+                },
+                {
+                  "sequence": 110,
+                  "kind": "dialogue",
+                  "speaker": "秧秧",
+                  "text": "但这份誓言不会改变，这份情感，会成为指引我的信标——",
+                  "text_id": "Main_HuangLong_LLZQMXY_31_40",
+                  "speaker_id": 108
+                },
+                {
+                  "sequence": 111,
+                  "kind": "dialogue",
+                  "speaker": "秧秧",
                   "text": "——直到，世界的尽头。",
-                  "speaker_id": 108,
-                  "text_id": "Main_HuangLong_LLZQMXY_31_41"
+                  "text_id": "Main_HuangLong_LLZQMXY_31_41",
+                  "speaker_id": 108
+                }
+              ],
+              "route_basis": "handbook",
+              "gaps": [],
+              "unordered_attachments": [
+                {
+                  "placement": "unplaced",
+                  "state_key": "剧情_3_5_后日谈_2_1",
+                  "events": [
+                    {
+                      "sequence": 1,
+                      "kind": "dialogue",
+                      "speaker": "漂泊者",
+                      "text": "秧秧，华胥研究院那边说要找你。",
+                      "text_id": "Main_HuangLong_LLZQMXY_2_18",
+                      "speaker_id": 750088
+                    },
+                    {
+                      "sequence": 2,
+                      "kind": "dialogue",
+                      "speaker": "秧秧",
+                      "text": "嗯，我知道，因为他们同时也在给我发信息……",
+                      "text_id": "Main_HuangLong_LLZQMXY_2_9",
+                      "speaker_id": 108
+                    },
+                    {
+                      "sequence": 3,
+                      "kind": "dialogue",
+                      "speaker": "秧秧",
+                      "text": "漂泊者，那我就先去了，一次频谱检验而已，应该很快就能结束的。",
+                      "text_id": "Main_HuangLong_LLZQMXY_2_10",
+                      "speaker_id": 108
+                    },
+                    {
+                      "sequence": 4,
+                      "kind": "dialogue",
+                      "speaker": "漂泊者",
+                      "text": "……这几天，你的身体有什么感觉吗？",
+                      "text_id": "Main_HuangLong_LLZQMXY_2_11",
+                      "speaker_id": 750088
+                    },
+                    {
+                      "sequence": 5,
+                      "kind": "dialogue",
+                      "speaker": "秧秧",
+                      "text": "嗯……倒没什么特别的，只是，新的共鸣能力……我掌握得还不太熟练。",
+                      "text_id": "Main_HuangLong_LLZQMXY_2_12",
+                      "speaker_id": 108
+                    },
+                    {
+                      "sequence": 6,
+                      "kind": "dialogue",
+                      "speaker": "秧秧",
+                      "text": "能将被改变的频率中和还原……但具体可以对什么频率起作用，能中和到什么程度……现在还都不清楚。",
+                      "text_id": "Main_HuangLong_LLZQMXY_2_13",
+                      "speaker_id": 108
+                    },
+                    {
+                      "sequence": 7,
+                      "kind": "dialogue",
+                      "speaker": "漂泊者",
+                      "text": "（秧秧的情况……和今汐、卡提希娅她们的二次共鸣好像还不太一样……）",
+                      "text_id": "Main_HuangLong_LLZQMXY_2_14",
+                      "speaker_id": 750088
+                    },
+                    {
+                      "sequence": 8,
+                      "kind": "dialogue",
+                      "speaker": "漂泊者",
+                      "text": "（要不要带她回黑海岸看看呢……）",
+                      "text_id": "Main_HuangLong_LLZQMXY_2_15",
+                      "speaker_id": 750088
+                    },
+                    {
+                      "sequence": 9,
+                      "kind": "dialogue",
+                      "speaker": "漂泊者",
+                      "text": "（还是得等玄方城的事情尘埃落定之后再说……）",
+                      "text_id": "Main_HuangLong_LLZQMXY_2_16",
+                      "speaker_id": 750088
+                    },
+                    {
+                      "sequence": 10,
+                      "kind": "dialogue",
+                      "speaker": "秧秧",
+                      "text": "那么，漂泊者，待会儿再见。",
+                      "text_id": "Main_HuangLong_LLZQMXY_2_17",
+                      "speaker_id": 108
+                    }
+                  ]
                 }
               ]
             }
-          ],
-          "source_chapter": "梦州 第四章",
-          "source_act_id": 42
+          ]
         }
       ]
     }

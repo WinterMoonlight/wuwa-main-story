@@ -2,15 +2,16 @@
   "schema_version": 1,
   "title": "烟云幽远心剑鸣",
   "language": "zh-Hans",
-  "configdb_version": "3.8.11",
+  "configdb_version": "4.0.0",
   "source_index": "主线分块索引.md",
   "stats": {
     "chapter_count": 1,
     "section_count": 1,
     "task_count": 1,
     "events_by_kind": {
-      "choice": 7,
-      "dialogue": 83
+      "choice": 13,
+      "dialogue": 104,
+      "system_tip": 3
     }
   },
   "chapters": [
@@ -36,731 +37,1123 @@
                   "kind": "dialogue",
                   "speaker": "漂泊者",
                   "text": "（穗穗似乎有事要联络我们，先去军策府和秧秧会合吧。）",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_647_1"
+                  "text_id": "Main_Mengzhou_3_6_647_1",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 2,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "……太好了，你们都没事。秧秧，快凑近点给姐姐瞧瞧，有没有哪里伤到了？",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_1"
+                  "text_id": "Main_Mengzhou_3_6_650_1",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 3,
                   "kind": "dialogue",
                   "speaker": "秧秧",
                   "text": "姐姐，我真的没什么……漂泊者和清宵司骑才是一路深入了神宫之中，遇到了很多危险。",
-                  "speaker_id": 108,
-                  "text_id": "Main_Mengzhou_3_6_650_2"
+                  "text_id": "Main_Mengzhou_3_6_650_2",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 4,
                   "kind": "choice",
                   "speaker": "漂泊者",
                   "text": "秧秧这次表现得特别可靠。",
-                  "text_id": "Main_Mengzhou_3_6_650_3",
                   "choice_key": "剧情_3_6_后日谈_3_1:2",
-                  "selected_index": 0
+                  "selected_index": 0,
+                  "text_id": "Main_Mengzhou_3_6_650_3",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_Mengzhou_3_6_650_3",
+                      "text": "秧秧这次表现得特别可靠。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_Mengzhou_3_6_650_4",
+                      "text": "她已经是玄方城的中流砥柱了。",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 5,
                   "kind": "dialogue",
                   "speaker": "秧秧",
                   "text": "漂泊者，别在姐姐面前这么夸我……",
-                  "speaker_id": 108,
-                  "text_id": "Main_Mengzhou_3_6_650_5"
+                  "text_id": "Main_Mengzhou_3_6_650_5",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 6,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "好啦好啦，你们就不要互相捧对方了。接下来——我该以「昭明商会」理事的身份来谈正事了。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_6"
+                  "text_id": "Main_Mengzhou_3_6_650_6",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 7,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "回梦州城后，我用商会的人脉去调查了木禺这个人的底细，也和琢钧堂总舵进行了接触。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_8"
+                  "text_id": "Main_Mengzhou_3_6_650_8",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 8,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "木禺确是两百年前负责设计渊城的机关术天才，是琢钧堂资历极老的成员，和梦州的华胥研究院也曾有深度合作。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_9"
+                  "text_id": "Main_Mengzhou_3_6_650_9",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 9,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "二十多年前，他本预定接替「花间傀」成为下任堂主，却宣称脱离组织，其后便不知去向了。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_10"
+                  "text_id": "Main_Mengzhou_3_6_650_10",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 10,
                   "kind": "dialogue",
                   "speaker": "秧秧",
                   "text": "那之后……木禺多半是化名来玄方地界蛰伏，筹备他的计划了。",
-                  "speaker_id": 108,
-                  "text_id": "Main_Mengzhou_3_6_650_11"
+                  "text_id": "Main_Mengzhou_3_6_650_11",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 11,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "琢钧堂明面上完全和他划清了界限，还表示愿意提供木禺的相关资料，协助商会调查。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_12"
+                  "text_id": "Main_Mengzhou_3_6_650_12",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 12,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "但我们知道，木禺暗地还通过那位线人从琢钧堂获得过支持呢。对了，你见到「鬼猫挈灯」了吗？",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_13"
+                  "text_id": "Main_Mengzhou_3_6_650_13",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 13,
                   "kind": "choice",
                   "speaker": "漂泊者",
                   "text": "（告知穗穗关于景燃的事。）",
-                  "text_id": "Main_Mengzhou_3_6_650_14",
                   "choice_key": "剧情_3_6_后日谈_3_1:10",
-                  "selected_index": 0
+                  "selected_index": 0,
+                  "text_id": "Main_Mengzhou_3_6_650_14",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_Mengzhou_3_6_650_14",
+                      "text": "（告知穗穗关于景燃的事。）",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 14,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "……是吗？在神宫分开后就没再现身了……他是江湖上出了名的神出鬼没，可能哪天就又冒出来了。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_15"
+                  "text_id": "Main_Mengzhou_3_6_650_15",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 15,
                   "kind": "dialogue",
                   "speaker": "漂泊者",
                   "text": "我也相信，他会平安的。",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_650_16"
+                  "text_id": "Main_Mengzhou_3_6_650_16",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 16,
                   "kind": "dialogue",
                   "speaker": "漂泊者",
                   "text": "木禺的背后是否有残星会的参与？先前对峙时，他提起过一名残星会的会监。",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_650_17"
+                  "text_id": "Main_Mengzhou_3_6_650_17",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 17,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "只有一条有关情报，还是那位神秘堂主「花间傀」提供的——木禺曾在早年与残星会有过技术交流，但很快就断了联络。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_18"
+                  "text_id": "Main_Mengzhou_3_6_650_18",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 18,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "这到底是不是琢钧堂用来和木禺撇开关系的手段，尚未可知。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_19"
+                  "text_id": "Main_Mengzhou_3_6_650_19",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 19,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "这几天……除了调查琢钧堂外，我还亲自去了梦州边庭一趟。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_20"
+                  "text_id": "Main_Mengzhou_3_6_650_20",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 20,
                   "kind": "choice",
                   "speaker": "漂泊者",
                   "text": "又去闯边庭了啊……",
-                  "text_id": "Main_Mengzhou_3_6_650_21",
                   "choice_key": "剧情_3_6_后日谈_3_1:16",
-                  "selected_index": 0
+                  "selected_index": 0,
+                  "text_id": "Main_Mengzhou_3_6_650_21",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_Mengzhou_3_6_650_21",
+                      "text": "又去闯边庭了啊……",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 21,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "唉，上次在今州还是边喝茶边等，这次……直接吃了闭门羹，说是梦州令尹不便见客。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_22"
+                  "text_id": "Main_Mengzhou_3_6_650_22",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 22,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "玄方地界接连出了大事，梦州边庭却是一片平静，态度实在让人生疑。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_23"
+                  "text_id": "Main_Mengzhou_3_6_650_23",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 23,
                   "kind": "dialogue",
                   "speaker": "秧秧",
                   "text": "之前边庭承诺的支援倒是得到了兑现，近期就会有一批人员和物资从梦州城过来。今州的新一批援助物资也到了。",
-                  "speaker_id": 108,
-                  "text_id": "Main_Mengzhou_3_6_650_24"
+                  "text_id": "Main_Mengzhou_3_6_650_24",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 24,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "形势总是在变好的。边庭的事你们不用挂念，我会想办法。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_25"
+                  "text_id": "Main_Mengzhou_3_6_650_25",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 25,
                   "kind": "dialogue",
                   "speaker": "漂泊者",
                   "text": "有劳你了，穗穗。",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_650_26"
+                  "text_id": "Main_Mengzhou_3_6_650_26",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 26,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "我听你这语气，就知道你还有很多事压在心上。别一直紧绷着了。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_27"
+                  "text_id": "Main_Mengzhou_3_6_650_27",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 27,
                   "kind": "dialogue",
                   "speaker": "漂泊者",
                   "text": "嗯……眼下，玄方地界确实恢复了平静。",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_650_28"
+                  "text_id": "Main_Mengzhou_3_6_650_28",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 28,
                   "kind": "dialogue",
                   "speaker": "秧秧",
                   "text": "希望这样的日子，可以长久一些。",
-                  "speaker_id": 108,
-                  "text_id": "Main_Mengzhou_3_6_650_29"
+                  "text_id": "Main_Mengzhou_3_6_650_29",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 29,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "过些天，梦州各地就要陆续办朝月会了。玄方城想必也不例外，你们可以好好放松一下。",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_30"
+                  "text_id": "Main_Mengzhou_3_6_650_30",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 30,
                   "kind": "dialogue",
                   "speaker": "穗穗（通讯中）",
                   "text": "那就回见咯。漂泊者，你可别忘了我们的……「下次」哦~",
-                  "speaker_id": 800498,
-                  "text_id": "Main_Mengzhou_3_6_650_31"
+                  "text_id": "Main_Mengzhou_3_6_650_31",
+                  "speaker_id": 800498
                 },
                 {
                   "sequence": 31,
                   "kind": "dialogue",
                   "speaker": "秧秧",
                   "text": "漂泊者，姐姐说的「下次」是……？",
-                  "speaker_id": 108,
-                  "text_id": "Main_Mengzhou_3_6_651_1"
+                  "text_id": "Main_Mengzhou_3_6_651_1",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 32,
                   "kind": "dialogue",
                   "speaker": "漂泊者",
                   "text": "……哪天，再一起回今州看看吧。",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_651_2"
+                  "text_id": "Main_Mengzhou_3_6_651_2",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 33,
                   "kind": "dialogue",
                   "speaker": "秧秧",
                   "text": "好啊。",
-                  "speaker_id": 108,
-                  "text_id": "Main_Mengzhou_3_6_651_3"
+                  "text_id": "Main_Mengzhou_3_6_651_3",
+                  "speaker_id": 108
                 },
                 {
                   "sequence": 34,
-                  "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "你来了。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_1"
+                  "kind": "system_tip",
+                  "speaker": null,
+                  "text": "对方戳了戳你",
+                  "text_id": "Main_Mengzhou_3_6_655_1",
+                  "display_label": "系统提示"
                 },
                 {
                   "sequence": 35,
-                  "kind": "dialogue",
-                  "speaker": "漂泊者",
-                  "text": "……这就是你的道馆？",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_660_2"
+                  "kind": "system_tip",
+                  "speaker": null,
+                  "text": "对方戳了戳你",
+                  "text_id": "Main_Mengzhou_3_6_655_2",
+                  "display_label": "系统提示"
                 },
                 {
                   "sequence": 36,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "当初落脚时只是间废弃的屋子，这些年，是百姓们在自发帮我修缮。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_3"
+                  "text": "漂泊者惠鉴：今者天光",
+                  "text_id": "Main_Mengzhou_3_6_655_3",
+                  "speaker_id": 400057
                 },
                 {
                   "sequence": 37,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "多亏有他们帮忙。虽说修行不用太在乎外物，但若想开宗立派，至少要有个道馆。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_4"
+                  "text": "漂泊者惠鉴：\n今者天光澄澈，和风舒畅，殊觉宜人。前日仓促一别，忙于处置残象，忽忽已数日矣。倘若得闲，可否来道馆一聚？有要事相商。 \n清宵谨启",
+                  "text_id": "Main_Mengzhou_3_6_655_4",
+                  "speaker_id": 400057
                 },
                 {
                   "sequence": 38,
-                  "kind": "dialogue",
+                  "kind": "choice",
                   "speaker": "漂泊者",
-                  "text": "……开宗立派？",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_660_5"
+                  "text": "清宵？这是不是有点太正式了？",
+                  "choice_key": "剧情_3_6_后日谈_5_1:4",
+                  "selected_index": 0,
+                  "text_id": "Main_Mengzhou_3_6_655_5",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_Mengzhou_3_6_655_5",
+                      "text": "清宵？这是不是有点太正式了？",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 39,
                   "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "我想在玄方地界开设门派，教人习剑。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_6"
+                  "speaker": "漂泊者",
+                  "text": "在飞讯上不用像写信一样正式？像平时说话那样就可以了。",
+                  "text_id": "Main_Mengzhou_3_6_655_6",
+                  "speaker_id": 701052
                 },
                 {
                   "sequence": 40,
-                  "kind": "choice",
-                  "speaker": "漂泊者",
-                  "text": "没想到，这次你真的要下山了。",
-                  "text_id": "Main_Mengzhou_3_6_660_7",
-                  "choice_key": "剧情_3_6_后日谈_8_1:6",
-                  "selected_index": 0
+                  "kind": "dialogue",
+                  "speaker": "清宵",
+                  "text": "明白，我刚学会用终端上的飞讯，尚不熟悉这的礼仪。",
+                  "text_id": "Main_Mengzhou_3_6_655_7",
+                  "speaker_id": 400057
                 },
                 {
                   "sequence": 41,
-                  "kind": "dialogue",
+                  "kind": "choice",
                   "speaker": "漂泊者",
-                  "text": "这件事，你走到哪一步了？",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_660_9"
+                  "text": "没关系。",
+                  "choice_key": "剧情_3_6_后日谈_5_1:6",
+                  "selected_index": 0,
+                  "text_id": "Main_Mengzhou_3_6_655_9",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_Mengzhou_3_6_655_9",
+                      "text": "没关系。",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 42,
                   "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "……还在第一步，收一名开山弟子。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_10"
+                  "speaker": "漂泊者",
+                  "text": "没关系，既然已经加上我的联系人了，后续多聊聊就知道了。",
+                  "text_id": "Main_Mengzhou_3_6_655_10",
+                  "speaker_id": 701052
                 },
                 {
                   "sequence": 43,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "宗门的第一个弟子，既是门面，也是根基，人选须得慎重。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_11"
+                  "text": "好。",
+                  "text_id": "Main_Mengzhou_3_6_655_11",
+                  "speaker_id": 400057
                 },
                 {
                   "sequence": 44,
                   "kind": "dialogue",
-                  "speaker": "漂泊者",
-                  "text": "不久前，我才刚和你学过御剑术，那我算不算……",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_660_12"
+                  "speaker": "清宵",
+                  "text": "我的道馆在东岳的山峰上。你可有空？",
+                  "text_id": "Main_Mengzhou_3_6_655_12",
+                  "speaker_id": 400057
                 },
                 {
                   "sequence": 45,
-                  "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "先前在玄元境，我曾称呼你“徒儿”，你也叫过我“师父”，但那段同行已经结束了。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_29"
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "我这就过来。",
+                  "choice_key": "剧情_3_6_后日谈_5_1:9",
+                  "selected_index": 0,
+                  "text_id": "Main_Mengzhou_3_6_655_13",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_Mengzhou_3_6_655_13",
+                      "text": "我这就过来。",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 46,
                   "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "我对你并无传道授业之恩。你的剑法也本就自成一派，无需我教些什么了。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_30"
+                  "speaker": "漂泊者",
+                  "text": "我当然有空，马上就过来了。",
+                  "text_id": "Main_Mengzhou_3_6_655_15",
+                  "speaker_id": 701052
                 },
                 {
                   "sequence": 47,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "所以……看你的意愿。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_31"
+                  "text": "好，我等你。",
+                  "text_id": "Main_Mengzhou_3_6_655_16",
+                  "speaker_id": 400057
                 },
                 {
                   "sequence": 48,
                   "kind": "dialogue",
-                  "speaker": "漂泊者",
-                  "text": "清宵，如果你愿意的话，我们的同行就还没结束。",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_660_32"
+                  "speaker": "清宵",
+                  "text": "你来了。",
+                  "text_id": "Main_Mengzhou_3_6_660_1",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 49,
                   "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "……好。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_33"
+                  "speaker": "漂泊者",
+                  "text": "……这就是你的道馆？",
+                  "text_id": "Main_Mengzhou_3_6_660_2",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 50,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "按师父收我时的情况，收徒有两个步骤。这算是第一步。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_34"
+                  "text": "当初落脚时只是间废弃的屋子，这些年，是百姓们在自发帮我修缮。",
+                  "text_id": "Main_Mengzhou_3_6_660_3",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 51,
                   "kind": "dialogue",
-                  "speaker": "漂泊者",
-                  "text": "这是……",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_660_17"
+                  "speaker": "清宵",
+                  "text": "多亏有他们帮忙。虽说修行不用太在乎外物，但若想开宗立派，至少要有个道馆。",
+                  "text_id": "Main_Mengzhou_3_6_660_4",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 52,
                   "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "这枚剑符是我这几天亲自雕琢的，里面存了几缕我的本命剑意。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_18"
+                  "speaker": "漂泊者",
+                  "text": "……开宗立派？",
+                  "text_id": "Main_Mengzhou_3_6_660_5",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 53,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "无论是当作相识相知的纪念，抑或……师徒之谊的信物，都请收下吧。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_35"
+                  "text": "我想在玄方地界开设门派，教人习剑。",
+                  "text_id": "Main_Mengzhou_3_6_660_6",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 54,
                   "kind": "choice",
                   "speaker": "漂泊者",
-                  "text": "（郑重地接过）",
-                  "text_id": "Main_Mengzhou_3_6_660_36",
-                  "choice_key": "剧情_3_6_后日谈_8_1:19",
-                  "selected_index": 0
+                  "text": "没想到，这次你真的要下山了。",
+                  "choice_key": "剧情_3_6_后日谈_8_1:6",
+                  "selected_index": 0,
+                  "text_id": "Main_Mengzhou_3_6_660_7",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_Mengzhou_3_6_660_7",
+                      "text": "没想到，这次你真的要下山了。",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_Mengzhou_3_6_660_8",
+                      "text": "剑仙大人要广收门徒了？",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 55,
                   "kind": "dialogue",
-                  "speaker": "昔日的静微",
-                  "text": "入我门者须斩尘缘，断六根，了因果。",
-                  "speaker_id": 400089,
-                  "text_id": "Main_Mengzhou_3_6_660_22"
+                  "speaker": "漂泊者",
+                  "text": "这件事，你走到哪一步了？",
+                  "text_id": "Main_Mengzhou_3_6_660_9",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 56,
                   "kind": "dialogue",
-                  "speaker": "昔日的清宵",
-                  "text": "倘若弟子最后做不到呢？",
-                  "speaker_id": 400090,
-                  "text_id": "Main_Mengzhou_3_6_660_23"
+                  "speaker": "清宵",
+                  "text": "……还在第一步，收一名开山弟子。",
+                  "text_id": "Main_Mengzhou_3_6_660_10",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 57,
                   "kind": "dialogue",
-                  "speaker": "昔日的静微",
-                  "text": "到时候，你就该找到属于自己的道。",
-                  "speaker_id": 400089,
-                  "text_id": "Main_Mengzhou_3_6_660_24"
+                  "speaker": "清宵",
+                  "text": "宗门的第一个弟子，既是门面，也是根基，人选须得慎重。",
+                  "text_id": "Main_Mengzhou_3_6_660_11",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 58,
                   "kind": "dialogue",
                   "speaker": "漂泊者",
-                  "text": "接下来，我们该走第二步了？",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_660_26"
+                  "text": "不久前，我才刚和你学过御剑术，那我算不算……",
+                  "text_id": "Main_Mengzhou_3_6_660_12",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 59,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "我请你吃饭。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_27"
+                  "text": "先前在玄元境，我曾称呼你“徒儿”，你也叫过我“师父”，但那段同行已经结束了。",
+                  "text_id": "Main_Mengzhou_3_6_660_29",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 60,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "这似乎叫入门宴。当年师父收下我后，辟谷多年的她便破例和我吃了一顿饭。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_28"
+                  "text": "我对你并无传道授业之恩。你的剑法也本就自成一派，无需我教些什么了。",
+                  "text_id": "Main_Mengzhou_3_6_660_30",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 61,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "把你那位可爱的伙伴也叫上吧。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_660_37"
+                  "text": "所以……看你的意愿。",
+                  "text_id": "Main_Mengzhou_3_6_660_31",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 62,
                   "kind": "dialogue",
                   "speaker": "漂泊者",
-                  "text": "“可爱”……你是指阿布？",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_660_38"
+                  "text": "清宵，如果你愿意的话，我们的同行就还没结束。",
+                  "text_id": "Main_Mengzhou_3_6_660_32",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 63,
                   "kind": "dialogue",
-                  "speaker": "鲙娘",
-                  "text": "梦州醋鲙——来咯！这是今早刚从落江里钓上来的，蛮新鲜的。",
-                  "speaker_id": 400059,
-                  "text_id": "Main_Mengzhou_3_6_665_1"
+                  "speaker": "清宵",
+                  "text": "……好。",
+                  "text_id": "Main_Mengzhou_3_6_660_33",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 64,
                   "kind": "dialogue",
-                  "speaker": "阿布",
-                  "text": "嚼嚼……",
-                  "speaker_id": 1316,
-                  "text_id": "Main_Mengzhou_3_6_665_2"
+                  "speaker": "清宵",
+                  "text": "按师父收我时的情况，收徒有两个步骤。这算是第一步。",
+                  "text_id": "Main_Mengzhou_3_6_660_34",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 65,
                   "kind": "dialogue",
-                  "speaker": "阿布",
-                  "text": "唔，好酸！这鱼是怎么回事？！",
-                  "speaker_id": 1316,
-                  "text_id": "Main_Mengzhou_3_6_665_3"
+                  "speaker": "漂泊者",
+                  "text": "这是……",
+                  "text_id": "Main_Mengzhou_3_6_660_17",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 66,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "这是当年渊城的酒楼“渊中鲜”的名菜，我曾受百姓邀请，尝过几口，便一直记住了这道美味。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_4"
+                  "text": "这枚剑符是我这几天亲自雕琢的，里面存了几缕我的本命剑意。",
+                  "text_id": "Main_Mengzhou_3_6_660_18",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 67,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "徒儿，你也尝尝？",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_5"
+                  "text": "无论是当作相识相知的纪念，抑或……师徒之谊的信物，都请收下吧。",
+                  "text_id": "Main_Mengzhou_3_6_660_35",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 68,
-                  "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "之前，我总将百姓当作……默默受庇护的对象。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_6"
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "（郑重地接过）",
+                  "choice_key": "剧情_3_6_后日谈_8_1:19",
+                  "selected_index": 0,
+                  "text_id": "Main_Mengzhou_3_6_660_36",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_Mengzhou_3_6_660_36",
+                      "text": "（郑重地接过）",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 69,
                   "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "但其实，他们本就有足够的心力去守护自己的生活。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_7"
+                  "speaker": "昔日的静微",
+                  "text": "入我门者须斩尘缘，断六根，了因果。",
+                  "text_id": "Main_Mengzhou_3_6_660_22",
+                  "speaker_id": 400089
                 },
                 {
                   "sequence": 70,
                   "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "救人一时，或是救人一世，都不如授人一式。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_8"
+                  "speaker": "昔日的清宵",
+                  "text": "倘若弟子最后做不到呢？",
+                  "text_id": "Main_Mengzhou_3_6_660_23",
+                  "speaker_id": 400090
                 },
                 {
                   "sequence": 71,
                   "kind": "dialogue",
-                  "speaker": "漂泊者",
-                  "text": "原来……这就是你想开宗立派的理由？",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_665_9"
+                  "speaker": "昔日的静微",
+                  "text": "到时候，你就该找到属于自己的道。",
+                  "text_id": "Main_Mengzhou_3_6_660_24",
+                  "speaker_id": 400089
                 },
                 {
                   "sequence": 72,
                   "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "多年前，有位道友带着徒弟周游瑝珑时途经了玄方地界，便上山来拜访我。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_10"
+                  "speaker": "漂泊者",
+                  "text": "接下来，我们该走第二步了？",
+                  "text_id": "Main_Mengzhou_3_6_660_26",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 73,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "我方得知，他为解后世的时流之乱，在乘霄山与金瞳异人〔你〕携手设局，因此寿元大损，时日无多。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_11"
+                  "text": "我请你吃饭。",
+                  "text_id": "Main_Mengzhou_3_6_660_27",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 74,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "但他却心情淡然，只因他已有了能继承衣钵的徒弟。这世上也不乏他的门徒。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_12"
+                  "text": "这似乎叫入门宴。当年师父收下我后，辟谷多年的她便破例和我吃了一顿饭。",
+                  "text_id": "Main_Mengzhou_3_6_660_28",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 75,
-                  "kind": "choice",
-                  "speaker": "漂泊者",
-                  "text": "玄渺真人……和长离？",
-                  "text_id": "Main_Mengzhou_3_6_665_13",
-                  "choice_key": "剧情_3_6_后日谈_9_1:12",
-                  "selected_index": 0
+                  "kind": "dialogue",
+                  "speaker": "清宵",
+                  "text": "把你那位可爱的伙伴也叫上吧。",
+                  "text_id": "Main_Mengzhou_3_6_660_37",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 76,
                   "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "即使无法继续求道，无法再为“万世开太平”尽人事，也自会有……后来者。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_14"
+                  "speaker": "漂泊者",
+                  "text": "“可爱”……你是指阿布？",
+                  "text_id": "Main_Mengzhou_3_6_660_38",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 77,
                   "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "这也是不久前，你给我讲过的道理。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_15"
+                  "speaker": "鲙娘",
+                  "text": "梦州醋鲙——来咯！这是今早刚从落江里钓上来的，蛮新鲜的。",
+                  "text_id": "Main_Mengzhou_3_6_665_1",
+                  "speaker_id": 400059
                 },
                 {
                   "sequence": 78,
                   "kind": "dialogue",
-                  "speaker": "漂泊者",
-                  "text": "看来，作为你的开山弟子，我也要和你一起教人学剑了。",
-                  "speaker_id": 750088,
-                  "text_id": "Main_Mengzhou_3_6_665_16"
+                  "speaker": "阿布",
+                  "text": "嚼嚼……",
+                  "text_id": "Main_Mengzhou_3_6_665_2",
+                  "speaker_id": 1316
                 },
                 {
                   "sequence": 79,
                   "kind": "dialogue",
-                  "speaker": "清宵",
-                  "text": "……你已经教过了。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_17"
+                  "speaker": "阿布",
+                  "text": "唔，好酸！这鱼是怎么回事？！",
+                  "text_id": "Main_Mengzhou_3_6_665_3",
+                  "speaker_id": 1316
                 },
                 {
                   "sequence": 80,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "教授剑术，不过是给人一份踏上剑道的机缘。即便不得要领，也至少能强身健体。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_18"
+                  "text": "这是当年渊城的酒楼“渊中鲜”的名菜，我曾受百姓邀请，尝过几口，便一直记住了这道美味。",
+                  "text_id": "Main_Mengzhou_3_6_665_4",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 81,
-                  "kind": "choice",
-                  "speaker": "漂泊者",
-                  "text": "说起来，新门派叫什么名字？",
-                  "text_id": "Main_Mengzhou_3_6_665_19",
-                  "choice_key": "剧情_3_6_后日谈_9_1:17",
-                  "selected_index": 0
+                  "kind": "dialogue",
+                  "speaker": "清宵",
+                  "text": "徒儿，你也尝尝？",
+                  "text_id": "Main_Mengzhou_3_6_665_5",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 82,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "嗯……",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_21"
+                  "text": "之前，我总将百姓当作……默默受庇护的对象。",
+                  "text_id": "Main_Mengzhou_3_6_665_6",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 83,
                   "kind": "dialogue",
-                  "speaker": "兴奋的孩子",
-                  "text": "知道吗？这位神仙姐姐可厉害了，据说她是天下第一玄门的门主。",
-                  "speaker_id": 400060,
-                  "text_id": "Main_Mengzhou_3_6_665_22"
+                  "speaker": "清宵",
+                  "text": "但其实，他们本就有足够的心力去守护自己的生活。",
+                  "text_id": "Main_Mengzhou_3_6_665_7",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 84,
                   "kind": "dialogue",
-                  "speaker": "疑惑的孩子",
-                  "text": "那个门派叫什么来着？",
-                  "speaker_id": 400061,
-                  "text_id": "Main_Mengzhou_3_6_665_23"
+                  "speaker": "清宵",
+                  "text": "救人一时，或是救人一世，都不如授人一式。",
+                  "text_id": "Main_Mengzhou_3_6_665_8",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 85,
                   "kind": "dialogue",
-                  "speaker": "兴奋的孩子",
-                  "text": "玄……玄元门！天下第一玄门，玄元门！",
-                  "speaker_id": 400060,
-                  "text_id": "Main_Mengzhou_3_6_665_24"
+                  "speaker": "漂泊者",
+                  "text": "原来……这就是你想开宗立派的理由？",
+                  "text_id": "Main_Mengzhou_3_6_665_9",
+                  "speaker_id": 750088
                 },
                 {
                   "sequence": 86,
                   "kind": "dialogue",
                   "speaker": "清宵",
-                  "text": "既是如此，便叫玄元门吧。",
-                  "speaker_id": 350141,
-                  "text_id": "Main_Mengzhou_3_6_665_25"
+                  "text": "多年前，有位道友带着徒弟周游瑝珑时途经了玄方地界，便上山来拜访我。",
+                  "text_id": "Main_Mengzhou_3_6_665_10",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 87,
                   "kind": "dialogue",
-                  "speaker": "旁白",
-                  "text": "人生在世，聚少离多，不如意事十常八九。",
-                  "text_id": "Main_Mengzhou_3_6_665_26"
+                  "speaker": "清宵",
+                  "text": "我方得知，他为解后世的时流之乱，在乘霄山与金瞳异人〔你〕携手设局，因此寿元大损，时日无多。",
+                  "text_id": "Main_Mengzhou_3_6_665_11",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 88,
                   "kind": "dialogue",
-                  "speaker": "旁白",
-                  "text": "但愿吾辈凡人，薪火相传，奋飞不辍。",
-                  "text_id": "Main_Mengzhou_3_6_665_27"
+                  "speaker": "清宵",
+                  "text": "但他却心情淡然，只因他已有了能继承衣钵的徒弟。这世上也不乏他的门徒。",
+                  "text_id": "Main_Mengzhou_3_6_665_12",
+                  "speaker_id": 350141
                 },
                 {
                   "sequence": 89,
-                  "kind": "dialogue",
-                  "speaker": "鲙娘",
-                  "text": "咦，这是清宵司骑落下的吗？",
-                  "speaker_id": 400059,
-                  "text_id": "Main_Mengzhou_3_6_665_28"
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "玄渺真人……和长离？",
+                  "choice_key": "剧情_3_6_后日谈_9_1:12",
+                  "selected_index": 0,
+                  "text_id": "Main_Mengzhou_3_6_665_13",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_Mengzhou_3_6_665_13",
+                      "text": "玄渺真人……和长离？",
+                      "available": true
+                    }
+                  ]
                 },
                 {
                   "sequence": 90,
                   "kind": "dialogue",
+                  "speaker": "清宵",
+                  "text": "即使无法继续求道，无法再为“万世开太平”尽人事，也自会有……后来者。",
+                  "text_id": "Main_Mengzhou_3_6_665_14",
+                  "speaker_id": 350141
+                },
+                {
+                  "sequence": 91,
+                  "kind": "dialogue",
+                  "speaker": "清宵",
+                  "text": "这也是不久前，你给我讲过的道理。",
+                  "text_id": "Main_Mengzhou_3_6_665_15",
+                  "speaker_id": 350141
+                },
+                {
+                  "sequence": 92,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "看来，作为你的开山弟子，我也要和你一起教人学剑了。",
+                  "text_id": "Main_Mengzhou_3_6_665_16",
+                  "speaker_id": 750088
+                },
+                {
+                  "sequence": 93,
+                  "kind": "dialogue",
+                  "speaker": "清宵",
+                  "text": "……你已经教过了。",
+                  "text_id": "Main_Mengzhou_3_6_665_17",
+                  "speaker_id": 350141
+                },
+                {
+                  "sequence": 94,
+                  "kind": "dialogue",
+                  "speaker": "清宵",
+                  "text": "教授剑术，不过是给人一份踏上剑道的机缘。即便不得要领，也至少能强身健体。",
+                  "text_id": "Main_Mengzhou_3_6_665_18",
+                  "speaker_id": 350141
+                },
+                {
+                  "sequence": 95,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "说起来，新门派叫什么名字？",
+                  "choice_key": "剧情_3_6_后日谈_9_1:17",
+                  "selected_index": 0,
+                  "text_id": "Main_Mengzhou_3_6_665_19",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "Main_Mengzhou_3_6_665_19",
+                      "text": "说起来，新门派叫什么名字？",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "Main_Mengzhou_3_6_665_20",
+                      "text": "我想知道以后怎么自报山门。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 96,
+                  "kind": "dialogue",
+                  "speaker": "清宵",
+                  "text": "嗯……",
+                  "text_id": "Main_Mengzhou_3_6_665_21",
+                  "speaker_id": 350141
+                },
+                {
+                  "sequence": 97,
+                  "kind": "dialogue",
+                  "speaker": "兴奋的孩子",
+                  "text": "知道吗？这位神仙姐姐可厉害了，据说她是天下第一玄门的门主。",
+                  "text_id": "Main_Mengzhou_3_6_665_22",
+                  "speaker_id": 400060
+                },
+                {
+                  "sequence": 98,
+                  "kind": "dialogue",
+                  "speaker": "疑惑的孩子",
+                  "text": "那个门派叫什么来着？",
+                  "text_id": "Main_Mengzhou_3_6_665_23",
+                  "speaker_id": 400061
+                },
+                {
+                  "sequence": 99,
+                  "kind": "dialogue",
+                  "speaker": "兴奋的孩子",
+                  "text": "玄……玄元门！天下第一玄门，玄元门！",
+                  "text_id": "Main_Mengzhou_3_6_665_24",
+                  "speaker_id": 400060
+                },
+                {
+                  "sequence": 100,
+                  "kind": "dialogue",
+                  "speaker": "清宵",
+                  "text": "既是如此，便叫玄元门吧。",
+                  "text_id": "Main_Mengzhou_3_6_665_25",
+                  "speaker_id": 350141
+                },
+                {
+                  "sequence": 101,
+                  "kind": "dialogue",
+                  "speaker": "旁白",
+                  "text": "人生在世，聚少离多，不如意事十常八九。",
+                  "text_id": "Main_Mengzhou_3_6_665_26",
+                  "speaker_id": 0
+                },
+                {
+                  "sequence": 102,
+                  "kind": "dialogue",
+                  "speaker": "旁白",
+                  "text": "但愿吾辈凡人，薪火相传，奋飞不辍。",
+                  "text_id": "Main_Mengzhou_3_6_665_27",
+                  "speaker_id": 0
+                },
+                {
+                  "sequence": 103,
+                  "kind": "dialogue",
+                  "speaker": "鲙娘",
+                  "text": "咦，这是清宵司骑落下的吗？",
+                  "text_id": "Main_Mengzhou_3_6_665_28",
+                  "speaker_id": 400059
+                },
+                {
+                  "sequence": 104,
+                  "kind": "dialogue",
                   "speaker": "鲙娘",
                   "text": "……《金瞳异人剑法》？",
-                  "speaker_id": 400059,
-                  "text_id": "Main_Mengzhou_3_6_665_29"
+                  "text_id": "Main_Mengzhou_3_6_665_29",
+                  "speaker_id": 400059
+                },
+                {
+                  "sequence": 105,
+                  "kind": "dialogue",
+                  "speaker": "小玉",
+                  "text": "你好呀，漂泊者。我们有段时间没见了？",
+                  "text_id": "GNNPC_QXJRSPH_10_1",
+                  "speaker_id": 800509
+                },
+                {
+                  "sequence": 106,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "你从玄元境里出来了吗？",
+                  "choice_key": "剧情_3_6_主线生态_9_1:1",
+                  "selected_index": 0,
+                  "text_id": "GNNPC_QXJRSPH_10_2",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "GNNPC_QXJRSPH_10_2",
+                      "text": "你从玄元境里出来了吗？",
+                      "available": true
+                    },
+                    {
+                      "index": 1,
+                      "text_id": "GNNPC_QXJRSPH_10_3",
+                      "text": "若云，别装了。",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 107,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "小玉，你从玄元境里出来了吗？怎么联系上我的？",
+                  "text_id": "GNNPC_QXJRSPH_10_4",
+                  "speaker_id": 701052
+                },
+                {
+                  "sequence": 108,
+                  "kind": "dialogue",
+                  "speaker": "小玉",
+                  "text": "哎，只是用了一些技术手段，轻轻松松。",
+                  "text_id": "GNNPC_QXJRSPH_10_5",
+                  "speaker_id": 800509
+                },
+                {
+                  "sequence": 109,
+                  "kind": "dialogue",
+                  "speaker": "小玉",
+                  "text": "前阵子我出来透了透气，现在已经回到玄元境里去了。",
+                  "text_id": "GNNPC_QXJRSPH_10_8",
+                  "speaker_id": 800509
+                },
+                {
+                  "sequence": 110,
+                  "kind": "dialogue",
+                  "speaker": "小玉",
+                  "text": "还有很多……很多善后工作要忙啊。",
+                  "text_id": "GNNPC_QXJRSPH_10_9",
+                  "speaker_id": 800509
+                },
+                {
+                  "sequence": 111,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "那你联络我是为了……",
+                  "choice_key": "剧情_3_6_主线生态_9_1:7",
+                  "selected_index": 0,
+                  "text_id": "GNNPC_QXJRSPH_10_10",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "GNNPC_QXJRSPH_10_10",
+                      "text": "那你联络我是为了……",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 112,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "那你联络我是为了……找我帮什么忙吗？",
+                  "text_id": "GNNPC_QXJRSPH_10_11",
+                  "speaker_id": 701052
+                },
+                {
+                  "sequence": 113,
+                  "kind": "dialogue",
+                  "speaker": "小玉",
+                  "text": "怎么会呢？当然是因为……我有一张重要的照片想交给你！",
+                  "text_id": "GNNPC_QXJRSPH_10_12",
+                  "speaker_id": 800509
+                },
+                {
+                  "sequence": 114,
+                  "kind": "dialogue",
+                  "speaker": "小玉",
+                  "text": "dnt/无文本手机短信类型",
+                  "text_id": "GNNPC_QXJRSPH_10_13",
+                  "speaker_id": 800509
+                },
+                {
+                  "sequence": 115,
+                  "kind": "dialogue",
+                  "speaker": "小玉",
+                  "text": "我也给清宵发了一份哦，她收到后似乎心情很好。",
+                  "text_id": "GNNPC_QXJRSPH_10_14",
+                  "speaker_id": 800509
+                },
+                {
+                  "sequence": 116,
+                  "kind": "choice",
+                  "speaker": "漂泊者",
+                  "text": "麻烦给我解释一下？",
+                  "choice_key": "剧情_3_6_主线生态_9_1:11",
+                  "selected_index": 0,
+                  "text_id": "GNNPC_QXJRSPH_10_15",
+                  "options": [
+                    {
+                      "index": 0,
+                      "text_id": "GNNPC_QXJRSPH_10_15",
+                      "text": "麻烦给我解释一下？",
+                      "available": true
+                    }
+                  ]
+                },
+                {
+                  "sequence": 117,
+                  "kind": "dialogue",
+                  "speaker": "漂泊者",
+                  "text": "麻烦给我解释一下？你是怎么拿到这张照片的。",
+                  "text_id": "GNNPC_QXJRSPH_10_16",
+                  "speaker_id": 701052
+                },
+                {
+                  "sequence": 118,
+                  "kind": "dialogue",
+                  "speaker": "小玉",
+                  "text": "咳咳，保密。这么重要的时刻，当然得留个纪念嘛。",
+                  "text_id": "GNNPC_QXJRSPH_10_17",
+                  "speaker_id": 800509
+                },
+                {
+                  "sequence": 119,
+                  "kind": "dialogue",
+                  "speaker": "小玉",
+                  "text": "那个……没什么事的话我就先去忙了，再见！",
+                  "text_id": "GNNPC_QXJRSPH_10_18",
+                  "speaker_id": 800509
+                },
+                {
+                  "sequence": 120,
+                  "kind": "system_tip",
+                  "speaker": null,
+                  "text": "对方已下线",
+                  "text_id": "GNNPC_QXJRSPH_10_19",
+                  "display_label": "系统提示"
+                }
+              ],
+              "route_basis": "handbook",
+              "gaps": [],
+              "unordered_attachments": [
+                {
+                  "placement": "unplaced",
+                  "state_key": "剧情_清宵语音旁白_20_1",
+                  "events": [
+                    {
+                      "sequence": 1,
+                      "kind": "dialogue",
+                      "speaker": "清宵",
+                      "text": "剑过重云，山河依旧……",
+                      "text_id": "CommonVoice_qingxiao_19_1",
+                      "speaker_id": 350141
+                    }
+                  ]
                 }
               ]
             }
-          ],
-          "source_chapter": "梦州 第四章",
-          "source_act_id": 43
+          ]
         }
       ]
     }
