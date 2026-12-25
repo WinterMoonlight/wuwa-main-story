@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130026,
+      "title": "真理视界",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130026
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130026
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_20",
+              "raw": "真理视界",
+              "text": "真理视界",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_20",
+              "raw": "相里要总说自己是一个贪心的人，既贪念对真理的探索，又渴求与人的羁绊。\n观测繁星的同时，他偶尔会将目光从星空移开，去看远处的山以及山连接的那片大地，用双脚去丈量生命……",
+              "text": "相里要总说自己是一个贪心的人，既贪念对真理的探索，又渴求与人的羁绊。\n观测繁星的同时，他偶尔会将目光从星空移开，去看远处的山以及山连接的那片大地，用双脚去丈量生命……",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_20",
+              "raw": "激活相里要的全部共鸣链",
+              "text": "激活相里要的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_20",
+              "raw": "激活相里要的全部共鸣链",
+              "text": "激活相里要的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

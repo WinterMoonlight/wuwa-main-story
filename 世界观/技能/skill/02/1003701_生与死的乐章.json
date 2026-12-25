@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003701,
+      "title": "生与死的乐章",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003701
+      },
+      "metadata": {
+        "SkillGroupId": 1608
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003701
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003701_SkillName",
+              "raw": "生与死的乐章",
+              "text": "生与死的乐章",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003701_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多3段的连续攻击，造成<color=Dark>湮灭伤害</color>。\n施放<color=Highlight>普攻第3段</color>时进入<color=Highlight><te href=160805>重世</te></color>状态。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Dark>湮灭伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>谱曲终末</color></size>\n弗洛洛每{1}秒可激活<color=Highlight>谱曲</color>。\n同时满足下述3种条件时，<color=Highlight>重击</color>替换为<color=Highlight>谱曲终末</color>。\n·拥有6枚<color=Highlight>【<te href=160801>乐声</te>】</color>。\n·<color=Highlight>谱曲</color>处于激活状态。\n·不处于<color=Highlight>【<te href=160802>定音</te>】</color>状态。\n<size=10></size>\n施放<color=Highlight>谱曲终末</color>，消耗耐力，停滞并牵引附近目标，造成<color=Dark>湮灭伤害</color>，本次伤害为<color=Highlight>共鸣技能伤害</color>。\n每层<color=Highlight><te href=160803>余响</te></color>可使本次伤害倍率额外增加。\n施放此技能时，同时视为施放<color=Highlight>声骸技能</color>。\n施放此技能时，<color=Highlight>谱曲</color>进入冷却状态，随后获得<color=Highlight>【定音】</color>状态。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Dark>湮灭伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻第3段</color>。",
+              "text": "普攻\n进行最多3段的连续攻击，造成湮灭伤害。\n施放普攻第3段时进入重世状态。\n\n重击\n消耗耐力攻击目标，造成湮灭伤害。\n施放该技能后在一定时间内短按普攻，将会施放普攻第2段。\n\n谱曲终末\n弗洛洛每{1}秒可激活谱曲。\n同时满足下述3种条件时，重击替换为谱曲终末。\n·拥有6枚【乐声】。\n·谱曲处于激活状态。\n·不处于【定音】状态。\n\n施放谱曲终末，消耗耐力，停滞并牵引附近目标，造成湮灭伤害，本次伤害为共鸣技能伤害。\n每层余响可使本次伤害倍率额外增加。\n施放此技能时，同时视为施放声骸技能。\n施放此技能时，谱曲进入冷却状态，随后获得【定音】状态。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成湮灭伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成湮灭伤害。\n施放该技能后在一定时间内短按普攻，将会施放普攻第3段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003701_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>强化重击</color></size>\n<color=Highlight>【特殊能量】</color>充满时，可施放<color=Highlight>强化重击</color>，造成大量<color=Dark>湮灭伤害</color>，本次伤害为<color=Highlight>共鸣技能伤害</color>。\n<color=Highlight>余响</color>可使本次伤害倍率额外增加。\n施放此技能时，同时视为施放<color=Highlight>声骸技能</color>。\n施放此技能后，一定时间内无法再次施放。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n造成<color=Dark>湮灭伤害</color>。",
+              "text": "普攻\n造成湮灭伤害。\n\n重击\n造成湮灭伤害。\n\n强化重击\n【特殊能量】充满时，可施放强化重击，造成大量湮灭伤害，本次伤害为共鸣技能伤害。\n余响可使本次伤害倍率额外增加。\n施放此技能时，同时视为施放声骸技能。\n施放此技能后，一定时间内无法再次施放。\n\n空中攻击\n造成湮灭伤害。\n\n闪避反击\n造成湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003701_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多3段的连续攻击，造成<color=Dark>湮灭伤害</color>。\n施放<color=Highlight>普攻第3段</color>时进入<color=Highlight><te href=160805>重世</te></color>状态。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Dark>湮灭伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>谱曲终末</color></size>\n弗洛洛每{1}秒可激活<color=Highlight>谱曲</color>。\n同时满足下述3种条件时，<color=Highlight>重击</color>替换为<color=Highlight>谱曲终末</color>。\n·拥有6枚<color=Highlight>【<te href=160801>乐声</te>】</color>。\n·<color=Highlight>谱曲</color>处于激活状态。\n·不处于<color=Highlight>【<te href=160802>定音</te>】</color>状态。\n<size=10></size>\n施放<color=Highlight>谱曲终末</color>，消耗耐力，停滞并牵引附近目标，造成<color=Dark>湮灭伤害</color>，本次伤害为<color=Highlight>共鸣技能伤害</color>。\n每层<color=Highlight><te href=160803>余响</te></color>可使本次伤害倍率额外增加。\n施放此技能时，同时视为施放<color=Highlight>声骸技能</color>。\n施放此技能时，<color=Highlight>谱曲</color>进入冷却状态，随后获得<color=Highlight>【定音】</color>状态。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Dark>湮灭伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻第3段</color>。",
+              "text": "普攻\n进行最多3段的连续攻击，造成湮灭伤害。\n施放普攻第3段时进入重世状态。\n\n重击\n消耗耐力攻击目标，造成湮灭伤害。\n施放该技能后在一定时间内短按普攻，将会施放普攻第2段。\n\n谱曲终末\n弗洛洛每{1}秒可激活谱曲。\n同时满足下述3种条件时，重击替换为谱曲终末。\n·拥有6枚【乐声】。\n·谱曲处于激活状态。\n·不处于【定音】状态。\n\n施放谱曲终末，消耗耐力，停滞并牵引附近目标，造成湮灭伤害，本次伤害为共鸣技能伤害。\n每层余响可使本次伤害倍率额外增加。\n施放此技能时，同时视为施放声骸技能。\n施放此技能时，谱曲进入冷却状态，随后获得【定音】状态。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成湮灭伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成湮灭伤害。\n施放该技能后在一定时间内短按普攻，将会施放普攻第3段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

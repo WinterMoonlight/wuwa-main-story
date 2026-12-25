@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43021053,
+      "title": "高频海蚀碎晶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43021053
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43021053
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43021053_Name",
+              "raw": "高频海蚀碎晶",
+              "text": "高频海蚀碎晶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020053_AttributesDescription",
+              "raw": "用于使用臂铠的角色的武器突破与技能升级的高级材料。",
+              "text": "用于使用臂铠的角色的武器突破与技能升级的高级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43021053_BgDescription",
+              "raw": "呈现放射状裂纹的海蚀遗留物，保持着微妙的平衡态。其经过离心机高度浓缩后的产物拥有广泛用途。",
+              "text": "呈现放射状裂纹的海蚀遗留物，保持着微妙的平衡态。其经过离心机高度浓缩后的产物拥有广泛用途。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020053_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

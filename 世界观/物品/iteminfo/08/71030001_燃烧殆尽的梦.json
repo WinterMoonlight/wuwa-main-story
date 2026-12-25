@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71030001,
+      "title": "燃烧殆尽的梦",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71030001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71030001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71030001_Name",
+              "raw": "燃烧殆尽的梦",
+              "text": "燃烧殆尽的梦",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71030001_AttributesDescription",
+              "raw": "心之集域中击败伤痕时获得的道具。",
+              "text": "心之集域中击败伤痕时获得的道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71030001_BgDescription",
+              "raw": "“我无意与你为敌，也无意摧毁任何事物。\n我想告诉你的是，毁灭不是我的目的，它甚至与任何人的意志都无关——它只是既定的终局。\n接纳祂吧。你终将明白，抗争毫无意义。”",
+              "text": "“我无意与你为敌，也无意摧毁任何事物。\n我想告诉你的是，毁灭不是我的目的，它甚至与任何人的意志都无关——它只是既定的终局。\n接纳祂吧。你终将明白，抗争毫无意义。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71030001_ObtainedShowDescription",
+              "raw": "心之集域中击败伤痕时获得的道具。",
+              "text": "心之集域中击败伤痕时获得的道具。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000170,
+      "title": "捣蛋猿（成体）",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000170
+      },
+      "metadata": {
+        "MonsterId": 6000040,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000170
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_320000110_Name",
+              "raw": "捣蛋猿（成体）",
+              "text": "捣蛋猿（成体）",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_320000110_Descrtption",
+              "raw": "<color=#46c3d4>【气动】</color>\n该敌人<color=#46c3d4>气动伤害</color><color=#b49f50>抗性较高</color>。\n\n学名“谑猿”。仅在无光之森有目击记录，是瑝珑境内已发现智力水平最高的异变生物。据现有观测数据推断，捣蛋猿种群内部可能已经存在类似原始部落的复杂社会关系。得益于此，它们在无光之森横行霸道，会主动袭击、劫掠进入无光之森的人类，不幸遭遇它们的瑝珑人无不恐慌地称呼它们为“不会说话的悍匪”。",
+              "text": "【气动】\n该敌人气动伤害抗性较高。\n\n学名“谑猿”。仅在无光之森有目击记录，是瑝珑境内已发现智力水平最高的异变生物。据现有观测数据推断，捣蛋猿种群内部可能已经存在类似原始部落的复杂社会关系。得益于此，它们在无光之森横行霸道，会主动袭击、劫掠进入无光之森的人类，不幸遭遇它们的瑝珑人无不恐慌地称呼它们为“不会说话的悍匪”。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000170
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000170_Name",
+              "raw": "躁乱戏猿",
+              "text": "躁乱戏猿",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000170_UndiscoveredDes",
+              "raw": "穿梭在无光之森的啸叫种残象，通常群体聚集，据记录其性情暴戾，有盗窃人类物品的行为倾向，危险度隶属于巨浪级。",
+              "text": "穿梭在无光之森的啸叫种残象，通常群体聚集，据记录其性情暴戾，有盗窃人类物品的行为倾向，危险度隶属于巨浪级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000170_DiscoveredDes",
+              "raw": "该敌人<color=Wind>气动伤害</color><color=HighlightB>抗性提高</color>。\n出现于密林区域的拟态猿，似乎以盗窃人类的物品作为战利品来彰显地位。\n与其他拟态猿相比躁乱戏猿尤为狂躁异常，它的双拳可以发动疾风骤雨般的猛攻。",
+              "text": "该敌人气动伤害抗性提高。\n出现于密林区域的拟态猿，似乎以盗窃人类的物品作为战利品来彰显地位。\n与其他拟态猿相比躁乱戏猿尤为狂躁异常，它的双拳可以发动疾风骤雨般的猛攻。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 164,
+      "title": "坠落神宫",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 164
+      },
+      "metadata": {
+        "Type": 145
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 164
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_164_Name",
+              "raw": "坠落神宫",
+              "text": "坠落神宫",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_164_Descrtption",
+              "raw": "神宫万相，皆为祂掌中之物。",
+              "text": "神宫万相，皆为祂掌中之物。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 145
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_145_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 梦枢心相由心生",
+              "text": "梦州·玄方地界 第四章 梦枢心相由心生",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

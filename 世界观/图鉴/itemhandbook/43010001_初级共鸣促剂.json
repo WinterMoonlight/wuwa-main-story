@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 43010001,
+      "title": "初级共鸣促剂",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 43010001
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 43010001
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_43010001_Title",
+              "raw": "共鸣者经验材料",
+              "text": "共鸣者经验材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43010001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43010001_Name",
+              "raw": "初级共鸣促剂",
+              "text": "初级共鸣促剂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43010001_AttributesDescription",
+              "raw": "可为共鸣者增加1000点经验。",
+              "text": "可为共鸣者增加1000点经验。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43010001_BgDescription",
+              "raw": "能小幅度提升频率感知的促剂，对于尚未熟练掌握异能力的共鸣者而言，这种促剂可以大大缩短他们的适应时间。不过，由于这种促剂在调配时经过了充分稀释，对于实力更强者效果并不明显。",
+              "text": "能小幅度提升频率感知的促剂，对于尚未熟练掌握异能力的共鸣者而言，这种促剂可以大大缩短他们的适应时间。不过，由于这种促剂在调配时经过了充分稀释，对于实力更强者效果并不明显。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43010001_ObtainedShowDescription",
+              "raw": "可为共鸣者增加1000点经验。",
+              "text": "可为共鸣者增加1000点经验。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 18,
+      "title": "月彩宫灯",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 18
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 18
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_18_Name",
+              "raw": "月彩宫灯",
+              "text": "月彩宫灯",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_18_AttributesDescription",
+              "raw": "追月节常见的纪念品，用于兑换活动奖励。",
+              "text": "追月节常见的纪念品，用于兑换活动奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_18_BgDescription",
+              "raw": "小巧玲珑的灯笼，很适合提在手里。在节日期间一般会被用作相互赠送的纪念品。",
+              "text": "小巧玲珑的灯笼，很适合提在手里。在节日期间一般会被用作相互赠送的纪念品。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

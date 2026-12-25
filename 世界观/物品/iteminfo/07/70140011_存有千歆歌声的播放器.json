@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140011,
+      "title": "存有千歆歌声的播放器",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140011
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140011
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140011_Name",
+              "raw": "存有千歆歌声的播放器",
+              "text": "存有千歆歌声的播放器",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140011_AttributesDescription",
+              "raw": "使用后，可播放其中存储的千歆嗓子损坏前演唱的《晓空谣》。",
+              "text": "使用后，可播放其中存储的千歆嗓子损坏前演唱的《晓空谣》。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140011_BgDescription",
+              "raw": "被晏梓悉心保存的音频播放器，里面有且只有千歆嗓子损坏前演唱的《空晓谣》。因千歆共鸣能力的特殊性，其歌声播放时，本人仍可通过共鸣调动残留的频率能量，起到少量的强化他人异能的效果。",
+              "text": "被晏梓悉心保存的音频播放器，里面有且只有千歆嗓子损坏前演唱的《空晓谣》。因千歆共鸣能力的特殊性，其歌声播放时，本人仍可通过共鸣调动残留的频率能量，起到少量的强化他人异能的效果。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140011_ObtainedShowDescription",
+              "raw": "存储了千歆嗓子损坏前的歌声的播放器。",
+              "text": "存储了千歆嗓子损坏前的歌声的播放器。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 31000030
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_102001303_Title",
+              "raw": "晓空谣",
+              "text": "晓空谣",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_102001303_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

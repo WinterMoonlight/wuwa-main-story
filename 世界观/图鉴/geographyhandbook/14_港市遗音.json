@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 14,
+      "title": "港市遗音",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 14
+      },
+      "metadata": {
+        "GeographyTabType": 1,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 14
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyHandBook_14_Name",
+              "raw": "港市遗音",
+              "text": "港市遗音",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "GeographyHandBook14_TypeDescrtption",
+              "raw": "归墟港市",
+              "text": "归墟港市",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "GeographyHandBook14_Descrtption",
+              "raw": "繁华与笑语已散，唯余潮声依旧。",
+              "text": "繁华与笑语已散，唯余潮声依旧。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

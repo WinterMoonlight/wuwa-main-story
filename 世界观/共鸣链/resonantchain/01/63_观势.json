@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 63,
+      "title": "观势",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 63
+      },
+      "metadata": {
+        "GroupId": 1404,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 63
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_63_NodeName",
+              "raw": "观势",
+              "text": "观势",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_63_AttributesDescription",
+              "raw": "施放共鸣技能<color=Highlight>枪扫风定</color>、共鸣解放<color=Highlight>苍躣八荒·谋定</color>、共鸣解放<color=Highlight>苍躣八荒·后动</color>或变奏技能<color=Highlight>攻其不备</color>时，忌炎的暴击提升{0}、暴击伤害提升{1}，持续{2}秒。",
+              "text": "施放共鸣技能枪扫风定、共鸣解放苍躣八荒·谋定、共鸣解放苍躣八荒·后动或变奏技能攻其不备时，忌炎的暴击提升{0}、暴击伤害提升{1}，持续{2}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

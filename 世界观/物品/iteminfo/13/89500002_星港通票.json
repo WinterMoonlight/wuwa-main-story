@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 89500002,
+      "title": "星港通票",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 89500002
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 89500002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_89500002_Name",
+              "raw": "星港通票",
+              "text": "星港通票",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_89500002_AttributesDescription",
+              "raw": "索诺拉宇宙中的通用货币，能够在星港集市换取物资和奖励。",
+              "text": "索诺拉宇宙中的通用货币，能够在星港集市换取物资和奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_89500002_BgDescription",
+              "raw": "据说只要掏出它，连最挑剔的人也会立刻露出笑脸——毕竟没有谁会拒绝一张能通往下一段星际冒险的小票。\n当然，如果一不小心花光了，那就只能一边看着别人的战利品，一边默默规划下一次伟大的赚钱计划了。",
+              "text": "据说只要掏出它，连最挑剔的人也会立刻露出笑脸——毕竟没有谁会拒绝一张能通往下一段星际冒险的小票。\n当然，如果一不小心花光了，那就只能一边看着别人的战利品，一边默默规划下一次伟大的赚钱计划了。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_89500002_ObtainedShowDescription",
+              "raw": "索诺拉宇宙中的通用货币，能够在星港集市换取物资和奖励。",
+              "text": "索诺拉宇宙中的通用货币，能够在星港集市换取物资和奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

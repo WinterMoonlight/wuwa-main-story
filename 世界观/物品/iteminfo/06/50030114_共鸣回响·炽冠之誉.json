@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50030114,
+      "title": "共鸣回响·炽冠之誉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50030114
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50030114
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50001304_Name",
+              "raw": "共鸣回响·炽冠之誉",
+              "text": "共鸣回响·炽冠之誉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50001304_AttributesDescription",
+              "raw": "开启后可获得1枚随机热熔属性敌人可掉落的声骸、武器与技能素材、贝币。",
+              "text": "开启后可获得1枚随机热熔属性敌人可掉落的声骸、武器与技能素材、贝币。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50001304_BgDescription",
+              "raw": "胜者为王，炽冠角斗家为你非凡的力量、不屈的意志献上最崇高的敬意。",
+              "text": "胜者为王，炽冠角斗家为你非凡的力量、不屈的意志献上最崇高的敬意。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50001304_ObtainedShowDescription",
+              "raw": "开启后可获得1枚随机热熔属性的声骸、武器与技能素材、贝币。",
+              "text": "开启后可获得1枚随机热熔属性的声骸、武器与技能素材、贝币。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 41
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_41_Name",
+              "raw": "随机声骸道具",
+              "text": "随机声骸道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

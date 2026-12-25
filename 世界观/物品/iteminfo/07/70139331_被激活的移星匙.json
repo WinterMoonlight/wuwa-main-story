@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139331,
+      "title": "被激活的移星匙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139331
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139331
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139331_Name",
+              "raw": "被激活的移星匙",
+              "text": "被激活的移星匙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139331_AttributesDescription",
+              "raw": "装备后能够调用稷廷所遗留的驻流仪，暂时减缓附近的时间流速。",
+              "text": "装备后能够调用稷廷所遗留的驻流仪，暂时减缓附近的时间流速。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139331_BgDescription",
+              "raw": "正在确认身份信息，识别代号「漂泊者」。将向您转交「环木阙」研究室的最高管理权限。愿此物帮助您开辟前路，并为我们带来答案与启迪。",
+              "text": "正在确认身份信息，识别代号「漂泊者」。将向您转交「环木阙」研究室的最高管理权限。愿此物帮助您开辟前路，并为我们带来答案与启迪。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139331_ObtainedShowDescription",
+              "raw": "装备后能够调用稷廷所遗留的驻流仪，暂时减缓附近的时间流速。",
+              "text": "装备后能够调用稷廷所遗留的驻流仪，暂时减缓附近的时间流速。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

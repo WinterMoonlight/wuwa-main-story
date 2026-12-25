@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 92,
+      "title": "神不在的黎明",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 92
+      },
+      "metadata": {
+        "Type": 125
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 92
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_92_Name",
+              "raw": "神不在的黎明",
+              "text": "神不在的黎明",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_92_Descrtption",
+              "raw": "太阳仍将照常升起。",
+              "text": "太阳仍将照常升起。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 125
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_125_TypeDescription",
+              "raw": "黎那汐塔 第二章 暗潮将映的黎明",
+              "text": "黎那汐塔 第二章 暗潮将映的黎明",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

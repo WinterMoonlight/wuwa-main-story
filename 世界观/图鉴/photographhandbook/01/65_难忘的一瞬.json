@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 65,
+      "title": "难忘的一瞬",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 65
+      },
+      "metadata": {
+        "Type": 116
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 65
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_65_Name",
+              "raw": "难忘的一瞬",
+              "text": "难忘的一瞬",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_65_Descrtption",
+              "raw": "名为人生的长路，便是由一个个这样难忘的瞬间砌成。",
+              "text": "名为人生的长路，便是由一个个这样难忘的瞬间砌成。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 116
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_116_TypeDescription",
+              "raw": "活动任务 团团团团转",
+              "text": "活动任务 团团团团转",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

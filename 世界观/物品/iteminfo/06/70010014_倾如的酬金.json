@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010014,
+      "title": "倾如的酬金",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010014
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010014_Name",
+              "raw": "倾如的酬金",
+              "text": "倾如的酬金",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010014_AttributesDescription",
+              "raw": "倾如许以的“重金”。",
+              "text": "倾如许以的“重金”。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010014_BgDescription",
+              "raw": "为了给品雯送上一份便宜、珍贵、又招人爱的礼物，倾如决定以重金请你帮忙。",
+              "text": "为了给品雯送上一份便宜、珍贵、又招人爱的礼物，倾如决定以重金请你帮忙。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010014_ObtainedShowDescription",
+              "raw": "倾如许以的“重金”。",
+              "text": "倾如许以的“重金”。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

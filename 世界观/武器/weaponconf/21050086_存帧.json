@@ -1,0 +1,194 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21050086,
+      "title": "存帧",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21050086
+      },
+      "metadata": {
+        "ItemId": 21050086,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21050086
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21050086_WeaponName",
+              "raw": "存帧",
+              "text": "存帧",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21050086_BgDescription",
+              "raw": "我记得夕阳西斜，温室中的花鸟虫鸣。\n我记得夜深人静，新月下的踽踽独行。\n我是我的定帧，也是我的余像。",
+              "text": "我记得夕阳西斜，温室中的花鸟虫鸣。\n我记得夜深人静，新月下的踽踽独行。\n我是我的定帧，也是我的余像。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21050086_AttributesDescription",
+              "raw": "我记得夕阳西斜，温室中的花鸟虫鸣。\n我记得夜深人静，新月下的踽踽独行。\n我是我的定帧，也是我的余像。",
+              "text": "我记得夕阳西斜，温室中的花鸟虫鸣。\n我记得夜深人静，新月下的踽踽独行。\n我是我的定帧，也是我的余像。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21050086_ObtainedShowDescription",
+              "raw": "我记得夕阳西斜，温室中的花鸟虫鸣。\n我记得夜深人静，新月下的踽踽独行。\n我是我的定帧，也是我的余像。",
+              "text": "我记得夕阳西斜，温室中的花鸟虫鸣。\n我记得夜深人静，新月下的踽踽独行。\n我是我的定帧，也是我的余像。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21050086_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21050086_Desc",
+              "raw": "攻击提升{0}。附加霜渐效应后，自身冷凝伤害加成提升{1}，持续{2}秒；队伍中的角色攻击提升{3}，持续{4}秒，同名效果之间不可叠加。",
+              "text": "攻击提升{0}。附加霜渐效应后，自身冷凝伤害加成提升{1}，持续{2}秒；队伍中的角色攻击提升{3}，持续{4}秒，同名效果之间不可叠加。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 671
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050086_Name",
+              "raw": "光殉",
+              "text": "光殉",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "30%",
+            "12",
+            "24%",
+            "30"
+          ],
+          "rendered": "攻击提升12%。附加霜渐效应后，自身冷凝伤害加成提升30%，持续12秒；队伍中的角色攻击提升24%，持续30秒，同名效果之间不可叠加。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 672
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050086_Name",
+              "raw": "光殉",
+              "text": "光殉",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "37.5%",
+            "12",
+            "30%",
+            "30"
+          ],
+          "rendered": "攻击提升15%。附加霜渐效应后，自身冷凝伤害加成提升37.5%，持续12秒；队伍中的角色攻击提升30%，持续30秒，同名效果之间不可叠加。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 673
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050086_Name",
+              "raw": "光殉",
+              "text": "光殉",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "45%",
+            "12",
+            "36%",
+            "30"
+          ],
+          "rendered": "攻击提升18%。附加霜渐效应后，自身冷凝伤害加成提升45%，持续12秒；队伍中的角色攻击提升36%，持续30秒，同名效果之间不可叠加。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 674
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050086_Name",
+              "raw": "光殉",
+              "text": "光殉",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "52.5%",
+            "12",
+            "42%",
+            "30"
+          ],
+          "rendered": "攻击提升21%。附加霜渐效应后，自身冷凝伤害加成提升52.5%，持续12秒；队伍中的角色攻击提升42%，持续30秒，同名效果之间不可叠加。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 675
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050086_Name",
+              "raw": "光殉",
+              "text": "光殉",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "60%",
+            "12",
+            "48%",
+            "30"
+          ],
+          "rendered": "攻击提升24%。附加霜渐效应后，自身冷凝伤害加成提升60%，持续12秒；队伍中的角色攻击提升48%，持续30秒，同名效果之间不可叠加。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70340007,
+      "title": "清爽型华夫饼",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70340007
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70340007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70340007_Name",
+              "raw": "清爽型华夫饼",
+              "text": "清爽型华夫饼",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70340007_AttributesDescription",
+              "raw": "陆·赫斯改良配方后制作的华夫饼，相比于学院流行的版本，更加清爽不甜腻。",
+              "text": "陆·赫斯改良配方后制作的华夫饼，相比于学院流行的版本，更加清爽不甜腻。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70340007_BgDescription",
+              "raw": "制作甜品是他在忙碌之余给自己找到的兴趣。这些点心的制作如同一个个科学实验，需要按部就班地进行，这让他找回了过去的熟悉感；而烹饪本身带有的些许宽松，又让他与鲜活的现实生活接轨。当然，甜品制作并不是完全不会失败。他只是选择把最成功的那一份端到你的面前，与你分享他所感受的生活。",
+              "text": "制作甜品是他在忙碌之余给自己找到的兴趣。这些点心的制作如同一个个科学实验，需要按部就班地进行，这让他找回了过去的熟悉感；而烹饪本身带有的些许宽松，又让他与鲜活的现实生活接轨。当然，甜品制作并不是完全不会失败。他只是选择把最成功的那一份端到你的面前，与你分享他所感受的生活。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

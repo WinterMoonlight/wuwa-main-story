@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131008,
+      "title": "超新星级弹射手",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131008
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131008
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_3.3DanZhu",
+              "raw": "超新星级弹射手",
+              "text": "超新星级弹射手",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetSourcebriefDesc_3.3DanZhu",
+              "raw": "在活动「星弹奇游」中，通过「银河无尽航道」第10关获得。",
+              "text": "在活动「星弹奇游」中，通过「银河无尽航道」第10关获得。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_3.3DanZhu",
+              "raw": "当你的弹珠以不可思议的角度划过天幕时，人们通常会许愿。\n因为那一刻……看起来真的很像一颗小小超新星。",
+              "text": "当你的弹珠以不可思议的角度划过天幕时，人们通常会许愿。\n因为那一刻……看起来真的很像一颗小小超新星。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourceDesc_3.3DanZhu",
+              "raw": "「银河无尽航道」最高挑战关卡达到{0}。",
+              "text": "「银河无尽航道」最高挑战关卡达到{0}。",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

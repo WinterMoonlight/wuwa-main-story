@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002505,
+      "title": "自我引力",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002505
+      },
+      "metadata": {
+        "SkillGroupId": 1505
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002505
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002505_SkillName",
+              "raw": "自我引力",
+              "text": "自我引力",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002505_SkillDescribe",
+              "raw": "队伍中登场角色处于<color=Highlight><te href=850023>星域</te></color>生效范围内时，守岸人共鸣效率提升{0}，若漂泊者处于同一编队中，漂泊者共鸣效率提升{1}。",
+              "text": "队伍中登场角色处于星域生效范围内时，守岸人共鸣效率提升{0}，若漂泊者处于同一编队中，漂泊者共鸣效率提升{1}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002505_SkillResume",
+              "raw": "队伍中登场角色处于<color=Highlight>星域</color>生效范围内时，守岸人共鸣效率提升{0}，若漂泊者处于同一编队中，漂泊者共鸣效率提升{1}。",
+              "text": "队伍中登场角色处于星域生效范围内时，守岸人共鸣效率提升{0}，若漂泊者处于同一编队中，漂泊者共鸣效率提升{1}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002505_SkillDescribe",
+              "raw": "队伍中登场角色处于<color=Highlight><te href=850023>星域</te></color>生效范围内时，守岸人共鸣效率提升{0}，若漂泊者处于同一编队中，漂泊者共鸣效率提升{1}。",
+              "text": "队伍中登场角色处于星域生效范围内时，守岸人共鸣效率提升{0}，若漂泊者处于同一编队中，漂泊者共鸣效率提升{1}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

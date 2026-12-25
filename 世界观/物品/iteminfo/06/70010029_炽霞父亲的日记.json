@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010029,
+      "title": "炽霞父亲的日记",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010029
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010029
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010029_Name",
+              "raw": "炽霞父亲的日记",
+              "text": "炽霞父亲的日记",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010029_AttributesDescription",
+              "raw": "炽霞父亲的日记。",
+              "text": "炽霞父亲的日记。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010029_BgDescription",
+              "raw": "炽霞父亲生前留下的一篇日记，似乎记载着他与某位朋友的谈话内容。",
+              "text": "炽霞父亲生前留下的一篇日记，似乎记载着他与某位朋友的谈话内容。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010029_ObtainedShowDescription",
+              "raw": "炽霞父亲的日记。",
+              "text": "炽霞父亲的日记。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

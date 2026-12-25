@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11100001,
+      "title": "破旧的简笔画",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11100001
+      },
+      "metadata": {
+        "Type": 2011
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11100001
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11100001
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11100001_Title",
+              "raw": "破旧的简笔画",
+              "text": "破旧的简笔画",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11100001_Text",
+              "raw": "一幅关于一家人一起玩耍的画，看上去十分温馨。画的背后写着一句：“我藏了宝藏，在画画的地方！”笔触歪扭、稚嫩，但足够真诚。",
+              "text": "一幅关于一家人一起玩耍的画，看上去十分温馨。画的背后写着一句：“我藏了宝藏，在画画的地方！”笔触歪扭、稚嫩，但足够真诚。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 2011
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11100001_Title",
+              "raw": "破旧的简笔画",
+              "text": "破旧的简笔画",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

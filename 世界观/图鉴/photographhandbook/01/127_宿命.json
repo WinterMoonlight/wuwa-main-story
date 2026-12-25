@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 127,
+      "title": "宿命",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 127
+      },
+      "metadata": {
+        "Type": 136
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 127
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_127_Name",
+              "raw": "宿命",
+              "text": "宿命",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_127_Descrtption",
+              "raw": "她独自行走在那条永不见终点的前路上。",
+              "text": "她独自行走在那条永不见终点的前路上。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 136
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_136_TypeDescription",
+              "raw": "拉海洛 第三章 愿系铃中",
+              "text": "拉海洛 第三章 愿系铃中",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

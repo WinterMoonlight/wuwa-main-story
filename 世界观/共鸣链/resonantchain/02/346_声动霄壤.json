@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 346,
+      "title": "声动霄壤",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 346
+      },
+      "metadata": {
+        "GroupId": 1309,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 346
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_346_NodeName",
+              "raw": "声动霄壤",
+              "text": "声动霄壤",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_346_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>最终战略</color>伤害倍率提升{0}。",
+              "text": "共鸣解放最终战略伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

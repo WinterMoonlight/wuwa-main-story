@@ -1,0 +1,194 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21040066,
+      "title": "昭日译注",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21040066
+      },
+      "metadata": {
+        "ItemId": 21040066,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21040066
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21040066_WeaponName",
+              "raw": "昭日译注",
+              "text": "昭日译注",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21040066_BgDescription",
+              "raw": "所有的阳光照耀着你，于是答案呼之欲出。\n有一些事必须去做，有些事只有你能做到。\n你迈出一步，向着那近日的端点。",
+              "text": "所有的阳光照耀着你，于是答案呼之欲出。\n有一些事必须去做，有些事只有你能做到。\n你迈出一步，向着那近日的端点。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21040066_AttributesDescription",
+              "raw": "所有的阳光照耀着你，于是答案呼之欲出。\n有一些事必须去做，有些事只有你能做到。\n你迈出一步，向着那近日的端点。",
+              "text": "所有的阳光照耀着你，于是答案呼之欲出。\n有一些事必须去做，有些事只有你能做到。\n你迈出一步，向着那近日的端点。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21040066_ObtainedShowDescription",
+              "raw": "所有的阳光照耀着你，于是答案呼之欲出。\n有一些事必须去做，有些事只有你能做到。\n你迈出一步，向着那近日的端点。",
+              "text": "所有的阳光照耀着你，于是答案呼之欲出。\n有一些事必须去做，有些事只有你能做到。\n你迈出一步，向着那近日的端点。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21040066_TypeDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "效果": {
+              "key": "WeaponConf_21040066_Desc",
+              "raw": "攻击提升{0}。施放变奏技能或声骸技能时，声骸技能伤害加深{1}，持续{2}秒。造成声骸技能伤害时，气动伤害无视目标{3}防御，持续{4}秒。",
+              "text": "攻击提升{0}。施放变奏技能或声骸技能时，声骸技能伤害加深{1}，持续{2}秒。造成声骸技能伤害时，气动伤害无视目标{3}防御，持续{4}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 646
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040066_Name",
+              "raw": "近日点",
+              "text": "近日点",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "32%",
+            "15",
+            "10%",
+            "6"
+          ],
+          "rendered": "攻击提升12%。施放变奏技能或声骸技能时，声骸技能伤害加深32%，持续15秒。造成声骸技能伤害时，气动伤害无视目标10%防御，持续6秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 647
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040066_Name",
+              "raw": "近日点",
+              "text": "近日点",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "40%",
+            "15",
+            "12.5%",
+            "6"
+          ],
+          "rendered": "攻击提升15%。施放变奏技能或声骸技能时，声骸技能伤害加深40%，持续15秒。造成声骸技能伤害时，气动伤害无视目标12.5%防御，持续6秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 648
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040066_Name",
+              "raw": "近日点",
+              "text": "近日点",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "48%",
+            "15",
+            "15%",
+            "6"
+          ],
+          "rendered": "攻击提升18%。施放变奏技能或声骸技能时，声骸技能伤害加深48%，持续15秒。造成声骸技能伤害时，气动伤害无视目标15%防御，持续6秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 649
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040066_Name",
+              "raw": "近日点",
+              "text": "近日点",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "56%",
+            "15",
+            "17.5%",
+            "6"
+          ],
+          "rendered": "攻击提升21%。施放变奏技能或声骸技能时，声骸技能伤害加深56%，持续15秒。造成声骸技能伤害时，气动伤害无视目标17.5%防御，持续6秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 650
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040066_Name",
+              "raw": "近日点",
+              "text": "近日点",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "64%",
+            "15",
+            "20%",
+            "6"
+          ],
+          "rendered": "攻击提升24%。施放变奏技能或声骸技能时，声骸技能伤害加深64%，持续15秒。造成声骸技能伤害时，气动伤害无视目标20%防御，持续6秒。"
+        }
+      ]
+    }
+  ]
+}

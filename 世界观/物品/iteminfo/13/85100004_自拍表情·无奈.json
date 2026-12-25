@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 85100004,
+      "title": "自拍表情·无奈",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 85100004
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 85100004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_85100004_Name",
+              "raw": "自拍表情·无奈",
+              "text": "自拍表情·无奈",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_85100003_AttributesDescription",
+              "raw": "自拍表情。可在自拍时，切换漂泊者的表情。",
+              "text": "自拍表情。可在自拍时，切换漂泊者的表情。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_85100004_BgDescription",
+              "raw": "毕竟谁也没办法解决所有麻烦事儿，不是吗？",
+              "text": "毕竟谁也没办法解决所有麻烦事儿，不是吗？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 67
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_67_Name",
+              "raw": "自拍表情",
+              "text": "自拍表情",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

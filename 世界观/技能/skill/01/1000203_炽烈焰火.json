@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000203,
+      "title": "炽烈焰火",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000203
+      },
+      "metadata": {
+        "SkillGroupId": 1202
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000203
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000203_SkillName",
+              "raw": "炽烈焰火",
+              "text": "炽烈焰火",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000203_SkillDescribe",
+              "raw": "体内热流涌现，对附近目标进行快速射击，造成<color=Fire>热熔伤害</color>。",
+              "text": "体内热流涌现，对附近目标进行快速射击，造成热熔伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000203_SkillResume",
+              "raw": "造成<color=Fire>热熔伤害</color>。",
+              "text": "造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000203_SkillDescribe",
+              "raw": "体内热流涌现，对附近目标进行快速射击，造成<color=Fire>热熔伤害</color>。",
+              "text": "体内热流涌现，对附近目标进行快速射击，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

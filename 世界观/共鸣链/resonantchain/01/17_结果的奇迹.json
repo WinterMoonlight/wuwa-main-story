@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 17,
+      "title": "结果的奇迹",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 17
+      },
+      "metadata": {
+        "GroupId": 1503,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 17
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_17_NodeName",
+              "raw": "结果的奇迹",
+              "text": "结果的奇迹",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_17_AttributesDescription",
+              "raw": "治疗生命值低于{0}的角色时，维里奈的治疗效果加成提升{1}。",
+              "text": "治疗生命值低于{0}的角色时，维里奈的治疗效果加成提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

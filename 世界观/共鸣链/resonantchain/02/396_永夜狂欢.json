@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 396,
+      "title": "永夜狂欢",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 396
+      },
+      "metadata": {
+        "GroupId": 1213,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 396
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_396_NodeName",
+              "raw": "永夜狂欢",
+              "text": "永夜狂欢",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_396_AttributesDescription",
+              "raw": "施放延奏技能并使下一个登场的角色获得<color=Highlight>浴血</color>时，该角色全伤害加深{0}，持续{1}秒。切换至其他角色时，该效果提前结束。\n\n安娜施放<color=Highlight>共鸣技能·繁欲烬身</color>时，获得如下效果：{2}秒内，<color=Highlight>普攻·黯月轮舞</color>和<color=Highlight>共鸣技能·妄欲·月蚀</color>造成伤害时，暴击伤害提升{3}，该效果每{4}秒可触发1次。\n每通过施放<color=Highlight>共鸣技能·妄欲·月蚀</color>消耗{5}层<color=Highlight><te href=121303>嗜血</te></color>，使该技能伤害加成额外提升{6}，施放该技能后移除此效果。",
+              "text": "施放延奏技能并使下一个登场的角色获得浴血时，该角色全伤害加深{0}，持续{1}秒。切换至其他角色时，该效果提前结束。\n\n安娜施放共鸣技能·繁欲烬身时，获得如下效果：{2}秒内，普攻·黯月轮舞和共鸣技能·妄欲·月蚀造成伤害时，暴击伤害提升{3}，该效果每{4}秒可触发1次。\n每通过施放共鸣技能·妄欲·月蚀消耗{5}层嗜血，使该技能伤害加成额外提升{6}，施放该技能后移除此效果。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

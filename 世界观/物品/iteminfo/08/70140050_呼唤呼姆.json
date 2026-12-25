@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140050,
+      "title": "呼唤呼姆",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140050
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140050
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140050_Name",
+              "raw": "呼唤呼姆",
+              "text": "呼唤呼姆",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140050_AttributesDescription",
+              "raw": "卡提希娅传授了使用方法的道具，装备到探索工具后，能够在水域附近召唤出贡多拉“呼姆”。（只能在阿维纽林区域使用）",
+              "text": "卡提希娅传授了使用方法的道具，装备到探索工具后，能够在水域附近召唤出贡多拉“呼姆”。（只能在阿维纽林区域使用）",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140050_BgDescription",
+              "raw": "卡提希娅传授了使用方法的道具",
+              "text": "卡提希娅传授了使用方法的道具",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140050_ObtainedShowDescription",
+              "raw": "卡提希娅传授了使用方法的道具，装备到探索工具后，能够在水域附近召唤出贡多拉“呼姆”。（只能在阿维纽林区域使用）",
+              "text": "卡提希娅传授了使用方法的道具，装备到探索工具后，能够在水域附近召唤出贡多拉“呼姆”。（只能在阿维纽林区域使用）",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

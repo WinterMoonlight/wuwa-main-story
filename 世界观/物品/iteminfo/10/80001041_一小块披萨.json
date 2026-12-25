@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001041,
+      "title": "一小块披萨",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001041
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001041
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001041_Name",
+              "raw": "一小块披萨",
+              "text": "一小块披萨",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001041_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者44%普攻伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者44%普攻伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001041_BgDescription",
+              "raw": "从一张无比巨大的披萨上切下的其中一块，芝士满溢，馅多料足，每个孩子都能在上面找到爱吃的一部分，是每隔一个月才能一起享用的美味。\n嬷嬷们曾说，信仰来源于爱，爱产生分享，而分享又将爱回报。",
+              "text": "从一张无比巨大的披萨上切下的其中一块，芝士满溢，馅多料足，每个孩子都能在上面找到爱吃的一部分，是每隔一个月才能一起享用的美味。\n嬷嬷们曾说，信仰来源于爱，爱产生分享，而分享又将爱回报。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001041_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者44%普攻伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者44%普攻伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

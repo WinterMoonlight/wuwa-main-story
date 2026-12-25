@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 75,
+      "title": "下沉，如在梦乡",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 75
+      },
+      "metadata": {
+        "Type": 120
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 75
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_75_Name",
+              "raw": "下沉，如在梦乡",
+              "text": "下沉，如在梦乡",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_75_Descrtption",
+              "raw": "真真假假，虚虚实实，无法宣之于口，一出只能永眠于海底的悲剧。",
+              "text": "真真假假，虚虚实实，无法宣之于口，一出只能永眠于海底的悲剧。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 120
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_120_TypeDescription",
+              "raw": "黎那汐塔 第二章 捕梦于神秘园中",
+              "text": "黎那汐塔 第二章 捕梦于神秘园中",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

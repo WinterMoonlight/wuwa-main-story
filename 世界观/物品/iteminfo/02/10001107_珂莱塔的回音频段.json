@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 10001107,
+      "title": "珂莱塔的回音频段",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 10001107
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 10001107
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_10001107_Name",
+              "raw": "珂莱塔的回音频段",
+              "text": "珂莱塔的回音频段",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_10001107_AttributesDescription",
+              "raw": "用于激活珂莱塔的共鸣链。",
+              "text": "用于激活珂莱塔的共鸣链。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_10001107_BgDescription",
+              "raw": "共鸣者的能力由无数回音频段构成，当回音频段形成完整的共鸣链接后，可获得全面的力量解放。",
+              "text": "共鸣者的能力由无数回音频段构成，当回音频段形成完整的共鸣链接后，可获得全面的力量解放。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_10001107_ObtainedShowDescription",
+              "raw": "用于激活指定共鸣者的共鸣链节点。",
+              "text": "用于激活指定共鸣者的共鸣链节点。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 30
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_30_Name",
+              "raw": "回音频段",
+              "text": "回音频段",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

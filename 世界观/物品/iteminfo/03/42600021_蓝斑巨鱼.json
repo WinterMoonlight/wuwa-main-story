@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42600021,
+      "title": "蓝斑巨鱼",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42600021
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42600021
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42600021_Name",
+              "raw": "蓝斑巨鱼",
+              "text": "蓝斑巨鱼",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42600021_AttributesDescription",
+              "raw": "可用于提高大海的馈赠的谐振等级。",
+              "text": "可用于提高大海的馈赠的谐振等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42600021_BgDescription",
+              "raw": "这条蓝色斑纹的神秘大鱼的眼中仍然闪烁着诡异的光辉，甚至还能通过那光辉听到些许歌声。毫无疑问，它也是大海的馈赠之一。",
+              "text": "这条蓝色斑纹的神秘大鱼的眼中仍然闪烁着诡异的光辉，甚至还能通过那光辉听到些许歌声。毫无疑问，它也是大海的馈赠之一。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42600021_ObtainedShowDescription",
+              "raw": "可用于提高大海的馈赠的谐振等级。",
+              "text": "可用于提高大海的馈赠的谐振等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

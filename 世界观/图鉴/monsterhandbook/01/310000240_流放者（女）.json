@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000240,
+      "title": "流放者（女）",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000240
+      },
+      "metadata": {
+        "MonsterId": 0,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000240
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_310000240_Name",
+              "raw": "流放者（女）",
+              "text": "流放者（女）",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_310000240_Descrtption",
+              "raw": "“流放者”之名意味着不可饶恕的重罪。他们无法进入城镇，只能流离于荒野。虽然大部分流放者只是为过往恶行付出代价，但考虑到并非所有国家的审判都秉持“公正”，蒙冤流放并怀着一腔怒火战斗之人实际也不在少数。",
+              "text": "“流放者”之名意味着不可饶恕的重罪。他们无法进入城镇，只能流离于荒野。虽然大部分流放者只是为过往恶行付出代价，但考虑到并非所有国家的审判都秉持“公正”，蒙冤流放并怀着一腔怒火战斗之人实际也不在少数。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000240
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000240_Name",
+              "raw": "流放者",
+              "text": "流放者",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000240_UndiscoveredDes",
+              "raw": "流窜于野外的普通流放者，多成群行动。",
+              "text": "流窜于野外的普通流放者，多成群行动。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000240_DiscoveredDes",
+              "raw": "流放者团队的非共鸣者。在团队中从事着战斗、巡逻、采集等一系列执行工作。\n对抗比自身强大的对手则唯唯诺诺，对付其他流放者集群反倒显得得心应手。",
+              "text": "流放者团队的非共鸣者。在团队中从事着战斗、巡逻、采集等一系列执行工作。\n对抗比自身强大的对手则唯唯诺诺，对付其他流放者集群反倒显得得心应手。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

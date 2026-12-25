@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 119,
+      "title": "救世主",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 119
+      },
+      "metadata": {
+        "Type": 132
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 119
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_119_Name",
+              "raw": "救世主",
+              "text": "救世主",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_119_Descrtption",
+              "raw": "如果有我能做的事，我就会去做。",
+              "text": "如果有我能做的事，我就会去做。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 132
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_132_TypeDescription",
+              "raw": "罗伊冰原 第三章 远航星",
+              "text": "罗伊冰原 第三章 远航星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

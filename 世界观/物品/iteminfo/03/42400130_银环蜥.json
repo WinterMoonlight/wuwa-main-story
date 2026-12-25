@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42400130,
+      "title": "银环蜥",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42400130
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400130
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400130_Name",
+              "raw": "银环蜥",
+              "text": "银环蜥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400130_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400130_BgDescription",
+              "raw": "肉食性的爬行动物，主要生活在石缝或洞窟等阴暗处，表皮覆盖有革质鳞，全身有黑环和白环相间排列，大多以蚯蚓、蜗牛、昆虫为食。",
+              "text": "肉食性的爬行动物，主要生活在石缝或洞窟等阴暗处，表皮覆盖有革质鳞，全身有黑环和白环相间排列，大多以蚯蚓、蜗牛、昆虫为食。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400130_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

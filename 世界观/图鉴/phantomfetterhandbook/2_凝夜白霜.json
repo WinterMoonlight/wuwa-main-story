@@ -1,0 +1,62 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "合鸣图鉴",
+      "id": 2,
+      "title": "凝夜白霜",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomfetterhandbook",
+        "id": 2
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "合鸣图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomfetterhandbook",
+            "id": 2
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomfetter",
+            "id": 2
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomFetter_1_Name",
+              "raw": "凝夜白霜",
+              "text": "凝夜白霜",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PhantomFetter_2_EffectDefineDescription",
+              "raw": "昂扬激烈，鼓舞士气的和鸣，属于能征服战场的勇士。燃烧的火焰是行进的鼓点，凯旋者足踏烈焰，战意燎原。",
+              "text": "昂扬激烈，鼓舞士气的和鸣，属于能征服战场的勇士。燃烧的火焰是行进的鼓点，凯旋者足踏烈焰，战意燎原。",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "PhantomFetter_2_EffectDescription",
+              "raw": "使用普攻或重击时，冷凝伤害提升10%，该效果可叠加三层，持续15秒",
+              "text": "使用普攻或重击时，冷凝伤害提升10%，该效果可叠加三层，持续15秒",
+              "status": "ok"
+            },
+            "效果简述": {
+              "key": "PhantomFetter_2_SimplyEffectDesc",
+              "raw": "使用普攻或重击时，冷凝伤害提升",
+              "text": "使用普攻或重击时，冷凝伤害提升",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

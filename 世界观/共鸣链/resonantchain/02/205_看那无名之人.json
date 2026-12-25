@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 205,
+      "title": "看那无名之人",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 205
+      },
+      "metadata": {
+        "GroupId": 1207,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 205
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_205_NodeName",
+              "raw": "看那无名之人",
+              "text": "看那无名之人",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_205_AttributesDescription",
+              "raw": "施放共鸣解放<color=Highlight>荣光欢酣于火</color>时，露帕额外回复{0}点协奏能量，暴击提升{1}，持续{2}秒。\n<color=Highlight>狼舞的决意·极</color>免疫打断。",
+              "text": "施放共鸣解放荣光欢酣于火时，露帕额外回复{0}点协奏能量，暴击提升{1}，持续{2}秒。\n狼舞的决意·极免疫打断。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

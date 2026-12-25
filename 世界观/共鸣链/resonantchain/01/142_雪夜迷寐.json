@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 142,
+      "title": "雪夜迷寐",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 142
+      },
+      "metadata": {
+        "GroupId": 1106,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 142
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_142_NodeName",
+              "raw": "雪夜迷寐",
+              "text": "雪夜迷寐",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_142_AttributesDescription",
+              "raw": "每次施放共鸣技能<color=Highlight>匣中问祯</color>时，有{0}概率不进入冷却状态。",
+              "text": "每次施放共鸣技能匣中问祯时，有{0}概率不进入冷却状态。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

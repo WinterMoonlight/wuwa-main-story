@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110538,
+      "title": "煌华归庭",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110538
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110538
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110538_Name",
+              "raw": "煌华归庭",
+              "text": "煌华归庭",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110538_AttributesDescription",
+              "raw": "秋季时雀回苑的背景音乐。",
+              "text": "秋季时雀回苑的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110538_BgDescription",
+              "raw": "改变雀回苑的季节后即可解锁。",
+              "text": "改变雀回苑的季节后即可解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110538_ObtainedShowDescription",
+              "raw": "秋季时雀回苑的背景音乐。改变雀回苑的季节后即可解锁。",
+              "text": "秋季时雀回苑的背景音乐。改变雀回苑的季节后即可解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

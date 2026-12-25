@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 53007,
+      "title": "星火永明",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 53007
+      },
+      "metadata": {
+        "ItemType": 19
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 53007
+          },
+          "fields": {
+            "名称": {
+              "key": "RoleSkin_81011502_TitleName",
+              "raw": "星火永明",
+              "text": "星火永明",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "RoleSkin_AttributesDescription",
+              "raw": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "text": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "RoleSkin_81011502_BgDescription",
+              "raw": "漂泊者过去在星炬学院的着装。黑白色的主题加以金色线条来点缀，将模糊的过去点缀成珍贵的回忆，将即赴的未来点缀得触手可及。",
+              "text": "漂泊者过去在星炬学院的着装。黑白色的主题加以金色线条来点缀，将模糊的过去点缀成珍贵的回忆，将即赴的未来点缀得触手可及。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "RoleSkin_AttributesDescription",
+              "raw": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "text": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "status": "ok"
+            }
+          },
+          "item_type": 19
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 61
+          },
+          "fields": {
+            "分类": {
+              "key": "RoleSkin_TypeDescription",
+              "raw": "角色服饰",
+              "text": "角色服饰",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

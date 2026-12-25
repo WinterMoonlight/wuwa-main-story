@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1,
+      "title": "北落天悬",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1
+      },
+      "metadata": {
+        "GeographyTabType": 1,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyHandBook_1_Name",
+              "raw": "北落天悬",
+              "text": "北落天悬",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "GeographyHandBook1_TypeDescrtption",
+              "raw": "北落野",
+              "text": "北落野",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "GeographyHandBook1_Descrtption",
+              "raw": "「断瓦残垣，惊沙入面。」",
+              "text": "「断瓦残垣，惊沙入面。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

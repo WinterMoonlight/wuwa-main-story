@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80020000,
+      "title": "火锅底料",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80020000
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80020000
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80020000_Name",
+              "raw": "火锅底料",
+              "text": "火锅底料",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80020000_AttributesDescription",
+              "raw": "需要通过美食研究获取的配料。",
+              "text": "需要通过美食研究获取的配料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80020000_BgDescription",
+              "raw": "一种用辣椒、香料、油脂等材料制成的万能调味料。能给几乎所有的食材都带来意想不到的风味。",
+              "text": "一种用辣椒、香料、油脂等材料制成的万能调味料。能给几乎所有的食材都带来意想不到的风味。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80020000_ObtainedShowDescription",
+              "raw": "需要通过美食研究获取的配料。",
+              "text": "需要通过美食研究获取的配料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 25
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_25_Name",
+              "raw": "加工品",
+              "text": "加工品",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

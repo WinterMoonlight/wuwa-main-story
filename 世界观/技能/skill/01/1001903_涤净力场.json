@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001903,
+      "title": "涤净力场",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001903
+      },
+      "metadata": {
+        "SkillGroupId": 1405
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001903
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001903_SkillName",
+              "raw": "涤净力场",
+              "text": "涤净力场",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001903_SkillDescribe",
+              "raw": "制造强力风场，持续将风场范围内的目标牵引至风场中央并造成<color=Wind>气动伤害</color>，风场消失时会炸裂，并对风场范围内的所有目标再造成一次<color=Wind>气动伤害</color>。",
+              "text": "制造强力风场，持续将风场范围内的目标牵引至风场中央并造成气动伤害，风场消失时会炸裂，并对风场范围内的所有目标再造成一次气动伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001903_SkillResume",
+              "raw": "制造强力风场，牵引目标并造成<color=Wind>气动伤害</color>。",
+              "text": "制造强力风场，牵引目标并造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001903_SkillDescribe",
+              "raw": "制造强力风场，持续将风场范围内的目标牵引至风场中央并造成<color=Wind>气动伤害</color>，风场消失时会炸裂，并对风场范围内的所有目标再造成一次<color=Wind>气动伤害</color>。",
+              "text": "制造强力风场，持续将风场范围内的目标牵引至风场中央并造成气动伤害，风场消失时会炸裂，并对风场范围内的所有目标再造成一次气动伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 102,
+      "title": "影响力",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 102
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 102
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_102_Name",
+              "raw": "影响力",
+              "text": "影响力",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "背景": {
+              "key": "ItemInfo_102_BgDescription",
+              "raw": "漂泊者与各个势力之间长久互信的象征，与各个组织形成稳定的友好关系或许能获取更有力的支持。",
+              "text": "漂泊者与各个势力之间长久互信的象征，与各个组织形成稳定的友好关系或许能获取更有力的支持。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 28
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_28_Name",
+              "raw": "影响力",
+              "text": "影响力",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

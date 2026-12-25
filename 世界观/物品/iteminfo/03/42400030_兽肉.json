@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42400030,
+      "title": "兽肉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42400030
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400030
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400030_Name",
+              "raw": "兽肉",
+              "text": "兽肉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400030_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400030_BgDescription",
+              "raw": "从兽类身上取得的肉。肉质紧实，雪花相间，在擅长烹饪者的手中能变成理想的佳肴。",
+              "text": "从兽类身上取得的肉。肉质紧实，雪花相间，在擅长烹饪者的手中能变成理想的佳肴。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400030_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 36000004,
+      "title": "特级密音筒",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 36000004
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 36000004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_36000004_Name",
+              "raw": "特级密音筒",
+              "text": "特级密音筒",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_36000004_AttributesDescription",
+              "raw": "超大型声骸经验道具，可提供5000点经验。",
+              "text": "超大型声骸经验道具，可提供5000点经验。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_36000004_BgDescription",
+              "raw": "收录特殊频率集的筒形存储器，需要将加密转轮旋至正确的位置才能激活。存储有各种极端测试环境下获取的珍贵数据，能让声骸产生脱胎换骨般的质变。",
+              "text": "收录特殊频率集的筒形存储器，需要将加密转轮旋至正确的位置才能激活。存储有各种极端测试环境下获取的珍贵数据，能让声骸产生脱胎换骨般的质变。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_36000004_ObtainedShowDescription",
+              "raw": "超大型声骸经验道具。",
+              "text": "超大型声骸经验道具。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 22
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_22_Name",
+              "raw": "声骸养成材料",
+              "text": "声骸养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

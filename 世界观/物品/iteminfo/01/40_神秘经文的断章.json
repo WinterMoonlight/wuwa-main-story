@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 40,
+      "title": "神秘经文的断章",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 40
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 40
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_40_Name",
+              "raw": "神秘经文的断章",
+              "text": "神秘经文的断章",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_40_AttributesDescription",
+              "raw": "偶然获得的经文断章，用于提升菲比的捕捞技巧。",
+              "text": "偶然获得的经文断章，用于提升菲比的捕捞技巧。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_40_BgDescription",
+              "raw": "在黎乔利群岛海底发现的断章，记录着隐海修会正典中全无记载的经文。只言片语的残片，仿佛响应着大海的呼唤。",
+              "text": "在黎乔利群岛海底发现的断章，记录着隐海修会正典中全无记载的经文。只言片语的残片，仿佛响应着大海的呼唤。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_40_ObtainedShowDescription",
+              "raw": "偶然获得的经文断章，用于提升菲比的捕捞技巧。",
+              "text": "偶然获得的经文断章，用于提升菲比的捕捞技巧。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 121106,
+      "title": "熵变强化",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 121106
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 121106
+          },
+          "fields": {
+            "名称": {
+              "key": "Term121106_Title",
+              "raw": "熵变强化",
+              "text": "熵变强化",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term121106_Desc",
+              "raw": "<size=40><color=Title>熵变强化·布景之形</color></size>\n每秒获得{0}点<color=Highlight>【虚质粒子】</color>。\n获得该效果时，移除<color=Highlight>熵变强化·幻灭之形</color>。\n<size=10></size>\n<size=40><color=Title>熵变强化·幻灭之形</color></size>\n攻击提升{1}。\n获得该效果时，移除<color=Highlight>熵变强化·布景之形</color>。",
+              "text": "熵变强化·布景之形\n每秒获得{0}点【虚质粒子】。\n获得该效果时，移除熵变强化·幻灭之形。\n\n熵变强化·幻灭之形\n攻击提升{1}。\n获得该效果时，移除熵变强化·布景之形。",
+              "status": "ok"
+            }
+          },
+          "term": "熵变强化",
+          "arguments": [
+            "1",
+            "30%"
+          ],
+          "rendered": "熵变强化·布景之形\n每秒获得1点【虚质粒子】。\n获得该效果时，移除熵变强化·幻灭之形。\n\n熵变强化·幻灭之形\n攻击提升30%。\n获得该效果时，移除熵变强化·布景之形。"
+        }
+      ]
+    }
+  ]
+}

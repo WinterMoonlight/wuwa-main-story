@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004907,
+      "title": "黑墙深度",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004907
+      },
+      "metadata": {
+        "SkillGroupId": 1511
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004907
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004907_SkillName",
+              "raw": "黑墙深度",
+              "text": "黑墙深度",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004907_SkillDescribe",
+              "raw": "<size=40><color=Title>云端接口</color></size>\n露西未处于<color=Highlight>算法压缩</color>状态下时，攻击命中目标会获得<color=Highlight>【传输协议】</color>。当<color=Highlight>【传输协议】</color>达到{0}点时，<color=Highlight>共鸣技能·有效载荷</color>和<color=Highlight>共鸣技能·脉冲干扰</color>替换为<color=Highlight>共鸣技能·死锁</color>。\n施放<color=Highlight>共鸣解放·网络行者</color>或<color=Highlight>共鸣解放·暗网深潜</color>后会清空<color=Highlight>【传输协议】</color>进度。\n<size=10></size>\n<size=40><color=Title>算法压缩</color></size>\n施放<color=Highlight>共鸣技能·死锁</color>后露西进入<color=Highlight>算法压缩</color>状态，并获得{1}层<color=Highlight>SQL</color>。<color=Highlight>普攻</color>替换为<color=Highlight>普攻·线程撕裂</color>，<color=Highlight>重击</color>替换为<color=Highlight>重击·单线程</color>。自身<color=Light>衍射伤害</color>加成提升{2}%，持续{3}秒。\n<color=Highlight>算法压缩</color>状态下，再次施放<color=Highlight>共鸣技能·死锁</color>不会重复获得<color=Highlight>SQL</color>和衍射伤害加成效果。\n<color=Highlight>算法压缩</color>状态下，<color=Highlight>普攻·线程撕裂</color>、<color=Highlight>重击·单线程</color>等攻击命中目标时可获得<color=Highlight>【根权限】</color>。当<color=Highlight>【根权限】</color>达到{4}点时，<color=Highlight>重击·单线程</color>替换为<color=Highlight>重击·双线程</color>。施放<color=Highlight>重击·双线程</color>后短时间内点按<color=Highlight>普攻</color>或长按<color=Highlight>普攻</color>将会施放<color=Highlight>重击·多线程</color>。\n施放<color=Highlight>重击·多线程</color>时若自身持有<color=Highlight>SQL</color>，则使本次伤害倍率提升{5}%并移除<color=Highlight>SQL</color>。\n施放<color=Highlight>重击·多线程</color>时若自身未持有<color=Highlight>SQL</color>，则损失{6}%的当前生命值；当露西生命值低于{7}%时，不消耗生命值。\n施放<color=Highlight>重击·多线程</color>后<color=Highlight>共鸣解放·网络行者</color>替换为<color=Highlight>共鸣解放·暗网深潜</color>。\n施放<color=Highlight>共鸣解放·网络行者</color>、<color=Highlight>共鸣解放·暗网深潜</color>后，或施放<color=Highlight>重击·多线程</color>后{8}秒内不施放指定技能，将会退出<color=Highlight>算法压缩</color>状态。指定技能包括：<color=Highlight>常态攻击·靶定线程</color>、<color=Highlight>共鸣技能·协议突破</color>、<color=Highlight>变奏技能·过时幻觉</color>、<color=Highlight>谐度破坏·数据崩解</color>。\n<size=10></size>\n<size=40><color=Title>骇破响应·数据崩解</color></size>\n露西对处于<color=Highlight><te href=151104>【骇破·干涉】</te></color>状态的目标造成<color=Light>衍射伤害</color>并附加<color=Highlight>数据崩解</color>效果。此次伤害为骇破伤害。\n<color=Highlight>数据崩解</color>：当目标攻击造成伤害后触发，停滞目标{9}秒。效果触发后移除数据崩解。\n<size=10></size>\n<size=40><color=Title>【传输协议】获取规则</color></size>\n<color=Highlight>【传输协议】</color>上限{10}点。\n<color=Highlight>普攻</color>、<color=Highlight>重击</color>、<color=Highlight>空中攻击</color>、<color=Highlight>闪避反击</color>造成伤害时，获得<color=Highlight>【传输协议】</color>。\n<color=Highlight>共鸣技能·有效载荷</color>、<color=Highlight>共鸣技能·脉冲干扰</color>造成伤害时，获得<color=Highlight>【传输协议】</color>。\n施放<color=Highlight>变奏技能·过时幻觉</color>后，下一次施放<color=Highlight>共鸣技能·脉冲干扰</color>时额外获得{11}点<color=Highlight>【传输协议】</color>。\n<size=10></size>\n<size=40><color=Title>【根权限】获取规则</color></size>\n<color=Highlight>【根权限】</color>上限{12}点。\n<color=Highlight>普攻·线程撕裂</color>、<color=Highlight>重击·单线程</color>、<color=Highlight>空中攻击·算法压缩</color>、<color=Highlight>闪避反击·算法压缩</color>造成伤害时，获得<color=Highlight>【根权限】</color>。",
+              "text": "云端接口\n露西未处于算法压缩状态下时，攻击命中目标会获得【传输协议】。当【传输协议】达到{0}点时，共鸣技能·有效载荷和共鸣技能·脉冲干扰替换为共鸣技能·死锁。\n施放共鸣解放·网络行者或共鸣解放·暗网深潜后会清空【传输协议】进度。\n\n算法压缩\n施放共鸣技能·死锁后露西进入算法压缩状态，并获得{1}层SQL。普攻替换为普攻·线程撕裂，重击替换为重击·单线程。自身衍射伤害加成提升{2}%，持续{3}秒。\n算法压缩状态下，再次施放共鸣技能·死锁不会重复获得SQL和衍射伤害加成效果。\n算法压缩状态下，普攻·线程撕裂、重击·单线程等攻击命中目标时可获得【根权限】。当【根权限】达到{4}点时，重击·单线程替换为重击·双线程。施放重击·双线程后短时间内点按普攻或长按普攻将会施放重击·多线程。\n施放重击·多线程时若自身持有SQL，则使本次伤害倍率提升{5}%并移除SQL。\n施放重击·多线程时若自身未持有SQL，则损失{6}%的当前生命值；当露西生命值低于{7}%时，不消耗生命值。\n施放重击·多线程后共鸣解放·网络行者替换为共鸣解放·暗网深潜。\n施放共鸣解放·网络行者、共鸣解放·暗网深潜后，或施放重击·多线程后{8}秒内不施放指定技能，将会退出算法压缩状态。指定技能包括：常态攻击·靶定线程、共鸣技能·协议突破、变奏技能·过时幻觉、谐度破坏·数据崩解。\n\n骇破响应·数据崩解\n露西对处于【骇破·干涉】状态的目标造成衍射伤害并附加数据崩解效果。此次伤害为骇破伤害。\n数据崩解：当目标攻击造成伤害后触发，停滞目标{9}秒。效果触发后移除数据崩解。\n\n【传输协议】获取规则\n【传输协议】上限{10}点。\n普攻、重击、空中攻击、闪避反击造成伤害时，获得【传输协议】。\n共鸣技能·有效载荷、共鸣技能·脉冲干扰造成伤害时，获得【传输协议】。\n施放变奏技能·过时幻觉后，下一次施放共鸣技能·脉冲干扰时额外获得{11}点【传输协议】。\n\n【根权限】获取规则\n【根权限】上限{12}点。\n普攻·线程撕裂、重击·单线程、空中攻击·算法压缩、闪避反击·算法压缩造成伤害时，获得【根权限】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004907_SkillResume",
+              "raw": "<size=40><color=Title>云端接口</color></size>\n露西未处于<color=Highlight>算法压缩</color>状态下时，攻击命中目标会获得特殊能量<color=Highlight>【传输协议】</color>。当<color=Highlight>【传输协议】</color>充满时，<color=Highlight>共鸣技能·有效载荷</color>和<color=Highlight>共鸣技能·脉冲干扰</color>替换为<color=Highlight>共鸣技能·死锁</color>。\n<size=10></size>\n<size=40><color=Title>算法压缩</color></size>\n施放<color=Highlight>共鸣技能·死锁</color>后露西进入<color=Highlight>算法压缩</color>状态，并获得{0}层<color=Highlight>SQL</color>。<color=Highlight>普攻</color>替换为<color=Highlight>普攻·线程撕裂</color>，<color=Highlight>重击</color>替换为<color=Highlight>重击·单线程</color>。自身<color=Light>衍射伤害</color>加成提升。\n<color=Highlight>算法压缩</color>状态下，<color=Highlight>普攻·线程撕裂</color>、<color=Highlight>重击·单线程</color>等攻击命中目标会获得特殊能量<color=Highlight>【根权限】</color>。当<color=Highlight>【根权限】</color>充满时，<color=Highlight>重击·单线程</color>替换为<color=Highlight>重击·双线程</color>。施放<color=Highlight>重击·双线程</color>后短时间内点按<color=Highlight>普攻</color>或长按<color=Highlight>普攻</color>可追加施放<color=Highlight>重击·多线程</color>。\n施放<color=Highlight>重击·多线程</color>后<color=Highlight>共鸣解放·网络行者</color>替换为<color=Highlight>共鸣解放·暗网深潜</color>。\n<size=10></size>\n<size=40><color=Title>骇破响应·数据崩解</color></size>\n露西对处于<color=Highlight>【骇破·干涉】</color>状态的目标造成<color=Light>衍射伤害</color>并附加<color=Highlight>数据崩解</color>效果。此次伤害为骇破伤害。\n<color=Highlight>数据崩解</color>：当目标攻击造成伤害后触发，短暂停滞目标。效果触发后移除数据崩解。",
+              "text": "云端接口\n露西未处于算法压缩状态下时，攻击命中目标会获得特殊能量【传输协议】。当【传输协议】充满时，共鸣技能·有效载荷和共鸣技能·脉冲干扰替换为共鸣技能·死锁。\n\n算法压缩\n施放共鸣技能·死锁后露西进入算法压缩状态，并获得{0}层SQL。普攻替换为普攻·线程撕裂，重击替换为重击·单线程。自身衍射伤害加成提升。\n算法压缩状态下，普攻·线程撕裂、重击·单线程等攻击命中目标会获得特殊能量【根权限】。当【根权限】充满时，重击·单线程替换为重击·双线程。施放重击·双线程后短时间内点按普攻或长按普攻可追加施放重击·多线程。\n施放重击·多线程后共鸣解放·网络行者替换为共鸣解放·暗网深潜。\n\n骇破响应·数据崩解\n露西对处于【骇破·干涉】状态的目标造成衍射伤害并附加数据崩解效果。此次伤害为骇破伤害。\n数据崩解：当目标攻击造成伤害后触发，短暂停滞目标。效果触发后移除数据崩解。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004907_SkillDescribe",
+              "raw": "<size=40><color=Title>云端接口</color></size>\n露西未处于<color=Highlight>算法压缩</color>状态下时，攻击命中目标会获得<color=Highlight>【传输协议】</color>。当<color=Highlight>【传输协议】</color>达到{0}点时，<color=Highlight>共鸣技能·有效载荷</color>和<color=Highlight>共鸣技能·脉冲干扰</color>替换为<color=Highlight>共鸣技能·死锁</color>。\n施放<color=Highlight>共鸣解放·网络行者</color>或<color=Highlight>共鸣解放·暗网深潜</color>后会清空<color=Highlight>【传输协议】</color>进度。\n<size=10></size>\n<size=40><color=Title>算法压缩</color></size>\n施放<color=Highlight>共鸣技能·死锁</color>后露西进入<color=Highlight>算法压缩</color>状态，并获得{1}层<color=Highlight>SQL</color>。<color=Highlight>普攻</color>替换为<color=Highlight>普攻·线程撕裂</color>，<color=Highlight>重击</color>替换为<color=Highlight>重击·单线程</color>。自身<color=Light>衍射伤害</color>加成提升{2}%，持续{3}秒。\n<color=Highlight>算法压缩</color>状态下，再次施放<color=Highlight>共鸣技能·死锁</color>不会重复获得<color=Highlight>SQL</color>和衍射伤害加成效果。\n<color=Highlight>算法压缩</color>状态下，<color=Highlight>普攻·线程撕裂</color>、<color=Highlight>重击·单线程</color>等攻击命中目标时可获得<color=Highlight>【根权限】</color>。当<color=Highlight>【根权限】</color>达到{4}点时，<color=Highlight>重击·单线程</color>替换为<color=Highlight>重击·双线程</color>。施放<color=Highlight>重击·双线程</color>后短时间内点按<color=Highlight>普攻</color>或长按<color=Highlight>普攻</color>将会施放<color=Highlight>重击·多线程</color>。\n施放<color=Highlight>重击·多线程</color>时若自身持有<color=Highlight>SQL</color>，则使本次伤害倍率提升{5}%并移除<color=Highlight>SQL</color>。\n施放<color=Highlight>重击·多线程</color>时若自身未持有<color=Highlight>SQL</color>，则损失{6}%的当前生命值；当露西生命值低于{7}%时，不消耗生命值。\n施放<color=Highlight>重击·多线程</color>后<color=Highlight>共鸣解放·网络行者</color>替换为<color=Highlight>共鸣解放·暗网深潜</color>。\n施放<color=Highlight>共鸣解放·网络行者</color>、<color=Highlight>共鸣解放·暗网深潜</color>后，或施放<color=Highlight>重击·多线程</color>后{8}秒内不施放指定技能，将会退出<color=Highlight>算法压缩</color>状态。指定技能包括：<color=Highlight>常态攻击·靶定线程</color>、<color=Highlight>共鸣技能·协议突破</color>、<color=Highlight>变奏技能·过时幻觉</color>、<color=Highlight>谐度破坏·数据崩解</color>。\n<size=10></size>\n<size=40><color=Title>骇破响应·数据崩解</color></size>\n露西对处于<color=Highlight><te href=151104>【骇破·干涉】</te></color>状态的目标造成<color=Light>衍射伤害</color>并附加<color=Highlight>数据崩解</color>效果。此次伤害为骇破伤害。\n<color=Highlight>数据崩解</color>：当目标攻击造成伤害后触发，停滞目标{9}秒。效果触发后移除数据崩解。\n<size=10></size>\n<size=40><color=Title>【传输协议】获取规则</color></size>\n<color=Highlight>【传输协议】</color>上限{10}点。\n<color=Highlight>普攻</color>、<color=Highlight>重击</color>、<color=Highlight>空中攻击</color>、<color=Highlight>闪避反击</color>造成伤害时，获得<color=Highlight>【传输协议】</color>。\n<color=Highlight>共鸣技能·有效载荷</color>、<color=Highlight>共鸣技能·脉冲干扰</color>造成伤害时，获得<color=Highlight>【传输协议】</color>。\n施放<color=Highlight>变奏技能·过时幻觉</color>后，下一次施放<color=Highlight>共鸣技能·脉冲干扰</color>时额外获得{11}点<color=Highlight>【传输协议】</color>。\n<size=10></size>\n<size=40><color=Title>【根权限】获取规则</color></size>\n<color=Highlight>【根权限】</color>上限{12}点。\n<color=Highlight>普攻·线程撕裂</color>、<color=Highlight>重击·单线程</color>、<color=Highlight>空中攻击·算法压缩</color>、<color=Highlight>闪避反击·算法压缩</color>造成伤害时，获得<color=Highlight>【根权限】</color>。",
+              "text": "云端接口\n露西未处于算法压缩状态下时，攻击命中目标会获得【传输协议】。当【传输协议】达到{0}点时，共鸣技能·有效载荷和共鸣技能·脉冲干扰替换为共鸣技能·死锁。\n施放共鸣解放·网络行者或共鸣解放·暗网深潜后会清空【传输协议】进度。\n\n算法压缩\n施放共鸣技能·死锁后露西进入算法压缩状态，并获得{1}层SQL。普攻替换为普攻·线程撕裂，重击替换为重击·单线程。自身衍射伤害加成提升{2}%，持续{3}秒。\n算法压缩状态下，再次施放共鸣技能·死锁不会重复获得SQL和衍射伤害加成效果。\n算法压缩状态下，普攻·线程撕裂、重击·单线程等攻击命中目标时可获得【根权限】。当【根权限】达到{4}点时，重击·单线程替换为重击·双线程。施放重击·双线程后短时间内点按普攻或长按普攻将会施放重击·多线程。\n施放重击·多线程时若自身持有SQL，则使本次伤害倍率提升{5}%并移除SQL。\n施放重击·多线程时若自身未持有SQL，则损失{6}%的当前生命值；当露西生命值低于{7}%时，不消耗生命值。\n施放重击·多线程后共鸣解放·网络行者替换为共鸣解放·暗网深潜。\n施放共鸣解放·网络行者、共鸣解放·暗网深潜后，或施放重击·多线程后{8}秒内不施放指定技能，将会退出算法压缩状态。指定技能包括：常态攻击·靶定线程、共鸣技能·协议突破、变奏技能·过时幻觉、谐度破坏·数据崩解。\n\n骇破响应·数据崩解\n露西对处于【骇破·干涉】状态的目标造成衍射伤害并附加数据崩解效果。此次伤害为骇破伤害。\n数据崩解：当目标攻击造成伤害后触发，停滞目标{9}秒。效果触发后移除数据崩解。\n\n【传输协议】获取规则\n【传输协议】上限{10}点。\n普攻、重击、空中攻击、闪避反击造成伤害时，获得【传输协议】。\n共鸣技能·有效载荷、共鸣技能·脉冲干扰造成伤害时，获得【传输协议】。\n施放变奏技能·过时幻觉后，下一次施放共鸣技能·脉冲干扰时额外获得{11}点【传输协议】。\n\n【根权限】获取规则\n【根权限】上限{12}点。\n普攻·线程撕裂、重击·单线程、空中攻击·算法压缩、闪避反击·算法压缩造成伤害时，获得【根权限】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

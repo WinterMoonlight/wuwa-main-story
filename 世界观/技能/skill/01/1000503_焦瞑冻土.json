@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000503,
+      "title": "焦瞑冻土",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000503
+      },
+      "metadata": {
+        "SkillGroupId": 1102
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000503
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000503_SkillName",
+              "raw": "焦瞑冻土",
+              "text": "焦瞑冻土",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000503_SkillDescribe",
+              "raw": "造成<color=Ice>冷凝伤害</color>，并形成{0}道【<te href=850037>冰川</te>】。",
+              "text": "造成冷凝伤害，并形成{0}道【冰川】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000503_SkillResume",
+              "raw": "造成<color=Ice>冷凝伤害</color>，并形成{0}道【冰川】。",
+              "text": "造成冷凝伤害，并形成{0}道【冰川】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000503_SkillDescribe",
+              "raw": "造成<color=Ice>冷凝伤害</color>，并形成{0}道【<te href=850037>冰川</te>】。",
+              "text": "造成冷凝伤害，并形成{0}道【冰川】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

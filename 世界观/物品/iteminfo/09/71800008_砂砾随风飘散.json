@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71800008,
+      "title": "砂砾随风飘散",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71800008
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71800008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71800005_Name",
+              "raw": "砂砾随风飘散",
+              "text": "砂砾随风飘散",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71800005_AttributesDescription",
+              "raw": "砂砾随风飘散，属于尤迪和狼崽子的秘密也将随之隐入荒野。",
+              "text": "砂砾随风飘散，属于尤迪和狼崽子的秘密也将随之隐入荒野。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71800005_BgDescription",
+              "raw": "做错事的是尤迪，但狼崽子会永远登记在幽灵猎犬佣兵团的失踪人员名单上。",
+              "text": "做错事的是尤迪，但狼崽子会永远登记在幽灵猎犬佣兵团的失踪人员名单上。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71800005_ObtainedShowDescription",
+              "raw": "砂砾随风飘散，属于尤迪和狼崽子的秘密也将随之隐入荒野。",
+              "text": "砂砾随风飘散，属于尤迪和狼崽子的秘密也将随之隐入荒野。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

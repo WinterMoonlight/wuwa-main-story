@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601700,
+      "title": "天使蜃影",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601700
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601700
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601700_Name",
+              "raw": "天使蜃影",
+              "text": "天使蜃影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601700_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601700_BgDescription",
+              "raw": "栖居于浅海的浮游生物，每逢暴雨季便会成群振翼，迎着雨幕飞去。它们的身躯轻盈而透明，宛如一枚枚飘游的棱镜，在雨丝与天光间折射出斑斓的光影。\n传说，透过天使蜃影的身躯，能够看见肉眼不可见的存在——曾有淘金客在它们掠过眼帘之际，恍然瞥见沙海尽处浮现的往日幻景。",
+              "text": "栖居于浅海的浮游生物，每逢暴雨季便会成群振翼，迎着雨幕飞去。它们的身躯轻盈而透明，宛如一枚枚飘游的棱镜，在雨丝与天光间折射出斑斓的光影。\n传说，透过天使蜃影的身躯，能够看见肉眼不可见的存在——曾有淘金客在它们掠过眼帘之际，恍然瞥见沙海尽处浮现的往日幻景。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601700_ObtainedShowDescription",
+              "raw": "栖居于浅海的浮游生物，每逢暴雨季便会成群振翼，迎着雨幕飞去。",
+              "text": "栖居于浅海的浮游生物，每逢暴雨季便会成群振翼，迎着雨幕飞去。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

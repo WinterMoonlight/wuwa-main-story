@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000202,
+      "title": "咻咻斗意",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000202
+      },
+      "metadata": {
+        "SkillGroupId": 1202
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000202
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000202_SkillName",
+              "raw": "咻咻斗意",
+              "text": "咻咻斗意",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000202_SkillDescribe",
+              "raw": "燃起斗志对目标进行高速连射，造成<color=Fire>热熔伤害</color>。\n<size=10> </size>\n<color=Highlight>咻咻斗意</color>初始拥有2次可使用次数。",
+              "text": "燃起斗志对目标进行高速连射，造成热熔伤害。\n \n咻咻斗意初始拥有2次可使用次数。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000202_SkillResume",
+              "raw": "高速连射，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<color=Highlight>咻咻斗意</color>初始拥有2次可使用次数。",
+              "text": "高速连射，造成热熔伤害。\n\n咻咻斗意初始拥有2次可使用次数。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000202_SkillDescribe",
+              "raw": "燃起斗志对目标进行高速连射，造成<color=Fire>热熔伤害</color>。\n<size=10> </size>\n<color=Highlight>咻咻斗意</color>初始拥有2次可使用次数。",
+              "text": "燃起斗志对目标进行高速连射，造成热熔伤害。\n \n咻咻斗意初始拥有2次可使用次数。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

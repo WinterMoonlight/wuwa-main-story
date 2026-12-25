@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 151005,
+      "title": "日髓阵列",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 151005
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 151005
+          },
+          "fields": {
+            "名称": {
+              "key": "Term151005_Title",
+              "raw": "日髓阵列",
+              "text": "日髓阵列",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term151005_Desc",
+              "raw": "<color=Highlight>日髓阵列</color>在{0}秒后会自动爆炸，造成<color=Light>衍射伤害</color>，此伤害为普攻伤害。",
+              "text": "日髓阵列在{0}秒后会自动爆炸，造成衍射伤害，此伤害为普攻伤害。",
+              "status": "ok"
+            }
+          },
+          "term": "日髓阵列",
+          "arguments": [
+            "5"
+          ],
+          "rendered": "日髓阵列在5秒后会自动爆炸，造成衍射伤害，此伤害为普攻伤害。"
+        }
+      ]
+    }
+  ]
+}

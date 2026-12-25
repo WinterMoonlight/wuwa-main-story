@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71300500,
+      "title": "特殊的登青云",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71300500
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71300500
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71300500_Name",
+              "raw": "特殊的登青云",
+              "text": "特殊的登青云",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71300500_AttributesDescription",
+              "raw": "鲙娘与你在野外废弃木制机关中找到的登青云。",
+              "text": "鲙娘与你在野外废弃木制机关中找到的登青云。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71300500_BgDescription",
+              "raw": "生长于狭窄机关缝隙中的登青云，口感独特，是还原「厨仙菜」的必要食材。",
+              "text": "生长于狭窄机关缝隙中的登青云，口感独特，是还原「厨仙菜」的必要食材。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71300500_ObtainedShowDescription",
+              "raw": "鲙娘与你在野外废弃木制机关中找到的登青云。",
+              "text": "鲙娘与你在野外废弃木制机关中找到的登青云。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

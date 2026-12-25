@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139312,
+      "title": "糖果",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139312
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139312
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139307_Name",
+              "raw": "糖果",
+              "text": "糖果",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139307_AttributesDescription",
+              "raw": "今汐给予的信物之四",
+              "text": "今汐给予的信物之四",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139307_BgDescription",
+              "raw": "似乎是一颗糖果，小巧圆润，形同真珠。 包装十分审慎而朴素。",
+              "text": "似乎是一颗糖果，小巧圆润，形同真珠。 包装十分审慎而朴素。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139307_ObtainedShowDescription",
+              "raw": "今汐给予的信物之四",
+              "text": "今汐给予的信物之四",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

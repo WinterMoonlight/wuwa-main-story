@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 334,
+      "title": "红尘杳渺且偕行",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 334
+      },
+      "metadata": {
+        "GroupId": 1413,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 334
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_334_NodeName",
+              "raw": "红尘杳渺且偕行",
+              "text": "红尘杳渺且偕行",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_334_AttributesDescription",
+              "raw": "队伍中的角色附加<color=Highlight><te href=100003>【集谐·偏移】</te></color>后，该角色攻击提升{0}，持续{1}秒。",
+              "text": "队伍中的角色附加【集谐·偏移】后，该角色攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

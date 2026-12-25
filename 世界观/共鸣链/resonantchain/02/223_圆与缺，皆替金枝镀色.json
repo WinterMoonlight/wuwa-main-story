@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 223,
+      "title": "圆与缺，皆替金枝镀色",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 223
+      },
+      "metadata": {
+        "GroupId": 1410,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 223
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_223_NodeName",
+              "raw": "圆与缺，皆替金枝镀色",
+              "text": "圆与缺，皆替金枝镀色",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_223_AttributesDescription",
+              "raw": "尤诺处于<color=Highlight><te href=141001>月相流转</te></color>状态时，攻击提升{0}。\n尤诺处于<color=Highlight>满月领域</color>中时，自身每秒额外回复{1}点共鸣能量。\n<color=Highlight>共鸣技能·越限的弦引</color>和<color=Highlight>重击·至臻的完满</color>免疫打断。",
+              "text": "尤诺处于月相流转状态时，攻击提升{0}。\n尤诺处于满月领域中时，自身每秒额外回复{1}点共鸣能量。\n共鸣技能·越限的弦引和重击·至臻的完满免疫打断。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

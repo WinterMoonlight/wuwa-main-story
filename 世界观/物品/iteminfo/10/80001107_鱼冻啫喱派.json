@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001107,
+      "title": "鱼冻啫喱派",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001107
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001107
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001107_Name",
+              "raw": "鱼冻啫喱派",
+              "text": "鱼冻啫喱派",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001107_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者34%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者34%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001107_BgDescription",
+              "raw": "安娜为方便病人吞咽，特意将食物制作得格外细腻。她将鱼肉打散熬煮，根据病人的身体情况加入苹果或是黄桃等软糯易咽、富含营养的水果。如果条件允许，她偶尔还会加一勺蜂蜜提味。\n“感谢罐头，让我们在资源匮乏的前线仍能尝到那丝甘甜。“",
+              "text": "安娜为方便病人吞咽，特意将食物制作得格外细腻。她将鱼肉打散熬煮，根据病人的身体情况加入苹果或是黄桃等软糯易咽、富含营养的水果。如果条件允许，她偶尔还会加一勺蜂蜜提味。\n“感谢罐头，让我们在资源匮乏的前线仍能尝到那丝甘甜。“",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001107_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者34%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者34%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

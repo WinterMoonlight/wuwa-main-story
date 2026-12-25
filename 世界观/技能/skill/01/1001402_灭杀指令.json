@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001402,
+      "title": "灭杀指令",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001402
+      },
+      "metadata": {
+        "SkillGroupId": 1301
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001402
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001402_SkillName",
+              "raw": "灭杀指令",
+              "text": "灭杀指令",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001402_SkillDescribe",
+              "raw": "进行最多3段攻击，造成<color=Thunder>导电伤害</color>。\n若切换至其他角色或者一定时间内没有施放共鸣技能<color=Highlight>灭杀指令</color>，则技能进入冷却状态。 \n共鸣技能<color=Highlight>灭杀指令</color>不会打断普攻段数。",
+              "text": "进行最多3段攻击，造成导电伤害。\n若切换至其他角色或者一定时间内没有施放共鸣技能灭杀指令，则技能进入冷却状态。 \n共鸣技能灭杀指令不会打断普攻段数。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001402_SkillResume",
+              "raw": "进行最多3段攻击，造成<color=Thunder>导电伤害</color>。\n若切换至其他角色或者一定时间内没有施放共鸣技能<color=Highlight>灭杀指令</color>，则技能进入冷却状态。\n共鸣技能<color=Highlight>灭杀指令</color>不会打断普攻段数。",
+              "text": "进行最多3段攻击，造成导电伤害。\n若切换至其他角色或者一定时间内没有施放共鸣技能灭杀指令，则技能进入冷却状态。\n共鸣技能灭杀指令不会打断普攻段数。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001402_SkillDescribe",
+              "raw": "进行最多3段攻击，造成<color=Thunder>导电伤害</color>。\n若切换至其他角色或者一定时间内没有施放共鸣技能<color=Highlight>灭杀指令</color>，则技能进入冷却状态。 \n共鸣技能<color=Highlight>灭杀指令</color>不会打断普攻段数。",
+              "text": "进行最多3段攻击，造成导电伤害。\n若切换至其他角色或者一定时间内没有施放共鸣技能灭杀指令，则技能进入冷却状态。 \n共鸣技能灭杀指令不会打断普攻段数。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

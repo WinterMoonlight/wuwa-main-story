@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43022054,
+      "title": "毁灭的轰燃",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43022054
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43022054
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43022054_Name",
+              "raw": "毁灭的轰燃",
+              "text": "毁灭的轰燃",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020054_AttributesDescription",
+              "raw": "用于使用臂铠的角色的武器突破与技能升级的特级材料。",
+              "text": "用于使用臂铠的角色的武器突破与技能升级的特级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43022054_BgDescription",
+              "raw": "阿德米托炮的光芒骤然绽放，群山失去轮廓，海河蒸起灼热的雾。那天地间升起的蘑菇云，是一座尘埃刻就的墓碑。",
+              "text": "阿德米托炮的光芒骤然绽放，群山失去轮廓，海河蒸起灼热的雾。那天地间升起的蘑菇云，是一座尘埃刻就的墓碑。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020054_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

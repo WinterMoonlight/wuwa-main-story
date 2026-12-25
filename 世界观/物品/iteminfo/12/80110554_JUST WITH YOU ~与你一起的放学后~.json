@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110554,
+      "title": "JUST WITH YOU ~与你一起的放学后~",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110554
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110554
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110554_Name",
+              "raw": "JUST WITH YOU ~与你一起的放学后~",
+              "text": "JUST WITH YOU ~与你一起的放学后~",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110554_AttributesDescription",
+              "raw": "「第二索拉：未名之梦」的开场曲。",
+              "text": "「第二索拉：未名之梦」的开场曲。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110554_BgDescription",
+              "raw": "参与活动「第二索拉：未名之梦」后解锁。",
+              "text": "参与活动「第二索拉：未名之梦」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110554_ObtainedShowDescription",
+              "raw": "「第二索拉：未名之梦」的开场曲。参与活动「第二索拉：未名之梦」后解锁。",
+              "text": "「第二索拉：未名之梦」的开场曲。参与活动「第二索拉：未名之梦」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

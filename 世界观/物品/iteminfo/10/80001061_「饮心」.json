@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001061,
+      "title": "「饮心」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001061
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001061
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001061_Name",
+              "raw": "「饮心」",
+              "text": "「饮心」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001061_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者34%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者34%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001061_BgDescription",
+              "raw": "角斗明星露帕选手代言的能量饮料，仍在七丘火热售卖中。\n清爽，甜度低，多种口味任你选择，冰镇后饮用最佳。\n角斗竞技是她人生最重要的一部分，在未来无数时刻，露帕仍旧会在赛场休息的间隙喝上一口「饮心」。\n由此回忆起在冠军赛上，和搭档并肩而战的欢笑时刻。",
+              "text": "角斗明星露帕选手代言的能量饮料，仍在七丘火热售卖中。\n清爽，甜度低，多种口味任你选择，冰镇后饮用最佳。\n角斗竞技是她人生最重要的一部分，在未来无数时刻，露帕仍旧会在赛场休息的间隙喝上一口「饮心」。\n由此回忆起在冠军赛上，和搭档并肩而战的欢笑时刻。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001061_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者34%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者34%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

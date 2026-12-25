@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130023,
+      "title": "默声裁决",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130023
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130023
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_17",
+              "raw": "默声裁决",
+              "text": "默声裁决",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_17",
+              "raw": "她如箱中千面的人偶，以各种面容穿梭于阴影之地，但握住人偶悬丝的人，一直都是她自己。",
+              "text": "她如箱中千面的人偶，以各种面容穿梭于阴影之地，但握住人偶悬丝的人，一直都是她自己。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_17",
+              "raw": "激活吟霖的全部共鸣链",
+              "text": "激活吟霖的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_17",
+              "raw": "激活吟霖的全部共鸣链",
+              "text": "激活吟霖的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

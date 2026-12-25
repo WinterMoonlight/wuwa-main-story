@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000074,
+      "title": "幻昼骑士",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000074
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000074
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000742
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000230_Name",
+              "raw": "幻昼骑士",
+              "text": "幻昼骑士",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200057
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 200057
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200057_DescriptionEx",
+              "raw": "使用声骸技能，幻形为幻昼骑士，挥剑前冲攻击敌人，造成{0}的衍射伤害。对受「光噪效应」影响的敌人造成的伤害提升{1}。\n技能冷却：{2}秒",
+              "text": "使用声骸技能，幻形为幻昼骑士，挥剑前冲攻击敌人，造成{0}的衍射伤害。对受「光噪效应」影响的敌人造成的伤害提升{1}。\n技能冷却：{2}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200057_SimplyDescription",
+              "raw": "幻形为幻昼骑士前冲攻击敌人，造成衍射伤害，对受「光噪效应」影响的敌人造成更多伤害。",
+              "text": "幻形为幻昼骑士前冲攻击敌人，造成衍射伤害，对受「光噪效应」影响的敌人造成更多伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

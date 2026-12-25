@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005503,
+      "title": "最终战略",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005503
+      },
+      "metadata": {
+        "SkillGroupId": 1309
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005503
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005503_SkillName",
+              "raw": "最终战略",
+              "text": "最终战略",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005503_SkillDescribe",
+              "raw": "发射<color=Highlight>雷殛</color>，造成<color=Thunder>导电伤害</color>。",
+              "text": "发射雷殛，造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005503_SkillResume",
+              "raw": "造成<color=Thunder>导电伤害</color>。",
+              "text": "造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005503_SkillDescribe",
+              "raw": "发射<color=Highlight>雷殛</color>，造成<color=Thunder>导电伤害</color>。",
+              "text": "发射雷殛，造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

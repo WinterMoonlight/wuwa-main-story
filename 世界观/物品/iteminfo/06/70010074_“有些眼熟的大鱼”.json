@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010074,
+      "title": "“有些眼熟的大鱼”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010074
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010074
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010074_Name",
+              "raw": "“有些眼熟的大鱼”",
+              "text": "“有些眼熟的大鱼”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010074_AttributesDescription",
+              "raw": "海钓偶然间获得的大鱼，可以用来替换另一条鱼。",
+              "text": "海钓偶然间获得的大鱼，可以用来替换另一条鱼。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010074_BgDescription",
+              "raw": "这条鱼在收网时自己跳上了船，好像它迫不及待地要被捉住一样，只是这鱼，怎么看起来有些眼熟……",
+              "text": "这条鱼在收网时自己跳上了船，好像它迫不及待地要被捉住一样，只是这鱼，怎么看起来有些眼熟……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010074_ObtainedShowDescription",
+              "raw": "海钓获得的大鱼，可以用来替换另一条鱼。",
+              "text": "海钓获得的大鱼，可以用来替换另一条鱼。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

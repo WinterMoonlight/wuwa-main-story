@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130029,
+      "title": "慧眼览古物",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130029
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130029
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_23",
+              "raw": "慧眼览古物",
+              "text": "慧眼览古物",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_23",
+              "raw": "年纪虽小，但釉瑚的眼睛早已能分辨古物真伪。它们背后承载的岁月之重，唯有交付给理解其价值的人，才能得到珍惜与爱护。",
+              "text": "年纪虽小，但釉瑚的眼睛早已能分辨古物真伪。它们背后承载的岁月之重，唯有交付给理解其价值的人，才能得到珍惜与爱护。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_23",
+              "raw": "激活釉瑚的全部共鸣链",
+              "text": "激活釉瑚的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_23",
+              "raw": "激活釉瑚的全部共鸣链",
+              "text": "激活釉瑚的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

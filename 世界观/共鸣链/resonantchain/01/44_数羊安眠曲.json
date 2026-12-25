@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 44,
+      "title": "数羊安眠曲",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 44
+      },
+      "metadata": {
+        "GroupId": 1203,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 44
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_44_NodeName",
+              "raw": "数羊安眠曲",
+              "text": "数羊安眠曲",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_44_AttributesDescription",
+              "raw": "施放普攻<color=Highlight>咩咩</color>或共鸣技能<color=Highlight>热情欢迎式</color>时，额外回复{0}点共鸣能量，每{1}秒可触发1次。",
+              "text": "施放普攻咩咩或共鸣技能热情欢迎式时，额外回复{0}点共鸣能量，每{1}秒可触发1次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

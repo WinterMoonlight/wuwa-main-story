@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72630005,
+      "title": "凉掉的招牌热狗",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72630005
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72630005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72630005_Name",
+              "raw": "凉掉的招牌热狗",
+              "text": "凉掉的招牌热狗",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72630005_AttributesDescription",
+              "raw": "忘记去取的热狗，到手时已经冷掉，风味大打折扣。",
+              "text": "忘记去取的热狗，到手时已经冷掉，风味大打折扣。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72630005_BgDescription",
+              "raw": "因为忘记取餐而冷掉的热狗。美味的酱汁和面包彻底风干，口感变得难以形容。",
+              "text": "因为忘记取餐而冷掉的热狗。美味的酱汁和面包彻底风干，口感变得难以形容。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72630005_ObtainedShowDescription",
+              "raw": "已经冷掉的热狗，风味大打折扣。",
+              "text": "已经冷掉的热狗，风味大打折扣。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

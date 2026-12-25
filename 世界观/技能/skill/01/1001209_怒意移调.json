@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001209,
+      "title": "怒意移调",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001209
+      },
+      "metadata": {
+        "SkillGroupId": 1204
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001209
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001209_SkillName",
+              "raw": "怒意移调",
+              "text": "怒意移调",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001209_SkillDescribe",
+              "raw": "下一位登场角色重击伤害加深{0}，效果持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "text": "下一位登场角色重击伤害加深{0}，效果持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001209_SkillResume",
+              "raw": "下一位登场角色重击伤害加深{0}，若切换至其他角色则该效果提前结束。",
+              "text": "下一位登场角色重击伤害加深{0}，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001209_MultiSkillDescribe_1.1",
+              "raw": "附近队伍中激活莫特斐延奏技能的角色重击伤害加深{0}，效果持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "text": "附近队伍中激活莫特斐延奏技能的角色重击伤害加深{0}，效果持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

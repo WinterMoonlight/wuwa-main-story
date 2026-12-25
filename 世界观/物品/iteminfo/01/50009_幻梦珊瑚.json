@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50009,
+      "title": "幻梦珊瑚",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50009
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50009
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50009_Name",
+              "raw": "幻梦珊瑚",
+              "text": "幻梦珊瑚",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50009_AttributesDescription",
+              "raw": "可用于在幻梦珊瑚商店内兑换物资。",
+              "text": "可用于在幻梦珊瑚商店内兑换物资。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50009_BgDescription",
+              "raw": "虚妄的幻梦催生出了须臾的枝桠。\n“那是你们相遇的证明。”",
+              "text": "虚妄的幻梦催生出了须臾的枝桠。\n“那是你们相遇的证明。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50009_ObtainedShowDescription",
+              "raw": "可用于在幻梦珊瑚商店内兑换物资。",
+              "text": "可用于在幻梦珊瑚商店内兑换物资。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 18
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_18_Name",
+              "raw": "唤取兑换代币",
+              "text": "唤取兑换代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

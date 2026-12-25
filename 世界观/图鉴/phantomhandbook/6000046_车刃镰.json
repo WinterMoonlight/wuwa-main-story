@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000046,
+      "title": "车刃镰",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000046
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000046
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_6000046_Name",
+              "raw": "车刃镰",
+              "text": "车刃镰",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_6000046_TypeDescrtption",
+              "raw": "残象-人工种",
+              "text": "残象-人工种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_6000046_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_6000046_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_6000046_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_6000046_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【气动伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【气动伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_6000046_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_6000046_Descrtption2",
+              "raw": "召唤车刃镰，进行一次旋转冲击，造成气动伤害，冲击结束后发动挥砍，造成气动伤害。",
+              "text": "召唤车刃镰，进行一次旋转冲击，造成气动伤害，冲击结束后发动挥砍，造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000462
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000130_Name",
+              "raw": "车刃镰",
+              "text": "车刃镰",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200047
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 901
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200047_DescriptionEx",
+              "raw": "使用声骸技能，幻形为车刃镰，发动旋转冲击造成{0}气动伤害，旋转冲击结束后发动挥砍造成{1}气动伤害。\n技能冷却：{2}秒",
+              "text": "使用声骸技能，幻形为车刃镰，发动旋转冲击造成{0}气动伤害，旋转冲击结束后发动挥砍造成{1}气动伤害。\n技能冷却：{2}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200047_SimplyDescription",
+              "raw": "幻形为车刃镰，旋转斩击敌人，造成气动伤害。",
+              "text": "幻形为车刃镰，旋转斩击敌人，造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

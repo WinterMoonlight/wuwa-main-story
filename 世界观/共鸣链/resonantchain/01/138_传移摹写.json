@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 138,
+      "title": "传移摹写",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 138
+      },
+      "metadata": {
+        "GroupId": 1105,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 138
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_138_NodeName",
+              "raw": "传移摹写",
+              "text": "传移摹写",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_138_AttributesDescription",
+              "raw": "施放共鸣技能<color=Highlight>神来之笔</color>或共鸣技能<color=Highlight>极意·神来之笔</color>时，会额外召唤一只<color=Highlight>白鹤</color>，能造成等同于共鸣技能<color=Highlight>神来之笔</color>{0}的伤害，此次伤害为普攻伤害。",
+              "text": "施放共鸣技能神来之笔或共鸣技能极意·神来之笔时，会额外召唤一只白鹤，能造成等同于共鸣技能神来之笔{0}的伤害，此次伤害为普攻伤害。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

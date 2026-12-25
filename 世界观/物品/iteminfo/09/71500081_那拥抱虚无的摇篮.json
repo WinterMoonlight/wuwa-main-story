@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500081,
+      "title": "那拥抱虚无的摇篮",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500081
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500081
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500081_Name",
+              "raw": "那拥抱虚无的摇篮",
+              "text": "那拥抱虚无的摇篮",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500081_AttributesDescription",
+              "raw": "角色为敌人添加异常效应时，额外回复焚烬值，每秒最多触发1次。\n我方冷凝伤害加成和衍射伤害加成提升50%。敌方受到霜渐效应最终伤害提升200%。\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次。",
+              "text": "角色为敌人添加异常效应时，额外回复焚烬值，每秒最多触发1次。\n我方冷凝伤害加成和衍射伤害加成提升50%。敌方受到霜渐效应最终伤害提升200%。\n\n该信物在冥歌海墟中最多使用2次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500081_BgDescription",
+              "raw": "“这是你——最初诞生的地方吗？”\n深邃的，反复的，如同要浸没的，如同要……新生的。",
+              "text": "“这是你——最初诞生的地方吗？”\n深邃的，反复的，如同要浸没的，如同要……新生的。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500081_ObtainedShowDescription",
+              "raw": "角色为敌人添加异常效应时，额外回复焚烬值，每秒最多触发1次。\n我方冷凝伤害加成和衍射伤害加成提升50%。敌方受到霜渐效应最终伤害提升200%。",
+              "text": "角色为敌人添加异常效应时，额外回复焚烬值，每秒最多触发1次。\n我方冷凝伤害加成和衍射伤害加成提升50%。敌方受到霜渐效应最终伤害提升200%。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

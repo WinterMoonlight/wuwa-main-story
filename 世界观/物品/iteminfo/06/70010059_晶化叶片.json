@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010059,
+      "title": "晶化叶片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010059
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010059
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010059_Name",
+              "raw": "晶化叶片",
+              "text": "晶化叶片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010059_AttributesDescription",
+              "raw": "表面完全晶石化的叶片。",
+              "text": "表面完全晶石化的叶片。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010059_BgDescription",
+              "raw": "从古树”龙望“上获得的叶片，表面被硬质的晶体覆盖。话本《石叶泪》正是把这种叶片比作眼泪，作为男女主人公爱情的见证。",
+              "text": "从古树”龙望“上获得的叶片，表面被硬质的晶体覆盖。话本《石叶泪》正是把这种叶片比作眼泪，作为男女主人公爱情的见证。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010059_ObtainedShowDescription",
+              "raw": "表面完全晶石化的叶片。",
+              "text": "表面完全晶石化的叶片。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

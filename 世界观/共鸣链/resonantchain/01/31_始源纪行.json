@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 31,
+      "title": "始源纪行",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 31
+      },
+      "metadata": {
+        "GroupId": 1,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 31
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_31_NodeName",
+              "raw": "始源纪行",
+              "text": "始源纪行",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_31_AttributesDescription",
+              "raw": "施放共鸣技能<color=Highlight>浮声千斩</color>或共鸣技能<color=Highlight>浮声千斩·旋音</color>时，漂泊者的暴击提升{0}，持续{1}秒。",
+              "text": "施放共鸣技能浮声千斩或共鸣技能浮声千斩·旋音时，漂泊者的暴击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

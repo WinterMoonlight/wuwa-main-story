@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050217,
+      "title": "凌跃机偶·二",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050217
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050217
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050217_Name",
+              "raw": "凌跃机偶·二",
+              "text": "凌跃机偶·二",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050217_AttributesDescription",
+              "raw": "组成凌跃机偶的部件之一，集齐三个部件后交给甲大王即可获得奖励。",
+              "text": "组成凌跃机偶的部件之一，集齐三个部件后交给甲大王即可获得奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050217_BgDescription",
+              "raw": "从取偶匣中获得的凌跃机偶部件。\n据甲大王所说，凌跃机偶是机偶兵团中速度最快的战士，它所率领的机动部队在任何地形中都能快速行军。",
+              "text": "从取偶匣中获得的凌跃机偶部件。\n据甲大王所说，凌跃机偶是机偶兵团中速度最快的战士，它所率领的机动部队在任何地形中都能快速行军。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050217_ObtainedShowDescription",
+              "raw": "组成凌跃机偶的部件之一，集齐三个部件后交给甲大王即可获得奖励。",
+              "text": "组成凌跃机偶的部件之一，集齐三个部件后交给甲大王即可获得奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 139,
+      "title": "港边小憩",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 139
+      },
+      "metadata": {
+        "GroupId": 1106,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 139
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_139_NodeName",
+              "raw": "港边小憩",
+              "text": "港边小憩",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_139_AttributesDescription",
+              "raw": "施放<color=Highlight><te href=850045>问祯</te></color>时，釉瑚有{0}概率免疫伤害和受击，持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "text": "施放问祯时，釉瑚有{0}概率免疫伤害和受击，持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

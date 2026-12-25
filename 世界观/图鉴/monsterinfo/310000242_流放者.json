@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人补充资料",
+      "id": 310000242,
+      "title": "流放者",
+      "source": {
+        "file": "db_monster_Info.db",
+        "table": "monsterinfo",
+        "id": 310000242
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "敌人补充资料",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000242
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000242_Name",
+              "raw": "流放者",
+              "text": "流放者",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000242_UndiscoveredDes",
+              "raw": "流窜于野外的普通流放者，多成群行动。",
+              "text": "流窜于野外的普通流放者，多成群行动。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000242_DiscoveredDes",
+              "raw": "流放者团队的非共鸣者。在团队中从事着战斗、巡逻、采集等一系列执行工作。\n对抗比自身强大的对手则唯唯诺诺，对付其他流放者集群反倒显得得心应手。",
+              "text": "流放者团队的非共鸣者。在团队中从事着战斗、巡逻、采集等一系列执行工作。\n对抗比自身强大的对手则唯唯诺诺，对付其他流放者集群反倒显得得心应手。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

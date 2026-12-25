@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 328,
+      "title": "一桁秋山共我吟",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 328
+      },
+      "metadata": {
+        "GroupId": 1110,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 328
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_328_NodeName",
+              "raw": "一桁秋山共我吟",
+              "text": "一桁秋山共我吟",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_328_AttributesDescription",
+              "raw": "<color=Highlight><te href=111001>润物</te></color>和<color=Highlight><te href=111002>春生</te></color>造成的治疗量提升{0}。",
+              "text": "润物和春生造成的治疗量提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

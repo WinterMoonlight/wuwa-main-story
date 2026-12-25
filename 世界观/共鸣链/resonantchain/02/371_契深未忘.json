@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 371,
+      "title": "契深未忘",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 371
+      },
+      "metadata": {
+        "GroupId": 1312,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 371
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_371_NodeName",
+              "raw": "契深未忘",
+              "text": "契深未忘",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_365_AttributesDescription",
+              "raw": "<color=Highlight>共鸣解放·暝伞形·重锁狱瘴</color>的伤害倍率提升{0}。",
+              "text": "共鸣解放·暝伞形·重锁狱瘴的伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

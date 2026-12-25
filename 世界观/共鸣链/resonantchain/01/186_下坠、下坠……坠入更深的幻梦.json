@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 186,
+      "title": "下坠、下坠……坠入更深的幻梦",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 186
+      },
+      "metadata": {
+        "GroupId": 1607,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 186
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_186_NodeName",
+              "raw": "下坠、下坠……坠入更深的幻梦",
+              "text": "下坠、下坠……坠入更深的幻梦",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_186_AttributesDescription",
+              "raw": "普攻<color=Highlight>蛰幻</color>的伤害倍率提升{0}。施放共鸣解放<color=Highlight>陷溺</color>时，坎特蕾拉的伤害无视目标{1}防御，持续{2}秒。\n<color=Highlight><te href=850055>迷梦</te></color>的前1.2秒，目标受到伤害时，若此次伤害没有附加<color=Highlight><te href=850055>迷梦</te></color>，则目标不会触发<color=Highlight>惊醒</color>。",
+              "text": "普攻蛰幻的伤害倍率提升{0}。施放共鸣解放陷溺时，坎特蕾拉的伤害无视目标{1}防御，持续{2}秒。\n迷梦的前1.2秒，目标受到伤害时，若此次伤害没有附加迷梦，则目标不会触发惊醒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

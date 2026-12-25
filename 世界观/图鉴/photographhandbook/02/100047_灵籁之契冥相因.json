@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100047,
+      "title": "灵籁之契冥相因",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100047
+      },
+      "metadata": {
+        "Type": 10800
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100047
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100047_Name",
+              "raw": "灵籁之契冥相因",
+              "text": "灵籁之契冥相因",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100047_Descrtption",
+              "raw": "幕间",
+              "text": "幕间",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10800
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10018_TypeDescription",
+              "raw": "第四章 新生之作，将涌于渊",
+              "text": "第四章 新生之作，将涌于渊",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

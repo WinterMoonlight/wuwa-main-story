@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43021021,
+      "title": "缺损聚燃体",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43021021
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43021021
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43021021_Name",
+              "raw": "缺损聚燃体",
+              "text": "缺损聚燃体",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020021_AttributesDescription",
+              "raw": "用于使用佩枪的角色的武器突破与技能升级的初级材料。",
+              "text": "用于使用佩枪的角色的武器突破与技能升级的初级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43021021_BgDescription",
+              "raw": "形似枪弹的金属，因其奇妙的形态，被冠以聚燃体之名。通常其杂质含量都偏高，需要进行专门的提纯处理。",
+              "text": "形似枪弹的金属，因其奇妙的形态，被冠以聚燃体之名。通常其杂质含量都偏高，需要进行专门的提纯处理。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020021_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601710,
+      "title": "油棘果",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601710
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601710
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601710_Name",
+              "raw": "油棘果",
+              "text": "油棘果",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601710_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601710_BgDescription",
+              "raw": "油棘果被誉为“沙地奶油”，这一美誉源于它独特的油润口感。这种油料果实被采摘并自然熟成后，搭配不同调料，可以组合出近似肉类或奶油的风味。\n起初，它只在布法罗山脉流行，被淘金客们用于佐餐，或榨取油脂。后来，它被联合食品公司发掘，经由柯林奇的电视节目宣传，迅速成为风靡普罗维亚的明星食品。",
+              "text": "油棘果被誉为“沙地奶油”，这一美誉源于它独特的油润口感。这种油料果实被采摘并自然熟成后，搭配不同调料，可以组合出近似肉类或奶油的风味。\n起初，它只在布法罗山脉流行，被淘金客们用于佐餐，或榨取油脂。后来，它被联合食品公司发掘，经由柯林奇的电视节目宣传，迅速成为风靡普罗维亚的明星食品。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601710_ObtainedShowDescription",
+              "raw": "油棘果色泽艳红，有蜡质的叶状苞片，富含油脂，是佐餐的好搭档。",
+              "text": "油棘果色泽艳红，有蜡质的叶状苞片，富含油脂，是佐餐的好搭档。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

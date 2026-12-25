@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42600022,
+      "title": "缚誓之核",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42600022
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42600022
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42600022_Name",
+              "raw": "缚誓之核",
+              "text": "缚誓之核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42600022_AttributesDescription",
+              "raw": "以螺旋状排列的奇异黑石花，可用于提高血誓盟约的谐振等级。",
+              "text": "以螺旋状排列的奇异黑石花，可用于提高血誓盟约的谐振等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42600022_BgDescription",
+              "raw": "这枚形状奇异的黑石花束缚着一颗古老而强大的核心，你从中感受到了熟悉的力量。",
+              "text": "这枚形状奇异的黑石花束缚着一颗古老而强大的核心，你从中感受到了熟悉的力量。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42600022_ObtainedShowDescription",
+              "raw": "以螺旋状排列的奇异黑石花，可用于提高血誓盟约的谐振等级。",
+              "text": "以螺旋状排列的奇异黑石花，可用于提高血誓盟约的谐振等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

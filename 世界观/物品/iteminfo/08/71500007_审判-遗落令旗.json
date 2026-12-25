@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500007,
+      "title": "审判-遗落令旗",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500007
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500007_Name",
+              "raw": "审判-遗落令旗",
+              "text": "审判-遗落令旗",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500007_AttributesDescription",
+              "raw": "角色施放变奏技能后，全队暴击伤害提升40%，持续15秒\n\n该信物在冥歌海墟中不限制使用次数",
+              "text": "角色施放变奏技能后，全队暴击伤害提升40%，持续15秒\n\n该信物在冥歌海墟中不限制使用次数",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500007_BgDescription",
+              "raw": "用来在岛屿间转运囚犯的船只使用的令旗。",
+              "text": "用来在岛屿间转运囚犯的船只使用的令旗。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500007_ObtainedShowDescription",
+              "raw": "角色施放变奏技能后，全队暴击伤害提升40%，持续15秒",
+              "text": "角色施放变奏技能后，全队暴击伤害提升40%，持续15秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "武器图鉴",
+      "id": 21020044,
+      "title": "不归孤军",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "weaponhandbook",
+        "id": 21020044
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "武器图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "weaponhandbook",
+            "id": 21020044
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21020044
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21020044_WeaponName",
+              "raw": "不归孤军",
+              "text": "不归孤军",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21020044_BgDescription",
+              "raw": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "text": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21020044_AttributesDescription",
+              "raw": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "text": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21020044_ObtainedShowDescription",
+              "raw": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "text": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21020044_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21020044_Desc",
+              "raw": "施放变奏技能时，自身攻击提升{0}。持续{1}秒。",
+              "text": "施放变奏技能时，自身攻击提升{0}。持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

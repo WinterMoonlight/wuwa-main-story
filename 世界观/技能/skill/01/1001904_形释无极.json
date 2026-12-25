@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001904,
+      "title": "形释无极",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001904
+      },
+      "metadata": {
+        "SkillGroupId": 1405
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001904
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001904_SkillName",
+              "raw": "形释无极",
+              "text": "形释无极",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001904_SkillDescribe",
+              "raw": "共鸣解放<color=Highlight>涤净力场</color>伤害提升{0}。",
+              "text": "共鸣解放涤净力场伤害提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001904_SkillResume",
+              "raw": "共鸣解放<color=Highlight>涤净力场</color>伤害提升{0}。",
+              "text": "共鸣解放涤净力场伤害提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001904_SkillDescribe",
+              "raw": "共鸣解放<color=Highlight>涤净力场</color>伤害提升{0}。",
+              "text": "共鸣解放涤净力场伤害提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

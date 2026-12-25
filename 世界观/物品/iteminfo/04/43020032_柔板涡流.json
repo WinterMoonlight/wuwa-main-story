@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43020032,
+      "title": "柔板涡流",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43020032
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43020032
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43020032_Name",
+              "raw": "柔板涡流",
+              "text": "柔板涡流",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020032_AttributesDescription",
+              "raw": "用于使用音感仪的角色的武器突破与技能升级的中级材料。",
+              "text": "用于使用音感仪的角色的武器突破与技能升级的中级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43020032_BgDescription",
+              "raw": "具有柔和波形的螺旋体，研究者能够提取其中被封存的声律能量加以利用，却无法对其内容进行任何有效解析。",
+              "text": "具有柔和波形的螺旋体，研究者能够提取其中被封存的声律能量加以利用，却无法对其内容进行任何有效解析。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020032_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

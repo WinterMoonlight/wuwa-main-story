@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006206,
+      "title": "拢伞形·闪裂",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006206
+      },
+      "metadata": {
+        "SkillGroupId": 1312
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006206
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006206_SkillName",
+              "raw": "拢伞形·闪裂",
+              "text": "拢伞形·闪裂",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006206_SkillDescribe",
+              "raw": "攻击目标，造成<color=Thunder>导电伤害</color>，本次伤害视为<color=Highlight>普攻伤害</color>。\n· <color=Highlight>念起</color>状态下，施放该技能时，锁暝进入<color=Highlight>念深</color>状态并清空<color=Highlight>【<te href=131201>妄执</te>】</color>。\n· <color=Highlight>念深</color>状态下，<color=Highlight>变奏技能</color>替换为<color=Highlight>变奏技能·解伞形·碎霆</color>。\n· <color=Highlight>念起</color>状态下，响应同奏时，<color=Highlight>变奏技能</color>替换为<color=Highlight>变奏技能·拢伞形·锁妄念·同奏</color>。\n· <color=Highlight>念深</color>状态下，响应同奏时，<color=Highlight>变奏技能</color>替换为<color=Highlight>变奏技能·解伞形·旋雷破·同奏</color>。\n\n<size=40><color=Title>变奏技能·解伞形·碎霆</color></size>\n造成<color=Thunder>导电伤害</color>，本次伤害视为<color=Highlight>普攻伤害</color>。\n· 施放该技能后一定时间内，短按<color=Highlight>普攻</color>将衔接<color=Highlight>普攻·解伞形·旋雷破第2段</color>。\n\n<size=40><color=Title>变奏技能·拢伞形·锁妄念·同奏</color></size>\n攻击目标，造成<color=Thunder>导电伤害</color>，本次伤害视为<color=Highlight>普攻伤害</color>。\n· 施放该技能时，锁暝进入<color=Highlight>念深</color>状态并清空<color=Highlight>【<te href=131201>妄执</te>】</color>。\n\n<size=40><color=Title>变奏技能·解伞形·旋雷破·同奏</color></size>\n攻击目标，造成<color=Thunder>导电伤害</color>，本次伤害视为<color=Highlight>普攻伤害</color>。\n· <color=Highlight>念深</color>状态下，施放<color=Highlight>变奏技能·解伞形·旋雷破·同奏</color>后一定时间内，短按<color=Highlight>普攻</color>将衔接<color=Highlight>普攻·解伞形·旋雷破第2段</color>。",
+              "text": "攻击目标，造成导电伤害，本次伤害视为普攻伤害。\n· 念起状态下，施放该技能时，锁暝进入念深状态并清空【妄执】。\n· 念深状态下，变奏技能替换为变奏技能·解伞形·碎霆。\n· 念起状态下，响应同奏时，变奏技能替换为变奏技能·拢伞形·锁妄念·同奏。\n· 念深状态下，响应同奏时，变奏技能替换为变奏技能·解伞形·旋雷破·同奏。\n\n变奏技能·解伞形·碎霆\n造成导电伤害，本次伤害视为普攻伤害。\n· 施放该技能后一定时间内，短按普攻将衔接普攻·解伞形·旋雷破第2段。\n\n变奏技能·拢伞形·锁妄念·同奏\n攻击目标，造成导电伤害，本次伤害视为普攻伤害。\n· 施放该技能时，锁暝进入念深状态并清空【妄执】。\n\n变奏技能·解伞形·旋雷破·同奏\n攻击目标，造成导电伤害，本次伤害视为普攻伤害。\n· 念深状态下，施放变奏技能·解伞形·旋雷破·同奏后一定时间内，短按普攻将衔接普攻·解伞形·旋雷破第2段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006206_SkillResume",
+              "raw": "造成<color=Thunder>导电伤害</color>。\n· <color=Highlight>念起</color>状态下，施放该技能时，锁暝进入<color=Highlight>念深</color>状态并清空<color=Highlight>【妄执】</color>。\n· <color=Highlight>念深</color>状态下，<color=Highlight>变奏技能</color>替换为<color=Highlight>变奏技能·解伞形·碎霆</color>。\n· <color=Highlight>念起</color>状态下，响应同奏时，<color=Highlight>变奏技能</color>替换为<color=Highlight>变奏技能·拢伞形·锁妄念·同奏</color>。\n· <color=Highlight>念深</color>状态下，响应同奏时，<color=Highlight>变奏技能</color>替换为<color=Highlight>变奏技能·解伞形·旋雷破·同奏</color>。\n\n<size=40><color=Title>变奏技能·解伞形·碎霆</color></size>\n造成<color=Thunder>导电伤害</color>。\n\n<size=40><color=Title>变奏技能·拢伞形·锁妄念·同奏</color></size>\n造成<color=Thunder>导电伤害</color>。\n· 施放该技能时，锁暝进入<color=Highlight>念深</color>状态并清空<color=Highlight>【妄执】</color>。\n\n<size=40><color=Title>变奏技能·解伞形·旋雷破·同奏</color></size>\n造成<color=Thunder>导电伤害</color>。",
+              "text": "造成导电伤害。\n· 念起状态下，施放该技能时，锁暝进入念深状态并清空【妄执】。\n· 念深状态下，变奏技能替换为变奏技能·解伞形·碎霆。\n· 念起状态下，响应同奏时，变奏技能替换为变奏技能·拢伞形·锁妄念·同奏。\n· 念深状态下，响应同奏时，变奏技能替换为变奏技能·解伞形·旋雷破·同奏。\n\n变奏技能·解伞形·碎霆\n造成导电伤害。\n\n变奏技能·拢伞形·锁妄念·同奏\n造成导电伤害。\n· 施放该技能时，锁暝进入念深状态并清空【妄执】。\n\n变奏技能·解伞形·旋雷破·同奏\n造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006206_SkillDescribe",
+              "raw": "攻击目标，造成<color=Thunder>导电伤害</color>，本次伤害视为<color=Highlight>普攻伤害</color>。\n· <color=Highlight>念起</color>状态下，施放该技能时，锁暝进入<color=Highlight>念深</color>状态并清空<color=Highlight>【<te href=131201>妄执</te>】</color>。\n· <color=Highlight>念深</color>状态下，<color=Highlight>变奏技能</color>替换为<color=Highlight>变奏技能·解伞形·碎霆</color>。\n· <color=Highlight>念起</color>状态下，响应同奏时，<color=Highlight>变奏技能</color>替换为<color=Highlight>变奏技能·拢伞形·锁妄念·同奏</color>。\n· <color=Highlight>念深</color>状态下，响应同奏时，<color=Highlight>变奏技能</color>替换为<color=Highlight>变奏技能·解伞形·旋雷破·同奏</color>。\n\n<size=40><color=Title>变奏技能·解伞形·碎霆</color></size>\n造成<color=Thunder>导电伤害</color>，本次伤害视为<color=Highlight>普攻伤害</color>。\n· 施放该技能后一定时间内，短按<color=Highlight>普攻</color>将衔接<color=Highlight>普攻·解伞形·旋雷破第2段</color>。\n\n<size=40><color=Title>变奏技能·拢伞形·锁妄念·同奏</color></size>\n攻击目标，造成<color=Thunder>导电伤害</color>，本次伤害视为<color=Highlight>普攻伤害</color>。\n· 施放该技能时，锁暝进入<color=Highlight>念深</color>状态并清空<color=Highlight>【<te href=131201>妄执</te>】</color>。\n\n<size=40><color=Title>变奏技能·解伞形·旋雷破·同奏</color></size>\n攻击目标，造成<color=Thunder>导电伤害</color>，本次伤害视为<color=Highlight>普攻伤害</color>。\n· <color=Highlight>念深</color>状态下，施放<color=Highlight>变奏技能·解伞形·旋雷破·同奏</color>后一定时间内，短按<color=Highlight>普攻</color>将衔接<color=Highlight>普攻·解伞形·旋雷破第2段</color>。",
+              "text": "攻击目标，造成导电伤害，本次伤害视为普攻伤害。\n· 念起状态下，施放该技能时，锁暝进入念深状态并清空【妄执】。\n· 念深状态下，变奏技能替换为变奏技能·解伞形·碎霆。\n· 念起状态下，响应同奏时，变奏技能替换为变奏技能·拢伞形·锁妄念·同奏。\n· 念深状态下，响应同奏时，变奏技能替换为变奏技能·解伞形·旋雷破·同奏。\n\n变奏技能·解伞形·碎霆\n造成导电伤害，本次伤害视为普攻伤害。\n· 施放该技能后一定时间内，短按普攻将衔接普攻·解伞形·旋雷破第2段。\n\n变奏技能·拢伞形·锁妄念·同奏\n攻击目标，造成导电伤害，本次伤害视为普攻伤害。\n· 施放该技能时，锁暝进入念深状态并清空【妄执】。\n\n变奏技能·解伞形·旋雷破·同奏\n攻击目标，造成导电伤害，本次伤害视为普攻伤害。\n· 念深状态下，施放变奏技能·解伞形·旋雷破·同奏后一定时间内，短按普攻将衔接普攻·解伞形·旋雷破第2段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

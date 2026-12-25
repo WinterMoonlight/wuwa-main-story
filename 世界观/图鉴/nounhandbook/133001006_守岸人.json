@@ -1,0 +1,68 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "名词图鉴",
+      "id": 133001006,
+      "title": "守岸人",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "nounhandbook",
+        "id": 133001006
+      },
+      "metadata": {
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "名词图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nounhandbook",
+            "id": 133001006
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 133001006
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_133001006_Title",
+              "raw": "守岸人",
+              "text": "守岸人",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_133001006_Text",
+              "raw": "沉眠于黑海岸地中星河下的生命体，身体构造、生平年龄均不详。\n在泰缇斯系统高度抽象化的代码语言中，「守岸人」这个名字还有着「保守秘密者」的意义，但她仍然选择了「守岸人」作为她的名字，用以守望离开这片海岸的漂泊他乡之人。",
+              "text": "沉眠于黑海岸地中星河下的生命体，身体构造、生平年龄均不详。\n在泰缇斯系统高度抽象化的代码语言中，「守岸人」这个名字还有着「保守秘密者」的意义，但她仍然选择了「守岸人」作为她的名字，用以守望离开这片海岸的漂泊他乡之人。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nountype",
+            "id": 3
+          },
+          "fields": {
+            "分类": {
+              "key": "ChipType_103_TypeDescription",
+              "raw": "黑海岸",
+              "text": "黑海岸",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

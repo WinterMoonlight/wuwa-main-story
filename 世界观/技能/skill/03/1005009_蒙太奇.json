@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005009,
+      "title": "蒙太奇",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005009
+      },
+      "metadata": {
+        "SkillGroupId": 1109
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005009
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005009_SkillName",
+              "raw": "蒙太奇",
+              "text": "蒙太奇",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005009_SkillDescribe",
+              "raw": "处于<color=Highlight>共鸣模态·霜渐</color>时，队伍中登场角色一定范围内的目标受到<color=Highlight>【<te href=850010>霜渐效应</te>】</color>的伤害加深{0}，持续{1}秒。\n洛瑟菈切换模态时，该效果提前结束。\n\n处于<color=Highlight>共鸣模态·声骸</color>时，下一个登场角色声骸技能伤害加深{2}，持续{3}秒。\n切换至其他角色或洛瑟菈切换模态时，该效果提前结束。",
+              "text": "处于共鸣模态·霜渐时，队伍中登场角色一定范围内的目标受到【霜渐效应】的伤害加深{0}，持续{1}秒。\n洛瑟菈切换模态时，该效果提前结束。\n\n处于共鸣模态·声骸时，下一个登场角色声骸技能伤害加深{2}，持续{3}秒。\n切换至其他角色或洛瑟菈切换模态时，该效果提前结束。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005009_SkillResume",
+              "raw": "处于<color=Highlight>共鸣模态·霜渐</color>时，队伍中登场角色一定范围内的目标受到<color=Highlight>【霜渐效应】</color>的伤害加深。\n处于<color=Highlight>共鸣模态·声骸</color>时，下一个登场角色声骸技能伤害加深。",
+              "text": "处于共鸣模态·霜渐时，队伍中登场角色一定范围内的目标受到【霜渐效应】的伤害加深。\n处于共鸣模态·声骸时，下一个登场角色声骸技能伤害加深。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005009_MultiSkillDescribe",
+              "raw": "处于<color=Highlight>共鸣模态·霜渐</color>时，队伍中登场角色一定范围内的目标受到<color=Highlight>【<te href=850010>霜渐效应</te>】</color>的伤害加深{0}，持续{1}秒。\n洛瑟菈切换模态时，该效果提前结束。\n\n处于<color=Highlight>共鸣模态·声骸</color>时，附近队伍中激活洛瑟菈延奏技能的角色声骸技能伤害加深{2}，持续{3}秒。\n切换至其他角色或洛瑟菈切换模态时，该效果提前结束。",
+              "text": "处于共鸣模态·霜渐时，队伍中登场角色一定范围内的目标受到【霜渐效应】的伤害加深{0}，持续{1}秒。\n洛瑟菈切换模态时，该效果提前结束。\n\n处于共鸣模态·声骸时，附近队伍中激活洛瑟菈延奏技能的角色声骸技能伤害加深{2}，持续{3}秒。\n切换至其他角色或洛瑟菈切换模态时，该效果提前结束。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

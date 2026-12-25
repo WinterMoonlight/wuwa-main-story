@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 121013,
+      "title": "聚爆轨迹",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 121013
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 121013
+          },
+          "fields": {
+            "名称": {
+              "key": "Term121013_Title",
+              "raw": "聚爆轨迹",
+              "text": "聚爆轨迹",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term121013_Desc",
+              "raw": "处于<color=Highlight>共鸣模态·聚爆</color>时，共鸣技能<color=Highlight>光翼共奏</color>期间，若目标拥有<color=Highlight>聚爆轨迹</color>，则移除目标的<color=Highlight>聚爆轨迹</color>，并根据<color=Highlight>【聚爆效应】</color>层数上限引爆<color=Highlight>【聚爆效应】</color>，本次引爆不移除<color=Highlight>【聚爆效应】</color>层数。根据目标被移除的<color=Highlight>聚爆轨迹</color>层数，提升本次<color=Highlight>【聚爆效应】</color>对<color=Highlight>【聚爆效应】</color>主目标的伤害倍率，每层提升{0}。",
+              "text": "处于共鸣模态·聚爆时，共鸣技能光翼共奏期间，若目标拥有聚爆轨迹，则移除目标的聚爆轨迹，并根据【聚爆效应】层数上限引爆【聚爆效应】，本次引爆不移除【聚爆效应】层数。根据目标被移除的聚爆轨迹层数，提升本次【聚爆效应】对【聚爆效应】主目标的伤害倍率，每层提升{0}。",
+              "status": "ok"
+            }
+          },
+          "term": "聚爆轨迹",
+          "arguments": [
+            "10%"
+          ],
+          "rendered": "处于共鸣模态·聚爆时，共鸣技能光翼共奏期间，若目标拥有聚爆轨迹，则移除目标的聚爆轨迹，并根据【聚爆效应】层数上限引爆【聚爆效应】，本次引爆不移除【聚爆效应】层数。根据目标被移除的聚爆轨迹层数，提升本次【聚爆效应】对【聚爆效应】主目标的伤害倍率，每层提升10%。"
+        }
+      ]
+    }
+  ]
+}

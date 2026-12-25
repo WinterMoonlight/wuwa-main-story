@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 331,
+      "title": "起若流云聚还散",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 331
+      },
+      "metadata": {
+        "GroupId": 1413,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 331
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_331_NodeName",
+              "raw": "起若流云聚还散",
+              "text": "起若流云聚还散",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_331_AttributesDescription",
+              "raw": "暴击提升{0}。\n<size=10></size>\n<color=Highlight><te href=141308>护体剑光</te></color>层数上限提升至{1}层，施放<color=Highlight>重击·弦剑</color>时，可额外获得{2}层<color=Highlight><te href=141308>护体剑光</te></color>。\n<size=10></size>\n进入战斗后，获得{3}层的<color=Highlight>清邪剑诀</color>。\n<color=Highlight>普攻·弦剑</color>、<color=Highlight>空中攻击·弦剑</color>、<color=Highlight>普攻·昙体仙身</color>造成伤害后，若拥有<color=Highlight>清邪剑诀</color>，将移除<color=Highlight>清邪剑诀</color>，触发<color=Highlight>巨阙灭迹</color>，造成清宵攻击{4}的<color=Wind>气动伤害</color>，本次伤害为普攻伤害，该效果每秒最多触发1次。每移除一层<color=Highlight>清邪剑诀</color>，使目标受到<color=Highlight>巨阙灭迹</color>伤害提升{5}，该效果持续{6}秒。\n<color=Highlight>清邪剑诀</color>层数上限为{7}。",
+              "text": "暴击提升{0}。\n\n护体剑光层数上限提升至{1}层，施放重击·弦剑时，可额外获得{2}层护体剑光。\n\n进入战斗后，获得{3}层的清邪剑诀。\n普攻·弦剑、空中攻击·弦剑、普攻·昙体仙身造成伤害后，若拥有清邪剑诀，将移除清邪剑诀，触发巨阙灭迹，造成清宵攻击{4}的气动伤害，本次伤害为普攻伤害，该效果每秒最多触发1次。每移除一层清邪剑诀，使目标受到巨阙灭迹伤害提升{5}，该效果持续{6}秒。\n清邪剑诀层数上限为{7}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

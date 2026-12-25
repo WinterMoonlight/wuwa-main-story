@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 43010002,
+      "title": "中级共鸣促剂",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 43010002
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 43010002
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_43010002_Title",
+              "raw": "共鸣者经验材料",
+              "text": "共鸣者经验材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43010002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43010002_Name",
+              "raw": "中级共鸣促剂",
+              "text": "中级共鸣促剂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43010002_AttributesDescription",
+              "raw": "可为共鸣者增加3000点经验。",
+              "text": "可为共鸣者增加3000点经验。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43010002_BgDescription",
+              "raw": "能进一步提升频率感知的促剂，在调配过程中改良了原有的成分配比，更适合基础较为巩固的共鸣者。这种促剂几乎实现了性能与成本的完美平衡，除了它一直被使用者诟病的寡淡口感之外毫无缺点。",
+              "text": "能进一步提升频率感知的促剂，在调配过程中改良了原有的成分配比，更适合基础较为巩固的共鸣者。这种促剂几乎实现了性能与成本的完美平衡，除了它一直被使用者诟病的寡淡口感之外毫无缺点。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43010002_ObtainedShowDescription",
+              "raw": "可为共鸣者增加3000点经验。",
+              "text": "可为共鸣者增加3000点经验。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

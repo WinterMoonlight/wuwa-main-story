@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005801,
+      "title": "化弦为剑",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005801
+      },
+      "metadata": {
+        "SkillGroupId": 1413
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005801
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005801_SkillName",
+              "raw": "化弦为剑",
+              "text": "化弦为剑",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005801_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·弦剑</color></size>\n连续短按或按住<color=Highlight>普攻</color>，进行最多4段的连续攻击，造成<color=Wind>气动伤害</color>。\n<color=Highlight>普攻·弦剑第1段</color>、<color=Highlight>普攻·弦剑第4段</color>为<color=Highlight>藏剑式</color>。\n<color=Highlight>普攻·弦剑第2段</color>、<color=Highlight>普攻·弦剑第3段</color>为<color=Highlight>执剑式</color>。\n<size=10></size>\n<size=40><color=Title>重击·弦剑</color></size>\n<color=Highlight>【<te href=141301>琴心</te>】</color>与<color=Highlight>【<te href=141302>剑韵</te>】</color>充满时，解锁<color=Highlight>重击·弦剑</color>。\n长按<color=Highlight>普攻</color>，消耗耐力施放，造成<color=Wind>气动伤害</color>。\n施放该技能，消耗所有<color=Highlight>【<te href=141301>琴心</te>】</color>、<color=Highlight>【<te href=141302>剑韵</te>】</color>，进入<color=Highlight><te href=141303>昙体仙身</te></color>状态。\n<size=10></size>\n<size=40><color=Title>空中攻击·弦剑</color></size>\n连续短按或按住<color=Highlight>普攻</color>，进行最多3段的连续攻击，造成<color=Wind>气动伤害</color>。\n该技能为<color=Highlight>执剑式</color>。\n施放<color=Highlight>空中攻击·弦剑第3段</color>落地后，在一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·弦剑第3段</color>。\n处于空中时，<color=Highlight>共鸣技能</color>替换为<color=Highlight>空中攻击·弦剑第3段</color>。\n<size=10></size>\n<size=40><color=Title>空中下落攻击</color></size>\n处于<color=Highlight><te href=141306>御剑飞行</te></color>状态时，<color=Highlight>跳跃</color>替换为<color=Highlight>空中下落攻击</color>。\n消耗耐力进行空中下落攻击，造成<color=Wind>气动伤害</color>。\n不处于<color=Highlight>昙体仙身</color>状态时，施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·弦剑第3段</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·弦剑</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Wind>气动伤害</color>。\n该技能为<color=Highlight>执剑式</color>。\n施放该技能后在一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·弦剑第4段</color>。\n<size=10></size>\n<size=40><color=Title>御剑疾行</color></size>\n处于空中时，<color=Highlight>闪避</color>替换为<color=Highlight>御剑疾行</color>。",
+              "text": "普攻·弦剑\n连续短按或按住普攻，进行最多4段的连续攻击，造成气动伤害。\n普攻·弦剑第1段、普攻·弦剑第4段为藏剑式。\n普攻·弦剑第2段、普攻·弦剑第3段为执剑式。\n\n重击·弦剑\n【琴心】与【剑韵】充满时，解锁重击·弦剑。\n长按普攻，消耗耐力施放，造成气动伤害。\n施放该技能，消耗所有【琴心】、【剑韵】，进入昙体仙身状态。\n\n空中攻击·弦剑\n连续短按或按住普攻，进行最多3段的连续攻击，造成气动伤害。\n该技能为执剑式。\n施放空中攻击·弦剑第3段落地后，在一定时间内按下普攻，将会施放普攻·弦剑第3段。\n处于空中时，共鸣技能替换为空中攻击·弦剑第3段。\n\n空中下落攻击\n处于御剑飞行状态时，跳跃替换为空中下落攻击。\n消耗耐力进行空中下落攻击，造成气动伤害。\n不处于昙体仙身状态时，施放该技能后在一定时间内短按普攻，将会施放普攻·弦剑第3段。\n\n闪避反击·弦剑\n成功闪避后一定时间内短按普攻，将会攻击目标，造成气动伤害。\n该技能为执剑式。\n施放该技能后在一定时间内按下普攻，将会施放普攻·弦剑第4段。\n\n御剑疾行\n处于空中时，闪避替换为御剑疾行。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005801_SkillResume",
+              "raw": "<size=40><color=Title>普攻·常态</color></size>\n造成<color=Wind>气动伤害</color>，获得<color=Highlight>特殊能量·蓝/特殊能量·绿</color>。",
+              "text": "普攻·常态\n造成气动伤害，获得特殊能量·蓝/特殊能量·绿。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005801_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·弦剑</color></size>\n连续短按或按住<color=Highlight>普攻</color>，进行最多4段的连续攻击，造成<color=Wind>气动伤害</color>。\n<color=Highlight>普攻·弦剑第1段</color>、<color=Highlight>普攻·弦剑第4段</color>为<color=Highlight>藏剑式</color>。\n<color=Highlight>普攻·弦剑第2段</color>、<color=Highlight>普攻·弦剑第3段</color>为<color=Highlight>执剑式</color>。\n<size=10></size>\n<size=40><color=Title>重击·弦剑</color></size>\n<color=Highlight>【<te href=141301>琴心</te>】</color>与<color=Highlight>【<te href=141302>剑韵</te>】</color>充满时，解锁<color=Highlight>重击·弦剑</color>。\n长按<color=Highlight>普攻</color>，消耗耐力施放，造成<color=Wind>气动伤害</color>。\n施放该技能，消耗所有<color=Highlight>【<te href=141301>琴心</te>】</color>、<color=Highlight>【<te href=141302>剑韵</te>】</color>，进入<color=Highlight><te href=141303>昙体仙身</te></color>状态。\n<size=10></size>\n<size=40><color=Title>空中攻击·弦剑</color></size>\n连续短按或按住<color=Highlight>普攻</color>，进行最多3段的连续攻击，造成<color=Wind>气动伤害</color>。\n该技能为<color=Highlight>执剑式</color>。\n施放<color=Highlight>空中攻击·弦剑第3段</color>落地后，在一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·弦剑第3段</color>。\n处于空中时，<color=Highlight>共鸣技能</color>替换为<color=Highlight>空中攻击·弦剑第3段</color>。\n<size=10></size>\n<size=40><color=Title>空中下落攻击</color></size>\n处于<color=Highlight><te href=141306>御剑飞行</te></color>状态时，<color=Highlight>跳跃</color>替换为<color=Highlight>空中下落攻击</color>。\n消耗耐力进行空中下落攻击，造成<color=Wind>气动伤害</color>。\n不处于<color=Highlight>昙体仙身</color>状态时，施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·弦剑第3段</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·弦剑</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Wind>气动伤害</color>。\n该技能为<color=Highlight>执剑式</color>。\n施放该技能后在一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·弦剑第4段</color>。\n<size=10></size>\n<size=40><color=Title>御剑疾行</color></size>\n处于空中时，<color=Highlight>闪避</color>替换为<color=Highlight>御剑疾行</color>。",
+              "text": "普攻·弦剑\n连续短按或按住普攻，进行最多4段的连续攻击，造成气动伤害。\n普攻·弦剑第1段、普攻·弦剑第4段为藏剑式。\n普攻·弦剑第2段、普攻·弦剑第3段为执剑式。\n\n重击·弦剑\n【琴心】与【剑韵】充满时，解锁重击·弦剑。\n长按普攻，消耗耐力施放，造成气动伤害。\n施放该技能，消耗所有【琴心】、【剑韵】，进入昙体仙身状态。\n\n空中攻击·弦剑\n连续短按或按住普攻，进行最多3段的连续攻击，造成气动伤害。\n该技能为执剑式。\n施放空中攻击·弦剑第3段落地后，在一定时间内按下普攻，将会施放普攻·弦剑第3段。\n处于空中时，共鸣技能替换为空中攻击·弦剑第3段。\n\n空中下落攻击\n处于御剑飞行状态时，跳跃替换为空中下落攻击。\n消耗耐力进行空中下落攻击，造成气动伤害。\n不处于昙体仙身状态时，施放该技能后在一定时间内短按普攻，将会施放普攻·弦剑第3段。\n\n闪避反击·弦剑\n成功闪避后一定时间内短按普攻，将会攻击目标，造成气动伤害。\n该技能为执剑式。\n施放该技能后在一定时间内按下普攻，将会施放普攻·弦剑第4段。\n\n御剑疾行\n处于空中时，闪避替换为御剑疾行。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1012,
+      "title": "今夜星光灿烂",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1012
+      },
+      "metadata": {
+        "Type": 1011
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1012
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1012_Name",
+              "raw": "今夜星光灿烂",
+              "text": "今夜星光灿烂",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1012_Descrtption",
+              "raw": "星光洒满整个剧团，照亮了她的眼底。",
+              "text": "星光洒满整个剧团，照亮了她的眼底。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1011
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1011_TypeDescription",
+              "raw": "伴星任务 今夜星光灿烂",
+              "text": "伴星任务 今夜星光灿烂",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

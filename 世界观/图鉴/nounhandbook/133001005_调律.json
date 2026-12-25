@@ -1,0 +1,68 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "名词图鉴",
+      "id": 133001005,
+      "title": "调律",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "nounhandbook",
+        "id": 133001005
+      },
+      "metadata": {
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "名词图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nounhandbook",
+            "id": 133001005
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 133001005
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_133001005_Title",
+              "raw": "调律",
+              "text": "调律",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_133001005_Text",
+              "raw": "调律即调节频率，在索拉里斯，频率是事物的第一判断标准，对频率的调节，也即对事物本质的探究。\n黑海岸通过对星图的调律，实现对悲鸣本质的溯源和解析。\n在黑海岸历史上，只有过一个人被称之为「调律者」。",
+              "text": "调律即调节频率，在索拉里斯，频率是事物的第一判断标准，对频率的调节，也即对事物本质的探究。\n黑海岸通过对星图的调律，实现对悲鸣本质的溯源和解析。\n在黑海岸历史上，只有过一个人被称之为「调律者」。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nountype",
+            "id": 3
+          },
+          "fields": {
+            "分类": {
+              "key": "ChipType_103_TypeDescription",
+              "raw": "黑海岸",
+              "text": "黑海岸",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

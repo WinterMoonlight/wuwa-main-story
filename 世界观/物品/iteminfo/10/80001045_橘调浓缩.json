@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001045,
+      "title": "橘调浓缩",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001045
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001045
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001045_Name",
+              "raw": "橘调浓缩",
+              "text": "橘调浓缩",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001045_AttributesDescription",
+              "raw": "减少队伍中所有共鸣者12%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者12%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001045_BgDescription",
+              "raw": "以一杯带有橘子香气的咖啡唤醒清晨的味蕾，是珂莱塔成为莫塔里的一员后，逐渐养成的习惯。浓缩的咖啡基底混合了柑橘的回甘，这一抹清新中和了苦涩，达成了令人愉悦的平衡。它适合那些将要开启焦灼时刻的人，也适合那些想在焦灼之后享受松弛的人。",
+              "text": "以一杯带有橘子香气的咖啡唤醒清晨的味蕾，是珂莱塔成为莫塔里的一员后，逐渐养成的习惯。浓缩的咖啡基底混合了柑橘的回甘，这一抹清新中和了苦涩，达成了令人愉悦的平衡。它适合那些将要开启焦灼时刻的人，也适合那些想在焦灼之后享受松弛的人。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001045_ObtainedShowDescription",
+              "raw": "减少队伍中所有共鸣者12%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者12%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

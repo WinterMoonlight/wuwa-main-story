@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 10815,
+      "title": "远航的决心",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 10815
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 10815
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_10815_Name",
+              "raw": "远航的决心",
+              "text": "远航的决心",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_10815_AttributesDescription",
+              "raw": "「拉结号」使用的船篷，可提升航速。",
+              "text": "「拉结号」使用的船篷，可提升航速。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_10815_BgDescription",
+              "raw": "随后是远航。追逐，直到世界的尽头。",
+              "text": "随后是远航。追逐，直到世界的尽头。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_10815_ObtainedShowDescription",
+              "raw": "渔船使用的船篷，可以提供出海捕捞时的便利。",
+              "text": "渔船使用的船篷，可以提供出海捕捞时的便利。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

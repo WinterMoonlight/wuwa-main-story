@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131012,
+      "title": "虚域的引航标",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131012
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131012
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Babel_4",
+              "raw": "虚域的引航标",
+              "text": "虚域的引航标",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80131012_AttributesDescription",
+              "raw": "在「虚域危局·象限延展」中所获得的特殊奖励，记录着曾在挑战中达成的最高总负荷等级。",
+              "text": "在「虚域危局·象限延展」中所获得的特殊奖励，记录着曾在挑战中达成的最高总负荷等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_Babel_4",
+              "raw": "万物归零的死局汹涌而至,你却在逆流中擎起星炬,为迷途的后来者照亮前行的方向。",
+              "text": "万物归零的死局汹涌而至,你却在逆流中擎起星炬,为迷途的后来者照亮前行的方向。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80131012_AttributesDescription",
+              "raw": "在「虚域危局·象限延展」中所获得的特殊奖励，记录着曾在挑战中达成的最高总负荷等级。",
+              "text": "在「虚域危局·象限延展」中所获得的特殊奖励，记录着曾在挑战中达成的最高总负荷等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

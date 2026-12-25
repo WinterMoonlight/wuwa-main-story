@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72010042,
+      "title": "拉海洛地区赛积分",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72010042
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72010042
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72010042_Name",
+              "raw": "拉海洛地区赛积分",
+              "text": "拉海洛地区赛积分",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72010042_AttributesDescription",
+              "raw": "在《荣耀之丘》拉海洛地区赛挑战中，通过击败对手获得的积分。能够用于提升地区排名。",
+              "text": "在《荣耀之丘》拉海洛地区赛挑战中，通过击败对手获得的积分。能够用于提升地区排名。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72010042_BgDescription",
+              "raw": "《荣耀之丘》在拉海洛的受欢迎程度远远超过了富里乌斯的预想。为了成为地区赛冠军，许多获得参赛资格的选手云集于此。而积分也就随之成为了他们争夺的目标。",
+              "text": "《荣耀之丘》在拉海洛的受欢迎程度远远超过了富里乌斯的预想。为了成为地区赛冠军，许多获得参赛资格的选手云集于此。而积分也就随之成为了他们争夺的目标。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72010042_ObtainedShowDescription",
+              "raw": "《荣耀之丘》拉海洛地区赛积分。能够用于提升地区排名。",
+              "text": "《荣耀之丘》拉海洛地区赛积分。能够用于提升地区排名。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

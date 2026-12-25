@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 150801,
+      "title": "虚无绞痕",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 150801
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 150801
+          },
+          "fields": {
+            "名称": {
+              "key": "Term150801_Title",
+              "raw": "虚无绞痕",
+              "text": "虚无绞痕",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term150801_Desc",
+              "raw": "拥有<color=Highlight>虚无绞痕</color>的目标受到角色直接造成的伤害时，千咲为目标附加{0}层<color=Highlight>虚湮效应</color>，该效果每{1}秒最多触发1次。",
+              "text": "拥有虚无绞痕的目标受到角色直接造成的伤害时，千咲为目标附加{0}层虚湮效应，该效果每{1}秒最多触发1次。",
+              "status": "ok"
+            }
+          },
+          "term": "虚无绞痕",
+          "arguments": [
+            "1",
+            "2"
+          ],
+          "rendered": "拥有虚无绞痕的目标受到角色直接造成的伤害时，千咲为目标附加1层虚湮效应，该效果每2秒最多触发1次。"
+        }
+      ]
+    }
+  ]
+}

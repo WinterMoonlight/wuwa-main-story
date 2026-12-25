@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000604,
+      "title": "屏息",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000604
+      },
+      "metadata": {
+        "SkillGroupId": 1501
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000604
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000604_SkillName",
+              "raw": "屏息",
+              "text": "屏息",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000604_SkillDescribe",
+              "raw": "普攻<color=Highlight>浮声千斩·回声</color>的伤害提升{0}。",
+              "text": "普攻浮声千斩·回声的伤害提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000604_SkillResume",
+              "raw": "普攻<color=Highlight>浮声千斩·回声</color>的伤害提升{0}。",
+              "text": "普攻浮声千斩·回声的伤害提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000604_SkillDescribe",
+              "raw": "普攻<color=Highlight>浮声千斩·回声</color>的伤害提升{0}。",
+              "text": "普攻浮声千斩·回声的伤害提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

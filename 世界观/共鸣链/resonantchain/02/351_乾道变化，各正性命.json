@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 351,
+      "title": "乾道变化，各正性命",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 351
+      },
+      "metadata": {
+        "GroupId": 1212,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 351
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_351_NodeName",
+              "raw": "乾道变化，各正性命",
+              "text": "乾道变化，各正性命",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_351_AttributesDescription",
+              "raw": "景燃施放<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>时，获得{0}点【<color=Highlight><te href=121201>鬼护</te></color>】。\n<size=10></size>\n景燃施放<color=Highlight>共鸣解放·万鬼同葬</color>后，<color=Highlight><te href=121205>阳变阴合</te></color>替换为<color=Highlight>阴阳交错</color>，持续{1}秒。\n<size=10></size>\n<size=40><color=Title>阴阳交错</color></size>\n景燃基于生命上限获得额外攻击：景燃每{2}点生命上限获得{3}点攻击，上限{4}。",
+              "text": "景燃施放重击·劫魄或重击·踏罡时，获得{0}点【鬼护】。\n\n景燃施放共鸣解放·万鬼同葬后，阳变阴合替换为阴阳交错，持续{1}秒。\n\n阴阳交错\n景燃基于生命上限获得额外攻击：景燃每{2}点生命上限获得{3}点攻击，上限{4}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

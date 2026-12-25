@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71030004,
+      "title": "海床刻痕",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71030004
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71030004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71030004_Name",
+              "raw": "海床刻痕",
+              "text": "海床刻痕",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71030004_AttributesDescription",
+              "raw": "一顶老式的侦探帽，常在经典推理故事中作为主角的象征出现。",
+              "text": "一顶老式的侦探帽，常在经典推理故事中作为主角的象征出现。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71030004_BgDescription",
+              "raw": "“无论来得有多晚，你都是一个侦探。\n存在过的事物就会留下痕迹，所以侦探永远不会停下脚步。”\n故事还远没到最后一案的时刻——集域深处的某人将它托付给你，并衷心期待着那一天的到来。",
+              "text": "“无论来得有多晚，你都是一个侦探。\n存在过的事物就会留下痕迹，所以侦探永远不会停下脚步。”\n故事还远没到最后一案的时刻——集域深处的某人将它托付给你，并衷心期待着那一天的到来。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71030004_ObtainedShowDescription",
+              "raw": "“现在，你是一个侦探了。”",
+              "text": "“现在，你是一个侦探了。”",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

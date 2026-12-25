@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004807,
+      "title": "我要认真了！",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004807
+      },
+      "metadata": {
+        "SkillGroupId": 1308
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004807
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004807_SkillName",
+              "raw": "我要认真了！",
+              "text": "我要认真了！",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004807_SkillDescribe",
+              "raw": "<size=40><color=Title>该用这个了！</color></size>\n丽贝卡施放<color=Highlight>共鸣技能</color>或<color=Highlight>变奏技能</color>可以在<color=Highlight>【<te href=130801>猎手</te>】</color>、<color=Highlight>【<te href=130802>铁胆</te>】</color>模式之间切换：\n·处于<color=Highlight>【<te href=130801>猎手</te>】</color>模式时，丽贝卡暴击伤害提升{0}。\n·处于<color=Highlight>【<te href=130802>铁胆</te>】</color>模式时，丽贝卡造成伤害无视目标{1}防御。\n·丽贝卡初始处于<color=Highlight>【<te href=130801>猎手</te>】</color>模式。\n<size=10></size>\n<size=40><color=Title>骇破·偏移</color></size>\n丽贝卡施放以下技能造成伤害时会对目标附加<color=Highlight><te href=151101>【骇破·偏移】</te></color>，同一技能对同一目标{2}秒内只能触发1次。\n<color=Highlight>变奏技能·呜呼，来发大的！</color>、<color=Highlight>变奏技能·蠢货，有本事来抓我！</color>、<color=Highlight>重击·哒哒哒！·猎手</color>、<color=Highlight>重击·砰砰砰！·铁胆</color>、<color=Highlight>共鸣解放·大烟花！</color>。\n<size=10></size>\n<size=40><color=Title>骇破响应·熔触</color></size>\n丽贝卡对范围内处于<color=Highlight><te href=151104>【骇破·干涉】</te></color>状态的目标造成<color=Thunder>导电伤害</color>，此次伤害为骇破伤害。\n<size=10></size>\n<size=40><color=Title>重击·哒哒哒！·猎手</color></size>\n<color=Highlight>【<te href=130805>狂热</te>】</color>达到{3}点时，<color=Highlight>重击·猎手</color>替换为<color=Highlight>重击·哒哒哒！·猎手</color>。<color=Highlight>长按普攻</color>施放<color=Highlight>重击·哒哒哒！·猎手</color>，消耗所有的<color=Highlight>【<te href=130805>狂热</te>】</color>，牵引周围的目标，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害。\n在施放<color=Highlight>重击·猎手</color>期间，若<color=Highlight>【<te href=130805>狂热</te>】</color>达到{4}点，且此时不处于施放<color=Highlight>战术闪避·猎手</color>期间，可以通过<color=Highlight>松开普攻</color>施放<color=Highlight>重击·哒哒哒！·猎手</color>。\n<size=10></size>\n<size=40><color=Title>重击·砰砰砰！·铁胆</color></size>\n<color=Highlight>【<te href=130805>狂热</te>】</color>达到{5}点时，<color=Highlight>重击·铁胆</color>替换为<color=Highlight>重击·砰砰砰！·铁胆</color>。<color=Highlight>长按普攻</color>施放<color=Highlight>重击·砰砰砰！·铁胆</color>，消耗所有的<color=Highlight>【<te href=130805>狂热</te>】</color>，牵引周围的目标，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害。\n<size=10></size>\n<size=40><color=Title>【狂热】获取规则</color></size>\n<color=Highlight>【<te href=130805>狂热</te>】</color>上限{6}点。\n<color=Highlight>常态攻击</color>造成伤害时，回复<color=Highlight>【<te href=130805>狂热</te>】</color>。\n<color=Highlight>共鸣技能</color>造成伤害时，回复<color=Highlight>【<te href=130805>狂热</te>】</color>。\n施放<color=Highlight>变奏技能·呜呼，来发大的！</color>、<color=Highlight>变奏技能·蠢货，有本事来抓我！</color>并获得<color=Highlight><te href=130804>小孩子才做选择！</te></color>时，回复{7}点。\n<size=10></size>\n<size=40><color=Title>【手感火热】获取规则</color></size>\n<color=Highlight>【<te href=130806>手感火热</te>】</color>上限{8}点。\n随时间持续获得，每秒获得{9}点。\n施放<color=Highlight>重击·哒哒哒！·猎手</color>或<color=Highlight>重击·砰砰砰！·铁胆</color>时回复{10}点。\n<size=10></size>\n<size=40><color=Title>小孩子才做选择！</color></size>\n<color=Highlight>【<te href=130806>手感火热</te>】</color>达到{11}点时，施放<color=Highlight>变奏技能·呜呼，来发大的！</color>、<color=Highlight>变奏技能·蠢货，有本事来抓我！</color>、<color=Highlight>共鸣技能·来发大的！</color>或<color=Highlight>共鸣技能·有本事来抓我！</color>时，获得额外效果，{12}秒内：\n无论处于哪种模式，丽贝卡同时获得<color=Highlight>【<te href=130801>猎手</te>】</color>和<color=Highlight>【<te href=130802>铁胆</te>】</color>模式的属性加成效果。\n此期间无法回复<color=Highlight>【<te href=130806>手感火热</te>】</color>，并且每秒消耗{13}点<color=Highlight>【<te href=130806>手感火热</te>】</color>。",
+              "text": "该用这个了！\n丽贝卡施放共鸣技能或变奏技能可以在【猎手】、【铁胆】模式之间切换：\n·处于【猎手】模式时，丽贝卡暴击伤害提升{0}。\n·处于【铁胆】模式时，丽贝卡造成伤害无视目标{1}防御。\n·丽贝卡初始处于【猎手】模式。\n\n骇破·偏移\n丽贝卡施放以下技能造成伤害时会对目标附加【骇破·偏移】，同一技能对同一目标{2}秒内只能触发1次。\n变奏技能·呜呼，来发大的！、变奏技能·蠢货，有本事来抓我！、重击·哒哒哒！·猎手、重击·砰砰砰！·铁胆、共鸣解放·大烟花！。\n\n骇破响应·熔触\n丽贝卡对范围内处于【骇破·干涉】状态的目标造成导电伤害，此次伤害为骇破伤害。\n\n重击·哒哒哒！·猎手\n【狂热】达到{3}点时，重击·猎手替换为重击·哒哒哒！·猎手。长按普攻施放重击·哒哒哒！·猎手，消耗所有的【狂热】，牵引周围的目标，造成导电伤害，此次伤害为普攻伤害。\n在施放重击·猎手期间，若【狂热】达到{4}点，且此时不处于施放战术闪避·猎手期间，可以通过松开普攻施放重击·哒哒哒！·猎手。\n\n重击·砰砰砰！·铁胆\n【狂热】达到{5}点时，重击·铁胆替换为重击·砰砰砰！·铁胆。长按普攻施放重击·砰砰砰！·铁胆，消耗所有的【狂热】，牵引周围的目标，造成导电伤害，此次伤害为普攻伤害。\n\n【狂热】获取规则\n【狂热】上限{6}点。\n常态攻击造成伤害时，回复【狂热】。\n共鸣技能造成伤害时，回复【狂热】。\n施放变奏技能·呜呼，来发大的！、变奏技能·蠢货，有本事来抓我！并获得小孩子才做选择！时，回复{7}点。\n\n【手感火热】获取规则\n【手感火热】上限{8}点。\n随时间持续获得，每秒获得{9}点。\n施放重击·哒哒哒！·猎手或重击·砰砰砰！·铁胆时回复{10}点。\n\n小孩子才做选择！\n【手感火热】达到{11}点时，施放变奏技能·呜呼，来发大的！、变奏技能·蠢货，有本事来抓我！、共鸣技能·来发大的！或共鸣技能·有本事来抓我！时，获得额外效果，{12}秒内：\n无论处于哪种模式，丽贝卡同时获得【猎手】和【铁胆】模式的属性加成效果。\n此期间无法回复【手感火热】，并且每秒消耗{13}点【手感火热】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004807_SkillResume",
+              "raw": "<color=Highlight>【猎手】</color>和<color=Highlight>【铁胆】</color>有不同的属性加成，<color=Highlight>【猎手】</color>提高暴击伤害，<color=Highlight>【铁胆】</color>提高无视防御。\n<size=10></size>\n<size=40><color=Title>骇破·偏移</color></size>\n丽贝卡施放<color=Highlight>变奏技能</color>、<color=Highlight>强化重击</color>和<color=Highlight>大烟花！</color>会对目标附加<color=Highlight>【骇破·偏移】</color>。\n<size=10></size>\n<size=40><color=Title>骇破响应·熔触</color></size>\n丽贝卡对范围内处于<color=Highlight>【骇破·干涉】</color>状态的目标造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>强化重击</color></size>\n【狂热】能量满后，长按<color=Highlight>普攻</color>施放<color=Highlight>强化重击</color>，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>【狂热】机制</color></size>\n<color=Highlight>常态攻击</color>或<color=Highlight>共鸣技能</color>造成伤害时少量回复，施放<color=Highlight>变奏技能</color>时大量回复。\n<size=10></size>\n<size=40><color=Title>【手感火热】机制</color></size>\n随时间回复，或使用<color=Highlight>强化重击</color>可以获得较多的<color=Highlight>【手感火热】</color>。<color=Highlight>【手感火热】</color>满时，施放<color=Highlight>变奏技能</color>或者<color=Highlight>共鸣技能</color>时，获得<color=Highlight>小孩子才做选择！</color>效果：无论处于哪种模式，丽贝卡同时获得<color=Highlight>【猎手】</color>和<color=Highlight>【铁胆】</color>模式的属性加成效果。",
+              "text": "【猎手】和【铁胆】有不同的属性加成，【猎手】提高暴击伤害，【铁胆】提高无视防御。\n\n骇破·偏移\n丽贝卡施放变奏技能、强化重击和大烟花！会对目标附加【骇破·偏移】。\n\n骇破响应·熔触\n丽贝卡对范围内处于【骇破·干涉】状态的目标造成导电伤害。\n\n强化重击\n【狂热】能量满后，长按普攻施放强化重击，造成导电伤害。\n\n【狂热】机制\n常态攻击或共鸣技能造成伤害时少量回复，施放变奏技能时大量回复。\n\n【手感火热】机制\n随时间回复，或使用强化重击可以获得较多的【手感火热】。【手感火热】满时，施放变奏技能或者共鸣技能时，获得小孩子才做选择！效果：无论处于哪种模式，丽贝卡同时获得【猎手】和【铁胆】模式的属性加成效果。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004807_SkillDescribe",
+              "raw": "<size=40><color=Title>该用这个了！</color></size>\n丽贝卡施放<color=Highlight>共鸣技能</color>或<color=Highlight>变奏技能</color>可以在<color=Highlight>【<te href=130801>猎手</te>】</color>、<color=Highlight>【<te href=130802>铁胆</te>】</color>模式之间切换：\n·处于<color=Highlight>【<te href=130801>猎手</te>】</color>模式时，丽贝卡暴击伤害提升{0}。\n·处于<color=Highlight>【<te href=130802>铁胆</te>】</color>模式时，丽贝卡造成伤害无视目标{1}防御。\n·丽贝卡初始处于<color=Highlight>【<te href=130801>猎手</te>】</color>模式。\n<size=10></size>\n<size=40><color=Title>骇破·偏移</color></size>\n丽贝卡施放以下技能造成伤害时会对目标附加<color=Highlight><te href=151101>【骇破·偏移】</te></color>，同一技能对同一目标{2}秒内只能触发1次。\n<color=Highlight>变奏技能·呜呼，来发大的！</color>、<color=Highlight>变奏技能·蠢货，有本事来抓我！</color>、<color=Highlight>重击·哒哒哒！·猎手</color>、<color=Highlight>重击·砰砰砰！·铁胆</color>、<color=Highlight>共鸣解放·大烟花！</color>。\n<size=10></size>\n<size=40><color=Title>骇破响应·熔触</color></size>\n丽贝卡对范围内处于<color=Highlight><te href=151104>【骇破·干涉】</te></color>状态的目标造成<color=Thunder>导电伤害</color>，此次伤害为骇破伤害。\n<size=10></size>\n<size=40><color=Title>重击·哒哒哒！·猎手</color></size>\n<color=Highlight>【<te href=130805>狂热</te>】</color>达到{3}点时，<color=Highlight>重击·猎手</color>替换为<color=Highlight>重击·哒哒哒！·猎手</color>。<color=Highlight>长按普攻</color>施放<color=Highlight>重击·哒哒哒！·猎手</color>，消耗所有的<color=Highlight>【<te href=130805>狂热</te>】</color>，牵引周围的目标，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害。\n在施放<color=Highlight>重击·猎手</color>期间，若<color=Highlight>【<te href=130805>狂热</te>】</color>达到{4}点，且此时不处于施放<color=Highlight>战术闪避·猎手</color>期间，可以通过<color=Highlight>松开普攻</color>施放<color=Highlight>重击·哒哒哒！·猎手</color>。\n<size=10></size>\n<size=40><color=Title>重击·砰砰砰！·铁胆</color></size>\n<color=Highlight>【<te href=130805>狂热</te>】</color>达到{5}点时，<color=Highlight>重击·铁胆</color>替换为<color=Highlight>重击·砰砰砰！·铁胆</color>。<color=Highlight>长按普攻</color>施放<color=Highlight>重击·砰砰砰！·铁胆</color>，消耗所有的<color=Highlight>【<te href=130805>狂热</te>】</color>，牵引周围的目标，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害。\n<size=10></size>\n<size=40><color=Title>【狂热】获取规则</color></size>\n<color=Highlight>【<te href=130805>狂热</te>】</color>上限{6}点。\n<color=Highlight>常态攻击</color>造成伤害时，回复<color=Highlight>【<te href=130805>狂热</te>】</color>。\n<color=Highlight>共鸣技能</color>造成伤害时，回复<color=Highlight>【<te href=130805>狂热</te>】</color>。\n施放<color=Highlight>变奏技能·呜呼，来发大的！</color>、<color=Highlight>变奏技能·蠢货，有本事来抓我！</color>并获得<color=Highlight><te href=130804>小孩子才做选择！</te></color>时，回复{7}点。\n<size=10></size>\n<size=40><color=Title>【手感火热】获取规则</color></size>\n<color=Highlight>【<te href=130806>手感火热</te>】</color>上限{8}点。\n随时间持续获得，每秒获得{9}点。\n施放<color=Highlight>重击·哒哒哒！·猎手</color>或<color=Highlight>重击·砰砰砰！·铁胆</color>时回复{10}点。\n<size=10></size>\n<size=40><color=Title>小孩子才做选择！</color></size>\n<color=Highlight>【<te href=130806>手感火热</te>】</color>达到{11}点时，施放<color=Highlight>变奏技能·呜呼，来发大的！</color>、<color=Highlight>变奏技能·蠢货，有本事来抓我！</color>、<color=Highlight>共鸣技能·来发大的！</color>或<color=Highlight>共鸣技能·有本事来抓我！</color>时，获得额外效果，{12}秒内：\n无论处于哪种模式，丽贝卡同时获得<color=Highlight>【<te href=130801>猎手</te>】</color>和<color=Highlight>【<te href=130802>铁胆</te>】</color>模式的属性加成效果。\n此期间无法回复<color=Highlight>【<te href=130806>手感火热</te>】</color>，并且每秒消耗{13}点<color=Highlight>【<te href=130806>手感火热</te>】</color>。",
+              "text": "该用这个了！\n丽贝卡施放共鸣技能或变奏技能可以在【猎手】、【铁胆】模式之间切换：\n·处于【猎手】模式时，丽贝卡暴击伤害提升{0}。\n·处于【铁胆】模式时，丽贝卡造成伤害无视目标{1}防御。\n·丽贝卡初始处于【猎手】模式。\n\n骇破·偏移\n丽贝卡施放以下技能造成伤害时会对目标附加【骇破·偏移】，同一技能对同一目标{2}秒内只能触发1次。\n变奏技能·呜呼，来发大的！、变奏技能·蠢货，有本事来抓我！、重击·哒哒哒！·猎手、重击·砰砰砰！·铁胆、共鸣解放·大烟花！。\n\n骇破响应·熔触\n丽贝卡对范围内处于【骇破·干涉】状态的目标造成导电伤害，此次伤害为骇破伤害。\n\n重击·哒哒哒！·猎手\n【狂热】达到{3}点时，重击·猎手替换为重击·哒哒哒！·猎手。长按普攻施放重击·哒哒哒！·猎手，消耗所有的【狂热】，牵引周围的目标，造成导电伤害，此次伤害为普攻伤害。\n在施放重击·猎手期间，若【狂热】达到{4}点，且此时不处于施放战术闪避·猎手期间，可以通过松开普攻施放重击·哒哒哒！·猎手。\n\n重击·砰砰砰！·铁胆\n【狂热】达到{5}点时，重击·铁胆替换为重击·砰砰砰！·铁胆。长按普攻施放重击·砰砰砰！·铁胆，消耗所有的【狂热】，牵引周围的目标，造成导电伤害，此次伤害为普攻伤害。\n\n【狂热】获取规则\n【狂热】上限{6}点。\n常态攻击造成伤害时，回复【狂热】。\n共鸣技能造成伤害时，回复【狂热】。\n施放变奏技能·呜呼，来发大的！、变奏技能·蠢货，有本事来抓我！并获得小孩子才做选择！时，回复{7}点。\n\n【手感火热】获取规则\n【手感火热】上限{8}点。\n随时间持续获得，每秒获得{9}点。\n施放重击·哒哒哒！·猎手或重击·砰砰砰！·铁胆时回复{10}点。\n\n小孩子才做选择！\n【手感火热】达到{11}点时，施放变奏技能·呜呼，来发大的！、变奏技能·蠢货，有本事来抓我！、共鸣技能·来发大的！或共鸣技能·有本事来抓我！时，获得额外效果，{12}秒内：\n无论处于哪种模式，丽贝卡同时获得【猎手】和【铁胆】模式的属性加成效果。\n此期间无法回复【手感火热】，并且每秒消耗{13}点【手感火热】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

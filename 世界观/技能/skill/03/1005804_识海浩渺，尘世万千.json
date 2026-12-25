@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005804,
+      "title": "识海浩渺，尘世万千",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005804
+      },
+      "metadata": {
+        "SkillGroupId": 1413
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005804
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005804_SkillName",
+              "raw": "识海浩渺，尘世万千",
+              "text": "识海浩渺，尘世万千",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005804_SkillDescribe",
+              "raw": "进入战斗时，获得{0}层<color=Highlight>【凝识】</color>。\n<size=10></size>\n队伍中的角色直接造成的伤害击败带有<color=Highlight><te href=141304>心识锁定</te></color>效果的目标后：\n如果清宵没有<color=Highlight>【凝识】</color>效果，则获得<color=Highlight>【凝识】</color>效果，且层数与目标的<color=Highlight><te href=141304>心识锁定</te></color>层数相同。\n如果清宵已有<color=Highlight>【凝识】</color>效果，且目标的<color=Highlight><te href=141304>心识锁定</te></color>层数不小于清宵的<color=Highlight>【凝识】</color>层数，则使清宵的<color=Highlight>【凝识】</color>层数变为与目标的<color=Highlight><te href=141304>心识锁定</te></color>层数相同。\n<size=10></size>\n<size=40><color=Title><color=Highlight>【凝识】</color></color></size>\n队伍中的角色对目标造成伤害后，将附加等同清宵的<color=Highlight>【凝识】</color>层数的<color=Highlight><te href=141304>心识锁定</te></color>，该效果对同一目标只能触发{1}次。\n队伍中的角色施放<color=Highlight><te href=100001>【谐度破坏】</te></color>时，如果目标有<color=Highlight><te href=100003>【集谐·偏移】</te></color>效果，将额外附加{2}层<color=Highlight><te href=100005>【集谐·干涉】</te></color>，该效果对同一目标只能触发{3}次。\n清宵失去意识时，不会继续获得<color=Highlight>【凝识】</color>效果，同时已有的<color=Highlight>【凝识】</color>效果失效。\n<color=Highlight>【凝识】</color>层数上限为{4}，持续{5}秒。",
+              "text": "进入战斗时，获得{0}层【凝识】。\n\n队伍中的角色直接造成的伤害击败带有心识锁定效果的目标后：\n如果清宵没有【凝识】效果，则获得【凝识】效果，且层数与目标的心识锁定层数相同。\n如果清宵已有【凝识】效果，且目标的心识锁定层数不小于清宵的【凝识】层数，则使清宵的【凝识】层数变为与目标的心识锁定层数相同。\n\n【凝识】\n队伍中的角色对目标造成伤害后，将附加等同清宵的【凝识】层数的心识锁定，该效果对同一目标只能触发{1}次。\n队伍中的角色施放【谐度破坏】时，如果目标有【集谐·偏移】效果，将额外附加{2}层【集谐·干涉】，该效果对同一目标只能触发{3}次。\n清宵失去意识时，不会继续获得【凝识】效果，同时已有的【凝识】效果失效。\n【凝识】层数上限为{4}，持续{5}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005804_SkillResume",
+              "raw": "队伍中的角色击败目标后，将记录目标的<color=Highlight>印记</color>层数。\n队伍中的角色对目标造成伤害后，根据记录层数附加<color=Highlight>印记</color>。",
+              "text": "队伍中的角色击败目标后，将记录目标的印记层数。\n队伍中的角色对目标造成伤害后，根据记录层数附加印记。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005804_SkillDescribe",
+              "raw": "进入战斗时，获得{0}层<color=Highlight>【凝识】</color>。\n<size=10></size>\n队伍中的角色直接造成的伤害击败带有<color=Highlight><te href=141304>心识锁定</te></color>效果的目标后：\n如果清宵没有<color=Highlight>【凝识】</color>效果，则获得<color=Highlight>【凝识】</color>效果，且层数与目标的<color=Highlight><te href=141304>心识锁定</te></color>层数相同。\n如果清宵已有<color=Highlight>【凝识】</color>效果，且目标的<color=Highlight><te href=141304>心识锁定</te></color>层数不小于清宵的<color=Highlight>【凝识】</color>层数，则使清宵的<color=Highlight>【凝识】</color>层数变为与目标的<color=Highlight><te href=141304>心识锁定</te></color>层数相同。\n<size=10></size>\n<size=40><color=Title><color=Highlight>【凝识】</color></color></size>\n队伍中的角色对目标造成伤害后，将附加等同清宵的<color=Highlight>【凝识】</color>层数的<color=Highlight><te href=141304>心识锁定</te></color>，该效果对同一目标只能触发{1}次。\n队伍中的角色施放<color=Highlight><te href=100001>【谐度破坏】</te></color>时，如果目标有<color=Highlight><te href=100003>【集谐·偏移】</te></color>效果，将额外附加{2}层<color=Highlight><te href=100005>【集谐·干涉】</te></color>，该效果对同一目标只能触发{3}次。\n清宵失去意识时，不会继续获得<color=Highlight>【凝识】</color>效果，同时已有的<color=Highlight>【凝识】</color>效果失效。\n<color=Highlight>【凝识】</color>层数上限为{4}，持续{5}秒。",
+              "text": "进入战斗时，获得{0}层【凝识】。\n\n队伍中的角色直接造成的伤害击败带有心识锁定效果的目标后：\n如果清宵没有【凝识】效果，则获得【凝识】效果，且层数与目标的心识锁定层数相同。\n如果清宵已有【凝识】效果，且目标的心识锁定层数不小于清宵的【凝识】层数，则使清宵的【凝识】层数变为与目标的心识锁定层数相同。\n\n【凝识】\n队伍中的角色对目标造成伤害后，将附加等同清宵的【凝识】层数的心识锁定，该效果对同一目标只能触发{1}次。\n队伍中的角色施放【谐度破坏】时，如果目标有【集谐·偏移】效果，将额外附加{2}层【集谐·干涉】，该效果对同一目标只能触发{3}次。\n清宵失去意识时，不会继续获得【凝识】效果，同时已有的【凝识】效果失效。\n【凝识】层数上限为{4}，持续{5}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

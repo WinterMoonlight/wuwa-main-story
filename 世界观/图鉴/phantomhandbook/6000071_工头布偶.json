@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000071,
+      "title": "工头布偶",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000071
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000071
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000712
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000470_Name",
+              "raw": "工头布偶",
+              "text": "工头布偶",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200072
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 200072
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200072_DescriptionEx",
+              "raw": "使用声骸技能，幻形为工头布偶，旋转起跳并下砸，造成{0}的物理伤害。\n技能冷却：{1}秒",
+              "text": "使用声骸技能，幻形为工头布偶，旋转起跳并下砸，造成{0}的物理伤害。\n技能冷却：{1}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200072_SimplyDescription",
+              "raw": "幻形为工头布偶起跳并下砸，对敌人造成物理伤害。",
+              "text": "幻形为工头布偶起跳并下砸，对敌人造成物理伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

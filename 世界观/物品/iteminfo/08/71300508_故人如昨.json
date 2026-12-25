@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71300508,
+      "title": "故人如昨",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71300508
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71300508
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71300508_Name",
+              "raw": "故人如昨",
+              "text": "故人如昨",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71300508_AttributesDescription",
+              "raw": "渡舟总是随身携带的照片，照片上是三个身着定玄卫的衣装、相拥而笑的人。下方写着他们的名字：渡舟，颜朗，明煜。",
+              "text": "渡舟总是随身携带的照片，照片上是三个身着定玄卫的衣装、相拥而笑的人。下方写着他们的名字：渡舟，颜朗，明煜。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71300508_BgDescription",
+              "raw": "渡舟总是随身携带的照片，照片上是三个身着定玄卫的衣装、相拥而笑的人。下方写着他们的名字：渡舟，颜朗，明煜。",
+              "text": "渡舟总是随身携带的照片，照片上是三个身着定玄卫的衣装、相拥而笑的人。下方写着他们的名字：渡舟，颜朗，明煜。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71300508_ObtainedShowDescription",
+              "raw": "渡舟总是随身携带的照片，照片上是三个身着定玄卫的衣装、相拥而笑的人。下方写着他们的名字：渡舟，颜朗，明煜。",
+              "text": "渡舟总是随身携带的照片，照片上是三个身着定玄卫的衣装、相拥而笑的人。下方写着他们的名字：渡舟，颜朗，明煜。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 35000021
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_35000021_Title",
+              "raw": "渡舟的照片",
+              "text": "渡舟的照片",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_35000021_Text",
+              "raw": "渡舟，颜朗，明煜。",
+              "text": "渡舟，颜朗，明煜。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

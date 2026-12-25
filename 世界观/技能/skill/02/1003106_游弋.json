@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003106,
+      "title": "游弋",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003106
+      },
+      "metadata": {
+        "SkillGroupId": 1607
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003106
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003106_SkillName",
+              "raw": "游弋",
+              "text": "游弋",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003106_SkillDescribe",
+              "raw": "<size=40><color=Title>点水</color></size>\n攻击目标，造成<color=Dark>湮灭伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻第3段</color>。\n<size=10> </size>\n<size=40><color=Title>逐浪</color></size>\n处于<color=Highlight>蜃境状态</color>时，<color=Highlight>变奏技能</color>替换为<color=Highlight>逐浪</color>，<color=Highlight>逐浪</color>攻击目标时会进行3次协同攻击，造成<color=Dark>湮灭伤害</color>。施放<color=Highlight>逐浪</color>后重置普攻<color=Highlight>蛰幻</color>连击段数。",
+              "text": "点水\n攻击目标，造成湮灭伤害。\n施放该技能后在一定时间内短按普攻，将会施放普攻第3段。\n \n逐浪\n处于蜃境状态时，变奏技能替换为逐浪，逐浪攻击目标时会进行3次协同攻击，造成湮灭伤害。施放逐浪后重置普攻蛰幻连击段数。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003106_SkillResume",
+              "raw": "<size=40><color=Title>点水</color></size>\n造成<color=Dark>湮灭伤害</color>。\n<size=10> </size>\n<size=40><color=Title>逐浪</color></size>\n处于<color=Highlight>蜃境状态</color>时，<color=Highlight>变奏技能</color>替换为<color=Highlight>逐浪</color>，造成<color=Dark>湮灭伤害</color>。",
+              "text": "点水\n造成湮灭伤害。\n \n逐浪\n处于蜃境状态时，变奏技能替换为逐浪，造成湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003106_SkillDescribe",
+              "raw": "<size=40><color=Title>点水</color></size>\n攻击目标，造成<color=Dark>湮灭伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻第3段</color>。\n<size=10> </size>\n<size=40><color=Title>逐浪</color></size>\n处于<color=Highlight>蜃境状态</color>时，<color=Highlight>变奏技能</color>替换为<color=Highlight>逐浪</color>，<color=Highlight>逐浪</color>攻击目标时会进行3次协同攻击，造成<color=Dark>湮灭伤害</color>。施放<color=Highlight>逐浪</color>后重置普攻<color=Highlight>蛰幻</color>连击段数。",
+              "text": "点水\n攻击目标，造成湮灭伤害。\n施放该技能后在一定时间内短按普攻，将会施放普攻第3段。\n \n逐浪\n处于蜃境状态时，变奏技能替换为逐浪，逐浪攻击目标时会进行3次协同攻击，造成湮灭伤害。施放逐浪后重置普攻蛰幻连击段数。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

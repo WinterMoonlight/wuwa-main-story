@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400324,
+      "title": "天衢琉璃之心",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400324
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400324
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400324_Name",
+              "raw": "天衢琉璃之心",
+              "text": "天衢琉璃之心",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400324_AttributesDescription",
+              "raw": "千傀重楼的掉落物，用于技能的升级。",
+              "text": "千傀重楼的掉落物，用于技能的升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400324_BgDescription",
+              "raw": "他自认利用了这份情感的一切可能，却始终没有理解它的本质。\n对敌人的仇恨、对家的眷恋，对爱人的思念，对前路的迷惘。\n对死的恐惧，对生的执着。\n它并非难以理解的杂质，混沌的伊始。\n少女于回眸之际望见的——\n是消匿在流风中的一道道声音，是被翎羽衔往天穹彼方的，如琉璃般剔透的心意。",
+              "text": "他自认利用了这份情感的一切可能，却始终没有理解它的本质。\n对敌人的仇恨、对家的眷恋，对爱人的思念，对前路的迷惘。\n对死的恐惧，对生的执着。\n它并非难以理解的杂质，混沌的伊始。\n少女于回眸之际望见的——\n是消匿在流风中的一道道声音，是被翎羽衔往天穹彼方的，如琉璃般剔透的心意。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400324_ObtainedShowDescription",
+              "raw": "千傀重楼的掉落物，用于技能的升级。",
+              "text": "千傀重楼的掉落物，用于技能的升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 8
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_8_Name",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

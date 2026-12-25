@@ -1,0 +1,74 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "武器图鉴",
+      "id": 21010013,
+      "title": "暗夜长刃·玄明",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "weaponhandbook",
+        "id": 21010013
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "武器图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "weaponhandbook",
+            "id": 21010013
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21010013
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21010013_WeaponName",
+              "raw": "暗夜长刃·玄明",
+              "text": "暗夜长刃·玄明",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21010013_BgDescription",
+              "raw": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "text": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21010013_AttributesDescription",
+              "raw": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "text": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21010013_ObtainedShowDescription",
+              "raw": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "text": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21010013_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21010013_Desc",
+              "raw": "施放变奏技能时，攻击提升{0}，持续{1}秒。",
+              "text": "施放变奏技能时，攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

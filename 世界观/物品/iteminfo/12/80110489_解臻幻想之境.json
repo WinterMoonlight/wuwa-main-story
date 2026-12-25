@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110489,
+      "title": "解臻幻想之境",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110489
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110489
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110489_Name",
+              "raw": "解臻幻想之境",
+              "text": "解臻幻想之境",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110489_AttributesDescription",
+              "raw": "深潜游戏室的背景音乐。",
+              "text": "深潜游戏室的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110489_BgDescription",
+              "raw": "完成潮汐任务「影下不落的黄金」后解锁。",
+              "text": "完成潮汐任务「影下不落的黄金」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110489_ObtainedShowDescription",
+              "raw": "深潜游戏室的背景音乐。完成潮汐任务「影下不落的黄金」后解锁。",
+              "text": "深潜游戏室的背景音乐。完成潮汐任务「影下不落的黄金」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

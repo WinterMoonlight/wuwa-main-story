@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42400090,
+      "title": "蓝羽蝶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42400090
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400090
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400090_Name",
+              "raw": "蓝羽蝶",
+              "text": "蓝羽蝶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400090_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400090_BgDescription",
+              "raw": "蓝羽蝶属于异色霄凤蝶，基因突变为蓝羽蝶带来了梦幻的鳞彩，但也导致了蓝羽蝶繁殖能力低下。因此蓝羽蝶是三种蝴蝶中数量最为稀少、也相对罕有的存在。",
+              "text": "蓝羽蝶属于异色霄凤蝶，基因突变为蓝羽蝶带来了梦幻的鳞彩，但也导致了蓝羽蝶繁殖能力低下。因此蓝羽蝶是三种蝴蝶中数量最为稀少、也相对罕有的存在。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400090_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

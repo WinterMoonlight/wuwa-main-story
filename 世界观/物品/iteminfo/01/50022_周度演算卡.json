@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50022,
+      "title": "周度演算卡",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50022
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50022
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50022_Name",
+              "raw": "周度演算卡",
+              "text": "周度演算卡",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50022_AttributesDescription",
+              "raw": "获得后，15天内在对应天数登录可领取特定奖励。",
+              "text": "获得后，15天内在对应天数登录可领取特定奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50022_BgDescription",
+              "raw": "在有效期内，凭此卡可自由进出观测中心进行观测与演算活动。",
+              "text": "在有效期内，凭此卡可自由进出观测中心进行观测与演算活动。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50022_ObtainedShowDescription",
+              "raw": "周度演算卡的兑换凭证。",
+              "text": "周度演算卡的兑换凭证。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 57
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_57_Name",
+              "raw": "周度演算卡",
+              "text": "周度演算卡",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

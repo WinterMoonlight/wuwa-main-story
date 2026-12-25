@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 44010025,
+      "title": "木纹残片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 44010025
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 44010025
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_44010025_Name",
+              "raw": "木纹残片",
+              "text": "木纹残片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_44010025_AttributesDescription",
+              "raw": "瑝珑·今州地区的特殊掉落物，可用此在“纪念品”商店兑换各种道具。",
+              "text": "瑝珑·今州地区的特殊掉落物，可用此在“纪念品”商店兑换各种道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_44010025_BgDescription",
+              "raw": "今州的古代建筑多使用木质结构，但木材并无法满足现代建筑的强度需求。自许久以前起，今州便开始开发使用各式各样的建材来模拟木纹，使得建筑既不失古韵又坚固耐用。\n如今，今州各地都能收集到木纹残片，它们形状、材质各异，或许曾来自民居的房梁、屋檐，或许来自商铺、军营、学府……要弄清这其中的故事绝非易事，而先行公约则乐此不疲。",
+              "text": "今州的古代建筑多使用木质结构，但木材并无法满足现代建筑的强度需求。自许久以前起，今州便开始开发使用各式各样的建材来模拟木纹，使得建筑既不失古韵又坚固耐用。\n如今，今州各地都能收集到木纹残片，它们形状、材质各异，或许曾来自民居的房梁、屋檐，或许来自商铺、军营、学府……要弄清这其中的故事绝非易事，而先行公约则乐此不疲。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_44010025_ObtainedShowDescription",
+              "raw": "瑝珑·今州地区的特殊掉落物，可用此在“纪念品”商店兑换各种道具。",
+              "text": "瑝珑·今州地区的特殊掉落物，可用此在“纪念品”商店兑换各种道具。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

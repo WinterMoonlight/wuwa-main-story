@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71270012,
+      "title": "陈旧的定向锚",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71270012
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71270012
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71270012_Name",
+              "raw": "陈旧的定向锚",
+              "text": "陈旧的定向锚",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71270012_AttributesDescription",
+              "raw": "一枚略显老旧的定向锚。",
+              "text": "一枚略显老旧的定向锚。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71270012_BgDescription",
+              "raw": "以与彻地之楔伴生的地下黑石为原材料制造的小型装置，可为锚定界石提供能量，并利用锚定界石增强其频率，以达到驱退黑潮及其造物的目的。\n七丘的角斗士们通常将承载定向锚的锚定界石架设在狩猎的主战场——赤林猎场，他们利用定向锚与锚定界石将黑潮或黑潮造物驱赶至靠近彻地之楔底层的区域，随后施行猎杀。这一举措能够有效保证黑潮受彻地之楔的禁锢。",
+              "text": "以与彻地之楔伴生的地下黑石为原材料制造的小型装置，可为锚定界石提供能量，并利用锚定界石增强其频率，以达到驱退黑潮及其造物的目的。\n七丘的角斗士们通常将承载定向锚的锚定界石架设在狩猎的主战场——赤林猎场，他们利用定向锚与锚定界石将黑潮或黑潮造物驱赶至靠近彻地之楔底层的区域，随后施行猎杀。这一举措能够有效保证黑潮受彻地之楔的禁锢。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71270012_ObtainedShowDescription",
+              "raw": "一枚略显老旧的定向锚。将其嵌入锚定界石后，可在一定范围内驱退黑潮及其造物。",
+              "text": "一枚略显老旧的定向锚。将其嵌入锚定界石后，可在一定范围内驱退黑潮及其造物。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

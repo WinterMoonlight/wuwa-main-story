@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 247,
+      "title": "百般法宝，借物打力",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 247
+      },
+      "metadata": {
+        "GroupId": 1307,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 247
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_247_NodeName",
+              "raw": "百般法宝，借物打力",
+              "text": "百般法宝，借物打力",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_247_AttributesDescription",
+              "raw": "<color=Highlight>共鸣解放·飞雷诀·归一</color>造成伤害时，此次伤害的暴击提升{0}。",
+              "text": "共鸣解放·飞雷诀·归一造成伤害时，此次伤害的暴击提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140081,
+      "title": "凋落回响",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140081
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140081
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140081_Name",
+              "raw": "凋落回响",
+              "text": "凋落回响",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140081_AttributesDescription",
+              "raw": "弗洛洛共鸣能力的残留物，虽无法比拟指挥棒中的能量，但也能勉强发挥调律的作用。",
+              "text": "弗洛洛共鸣能力的残留物，虽无法比拟指挥棒中的能量，但也能勉强发挥调律的作用。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140081_BgDescription",
+              "raw": "利剑刺穿胸膛的瞬间，她感觉一切都静了下来。轻飘飘的身体甩飞出去，无人在意血泪悄然生花。花朵间萦绕的旋律久久回响，似在呢喃沉于海底的失意与不甘。",
+              "text": "利剑刺穿胸膛的瞬间，她感觉一切都静了下来。轻飘飘的身体甩飞出去，无人在意血泪悄然生花。花朵间萦绕的旋律久久回响，似在呢喃沉于海底的失意与不甘。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140081_ObtainedShowDescription",
+              "raw": "弗洛洛共鸣能力的残留物，虽无法比拟指挥棒中的能量，但也能勉强发挥调律的作用。",
+              "text": "弗洛洛共鸣能力的残留物，虽无法比拟指挥棒中的能量，但也能勉强发挥调律的作用。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

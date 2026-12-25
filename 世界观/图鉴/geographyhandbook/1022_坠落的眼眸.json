@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1022,
+      "title": "坠落的眼眸",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1022
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1022
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1022_Name",
+              "raw": "坠落的眼眸",
+              "text": "坠落的眼眸",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1022_Descrtption",
+              "raw": "「过去，人类凭此望向深空。」",
+              "text": "「过去，人类凭此望向深空。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000042,
+      "title": "无冠者（分身）",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000042
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000042
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_6000042_Name",
+              "raw": "无冠者（分身）",
+              "text": "无冠者（分身）",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_6000042_TypeDescrtption",
+              "raw": "残象-鸣式种",
+              "text": "残象-鸣式种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_6000042_Intensity",
+              "raw": "海啸级",
+              "text": "海啸级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_6000042_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_6000042_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_6000042_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【暴击】\n【湮灭伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【暴击】\n【湮灭伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_6000042_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_6000042_Descrtption2",
+              "raw": "变身无冠者分身，发动强力斩击，造成湮灭伤害。",
+              "text": "变身无冠者分身，发动强力斩击，造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000422
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000010_Name",
+              "raw": "无冠者",
+              "text": "无冠者",
+              "status": "ok"
+            }
+          },
+          "skill_id": 280005
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 822
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_280005_DescriptionEx",
+              "raw": "使用声骸技能，幻形为无冠者，可连续使用最多4次，前2次均造成一段{0}的湮灭伤害，第3次造成两段{1}的湮灭伤害，第4次造成三段{2}的湮灭伤害\n幻形后，自身湮灭伤害加成提升{3}，共鸣技能伤害加成提升{4}，持续{5}秒。\n技能冷却：{6}秒",
+              "text": "使用声骸技能，幻形为无冠者，可连续使用最多4次，前2次均造成一段{0}的湮灭伤害，第3次造成两段{1}的湮灭伤害，第4次造成三段{2}的湮灭伤害\n幻形后，自身湮灭伤害加成提升{3}，共鸣技能伤害加成提升{4}，持续{5}秒。\n技能冷却：{6}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_280005_SimplyDescription",
+              "raw": "幻形为无冠者，连续攻击敌人造成湮灭伤害，提高自身的湮灭和共鸣技能伤害。",
+              "text": "幻形为无冠者，连续攻击敌人造成湮灭伤害，提高自身的湮灭和共鸣技能伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

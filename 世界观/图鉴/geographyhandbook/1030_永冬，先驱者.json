@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1030,
+      "title": "永冬，先驱者",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1030
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1030
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1030_Name",
+              "raw": "永冬，先驱者",
+              "text": "永冬，先驱者",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1030_Descrtption",
+              "raw": "「在无春的原野，为后来者指明道路。」",
+              "text": "「在无春的原野，为后来者指明道路。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

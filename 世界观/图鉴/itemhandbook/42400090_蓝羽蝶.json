@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42400090,
+      "title": "蓝羽蝶",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42400090
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42400090
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42400090_Title",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400090
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400090_Name",
+              "raw": "蓝羽蝶",
+              "text": "蓝羽蝶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400090_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400090_BgDescription",
+              "raw": "蓝羽蝶属于异色霄凤蝶，基因突变为蓝羽蝶带来了梦幻的鳞彩，但也导致了蓝羽蝶繁殖能力低下。因此蓝羽蝶是三种蝴蝶中数量最为稀少、也相对罕有的存在。",
+              "text": "蓝羽蝶属于异色霄凤蝶，基因突变为蓝羽蝶带来了梦幻的鳞彩，但也导致了蓝羽蝶繁殖能力低下。因此蓝羽蝶是三种蝴蝶中数量最为稀少、也相对罕有的存在。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400090_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

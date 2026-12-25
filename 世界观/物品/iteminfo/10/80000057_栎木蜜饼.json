@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000057,
+      "title": "栎木蜜饼",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000057
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000057
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000057_Name",
+              "raw": "栎木蜜饼",
+              "text": "栎木蜜饼",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000057_AttributesDescription",
+              "raw": "减少队伍中所有共鸣者10%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者10%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000057_BgDescription",
+              "raw": "加入更多、更多糖浆，让蜜饼更甜、更温暖！最后，也不要忘了放上几颗栎木果，它们是山林的祝福，自然的馈赠。\n愿你有个甜蜜的一天。",
+              "text": "加入更多、更多糖浆，让蜜饼更甜、更温暖！最后，也不要忘了放上几颗栎木果，它们是山林的祝福，自然的馈赠。\n愿你有个甜蜜的一天。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000057_ObtainedShowDescription",
+              "raw": "减少队伍中所有共鸣者10%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者10%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

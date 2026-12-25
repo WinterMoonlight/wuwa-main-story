@@ -1,0 +1,194 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21040015,
+      "title": "擎渊怒涛",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21040015
+      },
+      "metadata": {
+        "ItemId": 21040015,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21040015
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21040015_WeaponName",
+              "raw": "擎渊怒涛",
+              "text": "擎渊怒涛",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21040015_BgDescription",
+              "raw": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "text": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21040015_AttributesDescription",
+              "raw": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "text": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21040015_ObtainedShowDescription",
+              "raw": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "text": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21040015_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21040015_Desc",
+              "raw": "共鸣效率提升{0}。造成共鸣技能伤害时，普攻伤害加成提升{1}，持续{2}秒。造成普攻伤害时，共鸣技能伤害加成提升{3}，持续{4}秒。",
+              "text": "共鸣效率提升{0}。造成共鸣技能伤害时，普攻伤害加成提升{1}，持续{2}秒。造成普攻伤害时，共鸣技能伤害加成提升{3}，持续{4}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 46
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_46_Name",
+              "raw": "噬渊沦亡",
+              "text": "噬渊沦亡",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12.8%",
+            "10%",
+            "8",
+            "10%",
+            "8"
+          ],
+          "rendered": "共鸣效率提升12.8%。造成共鸣技能伤害时，普攻伤害加成提升10%，持续8秒。造成普攻伤害时，共鸣技能伤害加成提升10%，持续8秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 47
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_47_Name",
+              "raw": "噬渊沦亡",
+              "text": "噬渊沦亡",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "16%",
+            "12.5%",
+            "8",
+            "12.5%",
+            "8"
+          ],
+          "rendered": "共鸣效率提升16%。造成共鸣技能伤害时，普攻伤害加成提升12.5%，持续8秒。造成普攻伤害时，共鸣技能伤害加成提升12.5%，持续8秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 48
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_48_Name",
+              "raw": "噬渊沦亡",
+              "text": "噬渊沦亡",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "19.2%",
+            "15%",
+            "8",
+            "15%",
+            "8"
+          ],
+          "rendered": "共鸣效率提升19.2%。造成共鸣技能伤害时，普攻伤害加成提升15%，持续8秒。造成普攻伤害时，共鸣技能伤害加成提升15%，持续8秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 49
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_49_Name",
+              "raw": "噬渊沦亡",
+              "text": "噬渊沦亡",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "22.4%",
+            "17.5%",
+            "8",
+            "17.5%",
+            "8"
+          ],
+          "rendered": "共鸣效率提升22.4%。造成共鸣技能伤害时，普攻伤害加成提升17.5%，持续8秒。造成普攻伤害时，共鸣技能伤害加成提升17.5%，持续8秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 50
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_50_Name",
+              "raw": "噬渊沦亡",
+              "text": "噬渊沦亡",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "25.6%",
+            "20%",
+            "8",
+            "20%",
+            "8"
+          ],
+          "rendered": "共鸣效率提升25.6%。造成共鸣技能伤害时，普攻伤害加成提升20%，持续8秒。造成普攻伤害时，共鸣技能伤害加成提升20%，持续8秒。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80004005,
+      "title": "「伴你同行的星轨」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80004005
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80004005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80004005_Name",
+              "raw": "「伴你同行的星轨」",
+              "text": "「伴你同行的星轨」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80004005_AttributesDescription",
+              "raw": "2026年漂泊者专属生日纪念饰品。回过神来，由星与声弦的交织而成的光环，已被收纳在背包之中。",
+              "text": "2026年漂泊者专属生日纪念饰品。回过神来，由星与声弦的交织而成的光环，已被收纳在背包之中。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80004005_BgDescription",
+              "raw": "随你而行的星与声，被环状的装置捕获，化作能量流淌在你的身侧。这枚兼具机能和装饰之美的光环，既是赞誉与殊荣的象征，也是同伴们为你送上的最真切的祝福： 愿你在前行的旅途中，仍被光明和希望温柔簇拥。",
+              "text": "随你而行的星与声，被环状的装置捕获，化作能量流淌在你的身侧。这枚兼具机能和装饰之美的光环，既是赞誉与殊荣的象征，也是同伴们为你送上的最真切的祝福： 愿你在前行的旅途中，仍被光明和希望温柔簇拥。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80004005_ObtainedShowDescription",
+              "raw": "2026年漂泊者专属生日纪念饰品。回过神来，由星与声弦的交织而成的光环，已被收纳在背包之中。",
+              "text": "2026年漂泊者专属生日纪念饰品。回过神来，由星与声弦的交织而成的光环，已被收纳在背包之中。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71800001,
+      "title": "共鸣拷贝·隐匿",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71800001
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71800001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71800001_Name",
+              "raw": "共鸣拷贝·隐匿",
+              "text": "共鸣拷贝·隐匿",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71800001_AttributesDescription",
+              "raw": "尤迪赠送的共鸣拷贝。",
+              "text": "尤迪赠送的共鸣拷贝。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71800001_BgDescription",
+              "raw": "尤迪赠送的共鸣拷贝，从城里走私过来的稀罕货。",
+              "text": "尤迪赠送的共鸣拷贝，从城里走私过来的稀罕货。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71800001_ObtainedShowDescription",
+              "raw": "一个隐匿类共鸣能力的共鸣拷贝，可以屏蔽周围敌人的感知。",
+              "text": "一个隐匿类共鸣能力的共鸣拷贝，可以屏蔽周围敌人的感知。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

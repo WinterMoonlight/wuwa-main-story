@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70051234,
+      "title": "【名称待核】",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70051234
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70051234
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70051234_Name",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "用途": {
+              "key": "ItemInfo_70051234_AttributesDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "背景": {
+              "key": "ItemInfo_70051234_BgDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70051234_ObtainedShowDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

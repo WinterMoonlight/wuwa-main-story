@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 32,
+      "title": "“甜味烟花”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 32
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 32
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_32_Name",
+              "raw": "“甜味烟花”",
+              "text": "“甜味烟花”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_32_AttributesDescription",
+              "raw": "一种特殊的咕咕河豚，似乎可以用来当做炸弹使用，因而又被称为“砰砰河豚”。",
+              "text": "一种特殊的咕咕河豚，似乎可以用来当做炸弹使用，因而又被称为“砰砰河豚”。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_32_BgDescription",
+              "raw": "据说这种咕咕河豚在爆炸时会弥漫出一股香甜的气息，也许正适合当做婚礼上的烟花。",
+              "text": "据说这种咕咕河豚在爆炸时会弥漫出一股香甜的气息，也许正适合当做婚礼上的烟花。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_32_ObtainedShowDescription",
+              "raw": "一种特殊的咕咕河豚，似乎可以用来当做炸弹使用。",
+              "text": "一种特殊的咕咕河豚，似乎可以用来当做炸弹使用。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601200,
+      "title": "栎木果",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601200
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601200
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601200_Name",
+              "raw": "栎木果",
+              "text": "栎木果",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601200_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601200_BgDescription",
+              "raw": "七丘高大的常绿乔木结出的坚果，成熟后会掉落地上，等待被其他的动物捡起，当做一年的贮存。\n尾狐所在之地通常能找到成堆的栎木果。这种狐狸尾巴上覆盖着栎木的树叶。他们也会把栎木果收集起来，引诱猎物上门。",
+              "text": "七丘高大的常绿乔木结出的坚果，成熟后会掉落地上，等待被其他的动物捡起，当做一年的贮存。\n尾狐所在之地通常能找到成堆的栎木果。这种狐狸尾巴上覆盖着栎木的树叶。他们也会把栎木果收集起来，引诱猎物上门。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601200_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

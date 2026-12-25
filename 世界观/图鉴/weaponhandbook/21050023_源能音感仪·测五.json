@@ -1,0 +1,74 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "武器图鉴",
+      "id": 21050023,
+      "title": "源能音感仪·测五",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "weaponhandbook",
+        "id": 21050023
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "武器图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "weaponhandbook",
+            "id": 21050023
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21050023
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21050023_WeaponName",
+              "raw": "源能音感仪·测五",
+              "text": "源能音感仪·测五",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21050023_BgDescription",
+              "raw": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型音感仪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "text": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型音感仪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21050023_AttributesDescription",
+              "raw": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型音感仪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "text": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型音感仪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21050023_ObtainedShowDescription",
+              "raw": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型音感仪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "text": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型音感仪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21050023_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21050023_Desc",
+              "raw": "施放变奏技能时，回复自身{0}生命值，每{1}秒可触发{2}次。",
+              "text": "施放变奏技能时，回复自身{0}生命值，每{1}秒可触发{2}次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

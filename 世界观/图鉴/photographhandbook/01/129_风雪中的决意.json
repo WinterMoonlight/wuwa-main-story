@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 129,
+      "title": "风雪中的决意",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 129
+      },
+      "metadata": {
+        "Type": 137
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 129
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_129_Name",
+              "raw": "风雪中的决意",
+              "text": "风雪中的决意",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_129_Descrtption",
+              "raw": "她亲手舍弃了那份扭曲的未来。",
+              "text": "她亲手舍弃了那份扭曲的未来。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 137
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_137_TypeDescription",
+              "raw": "拉海洛 第三章 昨夜群星",
+              "text": "拉海洛 第三章 昨夜群星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

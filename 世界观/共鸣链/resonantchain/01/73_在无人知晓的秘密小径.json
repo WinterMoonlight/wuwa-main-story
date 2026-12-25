@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 73,
+      "title": "在无人知晓的秘密小径",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 73
+      },
+      "metadata": {
+        "GroupId": 1603,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 73
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_73_NodeName",
+              "raw": "在无人知晓的秘密小径",
+              "text": "在无人知晓的秘密小径",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_73_AttributesDescription",
+              "raw": "施放变奏技能<color=Highlight>八千春秋</color>时，暴击伤害提升{0}，持续{1}秒，每{2}秒可触发1次。\n共鸣回路<color=Highlight>一日花</color>免疫打断。",
+              "text": "施放变奏技能八千春秋时，暴击伤害提升{0}，持续{1}秒，每{2}秒可触发1次。\n共鸣回路一日花免疫打断。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

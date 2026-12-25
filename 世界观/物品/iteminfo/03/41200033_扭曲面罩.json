@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41200033,
+      "title": "扭曲面罩",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41200033
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41200033
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41200033_Name",
+              "raw": "扭曲面罩",
+              "text": "扭曲面罩",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41200033_AttributesDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41200033_BgDescription",
+              "raw": "久经任务的残星会成员所佩戴的面罩，而其原主人在超频的路上已经无法回头。如果能提前知道自己将要面临的折磨与苦难，他们还会选择戴上这样一副面罩吗？",
+              "text": "久经任务的残星会成员所佩戴的面罩，而其原主人在超频的路上已经无法回头。如果能提前知道自己将要面临的折磨与苦难，他们还会选择戴上这样一副面罩吗？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41200033_ObtainedShowDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 13
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_13_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1032,
+      "title": "复乐园",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1032
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1032
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1032_Name",
+              "raw": "复乐园",
+              "text": "复乐园",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1032_Descrtption",
+              "raw": "「你们不必承担前人争执的果。」",
+              "text": "「你们不必承担前人争执的果。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005103,
+      "title": "如那期望般！",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005103
+      },
+      "metadata": {
+        "SkillGroupId": 1412
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005103
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005103_SkillName",
+              "raw": "如那期望般！",
+              "text": "如那期望般！",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005103_SkillDescribe",
+              "raw": "造成<color=Wind>气动伤害</color>，本次伤害为声骸技能伤害。西格莉卡获得<color=Highlight>专注</color>，持续{0}秒。\n<size=10></size>\n<size=40><color=Title>专注</color></size>\n西格莉卡下一次获取<color=Highlight>【<te href=141201>符文</te>】</color>时，可额外获取一枚不同的<color=Highlight>【<te href=141201>符文</te>】</color>，并移除<color=Highlight>专注</color>。\n西格莉卡同时拥有<color=Highlight>专注</color>和<color=Highlight><te href=141205>回声</te></color>时，<color=Highlight><te href=141205>回声</te></color>优先生效。\n西格莉卡<color=Highlight>【<te href=141202>句点</te>】</color>为{1}点时，<color=Highlight>专注</color>不生效。",
+              "text": "造成气动伤害，本次伤害为声骸技能伤害。西格莉卡获得专注，持续{0}秒。\n\n专注\n西格莉卡下一次获取【符文】时，可额外获取一枚不同的【符文】，并移除专注。\n西格莉卡同时拥有专注和回声时，回声优先生效。\n西格莉卡【句点】为{1}点时，专注不生效。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005103_SkillResume",
+              "raw": "造成<color=Wind>气动伤害</color>，本次伤害为声骸技能伤害。西格莉卡获得<color=Highlight>专注</color>。",
+              "text": "造成气动伤害，本次伤害为声骸技能伤害。西格莉卡获得专注。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005103_SkillDescribe",
+              "raw": "造成<color=Wind>气动伤害</color>，本次伤害为声骸技能伤害。西格莉卡获得<color=Highlight>专注</color>，持续{0}秒。\n<size=10></size>\n<size=40><color=Title>专注</color></size>\n西格莉卡下一次获取<color=Highlight>【<te href=141201>符文</te>】</color>时，可额外获取一枚不同的<color=Highlight>【<te href=141201>符文</te>】</color>，并移除<color=Highlight>专注</color>。\n西格莉卡同时拥有<color=Highlight>专注</color>和<color=Highlight><te href=141205>回声</te></color>时，<color=Highlight><te href=141205>回声</te></color>优先生效。\n西格莉卡<color=Highlight>【<te href=141202>句点</te>】</color>为{1}点时，<color=Highlight>专注</color>不生效。",
+              "text": "造成气动伤害，本次伤害为声骸技能伤害。西格莉卡获得专注，持续{0}秒。\n\n专注\n西格莉卡下一次获取【符文】时，可额外获取一枚不同的【符文】，并移除专注。\n西格莉卡同时拥有专注和回声时，回声优先生效。\n西格莉卡【句点】为{1}点时，专注不生效。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

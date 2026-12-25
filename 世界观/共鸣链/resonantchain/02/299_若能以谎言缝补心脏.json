@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 299,
+      "title": "若能以谎言缝补心脏",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 299
+      },
+      "metadata": {
+        "GroupId": 1211,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 299
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_299_NodeName",
+              "raw": "若能以谎言缝补心脏",
+              "text": "若能以谎言缝补心脏",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_299_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>帷幕终景·布景之形</color>造成的伤害提升{0}。",
+              "text": "共鸣解放帷幕终景·布景之形造成的伤害提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

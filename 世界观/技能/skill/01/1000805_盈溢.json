@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000805,
+      "title": "盈溢",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000805
+      },
+      "metadata": {
+        "SkillGroupId": 1602
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000805
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000805_SkillName",
+              "raw": "盈溢",
+              "text": "盈溢",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000805_SkillDescribe",
+              "raw": "施放共鸣技能<color=Highlight>烬灭</color>后，丹瑾的重击伤害提升{0}，效果持续{1}秒。",
+              "text": "施放共鸣技能烬灭后，丹瑾的重击伤害提升{0}，效果持续{1}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000805_SkillResume",
+              "raw": "施放共鸣技能<color=Highlight>烬灭</color>后，丹瑾的重击伤害提升{0}，效果持续{1}秒。",
+              "text": "施放共鸣技能烬灭后，丹瑾的重击伤害提升{0}，效果持续{1}秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000805_SkillDescribe",
+              "raw": "施放共鸣技能<color=Highlight>烬灭</color>后，丹瑾的重击伤害提升{0}，效果持续{1}秒。",
+              "text": "施放共鸣技能烬灭后，丹瑾的重击伤害提升{0}，效果持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

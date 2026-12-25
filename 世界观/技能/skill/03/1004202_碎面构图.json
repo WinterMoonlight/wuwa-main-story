@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004202,
+      "title": "碎面构图",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004202
+      },
+      "metadata": {
+        "SkillGroupId": 1508
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004202
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004202_SkillName",
+              "raw": "碎面构图",
+              "text": "碎面构图",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004202_SkillDescribe",
+              "raw": "<size=40><color=Title>解弦之眼</color></size>\n停滞目标，造成<color=Dark>湮灭伤害</color>。\n·不处于<color=Highlight>电锯模式</color>时，施放该技能后，下次在地面短按<color=Highlight>普攻</color>或在空中按下<color=Highlight>普攻</color>，将会施放<color=Highlight>纷裂贯穿</color>，进入<color=Highlight>电锯模式</color>时，移除该效果。\n·在地面且处于<color=Highlight>电锯模式</color>时，施放该技能后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>锯环·疾攻第2段</color>。\n可在空中施放。\n<size=10></size>\n<size=40><color=Title>齿轨轮回</color></size>\n在地面且<color=Highlight>【<te href=150803>锯环残响</te>】</color>充满时，<color=Highlight>共鸣技能</color>替换为<color=Highlight>齿轨轮回</color>。\n停滞目标，造成<color=Dark>湮灭伤害</color>，牵引附近的目标。\n施放该技能后，进入<color=Highlight>电锯模式</color>，<color=Highlight>共鸣技能</color>替换为<color=Highlight>解弦之眼</color>。\n施放该技能后一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>锯环·疾攻第2段</color>。\n施放该技能期间，按住<color=Highlight>共鸣技能</color>，可持续攻击目标，并持续牵引附近的目标。期间松开<color=Highlight>共鸣技能</color>或一段时间后，施放<color=Highlight>锯环·疾攻第1段</color>。",
+              "text": "解弦之眼\n停滞目标，造成湮灭伤害。\n·不处于电锯模式时，施放该技能后，下次在地面短按普攻或在空中按下普攻，将会施放纷裂贯穿，进入电锯模式时，移除该效果。\n·在地面且处于电锯模式时，施放该技能后一定时间内短按普攻，将会施放锯环·疾攻第2段。\n可在空中施放。\n\n齿轨轮回\n在地面且【锯环残响】充满时，共鸣技能替换为齿轨轮回。\n停滞目标，造成湮灭伤害，牵引附近的目标。\n施放该技能后，进入电锯模式，共鸣技能替换为解弦之眼。\n施放该技能后一定时间内按下普攻，将会施放锯环·疾攻第2段。\n施放该技能期间，按住共鸣技能，可持续攻击目标，并持续牵引附近的目标。期间松开共鸣技能或一段时间后，施放锯环·疾攻第1段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004202_SkillResume",
+              "raw": "<size=40><color=Title>共鸣技能</color></size>\n造成<color=Dark>湮灭伤害</color>，为目标附加<color=Highlight>标记</color>。\n<size=10></size>\n<size=40><color=Title>强化共鸣技能</color></size>\n<color=Highlight>【特殊能量】</color>充满时，可施放<color=Highlight>强化共鸣技能</color>。\n造成<color=Dark>湮灭伤害</color>，为目标附加<color=Highlight>标记</color>。\n施放该技能后，进入<color=Highlight>电锯模式</color>。\n<size=10></size>\n<size=40><color=Title>标记</color></size>\n拥有<color=Highlight>标记</color>的目标受到伤害时，千咲为目标附加<color=Highlight>虚湮效应</color>。",
+              "text": "共鸣技能\n造成湮灭伤害，为目标附加标记。\n\n强化共鸣技能\n【特殊能量】充满时，可施放强化共鸣技能。\n造成湮灭伤害，为目标附加标记。\n施放该技能后，进入电锯模式。\n\n标记\n拥有标记的目标受到伤害时，千咲为目标附加虚湮效应。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004202_SkillDescribe",
+              "raw": "<size=40><color=Title>解弦之眼</color></size>\n停滞目标，造成<color=Dark>湮灭伤害</color>。\n·不处于<color=Highlight>电锯模式</color>时，施放该技能后，下次在地面短按<color=Highlight>普攻</color>或在空中按下<color=Highlight>普攻</color>，将会施放<color=Highlight>纷裂贯穿</color>，进入<color=Highlight>电锯模式</color>时，移除该效果。\n·在地面且处于<color=Highlight>电锯模式</color>时，施放该技能后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>锯环·疾攻第2段</color>。\n可在空中施放。\n<size=10></size>\n<size=40><color=Title>齿轨轮回</color></size>\n在地面且<color=Highlight>【<te href=150803>锯环残响</te>】</color>充满时，<color=Highlight>共鸣技能</color>替换为<color=Highlight>齿轨轮回</color>。\n停滞目标，造成<color=Dark>湮灭伤害</color>，牵引附近的目标。\n施放该技能后，进入<color=Highlight>电锯模式</color>，<color=Highlight>共鸣技能</color>替换为<color=Highlight>解弦之眼</color>。\n施放该技能后一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>锯环·疾攻第2段</color>。\n施放该技能期间，按住<color=Highlight>共鸣技能</color>，可持续攻击目标，并持续牵引附近的目标。期间松开<color=Highlight>共鸣技能</color>或一段时间后，施放<color=Highlight>锯环·疾攻第1段</color>。",
+              "text": "解弦之眼\n停滞目标，造成湮灭伤害。\n·不处于电锯模式时，施放该技能后，下次在地面短按普攻或在空中按下普攻，将会施放纷裂贯穿，进入电锯模式时，移除该效果。\n·在地面且处于电锯模式时，施放该技能后一定时间内短按普攻，将会施放锯环·疾攻第2段。\n可在空中施放。\n\n齿轨轮回\n在地面且【锯环残响】充满时，共鸣技能替换为齿轨轮回。\n停滞目标，造成湮灭伤害，牵引附近的目标。\n施放该技能后，进入电锯模式，共鸣技能替换为解弦之眼。\n施放该技能后一定时间内按下普攻，将会施放锯环·疾攻第2段。\n施放该技能期间，按住共鸣技能，可持续攻击目标，并持续牵引附近的目标。期间松开共鸣技能或一段时间后，施放锯环·疾攻第1段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

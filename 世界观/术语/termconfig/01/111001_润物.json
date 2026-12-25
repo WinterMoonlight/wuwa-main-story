@@ -1,0 +1,42 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 111001,
+      "title": "润物",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 111001
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 111001
+          },
+          "fields": {
+            "名称": {
+              "key": "Term111001_Title",
+              "raw": "润物",
+              "text": "润物",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term111001_Desc",
+              "raw": "施放<color=Highlight>共鸣技能·醒春潮</color>和<color=Highlight>变奏技能·泠泠漱玉声</color>时，使附近队伍中所有角色获得1层<color=Highlight>润物</color>，每25秒最多触发1次。角色登场时，会消耗<color=Highlight>润物</color>，使穗穗为其回复生命值。",
+              "text": "施放共鸣技能·醒春潮和变奏技能·泠泠漱玉声时，使附近队伍中所有角色获得1层润物，每25秒最多触发1次。角色登场时，会消耗润物，使穗穗为其回复生命值。",
+              "status": "ok"
+            }
+          },
+          "term": "润物"
+        }
+      ]
+    }
+  ]
+}

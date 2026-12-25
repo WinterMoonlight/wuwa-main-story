@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130014,
+      "title": "灼热思维",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130014
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130014
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_8",
+              "raw": "灼热思维",
+              "text": "灼热思维",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_8",
+              "raw": "许多人点燃了火，却无法控制它。\n他曾创造过火，控制过火，也威慑过火。",
+              "text": "许多人点燃了火，却无法控制它。\n他曾创造过火，控制过火，也威慑过火。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_8",
+              "raw": "激活莫特斐的全部共鸣链",
+              "text": "激活莫特斐的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_8",
+              "raw": "激活莫特斐的全部共鸣链",
+              "text": "激活莫特斐的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

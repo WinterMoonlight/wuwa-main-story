@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601060,
+      "title": "盾金龟",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601060
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601060
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601060_Name",
+              "raw": "盾金龟",
+              "text": "盾金龟",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601060_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601060_BgDescription",
+              "raw": "酷似钱币的金龟子，背甲反射着亮闪闪的金属色泽。\n对于星币伏翼来说，盾金龟堪称视觉与味觉上的双重享受。",
+              "text": "酷似钱币的金龟子，背甲反射着亮闪闪的金属色泽。\n对于星币伏翼来说，盾金龟堪称视觉与味觉上的双重享受。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601060_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

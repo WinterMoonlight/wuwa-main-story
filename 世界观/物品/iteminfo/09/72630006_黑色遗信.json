@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72630006,
+      "title": "黑色遗信",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72630006
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72630006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72630006_Name",
+              "raw": "黑色遗信",
+              "text": "黑色遗信",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72630006_AttributesDescription",
+              "raw": "露希尔在拉比卢家内找到的、未能寄出的黑色信件，对黑花的频率有所反应，但其余部分被特殊加密，无法辨认。",
+              "text": "露希尔在拉比卢家内找到的、未能寄出的黑色信件，对黑花的频率有所反应，但其余部分被特殊加密，无法辨认。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72630006_BgDescription",
+              "raw": "“这封信的字迹并非出自拉比卢之手。如果我没有看错字迹，这封信应该是维里奈的母亲所写。她想传达的关于岁主的秘密，到底是什么…… ”",
+              "text": "“这封信的字迹并非出自拉比卢之手。如果我没有看错字迹，这封信应该是维里奈的母亲所写。她想传达的关于岁主的秘密，到底是什么…… ”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72630006_ObtainedShowDescription",
+              "raw": "从露希尔那里得到的黑色遗信。",
+              "text": "从露希尔那里得到的黑色遗信。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

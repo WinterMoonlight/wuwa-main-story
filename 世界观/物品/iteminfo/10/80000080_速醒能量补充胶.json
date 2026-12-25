@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000080,
+      "title": "速醒能量补充胶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000080
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000080
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000080_Name",
+              "raw": "速醒能量补充胶",
+              "text": "速醒能量补充胶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000080_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者25%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000080_BgDescription",
+              "raw": "面向讨厌甜食的人群开发，口味咸鲜，容易吞咽，不易引发呕吐和反胃。据某位不愿透露名字的学生称，它的味道仿佛在一比一复刻猫条。",
+              "text": "面向讨厌甜食的人群开发，口味咸鲜，容易吞咽，不易引发呕吐和反胃。据某位不愿透露名字的学生称，它的味道仿佛在一比一复刻猫条。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000080_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者25%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010038,
+      "title": "《烈火燎原》节选",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010038
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010038
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010038_Name",
+              "raw": "《烈火燎原》节选",
+              "text": "《烈火燎原》节选",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010038_AttributesDescription",
+              "raw": "储存在信息装置中的小说选段。",
+              "text": "储存在信息装置中的小说选段。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010038_BgDescription",
+              "raw": "奇幻小说家“晶”的代表作《烈火燎原》名章节选段。",
+              "text": "奇幻小说家“晶”的代表作《烈火燎原》名章节选段。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010038_ObtainedShowDescription",
+              "raw": "储存在信息装置中的小说选段。",
+              "text": "储存在信息装置中的小说选段。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

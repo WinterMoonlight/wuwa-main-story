@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 17,
+      "title": "羊儿，羊儿",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 17
+      },
+      "metadata": {
+        "Type": 103
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 17
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_14_Name",
+              "raw": "羊儿，羊儿",
+              "text": "羊儿，羊儿",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_14_Descrtption",
+              "raw": "说说看，你喜欢哪种自我介绍？",
+              "text": "说说看，你喜欢哪种自我介绍？",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 103
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_103_TypeDescription",
+              "raw": "瑝珑 第一章 奔策候残星",
+              "text": "瑝珑 第一章 奔策候残星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

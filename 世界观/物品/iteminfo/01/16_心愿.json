@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 16,
+      "title": "心愿",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 16
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 16
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_16_Name",
+              "raw": "心愿",
+              "text": "心愿",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_16_AttributesDescription",
+              "raw": "已经实现的小小心愿，用于提升伙伴的属性。",
+              "text": "已经实现的小小心愿，用于提升伙伴的属性。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_16_BgDescription",
+              "raw": "那些成功达成的愿望清单会被小心地收集起来。对于为宵月会付出努力的大家而言，这是无比珍贵的纪念品。",
+              "text": "那些成功达成的愿望清单会被小心地收集起来。对于为宵月会付出努力的大家而言，这是无比珍贵的纪念品。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

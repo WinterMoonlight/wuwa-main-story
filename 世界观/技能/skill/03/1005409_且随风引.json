@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005409,
+      "title": "且随风引",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005409
+      },
+      "metadata": {
+        "SkillGroupId": 1610
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005409
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006009_SkillName",
+              "raw": "且随风引",
+              "text": "且随风引",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006009_SkillDescribe",
+              "raw": "攻击目标，造成秧秧·玄翎{0}攻击的<color=Dark>湮灭伤害</color>。\n队伍中除秧秧·玄翎以外的角色，获得<color=Highlight>移宫换羽</color>状态，持续{1}秒，<color=Highlight>移宫换羽</color>持续期间为目标附加<color=Highlight>【<te href=850012>虚湮效应</te>】</color>后，该角色湮灭伤害加深{2}。\n施放该技能时，重置该技能效果。",
+              "text": "攻击目标，造成秧秧·玄翎{0}攻击的湮灭伤害。\n队伍中除秧秧·玄翎以外的角色，获得移宫换羽状态，持续{1}秒，移宫换羽持续期间为目标附加【虚湮效应】后，该角色湮灭伤害加深{2}。\n施放该技能时，重置该技能效果。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006009_SkillResume",
+              "raw": "造成<color=Dark>湮灭伤害</color>。\n队伍中除秧秧·玄翎以外的角色为目标附加<color=Highlight>【虚湮效应】</color>后，该角色湮灭伤害加深。",
+              "text": "造成湮灭伤害。\n队伍中除秧秧·玄翎以外的角色为目标附加【虚湮效应】后，该角色湮灭伤害加深。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006009_SkillDescribe",
+              "raw": "攻击目标，造成秧秧·玄翎{0}攻击的<color=Dark>湮灭伤害</color>。\n队伍中除秧秧·玄翎以外的角色，获得<color=Highlight>移宫换羽</color>状态，持续{1}秒，<color=Highlight>移宫换羽</color>持续期间为目标附加<color=Highlight>【<te href=850012>虚湮效应</te>】</color>后，该角色湮灭伤害加深{2}。\n施放该技能时，重置该技能效果。",
+              "text": "攻击目标，造成秧秧·玄翎{0}攻击的湮灭伤害。\n队伍中除秧秧·玄翎以外的角色，获得移宫换羽状态，持续{1}秒，移宫换羽持续期间为目标附加【虚湮效应】后，该角色湮灭伤害加深{2}。\n施放该技能时，重置该技能效果。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

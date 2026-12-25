@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72,
+      "title": "流音浪沫",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72_Name",
+              "raw": "流音浪沫",
+              "text": "流音浪沫",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72_AttributesDescription",
+              "raw": "可用于在「海潮流赠」中兑换物资。",
+              "text": "可用于在「海潮流赠」中兑换物资。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72_BgDescription",
+              "raw": "虽只是一朵浪花的余沫，却闪耀着不褪色的光华……这是来自潮声的礼物。",
+              "text": "虽只是一朵浪花的余沫，却闪耀着不褪色的光华……这是来自潮声的礼物。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72_ObtainedShowDescription",
+              "raw": "可用于在「海潮流赠」中兑换物资。",
+              "text": "可用于在「海潮流赠」中兑换物资。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 69,
+      "title": "大团长的祝福",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 69
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 69
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_69_Name",
+              "raw": "大团长的祝福",
+              "text": "大团长的祝福",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_69_AttributesDescription",
+              "raw": "来自大团长的祝福，会磨砺你的心中之剑，让你临时获得更佳状态",
+              "text": "来自大团长的祝福，会磨砺你的心中之剑，让你临时获得更佳状态",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_69_BgDescription",
+              "raw": "打开宝箱可获得的临时绩点经验值，可以临时提升绩点等级，提升的等级仅限本次考试",
+              "text": "打开宝箱可获得的临时绩点经验值，可以临时提升绩点等级，提升的等级仅限本次考试",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_69_ObtainedShowDescription",
+              "raw": "打开宝箱可获得的临时绩点经验值，可以临时提升绩点等级，提升的等级仅限本次考试",
+              "text": "打开宝箱可获得的临时绩点经验值，可以临时提升绩点等级，提升的等级仅限本次考试",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

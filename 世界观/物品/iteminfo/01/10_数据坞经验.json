@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 10,
+      "title": "数据坞经验",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 10
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 10
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_10_Name",
+              "raw": "数据坞经验",
+              "text": "数据坞经验",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_10_AttributesDescription",
+              "raw": "提升数据坞等级所用的经验，可通过解锁新声骸获得。",
+              "text": "提升数据坞等级所用的经验，可通过解锁新声骸获得。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_10_BgDescription",
+              "raw": "“精确无误地演算，并且不断进化。”",
+              "text": "“精确无误地演算，并且不断进化。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 40
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_40_Name",
+              "raw": "活跃度",
+              "text": "活跃度",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

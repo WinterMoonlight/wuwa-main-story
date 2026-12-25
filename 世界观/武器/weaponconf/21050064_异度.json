@@ -1,0 +1,194 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21050064,
+      "title": "异度",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21050064
+      },
+      "metadata": {
+        "ItemId": 21050064,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21050064
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21050064_WeaponName",
+              "raw": "异度",
+              "text": "异度",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21050064_BgDescription",
+              "raw": "因空中奇象而生的音感仪。锻造者将目睹异星的感受融于武器之中，使它看起来纤巧轻盈、却能沉稳恒定、应变有方。",
+              "text": "因空中奇象而生的音感仪。锻造者将目睹异星的感受融于武器之中，使它看起来纤巧轻盈、却能沉稳恒定、应变有方。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21050064_AttributesDescription",
+              "raw": "因空中奇象而生的音感仪。锻造者将目睹异星的感受融于武器之中，使它看起来纤巧轻盈、却能沉稳恒定、应变有方。",
+              "text": "因空中奇象而生的音感仪。锻造者将目睹异星的感受融于武器之中，使它看起来纤巧轻盈、却能沉稳恒定、应变有方。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21050064_ObtainedShowDescription",
+              "raw": "因空中奇象而生的音感仪。锻造者将目睹异星的感受融于武器之中，使它看起来纤巧轻盈、却能沉稳恒定、应变有方。",
+              "text": "因空中奇象而生的音感仪。锻造者将目睹异星的感受融于武器之中，使它看起来纤巧轻盈、却能沉稳恒定、应变有方。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21050064_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21050064_Desc",
+              "raw": "造成普攻或重击伤害时，治疗效果加成提升{0}，持续{1}秒，可叠加{2}层，每{3}秒可触发{4}次。",
+              "text": "造成普攻或重击伤害时，治疗效果加成提升{0}，持续{1}秒，可叠加{2}层，每{3}秒可触发{4}次。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 301
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050064_Name",
+              "raw": "重光护持",
+              "text": "重光护持",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "3%",
+            "8",
+            "3",
+            "0.6",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，治疗效果加成提升3%，持续8秒，可叠加3层，每0.6秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 302
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050064_Name",
+              "raw": "重光护持",
+              "text": "重光护持",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "3.75%",
+            "8",
+            "3",
+            "0.6",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，治疗效果加成提升3.75%，持续8秒，可叠加3层，每0.6秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 303
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050064_Name",
+              "raw": "重光护持",
+              "text": "重光护持",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "4.5%",
+            "8",
+            "3",
+            "0.6",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，治疗效果加成提升4.5%，持续8秒，可叠加3层，每0.6秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 304
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050064_Name",
+              "raw": "重光护持",
+              "text": "重光护持",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "5.25%",
+            "8",
+            "3",
+            "0.6",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，治疗效果加成提升5.25%，持续8秒，可叠加3层，每0.6秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 305
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050064_Name",
+              "raw": "重光护持",
+              "text": "重光护持",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "6%",
+            "8",
+            "3",
+            "0.6",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，治疗效果加成提升6%，持续8秒，可叠加3层，每0.6秒可触发1次。"
+        }
+      ]
+    }
+  ]
+}

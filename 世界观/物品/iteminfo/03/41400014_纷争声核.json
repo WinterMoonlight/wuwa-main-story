@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400014,
+      "title": "纷争声核",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400014
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400014_Name",
+              "raw": "纷争声核",
+              "text": "纷争声核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400014_AttributesDescription",
+              "raw": "无冠者分身掉落物，用于共鸣者突破。",
+              "text": "无冠者分身掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400014_BgDescription",
+              "raw": "无冠者分身的核心。只有更多的纷争与牺牲，才能填补声核的缺裂与罅隙。",
+              "text": "无冠者分身的核心。只有更多的纷争与牺牲，才能填补声核的缺裂与罅隙。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400014_ObtainedShowDescription",
+              "raw": "无冠者分身掉落物，用于共鸣者突破。",
+              "text": "无冠者分身掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 7
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_7_Name",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

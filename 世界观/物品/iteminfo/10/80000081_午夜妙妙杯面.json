@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000081,
+      "title": "午夜妙妙杯面",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000081
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000081
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000081_Name",
+              "raw": "午夜妙妙杯面",
+              "text": "午夜妙妙杯面",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000081_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者10%防御力和20%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者10%防御力和20%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000081_BgDescription",
+              "raw": "农学部特制杯面。它的浓香总在深夜诱发人们的渴望，虽然营养不够均衡，却是学院中的人气食品。\n容器自带加热设备，加入饮用水，等待片刻即可食用。若泡制时间太长，导致面体或其中蔬菜异常大量增殖，请立即联系农学部回收试验样品。",
+              "text": "农学部特制杯面。它的浓香总在深夜诱发人们的渴望，虽然营养不够均衡，却是学院中的人气食品。\n容器自带加热设备，加入饮用水，等待片刻即可食用。若泡制时间太长，导致面体或其中蔬菜异常大量增殖，请立即联系农学部回收试验样品。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000081_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者10%防御力和20%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者10%防御力和20%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

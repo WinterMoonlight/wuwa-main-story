@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005904,
+      "title": "贴壁听尘",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005904
+      },
+      "metadata": {
+        "SkillGroupId": 1212
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005904
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005904_SkillName",
+              "raw": "贴壁听尘",
+              "text": "贴壁听尘",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005904_SkillDescribe",
+              "raw": "施放<color=Highlight>变奏技能·挑灯问冢</color>，<color=Highlight>共鸣技能·阴蚀骨</color>或<color=Highlight>共鸣技能·阳焚身</color>时可获得<color=Highlight>画地</color>。\n<size=10></size>\n<size=40><color=Title>画地</color></size>\n{0}秒内，若景燃为队伍中登场角色，造成伤害时获得生命上限{1}+{2}的护盾，不可叠加，持续{3}秒，每{4}秒可生效一次。该护盾在切换至其他角色时不会继承。\n处于<color=Highlight><te href=121203>荧惑</te></color>状态时，若景燃为队伍中登场角色，造成伤害时额外获得生命上限{5}+{6}的护盾，不可叠加，持续{7}秒，每{8}秒可生效一次。该护盾在切换至其他角色时不会继承。",
+              "text": "施放变奏技能·挑灯问冢，共鸣技能·阴蚀骨或共鸣技能·阳焚身时可获得画地。\n\n画地\n{0}秒内，若景燃为队伍中登场角色，造成伤害时获得生命上限{1}+{2}的护盾，不可叠加，持续{3}秒，每{4}秒可生效一次。该护盾在切换至其他角色时不会继承。\n处于荧惑状态时，若景燃为队伍中登场角色，造成伤害时额外获得生命上限{5}+{6}的护盾，不可叠加，持续{7}秒，每{8}秒可生效一次。该护盾在切换至其他角色时不会继承。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005904_SkillResume",
+              "raw": "施放<color=Highlight>变奏技能</color>或<color=Highlight>共鸣技能</color>后，景燃造成伤害时可以获得护盾。",
+              "text": "施放变奏技能或共鸣技能后，景燃造成伤害时可以获得护盾。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005904_SkillDescribe",
+              "raw": "施放<color=Highlight>变奏技能·挑灯问冢</color>，<color=Highlight>共鸣技能·阴蚀骨</color>或<color=Highlight>共鸣技能·阳焚身</color>时可获得<color=Highlight>画地</color>。\n<size=10></size>\n<size=40><color=Title>画地</color></size>\n{0}秒内，若景燃为队伍中登场角色，造成伤害时获得生命上限{1}+{2}的护盾，不可叠加，持续{3}秒，每{4}秒可生效一次。该护盾在切换至其他角色时不会继承。\n处于<color=Highlight><te href=121203>荧惑</te></color>状态时，若景燃为队伍中登场角色，造成伤害时额外获得生命上限{5}+{6}的护盾，不可叠加，持续{7}秒，每{8}秒可生效一次。该护盾在切换至其他角色时不会继承。",
+              "text": "施放变奏技能·挑灯问冢，共鸣技能·阴蚀骨或共鸣技能·阳焚身时可获得画地。\n\n画地\n{0}秒内，若景燃为队伍中登场角色，造成伤害时获得生命上限{1}+{2}的护盾，不可叠加，持续{3}秒，每{4}秒可生效一次。该护盾在切换至其他角色时不会继承。\n处于荧惑状态时，若景燃为队伍中登场角色，造成伤害时额外获得生命上限{5}+{6}的护盾，不可叠加，持续{7}秒，每{8}秒可生效一次。该护盾在切换至其他角色时不会继承。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

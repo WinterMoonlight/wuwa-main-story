@@ -1,0 +1,62 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "合鸣图鉴",
+      "id": 9,
+      "title": "浮星祛暗",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomfetterhandbook",
+        "id": 9
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "合鸣图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomfetterhandbook",
+            "id": 9
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomfetter",
+            "id": 9
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomFetter_5_Name",
+              "raw": "浮星祛暗",
+              "text": "浮星祛暗",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PhantomFetter_9_EffectDefineDescription",
+              "raw": "旋律简单而美妙的和鸣。对于重新踏上旅途的漂泊者而言，用来调整战斗节奏再合适不过了。",
+              "text": "旋律简单而美妙的和鸣。对于重新踏上旅途的漂泊者而言，用来调整战斗节奏再合适不过了。",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "PhantomFetter_9_EffectDescription",
+              "raw": "衍射伤害提升10%",
+              "text": "衍射伤害提升10%",
+              "status": "ok"
+            },
+            "效果简述": {
+              "key": "PhantomFetter_9_SimplyEffectDesc",
+              "raw": "衍射伤害提升",
+              "text": "衍射伤害提升",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

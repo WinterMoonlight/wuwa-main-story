@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130034,
+      "title": "愚者自娱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130034
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130034
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_28",
+              "raw": "愚者自娱",
+              "text": "愚者自娱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_28",
+              "raw": "扬帆！幕布升起！这是属于布兰特的海上舞台，船头传来“剧团烈度”的香味及那肆意的狂笑，笑骂着那修会迂腐的教义；甲板上排练着修会禁演的剧目；至于船尾，是大海在追赶船的尾巴。",
+              "text": "扬帆！幕布升起！这是属于布兰特的海上舞台，船头传来“剧团烈度”的香味及那肆意的狂笑，笑骂着那修会迂腐的教义；甲板上排练着修会禁演的剧目；至于船尾，是大海在追赶船的尾巴。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_28",
+              "raw": "激活布兰特的全部共鸣链",
+              "text": "激活布兰特的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_28",
+              "raw": "激活布兰特的全部共鸣链",
+              "text": "激活布兰特的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

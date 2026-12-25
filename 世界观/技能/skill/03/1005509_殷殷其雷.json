@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005509,
+      "title": "殷殷其雷",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005509
+      },
+      "metadata": {
+        "SkillGroupId": 1309
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005509
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005509_SkillName",
+              "raw": "殷殷其雷",
+              "text": "殷殷其雷",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005509_SkillDescribe",
+              "raw": "下一位登场角色获得<color=Highlight>电髓</color>，持续{0}秒，切换至其他角色时，移除<color=Highlight>电髓</color>；持有<color=Highlight>电髓</color>的角色附加异常效应后，消耗<color=Highlight>电髓</color>并获得全伤害加深{1}%，持续{2}秒，切换至其他角色时，该效果提前结束。\n施放延奏技能时，退出<color=Highlight><te href=130903>临界共鸣</te></color>状态，清除全部<color=Highlight>【<te href=130902>霆怒</te>】</color>。",
+              "text": "下一位登场角色获得电髓，持续{0}秒，切换至其他角色时，移除电髓；持有电髓的角色附加异常效应后，消耗电髓并获得全伤害加深{1}%，持续{2}秒，切换至其他角色时，该效果提前结束。\n施放延奏技能时，退出临界共鸣状态，清除全部【霆怒】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005509_SkillResume",
+              "raw": "下一位登场角色获得<color=Highlight>电髓</color>，持有<color=Highlight>电髓</color>的角色附加异常效应后，消耗<color=Highlight>电髓</color>并获得全伤害加深。",
+              "text": "下一位登场角色获得电髓，持有电髓的角色附加异常效应后，消耗电髓并获得全伤害加深。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005509_MultiSkillDescribe",
+              "raw": "下一位登场角色获得<color=Highlight>电髓</color>，持续{0}秒，切换至其他角色时，移除<color=Highlight>电髓</color>；持有<color=Highlight>电髓</color>的角色附加异常效应时，消耗<color=Highlight>电髓</color>并获得全伤害加深{1}%，持续{2}秒，切换至其他角色时，该效果提前结束。",
+              "text": "下一位登场角色获得电髓，持续{0}秒，切换至其他角色时，移除电髓；持有电髓的角色附加异常效应时，消耗电髓并获得全伤害加深{1}%，持续{2}秒，切换至其他角色时，该效果提前结束。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

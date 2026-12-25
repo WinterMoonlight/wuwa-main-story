@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 206,
+      "title": "所处皆为猎场",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 206
+      },
+      "metadata": {
+        "GroupId": 1207,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 206
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_206_NodeName",
+              "raw": "所处皆为猎场",
+              "text": "所处皆为猎场",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_206_AttributesDescription",
+              "raw": "施放共鸣解放<color=Highlight>荣光欢酣于火</color>、<color=Highlight>重击·狼咬</color>、<color=Highlight>重击·锐爪</color>、<color=Highlight>空中攻击·焰袭</color>时，队伍中的角色热熔伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "text": "施放共鸣解放荣光欢酣于火、重击·狼咬、重击·锐爪、空中攻击·焰袭时，队伍中的角色热熔伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

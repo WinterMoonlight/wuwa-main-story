@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001307,
+      "title": "植物性宇宙",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001307
+      },
+      "metadata": {
+        "SkillGroupId": 1603
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001307
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001307_SkillName",
+              "raw": "植物性宇宙",
+              "text": "植物性宇宙",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001307_SkillDescribe",
+              "raw": "<color=Highlight>常态攻击</color>、普攻<color=Highlight>蔓舞</color>、普攻<color=Highlight>烬华蔓舞</color>、普攻<color=Highlight>旋舞</color>、闪避反击<color=Highlight>偿赎</color>、共鸣技能<color=Highlight>红椿盛绽</color>、共鸣技能<color=Highlight>黯蕊猎心</color>命中目标时，消耗【红椿·蕊】，此次攻击的基础共鸣能量回复效率提升{0}。\n每消耗{1}点【红椿·蕊】，回复{2}点协奏能量，并获得{3}层红椿·蕾，持续{4}秒，可叠加{5}层。\n<size=10> </size>\n<size=40><color=Title>共鸣回路·一日花</color></size>\n当协奏能量充满时，若<color=Highlight>一日花</color>不处于冷却状态，共鸣技能替换为<color=Highlight>一日花</color>。\n施放<color=Highlight>一日花</color>时，消耗{6}点协奏能量，并攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害。\n施放<color=Highlight>一日花</color>时，进入<color=Highlight>含苞状态</color>。\n可在空中施放。\n<size=10> </size>\n<size=40><color=Title>含苞状态</color></size>\n·<color=Highlight>酣梦</color>：<color=Highlight>常态攻击</color>、普攻<color=Highlight>蔓舞</color>、普攻<color=Highlight>烬华蔓舞</color>、普攻<color=Highlight>旋舞</color>、闪避反击<color=Highlight>偿赎</color>、共鸣技能<color=Highlight>红椿盛绽</color>、共鸣技能<color=Highlight>黯蕊猎心</color>的伤害倍率提升{8}；\n·施放<color=Highlight>一日花</color>时，清除所有红椿·蕾，每层红椿·蕾使<color=Highlight>酣梦</color>的伤害倍率提升效果额外提升{9}，最多可额外提升{10}； \n·<color=Highlight>含苞状态</color>期间，无法获得红椿·蕾；\n·<color=Highlight>含苞状态</color>期间，<color=Highlight>常态攻击</color>、普攻<color=Highlight>蔓舞</color>、普攻<color=Highlight>烬华蔓舞</color>、普攻<color=Highlight>旋舞</color>、闪避反击<color=Highlight>偿赎</color>、共鸣技能<color=Highlight>红椿盛绽</color>、共鸣技能<color=Highlight>黯蕊猎心</color>的基础共鸣能量回复效率降低至{11}；\n·切换至其他角色时，将提前结束<color=Highlight>含苞状态</color>；\n·消耗完【红椿·蕊】时，将提前结束<color=Highlight>含苞状态</color>。\n<size=10> </size>\n<size=40><color=Title>红椿·蕊获取规则</color></size>\n上限{12}点。\n施放变奏技能<color=Highlight>八千春秋</color>时，回复{13}点【红椿·蕊】。\n施放共鸣回路<color=Highlight>一日花</color>时，回复{17}点【红椿·蕊】。",
+              "text": "常态攻击、普攻蔓舞、普攻烬华蔓舞、普攻旋舞、闪避反击偿赎、共鸣技能红椿盛绽、共鸣技能黯蕊猎心命中目标时，消耗【红椿·蕊】，此次攻击的基础共鸣能量回复效率提升{0}。\n每消耗{1}点【红椿·蕊】，回复{2}点协奏能量，并获得{3}层红椿·蕾，持续{4}秒，可叠加{5}层。\n \n共鸣回路·一日花\n当协奏能量充满时，若一日花不处于冷却状态，共鸣技能替换为一日花。\n施放一日花时，消耗{6}点协奏能量，并攻击目标，造成湮灭伤害，此次伤害为普攻伤害。\n施放一日花时，进入含苞状态。\n可在空中施放。\n \n含苞状态\n·酣梦：常态攻击、普攻蔓舞、普攻烬华蔓舞、普攻旋舞、闪避反击偿赎、共鸣技能红椿盛绽、共鸣技能黯蕊猎心的伤害倍率提升{8}；\n·施放一日花时，清除所有红椿·蕾，每层红椿·蕾使酣梦的伤害倍率提升效果额外提升{9}，最多可额外提升{10}； \n·含苞状态期间，无法获得红椿·蕾；\n·含苞状态期间，常态攻击、普攻蔓舞、普攻烬华蔓舞、普攻旋舞、闪避反击偿赎、共鸣技能红椿盛绽、共鸣技能黯蕊猎心的基础共鸣能量回复效率降低至{11}；\n·切换至其他角色时，将提前结束含苞状态；\n·消耗完【红椿·蕊】时，将提前结束含苞状态。\n \n红椿·蕊获取规则\n上限{12}点。\n施放变奏技能八千春秋时，回复{13}点【红椿·蕊】。\n施放共鸣回路一日花时，回复{17}点【红椿·蕊】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001307_SkillResume",
+              "raw": "<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>可消耗【红椿·蕊】，获得额外的协奏能量和<color=Highlight>红椿·蕾</color>。\n协奏能量充满时，可消耗协奏能量，施放共鸣回路<color=Highlight>一日花</color>，回复【红椿·蕊】并强化椿输出能力。\n\n<size=40><color=Title>共鸣回路·一日花</color></size>\n当协奏能量充满时，若<color=Highlight>一日花</color>不处于冷却状态，<color=Highlight>共鸣技能</color>替换为<color=Highlight>一日花</color>。\n消耗协奏能量，造成<color=Dark>湮灭伤害</color>，进入<color=Highlight>含苞状态</color>。\n<size=10></size>\n<size=40><color=Title>含苞状态</color></size>\n·<color=Highlight>酣梦</color>：常态攻击、共鸣技能的伤害倍率提升、基础共鸣能量回复效率降低；\n·施放<color=Highlight>一日花</color>时，清除所有<color=Highlight>红椿·蕾</color>，每层红椿·蕾使<color=Highlight>酣梦</color>的伤害倍率额外提升{9}，最多可额外提升{10}；\n·<color=Highlight>含苞状态</color>期间，无法获得红椿·蕾；\n·切换至其他角色时，将会提前结束<color=Highlight>含苞状态</color>；\n·消耗完【红椿·蕊】时，将提前结束<color=Highlight>含苞状态</color>。\n<size=10></size>\n<size=40><color=Title>红椿·蕊获取规则</color></size>\n上限{12}点。\n【红椿·蕊】的获取途径：<color=Highlight>变奏技能</color>、共鸣回路<color=Highlight>一日花</color>。",
+              "text": "常态攻击、共鸣技能可消耗【红椿·蕊】，获得额外的协奏能量和红椿·蕾。\n协奏能量充满时，可消耗协奏能量，施放共鸣回路一日花，回复【红椿·蕊】并强化椿输出能力。\n\n共鸣回路·一日花\n当协奏能量充满时，若一日花不处于冷却状态，共鸣技能替换为一日花。\n消耗协奏能量，造成湮灭伤害，进入含苞状态。\n\n含苞状态\n·酣梦：常态攻击、共鸣技能的伤害倍率提升、基础共鸣能量回复效率降低；\n·施放一日花时，清除所有红椿·蕾，每层红椿·蕾使酣梦的伤害倍率额外提升{9}，最多可额外提升{10}；\n·含苞状态期间，无法获得红椿·蕾；\n·切换至其他角色时，将会提前结束含苞状态；\n·消耗完【红椿·蕊】时，将提前结束含苞状态。\n\n红椿·蕊获取规则\n上限{12}点。\n【红椿·蕊】的获取途径：变奏技能、共鸣回路一日花。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001307_SkillDescribe",
+              "raw": "<color=Highlight>常态攻击</color>、普攻<color=Highlight>蔓舞</color>、普攻<color=Highlight>烬华蔓舞</color>、普攻<color=Highlight>旋舞</color>、闪避反击<color=Highlight>偿赎</color>、共鸣技能<color=Highlight>红椿盛绽</color>、共鸣技能<color=Highlight>黯蕊猎心</color>命中目标时，消耗【红椿·蕊】，此次攻击的基础共鸣能量回复效率提升{0}。\n每消耗{1}点【红椿·蕊】，回复{2}点协奏能量，并获得{3}层红椿·蕾，持续{4}秒，可叠加{5}层。\n<size=10> </size>\n<size=40><color=Title>共鸣回路·一日花</color></size>\n当协奏能量充满时，若<color=Highlight>一日花</color>不处于冷却状态，共鸣技能替换为<color=Highlight>一日花</color>。\n施放<color=Highlight>一日花</color>时，消耗{6}点协奏能量，并攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害。\n施放<color=Highlight>一日花</color>时，进入<color=Highlight>含苞状态</color>。\n可在空中施放。\n<size=10> </size>\n<size=40><color=Title>含苞状态</color></size>\n·<color=Highlight>酣梦</color>：<color=Highlight>常态攻击</color>、普攻<color=Highlight>蔓舞</color>、普攻<color=Highlight>烬华蔓舞</color>、普攻<color=Highlight>旋舞</color>、闪避反击<color=Highlight>偿赎</color>、共鸣技能<color=Highlight>红椿盛绽</color>、共鸣技能<color=Highlight>黯蕊猎心</color>的伤害倍率提升{8}；\n·施放<color=Highlight>一日花</color>时，清除所有红椿·蕾，每层红椿·蕾使<color=Highlight>酣梦</color>的伤害倍率提升效果额外提升{9}，最多可额外提升{10}； \n·<color=Highlight>含苞状态</color>期间，无法获得红椿·蕾；\n·<color=Highlight>含苞状态</color>期间，<color=Highlight>常态攻击</color>、普攻<color=Highlight>蔓舞</color>、普攻<color=Highlight>烬华蔓舞</color>、普攻<color=Highlight>旋舞</color>、闪避反击<color=Highlight>偿赎</color>、共鸣技能<color=Highlight>红椿盛绽</color>、共鸣技能<color=Highlight>黯蕊猎心</color>的基础共鸣能量回复效率降低至{11}；\n·切换至其他角色时，将提前结束<color=Highlight>含苞状态</color>；\n·消耗完【红椿·蕊】时，将提前结束<color=Highlight>含苞状态</color>。\n<size=10> </size>\n<size=40><color=Title>红椿·蕊获取规则</color></size>\n上限{12}点。\n施放变奏技能<color=Highlight>八千春秋</color>时，回复{13}点【红椿·蕊】。\n施放共鸣回路<color=Highlight>一日花</color>时，回复{17}点【红椿·蕊】。",
+              "text": "常态攻击、普攻蔓舞、普攻烬华蔓舞、普攻旋舞、闪避反击偿赎、共鸣技能红椿盛绽、共鸣技能黯蕊猎心命中目标时，消耗【红椿·蕊】，此次攻击的基础共鸣能量回复效率提升{0}。\n每消耗{1}点【红椿·蕊】，回复{2}点协奏能量，并获得{3}层红椿·蕾，持续{4}秒，可叠加{5}层。\n \n共鸣回路·一日花\n当协奏能量充满时，若一日花不处于冷却状态，共鸣技能替换为一日花。\n施放一日花时，消耗{6}点协奏能量，并攻击目标，造成湮灭伤害，此次伤害为普攻伤害。\n施放一日花时，进入含苞状态。\n可在空中施放。\n \n含苞状态\n·酣梦：常态攻击、普攻蔓舞、普攻烬华蔓舞、普攻旋舞、闪避反击偿赎、共鸣技能红椿盛绽、共鸣技能黯蕊猎心的伤害倍率提升{8}；\n·施放一日花时，清除所有红椿·蕾，每层红椿·蕾使酣梦的伤害倍率提升效果额外提升{9}，最多可额外提升{10}； \n·含苞状态期间，无法获得红椿·蕾；\n·含苞状态期间，常态攻击、普攻蔓舞、普攻烬华蔓舞、普攻旋舞、闪避反击偿赎、共鸣技能红椿盛绽、共鸣技能黯蕊猎心的基础共鸣能量回复效率降低至{11}；\n·切换至其他角色时，将提前结束含苞状态；\n·消耗完【红椿·蕊】时，将提前结束含苞状态。\n \n红椿·蕊获取规则\n上限{12}点。\n施放变奏技能八千春秋时，回复{13}点【红椿·蕊】。\n施放共鸣回路一日花时，回复{17}点【红椿·蕊】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 43,
+      "title": "谒神",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 43
+      },
+      "metadata": {
+        "Type": 108
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 43
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_43_Name",
+              "raw": "谒神",
+              "text": "谒神",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_43_Descrtption",
+              "raw": "煌煌神明驾前，尔等所求为何？",
+              "text": "煌煌神明驾前，尔等所求为何？",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 108
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_108_TypeDescription",
+              "raw": "瑝珑 第一章 往岁乘霄醒惊蛰",
+              "text": "瑝珑 第一章 往岁乘霄醒惊蛰",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

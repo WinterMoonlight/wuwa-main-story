@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 232,
+      "title": "于荣辉中孤行",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 232
+      },
+      "metadata": {
+        "GroupId": 1306,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 232
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_232_NodeName",
+              "raw": "于荣辉中孤行",
+              "text": "于荣辉中孤行",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_232_AttributesDescription",
+              "raw": "施放<color=Highlight>变奏技能·灼金的巡行</color>时，队伍中的角色的攻击提升{0}，持续{1}秒。",
+              "text": "施放变奏技能·灼金的巡行时，队伍中的角色的攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

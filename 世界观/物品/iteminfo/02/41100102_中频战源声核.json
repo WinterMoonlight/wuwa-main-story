@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41100102,
+      "title": "中频战源声核",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41100102
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41100102
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41100102_Name",
+              "raw": "中频战源声核",
+              "text": "中频战源声核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41100022_AttributesDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41100102_BgDescription",
+              "raw": "常见的三棱声核结构，颜色较为黯淡，好像与一种立方螺旋的结构体有相似之处。常能在旧时战争波及的区域找到。",
+              "text": "常见的三棱声核结构，颜色较为黯淡，好像与一种立方螺旋的结构体有相似之处。常能在旧时战争波及的区域找到。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41100022_ObtainedShowDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 13
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_13_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

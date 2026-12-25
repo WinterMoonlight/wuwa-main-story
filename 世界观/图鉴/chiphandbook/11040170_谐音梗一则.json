@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040170,
+      "title": "谐音梗一则",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040170
+      },
+      "metadata": {
+        "Type": 5081
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040170
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040170
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040170_Title",
+              "raw": "谐音梗一则",
+              "text": "谐音梗一则",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040170_Text",
+              "raw": "小明的母亲问小明以后想做什么工作，小明说想当矿工。\n妈妈不理解为什么好吃懒做的小明想去做矿工，小明回答：“因为当矿工就可以【光明正大】地【旷工】了。”\n\n小字批注：好烂的谐音梗。矿洞里【乌漆嘛黑】的，谁跟你【光明正大】？",
+              "text": "小明的母亲问小明以后想做什么工作，小明说想当矿工。\n妈妈不理解为什么好吃懒做的小明想去做矿工，小明回答：“因为当矿工就可以【光明正大】地【旷工】了。”\n\n小字批注：好烂的谐音梗。矿洞里【乌漆嘛黑】的，谁跟你【光明正大】？",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5081
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040170_Title",
+              "raw": "谐音梗一则",
+              "text": "谐音梗一则",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

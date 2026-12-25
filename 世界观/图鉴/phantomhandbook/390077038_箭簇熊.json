@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390077038,
+      "title": "箭簇熊",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390077038
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390077038
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390077038_Name",
+              "raw": "箭簇熊",
+              "text": "箭簇熊",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390077038_TypeDescrtption",
+              "raw": "异变植物",
+              "text": "异变植物",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390077038_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390077038_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390077038_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390077038_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【物理伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【物理伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390077038_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390077038_Descrtption2",
+              "raw": "变身箭簇熊，向前冲锋，对路径上的敌人造成伤害，每次碰撞造成物理伤害。",
+              "text": "变身箭簇熊，向前冲锋，对路径上的敌人造成伤害，每次碰撞造成物理伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000332
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000120_Name",
+              "raw": "箭簇熊",
+              "text": "箭簇熊",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200034
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 641
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200034_DescriptionEx",
+              "raw": "使用声骸技能，召唤箭簇熊使用连续五段爪击，前四段每段造成{0}的物理伤害，最后一段造成{1}的物理伤害。\n技能冷却：{2}秒",
+              "text": "使用声骸技能，召唤箭簇熊使用连续五段爪击，前四段每段造成{0}的物理伤害，最后一段造成{1}的物理伤害。\n技能冷却：{2}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200034_SimplyDescription",
+              "raw": "召唤箭簇熊，连续爪击，造成物理伤害。",
+              "text": "召唤箭簇熊，连续爪击，造成物理伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

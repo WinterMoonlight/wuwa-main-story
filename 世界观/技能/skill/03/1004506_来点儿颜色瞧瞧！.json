@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004506,
+      "title": "来点儿颜色瞧瞧！",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004506
+      },
+      "metadata": {
+        "SkillGroupId": 1509
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004506
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004506_SkillName",
+              "raw": "来点儿颜色瞧瞧！",
+              "text": "来点儿颜色瞧瞧！",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004506_SkillDescribe",
+              "raw": "造成<color=Light>衍射伤害</color>，命中时为目标附加<color=Highlight><te href=150903>光致变染</te></color>。\n施放时，如果处于<color=Highlight><te href=150901>「光学取样」阶段</te></color>，回复{0}点<color=Highlight>【<te href=150905>溢彩</te>】</color>。",
+              "text": "造成衍射伤害，命中时为目标附加光致变染。\n施放时，如果处于「光学取样」阶段，回复{0}点【溢彩】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004506_SkillResume",
+              "raw": "回复<color=Highlight>【溢彩】</color>，为目标附加<color=Highlight>光致变染</color>。",
+              "text": "回复【溢彩】，为目标附加光致变染。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004506_SkillDescribe",
+              "raw": "造成<color=Light>衍射伤害</color>，命中时为目标附加<color=Highlight><te href=150903>光致变染</te></color>。\n施放时，如果处于<color=Highlight><te href=150901>「光学取样」阶段</te></color>，回复{0}点<color=Highlight>【<te href=150905>溢彩</te>】</color>。",
+              "text": "造成衍射伤害，命中时为目标附加光致变染。\n施放时，如果处于「光学取样」阶段，回复{0}点【溢彩】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 38,
+      "title": "明镜却蒙尘",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 38
+      },
+      "metadata": {
+        "GroupId": 1602,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 38
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_38_NodeName",
+              "raw": "明镜却蒙尘",
+              "text": "明镜却蒙尘",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_38_AttributesDescription",
+              "raw": "丹瑾攻击携带共鸣技能<color=Highlight><te href=850040>朱蚀之刻</te></color>的目标时，造成的伤害额外提升{0}。",
+              "text": "丹瑾攻击携带共鸣技能朱蚀之刻的目标时，造成的伤害额外提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

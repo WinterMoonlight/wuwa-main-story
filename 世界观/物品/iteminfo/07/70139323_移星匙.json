@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139323,
+      "title": "移星匙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139323
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139323
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139323_Name",
+              "raw": "移星匙",
+              "text": "移星匙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139323_AttributesDescription",
+              "raw": "能够开启「环木阙」研究室的钥匙。",
+              "text": "能够开启「环木阙」研究室的钥匙。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139323_BgDescription",
+              "raw": "稷廷在乘霄山留下了诸多谜团。那些埋藏在群山之下，未能完成的研究，以及稷廷研究员的最终命运——也许这把钥匙能够揭开其中尘封的秘密。",
+              "text": "稷廷在乘霄山留下了诸多谜团。那些埋藏在群山之下，未能完成的研究，以及稷廷研究员的最终命运——也许这把钥匙能够揭开其中尘封的秘密。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139323_ObtainedShowDescription",
+              "raw": "能够开启「环木阙」研究室的钥匙。",
+              "text": "能够开启「环木阙」研究室的钥匙。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

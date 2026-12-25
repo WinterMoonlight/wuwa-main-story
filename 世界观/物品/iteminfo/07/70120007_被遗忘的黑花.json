@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70120007,
+      "title": "被遗忘的黑花",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70120007
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70120007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70120007_Name",
+              "raw": "被遗忘的黑花",
+              "text": "被遗忘的黑花",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70120007_AttributesDescription",
+              "raw": "一被弃置在山洞中的黑花。",
+              "text": "一被弃置在山洞中的黑花。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70120007_BgDescription",
+              "raw": "曾是「花女」作为执花的证明，但它的主人却将它留在了黑海岸。",
+              "text": "曾是「花女」作为执花的证明，但它的主人却将它留在了黑海岸。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70120007_ObtainedShowDescription",
+              "raw": "一被弃置在山洞中的黑花。",
+              "text": "一被弃置在山洞中的黑花。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

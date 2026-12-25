@@ -1,0 +1,56 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器投影",
+      "id": 80080008,
+      "title": "投影·大海的馈赠",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponskin",
+        "id": 80080008
+      },
+      "metadata": {
+        "IsShow": 1,
+        "WeaponSkinType": 5
+      },
+      "sections": [
+        {
+          "label": "武器投影",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponskin",
+            "id": 80080008
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponSkinConf_80080008_Name",
+              "raw": "投影·大海的馈赠",
+              "text": "投影·大海的馈赠",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponSkinConf_80080005_TypeDescription",
+              "raw": "武器投影",
+              "text": "武器投影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "WeaponSkinConf_80080005_AttributesDescription",
+              "raw": "可以更改武器外观的投影道具。",
+              "text": "可以更改武器外观的投影道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponSkinConf_80080008_BgDescription",
+              "raw": "大海是渔民的麦田，收获和希望等同。",
+              "text": "大海是渔民的麦田，收获和希望等同。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

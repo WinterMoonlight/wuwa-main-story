@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72010036,
+      "title": "荣光点数",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72010036
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72010036
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72010036_Name",
+              "raw": "荣光点数",
+              "text": "荣光点数",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72010036_AttributesDescription",
+              "raw": "通过进行“荣耀之丘”对战获得的频率数据，可用于解锁或升级“荣耀之丘”游戏中使用的声骸。",
+              "text": "通过进行“荣耀之丘”对战获得的频率数据，可用于解锁或升级“荣耀之丘”游戏中使用的声骸。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72010036_BgDescription",
+              "raw": "荣耀之丘所使用的特制声骸无法利用密音筒加以强化，也无法通过数据坞进行处理——作为代替，玩家们使用这些被称为“荣光点数”的频率数据来进行声骸的解锁或外观升级。",
+              "text": "荣耀之丘所使用的特制声骸无法利用密音筒加以强化，也无法通过数据坞进行处理——作为代替，玩家们使用这些被称为“荣光点数”的频率数据来进行声骸的解锁或外观升级。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72010036_ObtainedShowDescription",
+              "raw": "dnt/粉尘（解锁、升级卡牌）首次获取描述",
+              "text": "dnt/粉尘（解锁、升级卡牌）首次获取描述",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

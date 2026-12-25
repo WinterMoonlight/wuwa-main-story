@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80004009,
+      "title": "「予你微光的星辉」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80004009
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80004009
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80004009_Name",
+              "raw": "「予你微光的星辉」",
+              "text": "「予你微光的星辉」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80004009_AttributesDescription",
+              "raw": "2027年漂泊者专属生日纪念饰品。回过神来，由梦与美好点缀而成的蛋糕，已被收纳在背包之中。",
+              "text": "2027年漂泊者专属生日纪念饰品。回过神来，由梦与美好点缀而成的蛋糕，已被收纳在背包之中。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80004009_BgDescription",
+              "raw": "无形的梦与美好，化作有形的甜蜜陪伴在你的身边。聆听星与声的共鸣，同伴们闭起眼睛向着微光许愿：愿你始终奔赴未来，每一次出发都能被希望照亮。",
+              "text": "无形的梦与美好，化作有形的甜蜜陪伴在你的身边。聆听星与声的共鸣，同伴们闭起眼睛向着微光许愿：愿你始终奔赴未来，每一次出发都能被希望照亮。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80004009_ObtainedShowDescription",
+              "raw": "2027年漂泊者专属生日纪念饰品。回过神来，由梦与美好点缀而成的蛋糕，已被收纳在背包之中。",
+              "text": "2027年漂泊者专属生日纪念饰品。回过神来，由梦与美好点缀而成的蛋糕，已被收纳在背包之中。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

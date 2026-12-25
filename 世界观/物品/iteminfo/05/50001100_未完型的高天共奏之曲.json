@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50001100,
+      "title": "未完型的高天共奏之曲",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50001100
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50001100
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50001100_Name",
+              "raw": "未完型的高天共奏之曲",
+              "text": "未完型的高天共奏之曲",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50001100_AttributesDescription",
+              "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为高天共奏之曲。\n2件套：共鸣效率提升10%。\n5件套：协同攻击造成的伤害提升80%，协同攻击命中敌人且暴击时，在场角色攻击提升20%，持续4秒。",
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为高天共奏之曲。\n2件套：共鸣效率提升10%。\n5件套：协同攻击造成的伤害提升80%，协同攻击命中敌人且暴击时，在场角色攻击提升20%，持续4秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50001100_BgDescription",
+              "raw": "裂隙中传出了悠长乐声……",
+              "text": "裂隙中传出了悠长乐声……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50001100_ObtainedShowDescription",
+              "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为高天共奏之曲。\n2件套：共鸣效率提升10%。\n5件套：协同攻击造成的伤害提升80%，协同攻击命中敌人且暴击时，在场角色攻击提升20%，持续4秒。",
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为高天共奏之曲。\n2件套：共鸣效率提升10%。\n5件套：协同攻击造成的伤害提升80%，协同攻击命中敌人且暴击时，在场角色攻击提升20%，持续4秒。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 41
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_41_Name",
+              "raw": "随机声骸道具",
+              "text": "随机声骸道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 97,
+      "title": "列车中的“怪物”",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 97
+      },
+      "metadata": {
+        "Type": 127
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 97
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_97_Name",
+              "raw": "列车中的“怪物”",
+              "text": "列车中的“怪物”",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_97_Descrtption",
+              "raw": "少女的心象风景，她的过去，她的家乡。",
+              "text": "少女的心象风景，她的过去，她的家乡。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 127
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_127_TypeDescription",
+              "raw": "时隙废都 第二章 曙光停摆于荒地之上",
+              "text": "时隙废都 第二章 曙光停摆于荒地之上",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

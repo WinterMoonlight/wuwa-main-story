@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601290,
+      "title": "见月花",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601290
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601290
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601290_Name",
+              "raw": "见月花",
+              "text": "见月花",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601290_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601290_BgDescription",
+              "raw": "只在狩原生长的奇特花种，夜晚会散发出酷似月华的光亮。\n“战士啊，如果阴霾将月光阻隔，不妨低头见月吧。”",
+              "text": "只在狩原生长的奇特花种，夜晚会散发出酷似月华的光亮。\n“战士啊，如果阴霾将月光阻隔，不妨低头见月吧。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601290_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

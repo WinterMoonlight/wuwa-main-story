@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 121204,
+      "title": "敛神",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 121204
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 121204
+          },
+          "fields": {
+            "名称": {
+              "key": "Term121204_Title",
+              "raw": "敛神",
+              "text": "敛神",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term121204_Desc",
+              "raw": "附近队伍中除景燃外的其他角色获得护盾时，景燃获得{0}点【<color=Highlight>鬼护</color>】，并移除<color=Highlight>敛神</color>。",
+              "text": "附近队伍中除景燃外的其他角色获得护盾时，景燃获得{0}点【鬼护】，并移除敛神。",
+              "status": "ok"
+            }
+          },
+          "term": "敛神",
+          "arguments": [
+            "15"
+          ],
+          "rendered": "附近队伍中除景燃外的其他角色获得护盾时，景燃获得15点【鬼护】，并移除敛神。"
+        }
+      ]
+    }
+  ]
+}

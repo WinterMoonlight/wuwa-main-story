@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390070105,
+      "title": "寒霜陆龟",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390070105
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390070105
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390070105_Name",
+              "raw": "寒霜陆龟",
+              "text": "寒霜陆龟",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390070105_TypeDescrtption",
+              "raw": "异变植物",
+              "text": "异变植物",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390070105_Intensity",
+              "raw": "轻波级",
+              "text": "轻波级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390070105_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390070105_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390070105_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【冷凝伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【冷凝伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390070105_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390070105_Descrtption2",
+              "raw": "变身寒霜陆龟，变身期间降低自身受到的伤害。",
+              "text": "变身寒霜陆龟，变身期间降低自身受到的伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000342
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000270_Name",
+              "raw": "寒霜陆龟",
+              "text": "寒霜陆龟",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200033
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 661
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200033_DescriptionEx",
+              "raw": "使用声骸技能，幻形为寒霜陆龟，同时缓慢回复生命值。幻形过程中再次使用声骸技能可退出幻形状态。\n技能冷却：{0}秒",
+              "text": "使用声骸技能，幻形为寒霜陆龟，同时缓慢回复生命值。幻形过程中再次使用声骸技能可退出幻形状态。\n技能冷却：{0}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200033_SimplyDescription",
+              "raw": "幻形为寒霜陆龟，期间缓慢回复生命值。",
+              "text": "幻形为寒霜陆龟，期间缓慢回复生命值。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

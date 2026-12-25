@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42400130,
+      "title": "银环蜥",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42400130
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42400130
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42400130_Title",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400130
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400130_Name",
+              "raw": "银环蜥",
+              "text": "银环蜥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400130_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400130_BgDescription",
+              "raw": "肉食性的爬行动物，主要生活在石缝或洞窟等阴暗处，表皮覆盖有革质鳞，全身有黑环和白环相间排列，大多以蚯蚓、蜗牛、昆虫为食。",
+              "text": "肉食性的爬行动物，主要生活在石缝或洞窟等阴暗处，表皮覆盖有革质鳞，全身有黑环和白环相间排列，大多以蚯蚓、蜗牛、昆虫为食。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400130_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

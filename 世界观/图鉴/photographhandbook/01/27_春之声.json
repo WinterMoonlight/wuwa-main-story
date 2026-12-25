@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 27,
+      "title": "春之声",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 27
+      },
+      "metadata": {
+        "Type": 105
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 27
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_16_Name",
+              "raw": "春之声",
+              "text": "春之声",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_16_Descrtption",
+              "raw": "植物的语言安静但真诚。",
+              "text": "植物的语言安静但真诚。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 105
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_105_TypeDescription",
+              "raw": "瑝珑 第一章 欲知天将雨",
+              "text": "瑝珑 第一章 欲知天将雨",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

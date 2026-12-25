@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 30,
+      "title": "闻道者的觉悟",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 30
+      },
+      "metadata": {
+        "GroupId": 1103,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 30
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_30_NodeName",
+              "raw": "闻道者的觉悟",
+              "text": "闻道者的觉悟",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_30_AttributesDescription",
+              "raw": "角色拾取固有技能<color=Highlight><te href=850057>天籁</te></color>时，附近队伍中所有角色的冷凝伤害加成提升{0}，持续{1}秒。",
+              "text": "角色拾取固有技能天籁时，附近队伍中所有角色的冷凝伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

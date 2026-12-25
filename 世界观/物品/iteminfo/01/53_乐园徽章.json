@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 53,
+      "title": "乐园徽章",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 53
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 53
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_53_Name",
+              "raw": "乐园徽章",
+              "text": "乐园徽章",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_53_AttributesDescription",
+              "raw": "来自乐园的纪念品，用于兑换奖励。",
+              "text": "来自乐园的纪念品，用于兑换奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_53_BgDescription",
+              "raw": "一块精美的徽章，它曾是乐园送给客人的纪念品，寓意着徽章的魔术布偶先生将会为踏入乐园的客人带来无限惊喜。",
+              "text": "一块精美的徽章，它曾是乐园送给客人的纪念品，寓意着徽章的魔术布偶先生将会为踏入乐园的客人带来无限惊喜。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_53_ObtainedShowDescription",
+              "raw": "来自乐园的纪念品，用于兑换奖励。",
+              "text": "来自乐园的纪念品，用于兑换奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

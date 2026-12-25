@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 118,
+      "title": "忧怖何所生",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 118
+      },
+      "metadata": {
+        "Type": 132
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 118
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_118_Name",
+              "raw": "忧怖何所生",
+              "text": "忧怖何所生",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_118_Descrtption",
+              "raw": "我不允许……任何人伤害你。",
+              "text": "我不允许……任何人伤害你。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 132
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_132_TypeDescription",
+              "raw": "罗伊冰原 第三章 远航星",
+              "text": "罗伊冰原 第三章 远航星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

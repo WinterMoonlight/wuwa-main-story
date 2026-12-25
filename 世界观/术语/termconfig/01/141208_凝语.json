@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 141208,
+      "title": "凝语",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 141208
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 141208
+          },
+          "fields": {
+            "名称": {
+              "key": "Term141208_Title",
+              "raw": "凝语",
+              "text": "凝语",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term141208_Desc",
+              "raw": "附近队伍中所有角色施放声骸技能时，停滞目标，并减少{0}层<color=Highlight>凝语</color>，<color=Highlight>凝语</color>可叠加的层数上限为{1}层。\n西格莉卡被移出编队时清除全部<color=Highlight>凝语</color>层数。",
+              "text": "附近队伍中所有角色施放声骸技能时，停滞目标，并减少{0}层凝语，凝语可叠加的层数上限为{1}层。\n西格莉卡被移出编队时清除全部凝语层数。",
+              "status": "ok"
+            }
+          },
+          "term": "凝语",
+          "arguments": [
+            "1",
+            "2"
+          ],
+          "rendered": "附近队伍中所有角色施放声骸技能时，停滞目标，并减少1层凝语，凝语可叠加的层数上限为2层。\n西格莉卡被移出编队时清除全部凝语层数。"
+        }
+      ]
+    }
+  ]
+}

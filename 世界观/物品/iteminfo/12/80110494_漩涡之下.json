@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110494,
+      "title": "漩涡之下",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110494
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110494
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110494_Name",
+              "raw": "漩涡之下",
+              "text": "漩涡之下",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110494_AttributesDescription",
+              "raw": "学院暗面的背景音乐之一。",
+              "text": "学院暗面的背景音乐之一。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110494_BgDescription",
+              "raw": "完成潮汐任务「影下不落的黄金」后解锁。",
+              "text": "完成潮汐任务「影下不落的黄金」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110494_ObtainedShowDescription",
+              "raw": "学院暗面的背景音乐之一。完成潮汐任务「影下不落的黄金」后解锁。",
+              "text": "学院暗面的背景音乐之一。完成潮汐任务「影下不落的黄金」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

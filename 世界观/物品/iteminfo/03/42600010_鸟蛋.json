@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42600010,
+      "title": "鸟蛋",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42600010
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42600010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42600010_Name",
+              "raw": "鸟蛋",
+              "text": "鸟蛋",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42600010_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42600010_BgDescription",
+              "raw": "来自禽鸟的馈赠，亦是餐桌上的常客。",
+              "text": "来自禽鸟的馈赠，亦是餐桌上的常客。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42600010_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

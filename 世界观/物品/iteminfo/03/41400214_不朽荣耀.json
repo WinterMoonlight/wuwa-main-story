@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400214,
+      "title": "不朽荣耀",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400214
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400214
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400214_Name",
+              "raw": "不朽荣耀",
+              "text": "不朽荣耀",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400214_AttributesDescription",
+              "raw": "荣耀狮像的掉落物，用于共鸣者突破。",
+              "text": "荣耀狮像的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400214_BgDescription",
+              "raw": "当英雄的旌旗刺破天幕，七丘群山便托起这顶胜者的冠冕。它不如黄金璀璨，不如珠宝华丽，而是以非凡的力量与勇气淬火而成。",
+              "text": "当英雄的旌旗刺破天幕，七丘群山便托起这顶胜者的冠冕。它不如黄金璀璨，不如珠宝华丽，而是以非凡的力量与勇气淬火而成。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400214_ObtainedShowDescription",
+              "raw": "荣耀狮像的掉落物，用于共鸣者突破。",
+              "text": "荣耀狮像的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 7
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_7_Name",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

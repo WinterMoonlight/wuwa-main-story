@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 6,
+      "title": "结晶单质",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 6
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 6
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_6_Name",
+              "raw": "结晶单质",
+              "text": "结晶单质",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_6_AttributesDescription",
+              "raw": "经过精炼后的结晶波片，拥有更高的存储上限。\n当结晶波片恢复至上限后，结晶单质开始随时间恢复，每12分钟恢复1点，使用后可增加等额的结晶波片。",
+              "text": "经过精炼后的结晶波片，拥有更高的存储上限。\n当结晶波片恢复至上限后，结晶单质开始随时间恢复，每12分钟恢复1点，使用后可增加等额的结晶波片。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_6_BgDescription",
+              "raw": "源自黑海岸的特殊科技，能够有效帮助共鸣者调度结晶波片资源。\n“有备无患，杜绝浪费。”",
+              "text": "源自黑海岸的特殊科技，能够有效帮助共鸣者调度结晶波片资源。\n“有备无患，杜绝浪费。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

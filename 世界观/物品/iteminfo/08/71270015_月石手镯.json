@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71270015,
+      "title": "月石手镯",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71270015
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71270015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71270015_Name",
+              "raw": "月石手镯",
+              "text": "月石手镯",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71270015_AttributesDescription",
+              "raw": "尤诺再次送给你的手镯。",
+              "text": "尤诺再次送给你的手镯。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71270015_BgDescription",
+              "raw": "你曾试图将它物归原主，但兜兜转转，它再一次回到了你的手中。戴着还是收着，这是她给你的选择的自由。但又一次，意味着含义发生了改变……现在，它不仅是她漫长岁月的见证，更是你将月亮捕获打捞的见证——她锚定了世界，而你用它，锚定了她。",
+              "text": "你曾试图将它物归原主，但兜兜转转，它再一次回到了你的手中。戴着还是收着，这是她给你的选择的自由。但又一次，意味着含义发生了改变……现在，它不仅是她漫长岁月的见证，更是你将月亮捕获打捞的见证——她锚定了世界，而你用它，锚定了她。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71270015_ObtainedShowDescription",
+              "raw": "尤诺再次送给你的手镯，如一弯可以戴在腕间的月弧。",
+              "text": "尤诺再次送给你的手镯，如一弯可以戴在腕间的月弧。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

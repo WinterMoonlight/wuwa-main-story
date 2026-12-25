@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000104,
+      "title": "解意",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000104
+      },
+      "metadata": {
+        "SkillGroupId": 1402
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000104
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000104_SkillName",
+              "raw": "解意",
+              "text": "解意",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000104_SkillDescribe",
+              "raw": "施放空中攻击<color=Highlight>释羽</color>后，回复{0}点耐力。",
+              "text": "施放空中攻击释羽后，回复{0}点耐力。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000104_SkillResume",
+              "raw": "施放空中攻击<color=Highlight>释羽</color>后，回复{0}点耐力。",
+              "text": "施放空中攻击释羽后，回复{0}点耐力。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000104_SkillDescribe",
+              "raw": "施放空中攻击<color=Highlight>释羽</color>后，回复{0}点耐力。",
+              "text": "施放空中攻击释羽后，回复{0}点耐力。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42500010,
+      "title": "红针晶簇",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42500010
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42500010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42500010_Name",
+              "raw": "红针晶簇",
+              "text": "红针晶簇",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42500010_AttributesDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42500010_BgDescription",
+              "raw": "针簇状的特色矿物，质地锋利而坚硬。红针晶簇的造物常用于切割金属与其它晶体，或用作武器的生产。",
+              "text": "针簇状的特色矿物，质地锋利而坚硬。红针晶簇的造物常用于切割金属与其它晶体，或用作武器的生产。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42500010_ObtainedShowDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 46
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_46_Name",
+              "raw": "印造材料",
+              "text": "印造材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

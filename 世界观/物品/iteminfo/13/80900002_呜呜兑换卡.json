@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80900002,
+      "title": "呜呜兑换卡",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80900002
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80900002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80900002_Name",
+              "raw": "呜呜兑换卡",
+              "text": "呜呜兑换卡",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80900002_AttributesDescription",
+              "raw": "呜呜物流赠送给派对协助者的兑换卡，能够兑换呜呜物流提供的丰厚奖励。",
+              "text": "呜呜物流赠送给派对协助者的兑换卡，能够兑换呜呜物流提供的丰厚奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80900002_BgDescription",
+              "raw": "“呜呜派对，愿你天天开心！”",
+              "text": "“呜呜派对，愿你天天开心！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80900002_ObtainedShowDescription",
+              "raw": "“呜呜派对，愿你天天开心！”",
+              "text": "“呜呜派对，愿你天天开心！”",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

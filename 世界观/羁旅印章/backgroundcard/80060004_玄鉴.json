@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "cards",
+      "kind": "羁旅印章",
+      "id": 80060004,
+      "title": "玄鉴",
+      "source": {
+        "file": "db_personal_card.db",
+        "table": "backgroundcard",
+        "id": 80060004
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "羁旅印章",
+          "source": {
+            "file": "db_personal_card.db",
+            "table": "backgroundcard",
+            "id": 80060004
+          },
+          "fields": {
+            "名称": {
+              "key": "BackgroundCard_80060004_Title",
+              "raw": "玄鉴",
+              "text": "玄鉴",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "BackgroundCard_80060004_AttributesDescription",
+              "raw": "涤除玄鉴，方容天道。",
+              "text": "涤除玄鉴，方容天道。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "BackgroundCard_80060000_TypeDescription",
+              "raw": "羁旅印章",
+              "text": "羁旅印章",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "获取提示": {
+              "key": "BackgroundCard_80060001_Tips",
+              "raw": "敬请期待。",
+              "text": "敬请期待。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

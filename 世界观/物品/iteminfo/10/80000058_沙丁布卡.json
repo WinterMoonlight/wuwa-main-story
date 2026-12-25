@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000058,
+      "title": "沙丁布卡",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000058
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000058
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000058_Name",
+              "raw": "沙丁布卡",
+              "text": "沙丁布卡",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000058_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者40%共鸣解放伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者40%共鸣解放伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000058_BgDescription",
+              "raw": "七丘传统美食，以捣碎的小牛肉、血叶荚蒾制作而成。\n据说，这道菜会主动跳到人的嘴里，给人在战场上厮杀的勇气。\n每次狩猎开始之前，七丘人都会擂鼓开宴。他们要用鲜血去守卫自己的家园。",
+              "text": "七丘传统美食，以捣碎的小牛肉、血叶荚蒾制作而成。\n据说，这道菜会主动跳到人的嘴里，给人在战场上厮杀的勇气。\n每次狩猎开始之前，七丘人都会擂鼓开宴。他们要用鲜血去守卫自己的家园。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000058_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者40%共鸣解放伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者40%共鸣解放伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

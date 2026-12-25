@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 162,
+      "title": "我依然故我，于终幕之上",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 162
+      },
+      "metadata": {
+        "GroupId": 1107,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 162
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_162_NodeName",
+              "raw": "我依然故我，于终幕之上",
+              "text": "我依然故我，于终幕之上",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_162_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>死兆</color>的射击造成更高的伤害，并且生成的晶体数量翻倍，二者总计使共鸣解放<color=Highlight>死兆</color>伤害倍率提升{0}。\n共鸣解放<color=Highlight>死兆</color>的射击命中目标时，对目标附加<color=Highlight>焕彩</color>效果：持续时间内无法进行任何动作，受到伤害或持续{2}秒时清除效果。",
+              "text": "共鸣解放死兆的射击造成更高的伤害，并且生成的晶体数量翻倍，二者总计使共鸣解放死兆伤害倍率提升{0}。\n共鸣解放死兆的射击命中目标时，对目标附加焕彩效果：持续时间内无法进行任何动作，受到伤害或持续{2}秒时清除效果。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

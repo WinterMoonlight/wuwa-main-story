@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 102,
+      "title": "神功盖世，百鬼震惶",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 102
+      },
+      "metadata": {
+        "GroupId": 1104,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 102
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_102_NodeName",
+              "raw": "神功盖世，百鬼震惶",
+              "text": "神功盖世，百鬼震惶",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_102_AttributesDescription",
+              "raw": "处于共鸣回路<color=Highlight><te href=850058>行狮</te></color>状态时，凌阳每次施放共鸣技能<color=Highlight>飞身式·翻山越涧</color>后{0}秒内，下1次普攻的普攻伤害加成提升{1}。",
+              "text": "处于共鸣回路行狮状态时，凌阳每次施放共鸣技能飞身式·翻山越涧后{0}秒内，下1次普攻的普攻伤害加成提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

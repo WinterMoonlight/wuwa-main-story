@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390077028,
+      "title": "绿熔蜥",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390077028
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390077028
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390077028_Name",
+              "raw": "绿熔蜥",
+              "text": "绿熔蜥",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390077028_TypeDescrtption",
+              "raw": "异变动物",
+              "text": "异变动物",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390077028_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390077028_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390077028_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390077028_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【热熔伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【热熔伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390077028_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390077028_Descrtption2",
+              "raw": "召唤成体石化蜥进行吐息，每次对敌人造成热熔伤害。",
+              "text": "召唤成体石化蜥进行吐息，每次对敌人造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000292
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000080_Name",
+              "raw": "绿熔蜥",
+              "text": "绿熔蜥",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200030
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 561
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200030_DescriptionEx",
+              "raw": "使用声骸技能，召唤绿熔蜥持续喷火，造成10次{0}热熔伤害。\n技能冷却：{1}秒",
+              "text": "使用声骸技能，召唤绿熔蜥持续喷火，造成10次{0}热熔伤害。\n技能冷却：{1}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200030_SimplyDescription",
+              "raw": "召唤绿熔蜥，持续喷火，造成热熔伤害。",
+              "text": "召唤绿熔蜥，持续喷火，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

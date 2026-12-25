@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000038,
+      "title": "乡月饮",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000038
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000038
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000038_Name",
+              "raw": "乡月饮",
+              "text": "乡月饮",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000038_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者20%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者20%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000038_BgDescription",
+              "raw": "追月节常见的佳酿，入口醇香凛冽。\n今州的话本里常讲到，有人饮下千杯佳酿，只为清醒时不是黄粱一梦。然而有的地方只有梦里可到达，有的人事只有闭眼可见到。这睁眼不见的甘甜，名为「故乡」。",
+              "text": "追月节常见的佳酿，入口醇香凛冽。\n今州的话本里常讲到，有人饮下千杯佳酿，只为清醒时不是黄粱一梦。然而有的地方只有梦里可到达，有的人事只有闭眼可见到。这睁眼不见的甘甜，名为「故乡」。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000038_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者20%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者20%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

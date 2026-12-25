@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42400170,
+      "title": "金背蛙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42400170
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400170
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400170_Name",
+              "raw": "金背蛙",
+              "text": "金背蛙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400170_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400170_BgDescription",
+              "raw": "湖泽江畔常见的小型蛙类，被视为黑纹蛙的异色。其数量相对稀少，且更容易被天敌发现，一些两栖动物爱好者会在雨后寻觅金背蛙，并带回家中饲养。",
+              "text": "湖泽江畔常见的小型蛙类，被视为黑纹蛙的异色。其数量相对稀少，且更容易被天敌发现，一些两栖动物爱好者会在雨后寻觅金背蛙，并带回家中饲养。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400170_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

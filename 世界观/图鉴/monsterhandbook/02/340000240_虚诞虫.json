@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 340000240,
+      "title": "虚诞虫",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 340000240
+      },
+      "metadata": {
+        "MonsterId": 0,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 340000240
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 340000240
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000240_Name",
+              "raw": "虚诞虫",
+              "text": "虚诞虫",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_340000240_UndiscoveredDes",
+              "raw": "万千隧群躯壳融于飞沙狂风中的黑影；\n暗星轰鸣之声，徐徐迫近。",
+              "text": "万千隧群躯壳融于飞沙狂风中的黑影；\n暗星轰鸣之声，徐徐迫近。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_340000240_DiscoveredDes",
+              "raw": "起源于阿列夫一的高维生物。由被虚质磁暴吞噬的「隧群」组成身体、部分隧者残骸组成脊椎，这些组件在阿列夫一的影响下，重构为如今「虚诞虫」的可怖模样。\n对拉海洛地区的人类而言，它与虚质磁暴类似，都是无法预测的天灾，所到之处，吞噬一切。",
+              "text": "起源于阿列夫一的高维生物。由被虚质磁暴吞噬的「隧群」组成身体、部分隧者残骸组成脊椎，这些组件在阿列夫一的影响下，重构为如今「虚诞虫」的可怖模样。\n对拉海洛地区的人类而言，它与虚质磁暴类似，都是无法预测的天灾，所到之处，吞噬一切。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

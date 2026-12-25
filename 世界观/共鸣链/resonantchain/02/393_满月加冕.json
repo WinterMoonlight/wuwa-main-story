@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 393,
+      "title": "满月加冕",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 393
+      },
+      "metadata": {
+        "GroupId": 1213,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 393
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_393_NodeName",
+              "raw": "满月加冕",
+              "text": "满月加冕",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_393_AttributesDescription",
+              "raw": "<color=Highlight>共鸣技能·妄欲·月蚀</color>、<color=Highlight>共鸣技能·妄欲·永夜</color>的伤害倍率提升{0}。\n施放<color=Highlight>普攻·黯月轮舞·终幕</color>时，获得{1}层<color=Highlight><te href=121303>嗜血</te></color>。",
+              "text": "共鸣技能·妄欲·月蚀、共鸣技能·妄欲·永夜的伤害倍率提升{0}。\n施放普攻·黯月轮舞·终幕时，获得{1}层嗜血。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 141206,
+      "title": "日灵能量",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 141206
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 141206
+          },
+          "fields": {
+            "名称": {
+              "key": "Term141206_Title",
+              "raw": "日灵能量",
+              "text": "日灵能量",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term141206_Desc",
+              "raw": "附近队伍中所有角色施放声骸技能时，西格莉卡可以获得{0}点<color=Highlight>【日灵能量】</color>，上限{1}点，同名声骸仅可触发一次该效果。施放<color=Highlight>延奏技能·在这一瞬间</color>时，重置同名声骸记录。",
+              "text": "附近队伍中所有角色施放声骸技能时，西格莉卡可以获得{0}点【日灵能量】，上限{1}点，同名声骸仅可触发一次该效果。施放延奏技能·在这一瞬间时，重置同名声骸记录。",
+              "status": "ok"
+            }
+          },
+          "term": "日灵能量",
+          "arguments": [
+            "10",
+            "60"
+          ],
+          "rendered": "附近队伍中所有角色施放声骸技能时，西格莉卡可以获得10点【日灵能量】，上限60点，同名声骸仅可触发一次该效果。施放延奏技能·在这一瞬间时，重置同名声骸记录。"
+        }
+      ]
+    }
+  ]
+}

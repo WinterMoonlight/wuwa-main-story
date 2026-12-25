@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 36,
+      "title": "无名古钱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 36
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 36
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_36_Name",
+              "raw": "无名古钱",
+              "text": "无名古钱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_36_AttributesDescription",
+              "raw": "在黎乔利群岛捕鱼而发现的神秘古钱，用于兑换奖励。",
+              "text": "在黎乔利群岛捕鱼而发现的神秘古钱，用于兑换奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_36_BgDescription",
+              "raw": "被海水腐蚀了的古老钱币，隐约能看出上面刻着一只骏马的形象，其真正的价值应该还潜藏于历史之中。",
+              "text": "被海水腐蚀了的古老钱币，隐约能看出上面刻着一只骏马的形象，其真正的价值应该还潜藏于历史之中。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_36_ObtainedShowDescription",
+              "raw": "在黎乔利群岛捕鱼而发现的神秘古钱，用于兑换奖励。",
+              "text": "在黎乔利群岛捕鱼而发现的神秘古钱，用于兑换奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

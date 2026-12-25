@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601080,
+      "title": "铛铛蟹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601080
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601080
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601080_Name",
+              "raw": "铛铛蟹",
+              "text": "铛铛蟹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601080_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601080_BgDescription",
+              "raw": "寄居在铃铛内的青蟹。铛铛蟹以滩涂上搁浅的贝类、鱼虾为食，快速移动的时候会发出叮叮当当的声音。到了夜晚，铛铛蟹则会蛰伏在倾覆、腐朽船骸下隐藏自身，避免吸引掠食者。",
+              "text": "寄居在铃铛内的青蟹。铛铛蟹以滩涂上搁浅的贝类、鱼虾为食，快速移动的时候会发出叮叮当当的声音。到了夜晚，铛铛蟹则会蛰伏在倾覆、腐朽船骸下隐藏自身，避免吸引掠食者。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601080_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

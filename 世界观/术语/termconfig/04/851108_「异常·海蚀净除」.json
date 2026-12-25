@@ -1,0 +1,48 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 851108,
+      "title": "「异常·海蚀净除」",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 851108
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 851108
+          },
+          "fields": {
+            "名称": {
+              "key": "Term851108_Title",
+              "raw": "「异常·海蚀净除」",
+              "text": "「异常·海蚀净除」",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term851108_Desc",
+              "raw": "「异常·海蚀净除」：造成<color=Highlight>{0}</color>攻击的伤害，可叠加<color=Highlight>{1}</color>层，每秒可触发1次，持续<color=Highlight>{2}</color>秒。",
+              "text": "「异常·海蚀净除」：造成{0}攻击的伤害，可叠加{1}层，每秒可触发1次，持续{2}秒。",
+              "status": "ok"
+            }
+          },
+          "term": "「异常·海蚀净除」",
+          "arguments": [
+            "10%",
+            "30",
+            "10"
+          ],
+          "rendered": "「异常·海蚀净除」：造成10%攻击的伤害，可叠加30层，每秒可触发1次，持续10秒。"
+        }
+      ]
+    }
+  ]
+}

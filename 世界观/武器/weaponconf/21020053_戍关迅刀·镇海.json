@@ -1,0 +1,174 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21020053,
+      "title": "戍关迅刀·镇海",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21020053
+      },
+      "metadata": {
+        "ItemId": 21020053,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21020053
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21020053_WeaponName",
+              "raw": "戍关迅刀·镇海",
+              "text": "戍关迅刀·镇海",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21020053_BgDescription",
+              "raw": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "text": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21020053_AttributesDescription",
+              "raw": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "text": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21020053_ObtainedShowDescription",
+              "raw": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "text": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21020053_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21020053_Desc",
+              "raw": "共鸣技能伤害加成提升{0}。",
+              "text": "共鸣技能伤害加成提升{0}。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 246
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020053_Name",
+              "raw": "共济",
+              "text": "共济",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%"
+          ],
+          "rendered": "共鸣技能伤害加成提升12%。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 247
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020053_Name",
+              "raw": "共济",
+              "text": "共济",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%"
+          ],
+          "rendered": "共鸣技能伤害加成提升15%。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 248
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020053_Name",
+              "raw": "共济",
+              "text": "共济",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%"
+          ],
+          "rendered": "共鸣技能伤害加成提升18%。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 249
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020053_Name",
+              "raw": "共济",
+              "text": "共济",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%"
+          ],
+          "rendered": "共鸣技能伤害加成提升21%。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 250
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020053_Name",
+              "raw": "共济",
+              "text": "共济",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%"
+          ],
+          "rendered": "共鸣技能伤害加成提升24%。"
+        }
+      ]
+    }
+  ]
+}

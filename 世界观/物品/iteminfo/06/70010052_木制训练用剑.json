@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010052,
+      "title": "木制训练用剑",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010052
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010052
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010052_Name",
+              "raw": "木制训练用剑",
+              "text": "木制训练用剑",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010052_AttributesDescription",
+              "raw": "将木剑交付给菡香，鼓舞她的勇气。",
+              "text": "将木剑交付给菡香，鼓舞她的勇气。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010052_BgDescription",
+              "raw": "助力菡香成为晓卫的一员。",
+              "text": "助力菡香成为晓卫的一员。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010052_ObtainedShowDescription",
+              "raw": "将木剑交付给菡香，鼓舞她的勇气。",
+              "text": "将木剑交付给菡香，鼓舞她的勇气。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

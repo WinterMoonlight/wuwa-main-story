@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000040,
+      "title": "鸳花饼",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000040
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000040
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000040_Name",
+              "raw": "鸳花饼",
+              "text": "鸳花饼",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000040_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者8%攻击力和12%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者8%攻击力和12%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000040_BgDescription",
+              "raw": "使用鸳鸯花调味的酥饼，带有鸳鸯花特有的清香，但是和淡雅的香味不同，口味相当甜。",
+              "text": "使用鸳鸯花调味的酥饼，带有鸳鸯花特有的清香，但是和淡雅的香味不同，口味相当甜。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000040_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者8%攻击力和12%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者8%攻击力和12%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

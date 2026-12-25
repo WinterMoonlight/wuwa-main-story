@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70130014,
+      "title": "岁末剧场留影",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70130014
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70130014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70130014_Name",
+              "raw": "岁末剧场留影",
+              "text": "岁末剧场留影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70130014_AttributesDescription",
+              "raw": "和伙伴们一起欣赏英雄戏《修罗除祟传》后拍摄的纪念合影。",
+              "text": "和伙伴们一起欣赏英雄戏《修罗除祟传》后拍摄的纪念合影。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70130014_BgDescription",
+              "raw": "彼此的时光在舞台上交汇，照亮春日的祈愿。",
+              "text": "彼此的时光在舞台上交汇，照亮春日的祈愿。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70130014_ObtainedShowDescription",
+              "raw": "你和伙伴们的剧场纪念合影。",
+              "text": "你和伙伴们的剧场纪念合影。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 70130014
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_70130014_Title",
+              "raw": "岁末剧场留影",
+              "text": "岁末剧场留影",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_70130014_Text",
+              "raw": "年岁将尽，来自不同地区的伙伴们在你的邀请下相聚此间，共同度过了温馨的时光。待到大地回春，曾经播撒的愿望都将化作现实。愿你的旅途载满希望与欢乐，愿漂泊之人永有归处。",
+              "text": "年岁将尽，来自不同地区的伙伴们在你的邀请下相聚此间，共同度过了温馨的时光。待到大地回春，曾经播撒的愿望都将化作现实。愿你的旅途载满希望与欢乐，愿漂泊之人永有归处。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

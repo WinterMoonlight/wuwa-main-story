@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 340000300,
+      "title": "万囮牢·朽躯",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 340000300
+      },
+      "metadata": {
+        "MonsterId": 6000217,
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 340000300
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 340000300
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000300_Name",
+              "raw": "万囮牢·朽躯",
+              "text": "万囮牢·朽躯",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_340000300_UndiscoveredDes",
+              "raw": "蛰伏于悬天构中的残损巨影。它几近被遗忘，却仍在死守着剿灭残象的指令。",
+              "text": "蛰伏于悬天构中的残损巨影。它几近被遗忘，却仍在死守着剿灭残象的指令。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_340000300_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n万囮牢·朽躯被施加虚湮效应时，受到的最终伤害提升5%，最多可叠加5层，持续30秒。\n万囮牢·朽躯被施加的虚湮效应被消耗时，受到的最终伤害提升20%，持续30秒。\n位于悬天构中心的万囮牢，不仅能锁闭残象，还能变形为强大的机傀将其剿灭。\n然而，随着悬天构陷入未知的混乱，所有维护皆已停摆，万囮牢在激战中损毁的结构纷纷坠入深渊。\n时至今日，即便只剩下一具残破之躯，它仍在不眠不休地执行着清剿的任务。",
+              "text": "该敌人热熔伤害抗性提高。\n万囮牢·朽躯被施加虚湮效应时，受到的最终伤害提升5%，最多可叠加5层，持续30秒。\n万囮牢·朽躯被施加的虚湮效应被消耗时，受到的最终伤害提升20%，持续30秒。\n位于悬天构中心的万囮牢，不仅能锁闭残象，还能变形为强大的机傀将其剿灭。\n然而，随着悬天构陷入未知的混乱，所有维护皆已停摆，万囮牢在激战中损毁的结构纷纷坠入深渊。\n时至今日，即便只剩下一具残破之躯，它仍在不眠不休地执行着清剿的任务。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

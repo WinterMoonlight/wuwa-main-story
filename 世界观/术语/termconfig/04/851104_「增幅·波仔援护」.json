@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 851104,
+      "title": "「增幅·波仔援护」",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 851104
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 851104
+          },
+          "fields": {
+            "名称": {
+              "key": "Term851104_Title",
+              "raw": "「增幅·波仔援护」",
+              "text": "「增幅·波仔援护」",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term851104_Desc",
+              "raw": "「增幅·波仔援护」：所有角色每秒回复施放者<color=Highlight>{0}</color>最大生命，持续<color=Highlight>{1}</color>秒。",
+              "text": "「增幅·波仔援护」：所有角色每秒回复施放者{0}最大生命，持续{1}秒。",
+              "status": "ok"
+            }
+          },
+          "term": "「增幅·波仔援护」",
+          "arguments": [
+            "3%",
+            "10"
+          ],
+          "rendered": "「增幅·波仔援护」：所有角色每秒回复施放者3%最大生命，持续10秒。"
+        }
+      ]
+    }
+  ]
+}

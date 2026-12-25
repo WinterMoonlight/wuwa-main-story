@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000040,
+      "title": "破霜猎手",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000040
+      },
+      "metadata": {
+        "MonsterId": 390070070,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000040
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000040_Name",
+              "raw": "破霜猎手",
+              "text": "破霜猎手",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterInfo_310000040_DiscoveredDes",
+              "raw": "该敌人<color=Ice>冷凝伤害</color><color=HighlightB>抗性提高</color>。\n手持猎具的类人残象，凝冰霜为长矛。\n破霜猎手的掷枪如破风的寒芒般精准，它将荒原视作恣意的围场，以逐猎为乐。",
+              "text": "该敌人冷凝伤害抗性提高。\n手持猎具的类人残象，凝冰霜为长矛。\n破霜猎手的掷枪如破风的寒芒般精准，它将荒原视作恣意的围场，以逐猎为乐。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000040
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000040_Name",
+              "raw": "破霜猎手",
+              "text": "破霜猎手",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000040_UndiscoveredDes",
+              "raw": "出现于野外的呓语种残象，据记录其会凝冰为矛，类人进行投掷攻击，危险度隶属于轻波级。",
+              "text": "出现于野外的呓语种残象，据记录其会凝冰为矛，类人进行投掷攻击，危险度隶属于轻波级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000040_DiscoveredDes",
+              "raw": "该敌人<color=Ice>冷凝伤害</color><color=HighlightB>抗性提高</color>。\n手持猎具的类人残象，凝冰霜为长矛。\n破霜猎手的掷枪如破风的寒芒般精准，它将荒原视作恣意的围场，以逐猎为乐。",
+              "text": "该敌人冷凝伤害抗性提高。\n手持猎具的类人残象，凝冰霜为长矛。\n破霜猎手的掷枪如破风的寒芒般精准，它将荒原视作恣意的围场，以逐猎为乐。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

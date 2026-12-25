@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110533,
+      "title": "星辉再度远航",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110533
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110533
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110533_Name",
+              "raw": "星辉再度远航",
+              "text": "星辉再度远航",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110533_AttributesDescription",
+              "raw": "与众人告别，离开星炬学院时的背景音乐。",
+              "text": "与众人告别，离开星炬学院时的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110533_BgDescription",
+              "raw": "在潮汐任务「山雨欲来风满楼」中抵达四鸣井后解锁。",
+              "text": "在潮汐任务「山雨欲来风满楼」中抵达四鸣井后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110533_ObtainedShowDescription",
+              "raw": "与众人告别，离开星炬学院时的背景音乐，在潮汐任务「山雨欲来风满楼」中抵达四鸣井后解锁。",
+              "text": "与众人告别，离开星炬学院时的背景音乐，在潮汐任务「山雨欲来风满楼」中抵达四鸣井后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003406,
+      "title": "携风吟游",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003406
+      },
+      "metadata": {
+        "SkillGroupId": 1407
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003406
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003406_SkillName",
+              "raw": "携风吟游",
+              "text": "携风吟游",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003406_SkillDescribe",
+              "raw": "攻击目标，造成<color=Wind>气动伤害</color>，为目标附加一层<color=Highlight>【<te href=850009>风蚀效应</te>】</color>。\n施放后一定时间内短按普攻，将会施放第3段普攻。",
+              "text": "攻击目标，造成气动伤害，为目标附加一层【风蚀效应】。\n施放后一定时间内短按普攻，将会施放第3段普攻。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003406_SkillResume",
+              "raw": "造成<color=Wind>气动伤害</color>，对目标附加<color=Highlight>【风蚀效应】</color>。",
+              "text": "造成气动伤害，对目标附加【风蚀效应】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003406_SkillDescribe",
+              "raw": "攻击目标，造成<color=Wind>气动伤害</color>，为目标附加一层<color=Highlight>【<te href=850009>风蚀效应</te>】</color>。\n施放后一定时间内短按普攻，将会施放第3段普攻。",
+              "text": "攻击目标，造成气动伤害，为目标附加一层【风蚀效应】。\n施放后一定时间内短按普攻，将会施放第3段普攻。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

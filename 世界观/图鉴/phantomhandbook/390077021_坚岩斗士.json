@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390077021,
+      "title": "坚岩斗士",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390077021
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390077021
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390077021_Name",
+              "raw": "坚岩斗士",
+              "text": "坚岩斗士",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390077021_TypeDescrtption",
+              "raw": "残象-自然种",
+              "text": "残象-自然种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390077021_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390077021_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390077021_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390077021_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【物理伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【物理伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390077021_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390077021_Descrtption2",
+              "raw": "变身坚岩斗士向前冲锋，每次造成物理伤害，长按技能延长冲锋时间。",
+              "text": "变身坚岩斗士向前冲锋，每次造成物理伤害，长按技能延长冲锋时间。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000182
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000010_Name",
+              "raw": "坚岩斗士",
+              "text": "坚岩斗士",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200001
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 1
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200001_DescriptionEx",
+              "raw": "使用声骸技能，幻形为坚岩斗士向前冲锋，命中时造成{0}物理伤害并下砸造成{1}物理伤害，获得生命值上限{2}的护盾，持续{3}秒。幻形过程中再次使用声骸技能可退出幻形状态。\n技能冷却：{4}秒",
+              "text": "使用声骸技能，幻形为坚岩斗士向前冲锋，命中时造成{0}物理伤害并下砸造成{1}物理伤害，获得生命值上限{2}的护盾，持续{3}秒。幻形过程中再次使用声骸技能可退出幻形状态。\n技能冷却：{4}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200001_SimplyDescription",
+              "raw": "变身坚岩斗士向前冲锋，命中可接续追击并获得护盾。",
+              "text": "变身坚岩斗士向前冲锋，命中可接续追击并获得护盾。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

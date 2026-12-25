@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002104,
+      "title": "潜谋",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002104
+      },
+      "metadata": {
+        "SkillGroupId": 1205
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002104
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002104_SkillName",
+              "raw": "潜谋",
+              "text": "潜谋",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002104_SkillDescribe",
+              "raw": "施放普攻<color=Highlight>心眼·征</color>或普攻<color=Highlight>心眼·冲</color>时，每拥有1层【<te href=850004>离火</te>】，长离的热熔伤害加成提升{0}。",
+              "text": "施放普攻心眼·征或普攻心眼·冲时，每拥有1层【离火】，长离的热熔伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002104_SkillResume",
+              "raw": "施放普攻<color=Highlight>心眼·征</color>或普攻<color=Highlight>心眼·冲</color>时，每拥有1层【离火】，热熔伤害加成提升{0}。",
+              "text": "施放普攻心眼·征或普攻心眼·冲时，每拥有1层【离火】，热熔伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002104_SkillDescribe",
+              "raw": "施放普攻<color=Highlight>心眼·征</color>或普攻<color=Highlight>心眼·冲</color>时，每拥有1层【<te href=850004>离火</te>】，长离的热熔伤害加成提升{0}。",
+              "text": "施放普攻心眼·征或普攻心眼·冲时，每拥有1层【离火】，长离的热熔伤害加成提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

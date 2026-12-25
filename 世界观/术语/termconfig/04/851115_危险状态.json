@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 851115,
+      "title": "危险状态",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 851115
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 851115
+          },
+          "fields": {
+            "名称": {
+              "key": "Term851115_Title",
+              "raw": "危险状态",
+              "text": "危险状态",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term851115_Desc",
+              "raw": "稳定值小于等于<color=Highlight>{0}</color>。",
+              "text": "稳定值小于等于{0}。",
+              "status": "ok"
+            }
+          },
+          "term": "危险状态",
+          "arguments": [
+            "30%"
+          ],
+          "rendered": "稳定值小于等于30%。"
+        }
+      ]
+    }
+  ]
+}

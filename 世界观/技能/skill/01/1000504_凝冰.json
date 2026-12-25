@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000504,
+      "title": "凝冰",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000504
+      },
+      "metadata": {
+        "SkillGroupId": 1102
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000504
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000504_SkillName",
+              "raw": "凝冰",
+              "text": "凝冰",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000504_SkillDescribe",
+              "raw": "施放变奏技能时，散华的共鸣技能伤害提升{0}，持续{1}秒。",
+              "text": "施放变奏技能时，散华的共鸣技能伤害提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000504_SkillResume",
+              "raw": "施放变奏技能时，散华的共鸣技能伤害提升{0}，持续{1}秒。",
+              "text": "施放变奏技能时，散华的共鸣技能伤害提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000504_SkillDescribe",
+              "raw": "施放变奏技能时，散华的共鸣技能伤害提升{0}，持续{1}秒。",
+              "text": "施放变奏技能时，散华的共鸣技能伤害提升{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

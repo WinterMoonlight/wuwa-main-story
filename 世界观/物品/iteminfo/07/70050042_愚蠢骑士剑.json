@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050042,
+      "title": "愚蠢骑士剑",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050042
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050042
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050042_Name",
+              "raw": "愚蠢骑士剑",
+              "text": "愚蠢骑士剑",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050042_AttributesDescription",
+              "raw": "寄宿智慧执念的骑士佩剑，需要放进正确的剑槽将其封印",
+              "text": "寄宿智慧执念的骑士佩剑，需要放进正确的剑槽将其封印",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050042_BgDescription",
+              "raw": "恰到好处的智慧自有其恰到好处的愚蠢。",
+              "text": "恰到好处的智慧自有其恰到好处的愚蠢。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050042_ObtainedShowDescription",
+              "raw": "寄宿智慧执念的骑士佩剑，需要放进正确的剑槽将其封印。",
+              "text": "寄宿智慧执念的骑士佩剑，需要放进正确的剑槽将其封印。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

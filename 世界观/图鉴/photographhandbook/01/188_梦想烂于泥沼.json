@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 188,
+      "title": "梦想烂于泥沼",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 188
+      },
+      "metadata": {
+        "Type": 147
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 188
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_188_Name",
+              "raw": "梦想烂于泥沼",
+              "text": "梦想烂于泥沼",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_188_Descrtption",
+              "raw": "直到枪声划过耳畔，子弹粉碎正义……孩提时憧憬的梦想，烂在了混杂着血与泪的泥沼。",
+              "text": "直到枪声划过耳畔，子弹粉碎正义……孩提时憧憬的梦想，烂在了混杂着血与泪的泥沼。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 147
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_147_TypeDescription",
+              "raw": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "text": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

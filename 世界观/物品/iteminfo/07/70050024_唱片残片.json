@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050024,
+      "title": "唱片残片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050024
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050024
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050024_Name",
+              "raw": "唱片残片",
+              "text": "唱片残片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050024_AttributesDescription",
+              "raw": "破损的老唱片，不清楚有什么具体用途",
+              "text": "破损的老唱片，不清楚有什么具体用途",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050024_BgDescription",
+              "raw": "破损的老唱片，看起来像是几十年前的产物",
+              "text": "破损的老唱片，看起来像是几十年前的产物",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050024_ObtainedShowDescription",
+              "raw": "破损的老唱片，不清楚有什么具体用途",
+              "text": "破损的老唱片，不清楚有什么具体用途",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42500050,
+      "title": "强化零件",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42500050
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42500050
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42500050_Name",
+              "raw": "强化零件",
+              "text": "强化零件",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42500050_AttributesDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42500050_BgDescription",
+              "raw": "从各式武器中拆卸下来的强化零件，泛用性高，如果能收集足够的数量，加以简单的改造，便能用于为黑石武器提升性能。",
+              "text": "从各式武器中拆卸下来的强化零件，泛用性高，如果能收集足够的数量，加以简单的改造，便能用于为黑石武器提升性能。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42500050_ObtainedShowDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

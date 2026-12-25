@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 298,
+      "title": "从远方，回到远方",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 298
+      },
+      "metadata": {
+        "GroupId": 1211,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 298
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_298_NodeName",
+              "raw": "从远方，回到远方",
+              "text": "从远方，回到远方",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_298_AttributesDescription",
+              "raw": "<color=Highlight>蚀域</color>攻击间隔缩短至{0}秒。",
+              "text": "蚀域攻击间隔缩短至{0}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

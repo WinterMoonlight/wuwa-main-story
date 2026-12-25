@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50,
+      "title": "挑战赛进度点数",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50_Name",
+              "raw": "挑战赛进度点数",
+              "text": "挑战赛进度点数",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50_AttributesDescription",
+              "raw": "「旌旗不落」活动中提升挑战赛进度，获得丰厚奖励",
+              "text": "「旌旗不落」活动中提升挑战赛进度，获得丰厚奖励",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50_BgDescription",
+              "raw": "勇敢的角斗士啊，去追逐最终的胜利吧。",
+              "text": "勇敢的角斗士啊，去追逐最终的胜利吧。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50_ObtainedShowDescription",
+              "raw": "「旌旗不落」活动中提升挑战赛进度，获得丰厚奖励",
+              "text": "「旌旗不落」活动中提升挑战赛进度，获得丰厚奖励",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

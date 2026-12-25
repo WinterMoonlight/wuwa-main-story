@@ -1,0 +1,174 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21030011,
+      "title": "教学佩枪",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21030011
+      },
+      "metadata": {
+        "ItemId": 21030011,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21030011
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21030011_WeaponName",
+              "raw": "教学佩枪",
+              "text": "教学佩枪",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21030011_BgDescription",
+              "raw": "用于训练与教学的佩枪，只具备基础的功能。",
+              "text": "用于训练与教学的佩枪，只具备基础的功能。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21030011_AttributesDescription",
+              "raw": "用于训练与教学的佩枪，只具备基础的功能。",
+              "text": "用于训练与教学的佩枪，只具备基础的功能。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21030011_ObtainedShowDescription",
+              "raw": "用于训练与教学的佩枪，只具备基础的功能。",
+              "text": "用于训练与教学的佩枪，只具备基础的功能。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21030011_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21030011_Desc",
+              "raw": "攻击提升{0}。",
+              "text": "攻击提升{0}。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 31
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_31_Name",
+              "raw": "刻苦",
+              "text": "刻苦",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "4%"
+          ],
+          "rendered": "攻击提升4%。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 32
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_32_Name",
+              "raw": "刻苦",
+              "text": "刻苦",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "5%"
+          ],
+          "rendered": "攻击提升5%。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 33
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_33_Name",
+              "raw": "刻苦",
+              "text": "刻苦",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "6%"
+          ],
+          "rendered": "攻击提升6%。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 34
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_34_Name",
+              "raw": "刻苦",
+              "text": "刻苦",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "7%"
+          ],
+          "rendered": "攻击提升7%。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 35
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_35_Name",
+              "raw": "刻苦",
+              "text": "刻苦",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "8%"
+          ],
+          "rendered": "攻击提升8%。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001016,
+      "title": "蓬蓬烘蛋",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001016
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001016
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001016_Name",
+              "raw": "蓬蓬烘蛋",
+              "text": "蓬蓬烘蛋",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001016_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者33%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者33%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001016_BgDescription",
+              "raw": "经由秧秧改良的潮饼，搅打均匀的蛋白替换了部分蛋黄用量，搭配莓果果酱，口感蓬松绵软的同时，也更符合营养均衡的宗旨。\n这样一来，无论是上了年纪的老人还是尚未开蒙的孩童，应该……都能更好地享用这份美味。",
+              "text": "经由秧秧改良的潮饼，搅打均匀的蛋白替换了部分蛋黄用量，搭配莓果果酱，口感蓬松绵软的同时，也更符合营养均衡的宗旨。\n这样一来，无论是上了年纪的老人还是尚未开蒙的孩童，应该……都能更好地享用这份美味。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001016_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者33%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者33%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

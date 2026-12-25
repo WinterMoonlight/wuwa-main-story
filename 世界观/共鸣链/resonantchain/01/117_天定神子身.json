@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 117,
+      "title": "天定神子身",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 117
+      },
+      "metadata": {
+        "GroupId": 1304,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 117
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_117_NodeName",
+              "raw": "天定神子身",
+              "text": "天定神子身",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_117_AttributesDescription",
+              "raw": "今汐施放变奏技能<color=Highlight>蟠龙清辉</color>后，获得一层<color=Highlight>谪仙</color>效果，每层使攻击提升{0}，可叠加{1}层，效果持续{2}秒。",
+              "text": "今汐施放变奏技能蟠龙清辉后，获得一层谪仙效果，每层使攻击提升{0}，可叠加{1}层，效果持续{2}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

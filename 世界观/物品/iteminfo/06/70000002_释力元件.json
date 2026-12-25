@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70000002,
+      "title": "释力元件",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70000002
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70000002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70000002_Name",
+              "raw": "释力元件",
+              "text": "释力元件",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70000002_AttributesDescription",
+              "raw": "使用后可以提升10点耐力上限。\n可通过提升数据坞等级获得。",
+              "text": "使用后可以提升10点耐力上限。\n可通过提升数据坞等级获得。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70000002_BgDescription",
+              "raw": "需要大量算力才能运行的元件，其能够稳定地输出动力，装载在终端上后可以显著提高所有者的运动能力。",
+              "text": "需要大量算力才能运行的元件，其能够稳定地输出动力，装载在终端上后可以显著提高所有者的运动能力。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70000002_ObtainedShowDescription",
+              "raw": "使用后可以提升10点耐力上限。",
+              "text": "使用后可以提升10点耐力上限。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

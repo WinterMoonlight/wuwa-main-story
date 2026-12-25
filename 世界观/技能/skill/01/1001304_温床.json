@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001304,
+      "title": "温床",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001304
+      },
+      "metadata": {
+        "SkillGroupId": 1603
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001304
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001304_SkillName",
+              "raw": "温床",
+              "text": "温床",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001304_SkillDescribe",
+              "raw": "湮灭伤害加成提升{0}，重击<color=Highlight>修枝</color>伤害视为普攻伤害。",
+              "text": "湮灭伤害加成提升{0}，重击修枝伤害视为普攻伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001304_SkillResume",
+              "raw": "湮灭伤害加成提升{0}，重击<color=Highlight>修枝</color>伤害视为普攻伤害。",
+              "text": "湮灭伤害加成提升{0}，重击修枝伤害视为普攻伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001304_SkillDescribe",
+              "raw": "湮灭伤害加成提升{0}，重击<color=Highlight>修枝</color>伤害视为普攻伤害。",
+              "text": "湮灭伤害加成提升{0}，重击修枝伤害视为普攻伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000380,
+      "title": "雷鬃狼",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000380
+      },
+      "metadata": {
+        "MonsterId": 6000062,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000380
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000380
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000380_Name",
+              "raw": "雷鬃狼",
+              "text": "雷鬃狼",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000380_UndiscoveredDes",
+              "raw": "于雷害区域肆虐的拟态恶狼，以暴戾迅猛的天性著称。",
+              "text": "于雷害区域肆虐的拟态恶狼，以暴戾迅猛的天性著称。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000380_DiscoveredDes",
+              "raw": "该敌人<color=Thunder>导电伤害</color><color=HighlightB>抗性提高</color>。\n于雷害区域肆虐的拟态恶狼，以暴戾迅猛的天性著称。\n为了对抗更加强大的敌人，雷鬃狼通常以狼群的形式狩猎，讲求瞬杀的艺术。",
+              "text": "该敌人导电伤害抗性提高。\n于雷害区域肆虐的拟态恶狼，以暴戾迅猛的天性著称。\n为了对抗更加强大的敌人，雷鬃狼通常以狼群的形式狩猎，讲求瞬杀的艺术。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

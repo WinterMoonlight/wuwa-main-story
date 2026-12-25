@@ -1,0 +1,174 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21050027,
+      "title": "大海的馈赠",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21050027
+      },
+      "metadata": {
+        "ItemId": 21050027,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21050027
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21050027_WeaponName",
+              "raw": "大海的馈赠",
+              "text": "大海的馈赠",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21050027_BgDescription",
+              "raw": "大海是渔民的麦田，收获和希望等同。",
+              "text": "大海是渔民的麦田，收获和希望等同。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21050027_AttributesDescription",
+              "raw": "大海是渔民的麦田，收获和希望等同。",
+              "text": "大海是渔民的麦田，收获和希望等同。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21050027_ObtainedShowDescription",
+              "raw": "大海是渔民的麦田，收获和希望等同。",
+              "text": "大海是渔民的麦田，收获和希望等同。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21050027_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21050027_Desc",
+              "raw": "对带有【光噪效应】的敌人造成伤害时获得效果：自身衍射伤害提升{0}，每1秒可获得1层，持续6秒，可叠加4层。",
+              "text": "对带有【光噪效应】的敌人造成伤害时获得效果：自身衍射伤害提升{0}，每1秒可获得1层，持续6秒，可叠加4层。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 511
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050027_Name",
+              "raw": "渔获",
+              "text": "渔获",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "6%"
+          ],
+          "rendered": "对带有【光噪效应】的敌人造成伤害时获得效果：自身衍射伤害提升6%，每1秒可获得1层，持续6秒，可叠加4层。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 512
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050027_Name",
+              "raw": "渔获",
+              "text": "渔获",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "7%"
+          ],
+          "rendered": "对带有【光噪效应】的敌人造成伤害时获得效果：自身衍射伤害提升7%，每1秒可获得1层，持续6秒，可叠加4层。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 513
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050027_Name",
+              "raw": "渔获",
+              "text": "渔获",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "8%"
+          ],
+          "rendered": "对带有【光噪效应】的敌人造成伤害时获得效果：自身衍射伤害提升8%，每1秒可获得1层，持续6秒，可叠加4层。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 514
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050027_Name",
+              "raw": "渔获",
+              "text": "渔获",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "9%"
+          ],
+          "rendered": "对带有【光噪效应】的敌人造成伤害时获得效果：自身衍射伤害提升9%，每1秒可获得1层，持续6秒，可叠加4层。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 515
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050027_Name",
+              "raw": "渔获",
+              "text": "渔获",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "10%"
+          ],
+          "rendered": "对带有【光噪效应】的敌人造成伤害时获得效果：自身衍射伤害提升10%，每1秒可获得1层，持续6秒，可叠加4层。"
+        }
+      ]
+    }
+  ]
+}

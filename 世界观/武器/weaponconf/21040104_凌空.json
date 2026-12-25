@@ -1,0 +1,184 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21040104,
+      "title": "凌空",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21040104
+      },
+      "metadata": {
+        "ItemId": 21040104,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21040104
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21040104_WeaponName",
+              "raw": "凌空",
+              "text": "凌空",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21040104_BgDescription",
+              "raw": "七丘授予杰出角斗士的臂铠。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "text": "七丘授予杰出角斗士的臂铠。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21040104_AttributesDescription",
+              "raw": "七丘授予杰出角斗士的臂铠。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "text": "七丘授予杰出角斗士的臂铠。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21040104_ObtainedShowDescription",
+              "raw": "七丘授予杰出角斗士的臂铠。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "text": "七丘授予杰出角斗士的臂铠。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21040104_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21040104_Desc",
+              "raw": "施放共鸣解放时，攻击提升{0}，共鸣解放伤害加成提升{1}，持续{2}秒。",
+              "text": "施放共鸣解放时，攻击提升{0}，共鸣解放伤害加成提升{1}，持续{2}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 586
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040104_Name",
+              "raw": "狩潮之誓",
+              "text": "狩潮之誓",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "7.2%",
+            "10.8%",
+            "15"
+          ],
+          "rendered": "施放共鸣解放时，攻击提升7.2%，共鸣解放伤害加成提升10.8%，持续15秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 587
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040104_Name",
+              "raw": "狩潮之誓",
+              "text": "狩潮之誓",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "11.1%",
+            "16.7%",
+            "15"
+          ],
+          "rendered": "施放共鸣解放时，攻击提升11.1%，共鸣解放伤害加成提升16.7%，持续15秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 588
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040104_Name",
+              "raw": "狩潮之誓",
+              "text": "狩潮之誓",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "15.1%",
+            "22.6%",
+            "15"
+          ],
+          "rendered": "施放共鸣解放时，攻击提升15.1%，共鸣解放伤害加成提升22.6%，持续15秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 589
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040104_Name",
+              "raw": "狩潮之誓",
+              "text": "狩潮之誓",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "19%",
+            "28.6%",
+            "15"
+          ],
+          "rendered": "施放共鸣解放时，攻击提升19%，共鸣解放伤害加成提升28.6%，持续15秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 590
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040104_Name",
+              "raw": "狩潮之誓",
+              "text": "狩潮之誓",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "23%",
+            "34.5%",
+            "15"
+          ],
+          "rendered": "施放共鸣解放时，攻击提升23%，共鸣解放伤害加成提升34.5%，持续15秒。"
+        }
+      ]
+    }
+  ]
+}

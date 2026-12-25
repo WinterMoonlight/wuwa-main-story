@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130056,
+      "title": "黄金医谕",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130056
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130056
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_48",
+              "raw": "黄金医谕",
+              "text": "黄金医谕",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_48",
+              "raw": "冻土深处，时间锈蚀成铁。他剥离黄金，有如剥离岁月。",
+              "text": "冻土深处，时间锈蚀成铁。他剥离黄金，有如剥离岁月。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_48",
+              "raw": "激活陆·赫斯的全部共鸣链",
+              "text": "激活陆·赫斯的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_48",
+              "raw": "激活陆·赫斯的全部共鸣链",
+              "text": "激活陆·赫斯的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

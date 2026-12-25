@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000116,
+      "title": "战歌重奏物资箱Ⅲ",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000116
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000116
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000116_Name",
+              "raw": "战歌重奏物资箱Ⅲ",
+              "text": "战歌重奏物资箱Ⅲ",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000116_AttributesDescription",
+              "raw": "开启后可自选获得一种高级技能材料：\n<color=Rare4>碑趺古钟*1</color>\n<color=Rare4>不息坏灭*1</color>\n<color=Rare4>无妄之羽*1</color>\n<color=Rare4>岁时之角刃*1</color>\n<color=Rare4>冥扉的欢觑*1</color>\n<color=Rare4>鸢尾盛开之日*1</color>\n<color=Rare4>深洋的咒诅*1</color>\n<color=Rare4>忆中沉金*1</color>",
+              "text": "开启后可自选获得一种高级技能材料：\n碑趺古钟*1\n不息坏灭*1\n无妄之羽*1\n岁时之角刃*1\n冥扉的欢觑*1\n鸢尾盛开之日*1\n深洋的咒诅*1\n忆中沉金*1",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000110_BgDescription",
+              "raw": "触摸箱体时，你仿佛听见了战歌在奏响……",
+              "text": "触摸箱体时，你仿佛听见了战歌在奏响……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000110_ObtainedShowDescription",
+              "raw": "开启后可自选获得一种高级技能材料",
+              "text": "开启后可自选获得一种高级技能材料",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

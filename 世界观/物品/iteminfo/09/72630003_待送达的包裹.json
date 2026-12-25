@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72630003,
+      "title": "待送达的包裹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72630003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72630003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72630001_Name",
+              "raw": "待送达的包裹",
+              "text": "待送达的包裹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72630001_AttributesDescription",
+              "raw": "一份待送达的包裹。",
+              "text": "一份待送达的包裹。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72630003_BgDescription",
+              "raw": "一枚造型雅致的碧色坠子，散发着柔和内敛的光。还有一张被揉得皱巴巴的过期戏票，上面写着梦州最热门的水戏剧目。",
+              "text": "一枚造型雅致的碧色坠子，散发着柔和内敛的光。还有一张被揉得皱巴巴的过期戏票，上面写着梦州最热门的水戏剧目。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72630001_ObtainedShowDescription",
+              "raw": "一份待送达的包裹。",
+              "text": "一份待送达的包裹。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

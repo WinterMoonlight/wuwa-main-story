@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003303,
+      "title": "晨昏交替之时",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003303
+      },
+      "metadata": {
+        "SkillGroupId": 1507
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003303
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003303_SkillName",
+              "raw": "晨昏交替之时",
+              "text": "晨昏交替之时",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003303_SkillDescribe",
+              "raw": "<size=40><color=Title>重燃</color></size>\n造成<color=Light>衍射伤害</color>并进入<color=Highlight>灼焰形态</color>，【<te href=850065>焰光</te>】上限从{0}点提升为{1}点，立即获得{2}点【<te href=850065>焰光</te>】。<color=Highlight>灼焰形态</color>期间，普攻倍率提升。\n\n<size=40><color=Title>终绝将至之刻</color></size>\n<color=Highlight>灼焰形态</color>持续期间，【<te href=850065>焰光</te>】低于{3}点时，或<color=Highlight>灼焰形态</color>持续{4}秒后，<color=Highlight>共鸣解放</color>替换为共鸣解放<color=Highlight>终绝将至之刻</color>。\n施放共鸣解放<color=Highlight>终绝将至之刻</color>造成<color=Light>衍射伤害</color>并退出<color=Highlight>灼焰形态</color>。",
+              "text": "重燃\n造成衍射伤害并进入灼焰形态，【焰光】上限从{0}点提升为{1}点，立即获得{2}点【焰光】。灼焰形态期间，普攻倍率提升。\n\n终绝将至之刻\n灼焰形态持续期间，【焰光】低于{3}点时，或灼焰形态持续{4}秒后，共鸣解放替换为共鸣解放终绝将至之刻。\n施放共鸣解放终绝将至之刻造成衍射伤害并退出灼焰形态。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003303_SkillResume",
+              "raw": "<size=40><color=Title>共鸣解放</color></size>\n造成<color=Light>衍射伤害</color>，进入<color=Highlight>强化状态</color>，普攻倍率提升，解锁<color=Highlight>重斩</color>和<color=Highlight>终结共鸣解放</color>。\n<size=10></size>\n<size=40><color=Title>终结共鸣解放</color></size>\n特殊能量<color=Highlight>【焰光】</color>低于刻度线或<color=Highlight>强化状态</color>持续一段时间后可释放，造成大量<color=Light>衍射伤害</color>，并退出<color=Highlight>强化状态</color>。",
+              "text": "共鸣解放\n造成衍射伤害，进入强化状态，普攻倍率提升，解锁重斩和终结共鸣解放。\n\n终结共鸣解放\n特殊能量【焰光】低于刻度线或强化状态持续一段时间后可释放，造成大量衍射伤害，并退出强化状态。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003303_SkillDescribe",
+              "raw": "<size=40><color=Title>重燃</color></size>\n造成<color=Light>衍射伤害</color>并进入<color=Highlight>灼焰形态</color>，【<te href=850065>焰光</te>】上限从{0}点提升为{1}点，立即获得{2}点【<te href=850065>焰光</te>】。<color=Highlight>灼焰形态</color>期间，普攻倍率提升。\n\n<size=40><color=Title>终绝将至之刻</color></size>\n<color=Highlight>灼焰形态</color>持续期间，【<te href=850065>焰光</te>】低于{3}点时，或<color=Highlight>灼焰形态</color>持续{4}秒后，<color=Highlight>共鸣解放</color>替换为共鸣解放<color=Highlight>终绝将至之刻</color>。\n施放共鸣解放<color=Highlight>终绝将至之刻</color>造成<color=Light>衍射伤害</color>并退出<color=Highlight>灼焰形态</color>。",
+              "text": "重燃\n造成衍射伤害并进入灼焰形态，【焰光】上限从{0}点提升为{1}点，立即获得{2}点【焰光】。灼焰形态期间，普攻倍率提升。\n\n终绝将至之刻\n灼焰形态持续期间，【焰光】低于{3}点时，或灼焰形态持续{4}秒后，共鸣解放替换为共鸣解放终绝将至之刻。\n施放共鸣解放终绝将至之刻造成衍射伤害并退出灼焰形态。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

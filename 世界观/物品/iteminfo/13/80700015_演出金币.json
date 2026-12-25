@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80700015,
+      "title": "演出金币",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80700015
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80700015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80700015_Name",
+              "raw": "演出金币",
+              "text": "演出金币",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80700015_AttributesDescription",
+              "raw": "用于在幕后商店兑换奖励的神奇货币，其实是金箔锡纸包装的巧克力糖果。",
+              "text": "用于在幕后商店兑换奖励的神奇货币，其实是金箔锡纸包装的巧克力糖果。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80700015_BgDescription",
+              "raw": "凝结着勇者在乱斗中收获的故事和勇气，可以用来兑换奖励，为勇者的冒险提供助力！\n“可以咬一口，这是甜的哦！”",
+              "text": "凝结着勇者在乱斗中收获的故事和勇气，可以用来兑换奖励，为勇者的冒险提供助力！\n“可以咬一口，这是甜的哦！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80700015_ObtainedShowDescription",
+              "raw": "用于在幕后商店兑换奖励的神奇货币，凝结着勇者在乱斗中收获的故事和勇气。",
+              "text": "用于在幕后商店兑换奖励的神奇货币，凝结着勇者在乱斗中收获的故事和勇气。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

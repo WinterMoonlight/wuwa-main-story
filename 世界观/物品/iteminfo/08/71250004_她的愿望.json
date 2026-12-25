@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71250004,
+      "title": "她的愿望",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71250004
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71250004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71250004_Name",
+              "raw": "她的愿望",
+              "text": "她的愿望",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71250004_AttributesDescription",
+              "raw": "记忆中的一瞬，属于七丘城中的卡提希娅。",
+              "text": "记忆中的一瞬，属于七丘城中的卡提希娅。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71250004_BgDescription",
+              "raw": "故事中的旅途尘埃落定，她的三个愿望也已实现。",
+              "text": "故事中的旅途尘埃落定，她的三个愿望也已实现。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 125000116
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_125000116_Title",
+              "raw": "她的愿望",
+              "text": "她的愿望",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_125000116_Text",
+              "raw": "卡提希娅静静地微笑着，你也不禁因此露出了微笑。\n历经了二十年的孤独与苦痛后，她终于从那座塔中走出，回到了温和安宁的人群中，被光与风所拥抱。这样平凡的时刻，正是在历经圣女动荡不安的人生中，属于流浪骑士卡提希娅真正追寻的幸福。她三个愿望的实现，是因为有你——因为你来到了她身边。",
+              "text": "卡提希娅静静地微笑着，你也不禁因此露出了微笑。\n历经了二十年的孤独与苦痛后，她终于从那座塔中走出，回到了温和安宁的人群中，被光与风所拥抱。这样平凡的时刻，正是在历经圣女动荡不安的人生中，属于流浪骑士卡提希娅真正追寻的幸福。她三个愿望的实现，是因为有你——因为你来到了她身边。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "合鸣图鉴",
+      "id": 8,
+      "title": "啸谷长风",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomfetterhandbook",
+        "id": 8
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "合鸣图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomfetterhandbook",
+            "id": 8
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomfetter",
+            "id": 8
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomFetter_4_Name",
+              "raw": "啸谷长风",
+              "text": "啸谷长风",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PhantomFetter_8_EffectDefineDescription",
+              "raw": "难以捉摸的缥缈和鸣，属于寒雾中的迷失者。虚无的幻境远比现实更加冰冷。轻易触碰，可能就意味着永陷迷梦。",
+              "text": "难以捉摸的缥缈和鸣，属于寒雾中的迷失者。虚无的幻境远比现实更加冰冷。轻易触碰，可能就意味着永陷迷梦。",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "PhantomFetter_8_EffectDescription",
+              "raw": "使用变奏技能登场时，气动伤害提升30%，持续15秒",
+              "text": "使用变奏技能登场时，气动伤害提升30%，持续15秒",
+              "status": "ok"
+            },
+            "效果简述": {
+              "key": "PhantomFetter_8_SimplyEffectDesc",
+              "raw": "使用变奏技能登场时，气动伤害提升",
+              "text": "使用变奏技能登场时，气动伤害提升",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

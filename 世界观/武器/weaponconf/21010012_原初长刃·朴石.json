@@ -1,0 +1,174 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21010012,
+      "title": "原初长刃·朴石",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21010012
+      },
+      "metadata": {
+        "ItemId": 21010012,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21010012
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21010012_WeaponName",
+              "raw": "原初长刃·朴石",
+              "text": "原初长刃·朴石",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21010012_BgDescription",
+              "raw": "专为新手共鸣者特制的长刃，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "text": "专为新手共鸣者特制的长刃，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21010012_AttributesDescription",
+              "raw": "专为新手共鸣者特制的长刃，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "text": "专为新手共鸣者特制的长刃，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21010012_ObtainedShowDescription",
+              "raw": "专为新手共鸣者特制的长刃，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "text": "专为新手共鸣者特制的长刃，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21010012_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21010012_Desc",
+              "raw": "攻击提升{0}。",
+              "text": "攻击提升{0}。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 26
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_26_Name",
+              "raw": "启程",
+              "text": "启程",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "5%"
+          ],
+          "rendered": "攻击提升5%。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 27
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_27_Name",
+              "raw": "启程",
+              "text": "启程",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "6.25%"
+          ],
+          "rendered": "攻击提升6.25%。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 28
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_28_Name",
+              "raw": "启程",
+              "text": "启程",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "7.5%"
+          ],
+          "rendered": "攻击提升7.5%。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 29
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_29_Name",
+              "raw": "启程",
+              "text": "启程",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "8.75%"
+          ],
+          "rendered": "攻击提升8.75%。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 30
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_30_Name",
+              "raw": "启程",
+              "text": "启程",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "10%"
+          ],
+          "rendered": "攻击提升10%。"
+        }
+      ]
+    }
+  ]
+}

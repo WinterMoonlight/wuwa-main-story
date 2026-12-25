@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040121,
+      "title": "信息触板",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040121
+      },
+      "metadata": {
+        "Type": 5031
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040121
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040121
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040121_Title",
+              "raw": "信息触板",
+              "text": "信息触板",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040121_Text",
+              "raw": "你我合力，时机合适，打败海星。\n战胜之后，地盘我六你四，藏宝洞平分。\n想加入，十五日午夜，河边找我。\n老五留。",
+              "text": "你我合力，时机合适，打败海星。\n战胜之后，地盘我六你四，藏宝洞平分。\n想加入，十五日午夜，河边找我。\n老五留。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5031
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040121_Title",
+              "raw": "信息触板",
+              "text": "信息触板",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

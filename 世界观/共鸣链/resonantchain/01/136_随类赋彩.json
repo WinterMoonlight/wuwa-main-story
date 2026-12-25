@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 136,
+      "title": "随类赋彩",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 136
+      },
+      "metadata": {
+        "GroupId": 1105,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 136
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_136_NodeName",
+              "raw": "随类赋彩",
+              "text": "随类赋彩",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_136_AttributesDescription",
+              "raw": "折枝施放共鸣解放<color=Highlight>虚实境趣</color>时，队伍中角色攻击提升{0}，持续{1}秒。",
+              "text": "折枝施放共鸣解放虚实境趣时，队伍中角色攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42310060,
+      "title": "清芬草",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42310060
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42310060
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42310060_Title",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310060
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310060_Name",
+              "raw": "清芬草",
+              "text": "清芬草",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310060_AttributesDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310060_BgDescription",
+              "raw": "茕茕孑立的高大草本植物，似乎面对怎样的风刀霜剑都能淡然处之，是今州人心目中的冷美人。\n也是出于这种原因，时常有人将其与华胥的某位研究员进行比较，尽管当事人和当事花都不予置评。",
+              "text": "茕茕孑立的高大草本植物，似乎面对怎样的风刀霜剑都能淡然处之，是今州人心目中的冷美人。\n也是出于这种原因，时常有人将其与华胥的某位研究员进行比较，尽管当事人和当事花都不予置评。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310060_ObtainedShowDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

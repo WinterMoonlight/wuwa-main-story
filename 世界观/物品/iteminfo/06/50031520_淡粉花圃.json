@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50031520,
+      "title": "淡粉花圃",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50031520
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50031520
+          },
+          "fields": {
+            "名称": {
+              "key": "DIY_FurnitureDic_Name_116",
+              "raw": "淡粉花圃",
+              "text": "淡粉花圃",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "DIY_FurnitureDic_Desc_116",
+              "raw": "淡粉色的花圃，令人联想起如梦似幻的时光。",
+              "text": "淡粉色的花圃，令人联想起如梦似幻的时光。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "DIY_FurnitureDic_Desc_116",
+              "raw": "淡粉色的花圃，令人联想起如梦似幻的时光。",
+              "text": "淡粉色的花圃，令人联想起如梦似幻的时光。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

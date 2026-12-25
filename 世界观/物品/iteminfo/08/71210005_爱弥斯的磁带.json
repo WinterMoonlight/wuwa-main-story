@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71210005,
+      "title": "爱弥斯的磁带",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71210005
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71210005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71210005_Name",
+              "raw": "爱弥斯的磁带",
+              "text": "爱弥斯的磁带",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71210005_AttributesDescription",
+              "raw": "爱弥斯曾使用过的磁带，上面还贴着一枚极具个人特色的贴纸。",
+              "text": "爱弥斯曾使用过的磁带，上面还贴着一枚极具个人特色的贴纸。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71210005_BgDescription",
+              "raw": "爱弥斯在学生时期曾使用过的磁带，上面还贴着一枚极具个人特色的贴纸。\n她曾在拉海洛各处留下过许多痕迹，这是她曾存在过的证明。\n她在虚质空间内将它推给了你……她到底想要向你传达什么？",
+              "text": "爱弥斯在学生时期曾使用过的磁带，上面还贴着一枚极具个人特色的贴纸。\n她曾在拉海洛各处留下过许多痕迹，这是她曾存在过的证明。\n她在虚质空间内将它推给了你……她到底想要向你传达什么？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71210005_ObtainedShowDescription",
+              "raw": "爱弥斯曾使用过的磁带，上面还贴着一枚极具个人特色的贴纸。",
+              "text": "爱弥斯曾使用过的磁带，上面还贴着一枚极具个人特色的贴纸。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

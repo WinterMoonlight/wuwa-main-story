@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601350,
+      "title": "蕨团蕨",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601350
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601350
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601350_Name",
+              "raw": "蕨团蕨",
+              "text": "蕨团蕨",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601350_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601350_BgDescription",
+              "raw": "远古蕨类植物，喜欢生长在阴凉处。尖端的新叶蜷缩，形成鲜嫩蕨球。蕨球易于保存，摘下后会自然脱水，变得干瘪，成为容易保存的球状干粮。\n食用之前只要浸泡在雪水之中复水，就会立刻变得鲜嫩翠绿，宛若初摘。罗伊族经常会把蕨团蕨穿串烧烤。或是将蕨球播撒在阴凉的地方种植。罗伊小孩的噩梦，从第一口蕨团蕨开始。",
+              "text": "远古蕨类植物，喜欢生长在阴凉处。尖端的新叶蜷缩，形成鲜嫩蕨球。蕨球易于保存，摘下后会自然脱水，变得干瘪，成为容易保存的球状干粮。\n食用之前只要浸泡在雪水之中复水，就会立刻变得鲜嫩翠绿，宛若初摘。罗伊族经常会把蕨团蕨穿串烧烤。或是将蕨球播撒在阴凉的地方种植。罗伊小孩的噩梦，从第一口蕨团蕨开始。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601350_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

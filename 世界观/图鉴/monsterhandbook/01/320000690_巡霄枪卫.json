@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000690,
+      "title": "巡霄枪卫",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000690
+      },
+      "metadata": {
+        "MonsterId": 0,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000690
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000690
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000690_Name",
+              "raw": "巡霄枪卫",
+              "text": "巡霄枪卫",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000690_UndiscoveredDes",
+              "raw": "它身披羽甲、手执长枪，擅长从空中支援各处，似乎只存在于玄方地界的历史记载中。",
+              "text": "它身披羽甲、手执长枪，擅长从空中支援各处，似乎只存在于玄方地界的历史记载中。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000690_DiscoveredDes",
+              "raw": "该敌人<color=Wind>气动伤害</color><color=HighlightB>抗性提高</color>。\n该敌人受到的最终异常效应伤害提升100%。\n由梦州稷廷为应对空中飞行的残象而开发的新式机傀。它可在紧急情况出现时快速支援各座咎庭，具备卓越的机动性能。\n设计者在机傀造型上融入了灵鸟玄翎雀的外观元素，在两侧动力装置上采用了与巡霄环同源的悬浮技术。\n当初，巡霄枪卫还未来得及在悬天构中进行大规模生产，产线就因云渊之役的爆发而被残象摧毁。",
+              "text": "该敌人气动伤害抗性提高。\n该敌人受到的最终异常效应伤害提升100%。\n由梦州稷廷为应对空中飞行的残象而开发的新式机傀。它可在紧急情况出现时快速支援各座咎庭，具备卓越的机动性能。\n设计者在机傀造型上融入了灵鸟玄翎雀的外观元素，在两侧动力装置上采用了与巡霄环同源的悬浮技术。\n当初，巡霄枪卫还未来得及在悬天构中进行大规模生产，产线就因云渊之役的爆发而被残象摧毁。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003802,
+      "title": "先觉赋格",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003802
+      },
+      "metadata": {
+        "SkillGroupId": 1410
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003802
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003802_SkillName",
+              "raw": "先觉赋格",
+              "text": "先觉赋格",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003802_SkillDescribe",
+              "raw": "<size=40><color=Title>原初的律动</color></size>\n尤诺向前突进，造成<color=Wind>气动伤害</color>。\n\n<size=40><color=Title>告终的喧响</color></size>\n尤诺不处于<color=Highlight><te href=141001>月相流转</te></color>状态时，施放<color=Highlight>月环·普攻第3段</color>、<color=Highlight>变奏技能</color>或<color=Highlight>原初的律动</color>时，共鸣技能替换为<color=Highlight>告终的喧响</color>，持续5秒。\n施放告终的喧响时，造成多段<color=Wind>气动伤害</color>，并进入<color=Highlight>月相流转</color>状态。 \n\n<size=40><color=Title>未终的喧响</color></size>\n尤诺处于<color=Highlight>月相流转·弦月</color>状态时，共鸣技能替换为<color=Highlight>未终的喧响</color>。\n施放未终的喧响时，造成多段<color=Wind>气动伤害</color>。\n告终的喧响与未终的喧响共用同一个冷却时间。\n\n<size=40><color=Title>越限的弦引</color></size>\n尤诺处于<color=Highlight>月相流转·新月</color>状态时，共鸣技能替换为<color=Highlight>越限的弦引</color>，初始拥有2次可施放次数。\n施放越限的弦引时，尤诺进行一次位移，并造成<color=Wind>气动伤害</color>，此次伤害为共鸣解放伤害。\n-技能位移期间可通过移动输入延长位移距离。当尤诺处于受击或被击飞状态中，施放<color=Highlight>越限的弦引</color>将脱离受击状态或被击飞状态。\n可在空中施放。",
+              "text": "原初的律动\n尤诺向前突进，造成气动伤害。\n\n告终的喧响\n尤诺不处于月相流转状态时，施放月环·普攻第3段、变奏技能或原初的律动时，共鸣技能替换为告终的喧响，持续5秒。\n施放告终的喧响时，造成多段气动伤害，并进入月相流转状态。 \n\n未终的喧响\n尤诺处于月相流转·弦月状态时，共鸣技能替换为未终的喧响。\n施放未终的喧响时，造成多段气动伤害。\n告终的喧响与未终的喧响共用同一个冷却时间。\n\n越限的弦引\n尤诺处于月相流转·新月状态时，共鸣技能替换为越限的弦引，初始拥有2次可施放次数。\n施放越限的弦引时，尤诺进行一次位移，并造成气动伤害，此次伤害为共鸣解放伤害。\n-技能位移期间可通过移动输入延长位移距离。当尤诺处于受击或被击飞状态中，施放越限的弦引将脱离受击状态或被击飞状态。\n可在空中施放。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003802_SkillResume",
+              "raw": "<size=40><color=Title>原初的律动</color></size>\n造成<color=Wind>气动伤害</color>。\n\n<size=40><color=Title>告终的喧响</color></size>\n尤诺施放<color=Highlight>普攻第3段</color>、<color=Highlight>变奏技能</color>或<color=Highlight>原初的律动</color>后，共鸣技能替换为<color=Highlight>告终的喧响</color>。\n施放告终的喧响时，造成<color=Wind>气动伤害</color>，并进入<color=Highlight><te href=141001>月相流转</te></color>状态。 \n\n<size=40><color=Title>未终的喧响</color></size>\n尤诺处于<color=Highlight>月相流转·弦月</color>状态时，共鸣技能替换为<color=Highlight>未终的喧响</color>。\n施放未终的喧响时，造成<color=Wind>气动伤害</color>。\n\n<size=40><color=Title>越限的弦引</color></size>\n尤诺处于<color=Highlight>月相流转·新月</color>状态时，共鸣技能替换为<color=Highlight>越限的弦引</color>。\n施放越限的弦引时，造成<color=Wind>气动伤害</color>。",
+              "text": "原初的律动\n造成气动伤害。\n\n告终的喧响\n尤诺施放普攻第3段、变奏技能或原初的律动后，共鸣技能替换为告终的喧响。\n施放告终的喧响时，造成气动伤害，并进入月相流转状态。 \n\n未终的喧响\n尤诺处于月相流转·弦月状态时，共鸣技能替换为未终的喧响。\n施放未终的喧响时，造成气动伤害。\n\n越限的弦引\n尤诺处于月相流转·新月状态时，共鸣技能替换为越限的弦引。\n施放越限的弦引时，造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003802_SkillDescribe",
+              "raw": "<size=40><color=Title>原初的律动</color></size>\n尤诺向前突进，造成<color=Wind>气动伤害</color>。\n\n<size=40><color=Title>告终的喧响</color></size>\n尤诺不处于<color=Highlight><te href=141001>月相流转</te></color>状态时，施放<color=Highlight>月环·普攻第3段</color>、<color=Highlight>变奏技能</color>或<color=Highlight>原初的律动</color>时，共鸣技能替换为<color=Highlight>告终的喧响</color>，持续5秒。\n施放告终的喧响时，造成多段<color=Wind>气动伤害</color>，并进入<color=Highlight>月相流转</color>状态。 \n\n<size=40><color=Title>未终的喧响</color></size>\n尤诺处于<color=Highlight>月相流转·弦月</color>状态时，共鸣技能替换为<color=Highlight>未终的喧响</color>。\n施放未终的喧响时，造成多段<color=Wind>气动伤害</color>。\n告终的喧响与未终的喧响共用同一个冷却时间。\n\n<size=40><color=Title>越限的弦引</color></size>\n尤诺处于<color=Highlight>月相流转·新月</color>状态时，共鸣技能替换为<color=Highlight>越限的弦引</color>，初始拥有2次可施放次数。\n施放越限的弦引时，尤诺进行一次位移，并造成<color=Wind>气动伤害</color>，此次伤害为共鸣解放伤害。\n-技能位移期间可通过移动输入延长位移距离。当尤诺处于受击或被击飞状态中，施放<color=Highlight>越限的弦引</color>将脱离受击状态或被击飞状态。\n可在空中施放。",
+              "text": "原初的律动\n尤诺向前突进，造成气动伤害。\n\n告终的喧响\n尤诺不处于月相流转状态时，施放月环·普攻第3段、变奏技能或原初的律动时，共鸣技能替换为告终的喧响，持续5秒。\n施放告终的喧响时，造成多段气动伤害，并进入月相流转状态。 \n\n未终的喧响\n尤诺处于月相流转·弦月状态时，共鸣技能替换为未终的喧响。\n施放未终的喧响时，造成多段气动伤害。\n告终的喧响与未终的喧响共用同一个冷却时间。\n\n越限的弦引\n尤诺处于月相流转·新月状态时，共鸣技能替换为越限的弦引，初始拥有2次可施放次数。\n施放越限的弦引时，尤诺进行一次位移，并造成气动伤害，此次伤害为共鸣解放伤害。\n-技能位移期间可通过移动输入延长位移距离。当尤诺处于受击或被击飞状态中，施放越限的弦引将脱离受击状态或被击飞状态。\n可在空中施放。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

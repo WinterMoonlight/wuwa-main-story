@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71260003,
+      "title": "调律乐谱 下篇",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71260003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71260003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71260003_Name",
+              "raw": "调律乐谱 下篇",
+              "text": "调律乐谱 下篇",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71260003_AttributesDescription",
+              "raw": "隐海试验场建成之时,弗洛洛写出了这首曲子。她将过去的旋律融入其中,期待着她心中的人们同这首乐曲一样,能够在现实世界中奏响。",
+              "text": "隐海试验场建成之时,弗洛洛写出了这首曲子。她将过去的旋律融入其中,期待着她心中的人们同这首乐曲一样,能够在现实世界中奏响。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71260003_BgDescription",
+              "raw": "一段不完整的乐谱,是控制隐海试验场正常运转的核心乐曲的一部分。",
+              "text": "一段不完整的乐谱,是控制隐海试验场正常运转的核心乐曲的一部分。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71260003_AttributesDescription",
+              "raw": "隐海试验场建成之时,弗洛洛写出了这首曲子。她将过去的旋律融入其中,期待着她心中的人们同这首乐曲一样,能够在现实世界中奏响。",
+              "text": "隐海试验场建成之时,弗洛洛写出了这首曲子。她将过去的旋律融入其中,期待着她心中的人们同这首乐曲一样,能够在现实世界中奏响。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

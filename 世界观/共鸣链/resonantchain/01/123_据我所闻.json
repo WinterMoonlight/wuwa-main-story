@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 123,
+      "title": "据我所闻",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 123
+      },
+      "metadata": {
+        "GroupId": 1205,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 123
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_123_NodeName",
+              "raw": "据我所闻",
+              "text": "据我所闻",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_123_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>离火照丹心</color>造成的伤害提升{0}。",
+              "text": "共鸣解放离火照丹心造成的伤害提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

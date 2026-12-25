@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000053,
+      "title": "大满贯披萨",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000053
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000053
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000053_Name",
+              "raw": "大满贯披萨",
+              "text": "大满贯披萨",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000053_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者50%共鸣技能伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者50%共鸣技能伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000053_BgDescription",
+              "raw": "拉古那城玛格烈特家庭餐厅推出的最新口味披萨，据说配方是从遥远的瑝珑流传而来。配料使用了牛肉、菠萝、榴莲和芝士，能给品尝者带来回味无穷的丰富口感，喜欢这种口味的顾客们无不赞叹“美味如潮”！",
+              "text": "拉古那城玛格烈特家庭餐厅推出的最新口味披萨，据说配方是从遥远的瑝珑流传而来。配料使用了牛肉、菠萝、榴莲和芝士，能给品尝者带来回味无穷的丰富口感，喜欢这种口味的顾客们无不赞叹“美味如潮”！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000053_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者50%共鸣技能伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者50%共鸣技能伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

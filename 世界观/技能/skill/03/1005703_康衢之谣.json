@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005703,
+      "title": "康衢之谣",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005703
+      },
+      "metadata": {
+        "SkillGroupId": 1110
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005703
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005703_SkillName",
+              "raw": "康衢之谣",
+              "text": "康衢之谣",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005703_SkillDescribe",
+              "raw": "施放时，在场上展开<color=Highlight><te href=111003>山河水境</te></color>，持续30秒。<color=Highlight><te href=111003>山河水境</te></color>存在期间，穗穗施放<color=Highlight>延奏技能·渌水盈盈</color>时，会进入<color=Highlight><te href=111004>仙游碧落</te></color>状态。\n<color=Highlight><te href=111003>山河水境</te></color>内附近队伍中所有角色获得以下效果：\n·为目标附加<color=Highlight>【<te href=850008>光噪效应</te>】</color>、<color=Highlight>【<te href=850011>聚爆效应</te>】</color>、<color=Highlight>【<te href=850010>霜渐效应</te>】</color>、<color=Highlight>【<te href=850009>风蚀效应</te>】</color>，或造成对应异常效应伤害后，使目标对应的<color=Highlight>【<te href=850180>异常效应</te>】</color>层数上限增加3层，持续{0}秒，该效果无法叠加。\n·为目标附加<color=Highlight>【<te href=850013>电磁效应</te>】</color>，或造成对应异常效应伤害后，使目标<color=Highlight>【<te href=850013>电磁效应</te>】</color>和<color=Highlight>【<te href=150806>电磁爆发</te>】</color>的层数上限增加3层，持续{1}秒，该效果无法叠加。\n·消耗目标<color=Highlight>【<te href=850012>虚湮效应</te>】</color>层数后，使自身造成的湮灭伤害无视目标{2}防御，且无视目标{3}湮灭抗性，持续{4}秒，该效果无法叠加。\n可在低空中施放。",
+              "text": "施放时，在场上展开山河水境，持续30秒。山河水境存在期间，穗穗施放延奏技能·渌水盈盈时，会进入仙游碧落状态。\n山河水境内附近队伍中所有角色获得以下效果：\n·为目标附加【光噪效应】、【聚爆效应】、【霜渐效应】、【风蚀效应】，或造成对应异常效应伤害后，使目标对应的【异常效应】层数上限增加3层，持续{0}秒，该效果无法叠加。\n·为目标附加【电磁效应】，或造成对应异常效应伤害后，使目标【电磁效应】和【电磁爆发】的层数上限增加3层，持续{1}秒，该效果无法叠加。\n·消耗目标【虚湮效应】层数后，使自身造成的湮灭伤害无视目标{2}防御，且无视目标{3}湮灭抗性，持续{4}秒，该效果无法叠加。\n可在低空中施放。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005703_SkillResume",
+              "raw": "施放时，在场上展开<color=Highlight>山河水境</color>。\n<color=Highlight>山河水境</color>存在期间，穗穗施放<color=Highlight>延奏技能</color>时，会进入<color=Highlight>仙游碧落</color>状态。\n<color=Highlight>山河水境</color>内附近队伍中所有角色附加特定<color=Highlight>【异常效应】</color>，造成特定<color=Highlight>异常效应伤害</color>，或消耗特定<color=Highlight>【异常效应】</color>后，会获得额外增益。",
+              "text": "施放时，在场上展开山河水境。\n山河水境存在期间，穗穗施放延奏技能时，会进入仙游碧落状态。\n山河水境内附近队伍中所有角色附加特定【异常效应】，造成特定异常效应伤害，或消耗特定【异常效应】后，会获得额外增益。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005703_SkillDescribe",
+              "raw": "施放时，在场上展开<color=Highlight><te href=111003>山河水境</te></color>，持续30秒。<color=Highlight><te href=111003>山河水境</te></color>存在期间，穗穗施放<color=Highlight>延奏技能·渌水盈盈</color>时，会进入<color=Highlight><te href=111004>仙游碧落</te></color>状态。\n<color=Highlight><te href=111003>山河水境</te></color>内附近队伍中所有角色获得以下效果：\n·为目标附加<color=Highlight>【<te href=850008>光噪效应</te>】</color>、<color=Highlight>【<te href=850011>聚爆效应</te>】</color>、<color=Highlight>【<te href=850010>霜渐效应</te>】</color>、<color=Highlight>【<te href=850009>风蚀效应</te>】</color>，或造成对应异常效应伤害后，使目标对应的<color=Highlight>【<te href=850180>异常效应</te>】</color>层数上限增加3层，持续{0}秒，该效果无法叠加。\n·为目标附加<color=Highlight>【<te href=850013>电磁效应</te>】</color>，或造成对应异常效应伤害后，使目标<color=Highlight>【<te href=850013>电磁效应</te>】</color>和<color=Highlight>【<te href=150806>电磁爆发</te>】</color>的层数上限增加3层，持续{1}秒，该效果无法叠加。\n·消耗目标<color=Highlight>【<te href=850012>虚湮效应</te>】</color>层数后，使自身造成的湮灭伤害无视目标{2}防御，且无视目标{3}湮灭抗性，持续{4}秒，该效果无法叠加。\n可在低空中施放。",
+              "text": "施放时，在场上展开山河水境，持续30秒。山河水境存在期间，穗穗施放延奏技能·渌水盈盈时，会进入仙游碧落状态。\n山河水境内附近队伍中所有角色获得以下效果：\n·为目标附加【光噪效应】、【聚爆效应】、【霜渐效应】、【风蚀效应】，或造成对应异常效应伤害后，使目标对应的【异常效应】层数上限增加3层，持续{0}秒，该效果无法叠加。\n·为目标附加【电磁效应】，或造成对应异常效应伤害后，使目标【电磁效应】和【电磁爆发】的层数上限增加3层，持续{1}秒，该效果无法叠加。\n·消耗目标【虚湮效应】层数后，使自身造成的湮灭伤害无视目标{2}防御，且无视目标{3}湮灭抗性，持续{4}秒，该效果无法叠加。\n可在低空中施放。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

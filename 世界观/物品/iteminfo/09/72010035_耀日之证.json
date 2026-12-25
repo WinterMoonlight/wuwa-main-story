@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72010035,
+      "title": "耀日之证",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72010035
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72010035
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72010035_Name",
+              "raw": "耀日之证",
+              "text": "耀日之证",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72010035_AttributesDescription",
+              "raw": "通过完成“荣耀之丘”竞技挑战获得的徽章，可以在「耀日特选」兑换挑战奖励。",
+              "text": "通过完成“荣耀之丘”竞技挑战获得的徽章，可以在「耀日特选」兑换挑战奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72010035_BgDescription",
+              "raw": "象征决斗精神的徽章。富里乌斯希望它们能在决斗中激发人们内心深处潜藏的激情，全力以赴追求荣耀。",
+              "text": "象征决斗精神的徽章。富里乌斯希望它们能在决斗中激发人们内心深处潜藏的激情，全力以赴追求荣耀。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72010035_ObtainedShowDescription",
+              "raw": "dnt/活动商店货币（限时代币）首次获取描述",
+              "text": "dnt/活动商店货币（限时代币）首次获取描述",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

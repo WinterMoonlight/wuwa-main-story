@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 66,
+      "title": "「模型」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 66
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 66
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_66_Name",
+              "raw": "「模型」",
+              "text": "「模型」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_66_AttributesDescription",
+              "raw": "罗伊与拉海洛地区的特殊掉落物，可用此在“深空文献中心”的I.R.I.S.处兑换各种道具。",
+              "text": "罗伊与拉海洛地区的特殊掉落物，可用此在“深空文献中心”的I.R.I.S.处兑换各种道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_66_BgDescription",
+              "raw": "深空联合在拉海洛各地投放的「奇藏箱」，不仅是物资补给的容器，亦是环境数据的记录终端。\n这些奇藏箱会持续采集周遭的温度、湿度、频率波动与虚质指数等数据，并将其刻录进一种名为「模型」的磁盘之中。\n「模型」中承载的信息，不仅能被回溯与解析，更能成为 I.R.I.S. 深度学习的参数，提升其处理能力的养分。",
+              "text": "深空联合在拉海洛各地投放的「奇藏箱」，不仅是物资补给的容器，亦是环境数据的记录终端。\n这些奇藏箱会持续采集周遭的温度、湿度、频率波动与虚质指数等数据，并将其刻录进一种名为「模型」的磁盘之中。\n「模型」中承载的信息，不仅能被回溯与解析，更能成为 I.R.I.S. 深度学习的参数，提升其处理能力的养分。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_66_ObtainedShowDescription",
+              "raw": "罗伊与拉海洛地区的特殊掉落物，可用此在“深空文献中心”的I.R.I.S.处兑换各种道具。",
+              "text": "罗伊与拉海洛地区的特殊掉落物，可用此在“深空文献中心”的I.R.I.S.处兑换各种道具。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

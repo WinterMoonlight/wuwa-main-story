@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70090001,
+      "title": "满是划痕的武器",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70090001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70090001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70090001_Name",
+              "raw": "满是划痕的武器",
+              "text": "满是划痕的武器",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70090001_AttributesDescription",
+              "raw": "一把锈迹斑斑的旧式步枪，枪身缠着褪色的布条，仍能正常击发。",
+              "text": "一把锈迹斑斑的旧式步枪，枪身缠着褪色的布条，仍能正常击发。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70090001_BgDescription",
+              "raw": "荒弃平原遗留的武器，枪托上刻着早已模糊的名字。",
+              "text": "荒弃平原遗留的武器，枪托上刻着早已模糊的名字。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70090001_ObtainedShowDescription",
+              "raw": "在荒弃平原拾得的遗物武器。",
+              "text": "在荒弃平原拾得的遗物武器。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

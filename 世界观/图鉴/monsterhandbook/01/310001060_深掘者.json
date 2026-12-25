@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310001060,
+      "title": "深掘者",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310001060
+      },
+      "metadata": {
+        "MonsterId": 6000226,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310001060
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310001060
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310001060_Name",
+              "raw": "深掘者",
+              "text": "深掘者",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310001060_UndiscoveredDes",
+              "raw": "执行采掘工作的人造残象，拥有如同人类潜水员的外形。",
+              "text": "执行采掘工作的人造残象，拥有如同人类潜水员的外形。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310001060_DiscoveredDes",
+              "raw": "该敌人<color=Ice>冷凝伤害</color><color=HighlightB>抗性提高</color>。\n该敌人防御降低。\n灰岭-普罗梅斯动力持有专利的采掘用人造残象，以驯化缸控制涅槃珊瑚的水母型芽体，操纵潜水服行动。芽体耗尽后，其余装备均可回收。能适配多环境长时间作业的需求，成本可控，是高危作业时的理想选择。",
+              "text": "该敌人冷凝伤害抗性提高。\n该敌人防御降低。\n灰岭-普罗梅斯动力持有专利的采掘用人造残象，以驯化缸控制涅槃珊瑚的水母型芽体，操纵潜水服行动。芽体耗尽后，其余装备均可回收。能适配多环境长时间作业的需求，成本可控，是高危作业时的理想选择。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

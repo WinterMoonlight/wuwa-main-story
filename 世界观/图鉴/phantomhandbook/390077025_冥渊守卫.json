@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390077025,
+      "title": "冥渊守卫",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390077025
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390077025
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390077025_Name",
+              "raw": "冥渊守卫",
+              "text": "冥渊守卫",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390077025_TypeDescrtption",
+              "raw": "残象-失序种",
+              "text": "残象-失序种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390077025_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390077025_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390077025_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390077025_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【湮灭伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【湮灭伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390077025_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390077025_Descrtption2",
+              "raw": "变身冥渊守卫，向前跳跃并砸击，跳跃时的碰撞造成湮灭伤害，砸击造成湮灭伤害。",
+              "text": "变身冥渊守卫，向前跳跃并砸击，跳跃时的碰撞造成湮灭伤害，砸击造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000212
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000070_Name",
+              "raw": "冥渊守卫",
+              "text": "冥渊守卫",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200023
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 441
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200023_DescriptionEx",
+              "raw": "使用声骸技能，幻形为冥渊守卫施放跃击。命中时造成{0}湮灭伤害，命中敌人后扣除自身{1}的生命值，{2}秒后周期性回复自身生命值，共回复生命上限{3}的生命值。\n技能冷却：{4}秒",
+              "text": "使用声骸技能，幻形为冥渊守卫施放跃击。命中时造成{0}湮灭伤害，命中敌人后扣除自身{1}的生命值，{2}秒后周期性回复自身生命值，共回复生命上限{3}的生命值。\n技能冷却：{4}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200023_SimplyDescription",
+              "raw": "幻形为冥渊守卫，施放重击造成湮灭伤害，但会扣除部分角色生命值并稍后周期性回复。",
+              "text": "幻形为冥渊守卫，施放重击造成湮灭伤害，但会扣除部分角色生命值并稍后周期性回复。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

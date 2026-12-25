@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000115,
+      "title": "大满足混椒鲜牛肉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000115
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000115
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000115_Name",
+              "raw": "大满足混椒鲜牛肉",
+              "text": "大满足混椒鲜牛肉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000115_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者30%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000115_BgDescription",
+              "raw": "由专业物流人员当日配送的新鲜牛肉，搭配上八种不同风味的辣椒，便能制成涮火锅的必备菜肴。\n不管在怎样的场合，这盘混椒牛肉都是最能激发食客味蕾的主菜。",
+              "text": "由专业物流人员当日配送的新鲜牛肉，搭配上八种不同风味的辣椒，便能制成涮火锅的必备菜肴。\n不管在怎样的场合，这盘混椒牛肉都是最能激发食客味蕾的主菜。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000115_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者30%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

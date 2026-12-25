@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71300001,
+      "title": "誊霄仪",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71300001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71300001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71300001_Name",
+              "raw": "誊霄仪",
+              "text": "誊霄仪",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71300001_AttributesDescription",
+              "raw": "玄方城的军策府所使用的一种便携仪器，用于下载或上传巡霄环的频率数据。",
+              "text": "玄方城的军策府所使用的一种便携仪器，用于下载或上传巡霄环的频率数据。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71300001_BgDescription",
+              "raw": "能与巡霄环进行实时同步的便携仪器，玄方城的定玄卫们通常用它确认和记录机傀的巡逻路线。在输入对应的数据后，也可用于追查特定的频率。",
+              "text": "能与巡霄环进行实时同步的便携仪器，玄方城的定玄卫们通常用它确认和记录机傀的巡逻路线。在输入对应的数据后，也可用于追查特定的频率。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71300001_ObtainedShowDescription",
+              "raw": "玄方城的军策府所使用的一种便携仪器，用于下载或上传巡霄环的频率数据。",
+              "text": "玄方城的军策府所使用的一种便携仪器，用于下载或上传巡霄环的频率数据。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

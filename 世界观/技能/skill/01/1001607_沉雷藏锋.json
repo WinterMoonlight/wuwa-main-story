@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001607,
+      "title": "沉雷藏锋",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001607
+      },
+      "metadata": {
+        "SkillGroupId": 1303
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001607
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001607_SkillName",
+              "raw": "沉雷藏锋",
+              "text": "沉雷藏锋",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001607_SkillDescribe",
+              "raw": "<size=40><color=Title>万壑雷</color></size>\n 【锋芒】充满时，长按<color=Highlight>共鸣技能</color>，将会消耗所有【锋芒】，施放<color=Highlight>万壑雷</color>，造成<color=Thunder>导电伤害</color>，并使渊武进入<color=Highlight>雷厉风行</color>状态。\n<size=10> </size>\n<size=40><color=Title>掀雷</color></size>\n【锋芒】充满时，共鸣技能<color=Highlight>雷之楔</color>将会施放<color=Highlight>掀雷</color>，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>\n <size=40><color=Title>雷厉风行</color></size>\n 在<color=Highlight>雷厉风行</color>状态下的角色抗打断能力提升。\n 渊武处于该状态下时：\n ·<color=Highlight>普攻</color>的攻击范围扩大，削减怪物共振度的能力提升；\n ·<color=Highlight>重击</color>的攻击更为迅猛，削减怪物共振度的能力提升；\n ·<color=Highlight>闪避反击</color>的攻击更为迅猛，削减怪物共振度的能力提升；\n ·施放<color=Highlight>重击</color>或成功触发<color=Highlight>逆势回击</color>后{0}秒内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>蹑风追雷</color>攻击目标，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害；\n ·不会回复【锋芒】。\n <size=10> </size>\n <size=40><color=Title>锋芒获取规则</color></size>\n 【锋芒】上限{1}点。\n 场上存在共鸣技能<color=Highlight>雷之楔</color>时，每秒回复{2}点【锋芒】，渊武不在场时该效果依然生效。\n 共鸣技能<color=Highlight>雷之楔</color>协同攻击命中目标时，回复{3}点【锋芒】。",
+              "text": "万壑雷\n 【锋芒】充满时，长按共鸣技能，将会消耗所有【锋芒】，施放万壑雷，造成导电伤害，并使渊武进入雷厉风行状态。\n \n掀雷\n【锋芒】充满时，共鸣技能雷之楔将会施放掀雷，造成导电伤害。\n \n 雷厉风行\n 在雷厉风行状态下的角色抗打断能力提升。\n 渊武处于该状态下时：\n ·普攻的攻击范围扩大，削减怪物共振度的能力提升；\n ·重击的攻击更为迅猛，削减怪物共振度的能力提升；\n ·闪避反击的攻击更为迅猛，削减怪物共振度的能力提升；\n ·施放重击或成功触发逆势回击后{0}秒内短按普攻，将会施放蹑风追雷攻击目标，造成导电伤害，此次伤害为普攻伤害；\n ·不会回复【锋芒】。\n  \n 锋芒获取规则\n 【锋芒】上限{1}点。\n 场上存在共鸣技能雷之楔时，每秒回复{2}点【锋芒】，渊武不在场时该效果依然生效。\n 共鸣技能雷之楔协同攻击命中目标时，回复{3}点【锋芒】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001607_SkillResume",
+              "raw": "<size=40><color=Title>万壑雷</color></size>\n【锋芒】充满时，长按<color=Highlight>共鸣技能</color>，消耗所有【锋芒】，造成<color=Thunder>导电伤害</color>，并使渊武进入<color=Highlight>雷厉风行</color>状态。\n<size=10></size>\n<size=40><color=Title>掀雷</color></size>\n【锋芒】充满时，<color=Highlight>雷之楔</color>将会施放<color=Highlight>掀雷</color>，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>雷厉风行</color></size>\n在<color=Highlight>雷厉风行</color>状态下的角色抗打断能力提升。\n渊武处于该状态下时：\n·<color=Highlight>普攻</color>攻击范围扩大，削减怪物共振度的能力提升；\n·<color=Highlight>重击</color>削减怪物共振度的能力提升；\n·<color=Highlight>闪避反击</color>削减怪物共振度的能力提升；\n·施放<color=Highlight>重击</color>或成功触发<color=Highlight>逆势回击</color>后{0}秒内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>蹑风追雷</color>攻击目标，造成<color=Thunder>导电伤害</color>。\n·不会回复【锋芒】\n<size=10></size>\n<size=40><color=Title>锋芒获取规则</color></size>\n【锋芒】上限{1}点。\n【锋芒】的获取途径：\n<color=Highlight>雷之楔</color>存在时，随时间逐渐获得。\n<color=Highlight>雷之楔</color>触发协同攻击。",
+              "text": "万壑雷\n【锋芒】充满时，长按共鸣技能，消耗所有【锋芒】，造成导电伤害，并使渊武进入雷厉风行状态。\n\n掀雷\n【锋芒】充满时，雷之楔将会施放掀雷，造成导电伤害。\n\n雷厉风行\n在雷厉风行状态下的角色抗打断能力提升。\n渊武处于该状态下时：\n·普攻攻击范围扩大，削减怪物共振度的能力提升；\n·重击削减怪物共振度的能力提升；\n·闪避反击削减怪物共振度的能力提升；\n·施放重击或成功触发逆势回击后{0}秒内短按普攻，将会施放蹑风追雷攻击目标，造成导电伤害。\n·不会回复【锋芒】\n\n锋芒获取规则\n【锋芒】上限{1}点。\n【锋芒】的获取途径：\n雷之楔存在时，随时间逐渐获得。\n雷之楔触发协同攻击。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001607_SkillDescribe",
+              "raw": "<size=40><color=Title>万壑雷</color></size>\n 【锋芒】充满时，长按<color=Highlight>共鸣技能</color>，将会消耗所有【锋芒】，施放<color=Highlight>万壑雷</color>，造成<color=Thunder>导电伤害</color>，并使渊武进入<color=Highlight>雷厉风行</color>状态。\n<size=10> </size>\n<size=40><color=Title>掀雷</color></size>\n【锋芒】充满时，共鸣技能<color=Highlight>雷之楔</color>将会施放<color=Highlight>掀雷</color>，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>\n <size=40><color=Title>雷厉风行</color></size>\n 在<color=Highlight>雷厉风行</color>状态下的角色抗打断能力提升。\n 渊武处于该状态下时：\n ·<color=Highlight>普攻</color>的攻击范围扩大，削减怪物共振度的能力提升；\n ·<color=Highlight>重击</color>的攻击更为迅猛，削减怪物共振度的能力提升；\n ·<color=Highlight>闪避反击</color>的攻击更为迅猛，削减怪物共振度的能力提升；\n ·施放<color=Highlight>重击</color>或成功触发<color=Highlight>逆势回击</color>后{0}秒内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>蹑风追雷</color>攻击目标，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害；\n ·不会回复【锋芒】。\n <size=10> </size>\n <size=40><color=Title>锋芒获取规则</color></size>\n 【锋芒】上限{1}点。\n 场上存在共鸣技能<color=Highlight>雷之楔</color>时，每秒回复{2}点【锋芒】，渊武不在场时该效果依然生效。\n 共鸣技能<color=Highlight>雷之楔</color>协同攻击命中目标时，回复{3}点【锋芒】。",
+              "text": "万壑雷\n 【锋芒】充满时，长按共鸣技能，将会消耗所有【锋芒】，施放万壑雷，造成导电伤害，并使渊武进入雷厉风行状态。\n \n掀雷\n【锋芒】充满时，共鸣技能雷之楔将会施放掀雷，造成导电伤害。\n \n 雷厉风行\n 在雷厉风行状态下的角色抗打断能力提升。\n 渊武处于该状态下时：\n ·普攻的攻击范围扩大，削减怪物共振度的能力提升；\n ·重击的攻击更为迅猛，削减怪物共振度的能力提升；\n ·闪避反击的攻击更为迅猛，削减怪物共振度的能力提升；\n ·施放重击或成功触发逆势回击后{0}秒内短按普攻，将会施放蹑风追雷攻击目标，造成导电伤害，此次伤害为普攻伤害；\n ·不会回复【锋芒】。\n  \n 锋芒获取规则\n 【锋芒】上限{1}点。\n 场上存在共鸣技能雷之楔时，每秒回复{2}点【锋芒】，渊武不在场时该效果依然生效。\n 共鸣技能雷之楔协同攻击命中目标时，回复{3}点【锋芒】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

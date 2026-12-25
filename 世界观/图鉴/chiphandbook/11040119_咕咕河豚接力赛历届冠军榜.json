@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040119,
+      "title": "咕咕河豚接力赛历届冠军榜",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040119
+      },
+      "metadata": {
+        "Type": 5239
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040119
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040119
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040119_Title",
+              "raw": "咕咕河豚接力赛历届冠军榜",
+              "text": "咕咕河豚接力赛历届冠军榜",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040119_Text",
+              "raw": "<alignleft/>最快纪录保持队伍       凑一队\n\n<alignleft/>第1届                                无惧风雨队\n<alignleft/>第2届                                奇迹队\n<alignleft/>……\n<alignleft/>……\n<alignleft/>第22届                              凑一队\n<alignleft/>第23届                              归队\n<alignleft/>第24届                              说得真队\n<alignleft/>第25届                              千万别咕队\n<alignleft/>第26届                              急急急队\n<alignleft/>第27届                              先别急队\n<alignleft/>第28届                              正经人谁取那种名字队",
+              "text": "最快纪录保持队伍       凑一队\n\n第1届                                无惧风雨队\n第2届                                奇迹队\n……\n……\n第22届                              凑一队\n第23届                              归队\n第24届                              说得真队\n第25届                              千万别咕队\n第26届                              急急急队\n第27届                              先别急队\n第28届                              正经人谁取那种名字队",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5239
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040119_Title",
+              "raw": "咕咕河豚接力赛历届冠军榜",
+              "text": "咕咕河豚接力赛历届冠军榜",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

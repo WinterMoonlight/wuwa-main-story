@@ -1,0 +1,57 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 130806,
+      "title": "手感火热",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 130806
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 130806
+          },
+          "fields": {
+            "名称": {
+              "key": "Term130806_Title",
+              "raw": "手感火热",
+              "text": "手感火热",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term130806_Desc",
+              "raw": "<color=Highlight>【手感火热】</color>上限{7}点。\n随时间持续获得，每秒获得{8}点。\n施放<color=Highlight>重击·哒哒哒！·猎手</color>或<color=Highlight>重击·砰砰砰！·铁胆</color>时回复{9}点。",
+              "text": "【手感火热】上限{7}点。\n随时间持续获得，每秒获得{8}点。\n施放重击·哒哒哒！·猎手或重击·砰砰砰！·铁胆时回复{9}点。",
+              "status": "ok"
+            }
+          },
+          "term": "手感火热",
+          "arguments": [
+            "30%",
+            "15%",
+            "120",
+            "120",
+            "120",
+            "120",
+            "50",
+            "120",
+            "10",
+            "40",
+            "120",
+            "12"
+          ],
+          "rendered": "【手感火热】上限120点。\n随时间持续获得，每秒获得10点。\n施放重击·哒哒哒！·猎手或重击·砰砰砰！·铁胆时回复40点。"
+        }
+      ]
+    }
+  ]
+}

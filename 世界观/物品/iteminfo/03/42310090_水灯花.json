@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42310090,
+      "title": "水灯花",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42310090
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310090
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310090_Name",
+              "raw": "水灯花",
+              "text": "水灯花",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310090_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310090_BgDescription",
+              "raw": "沿河川生长的荧光植物，如同船只夜泊时点亮的垂灯，故得名水灯花。\n水灯茎内白色髓心多用于制作烛芯，茎皮纤维可作编织和造纸原料。",
+              "text": "沿河川生长的荧光植物，如同船只夜泊时点亮的垂灯，故得名水灯花。\n水灯茎内白色髓心多用于制作烛芯，茎皮纤维可作编织和造纸原料。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310090_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

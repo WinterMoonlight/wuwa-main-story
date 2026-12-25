@@ -1,0 +1,189 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21020046,
+      "title": "血誓盟约",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21020046
+      },
+      "metadata": {
+        "ItemId": 21020046,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21020046
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21020046_WeaponName",
+              "raw": "血誓盟约",
+              "text": "血誓盟约",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21020046_BgDescription",
+              "raw": "此即为血盟之证——永不背叛，永不放弃，直至最后一滴血流尽。",
+              "text": "此即为血盟之证——永不背叛，永不放弃，直至最后一滴血流尽。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21020046_AttributesDescription",
+              "raw": "此即为血盟之证——永不背叛，永不放弃，直至最后一滴血流尽。",
+              "text": "此即为血盟之证——永不背叛，永不放弃，直至最后一滴血流尽。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21020046_ObtainedShowDescription",
+              "raw": "此即为血盟之证——永不背叛，永不放弃，直至最后一滴血流尽。",
+              "text": "此即为血盟之证——永不背叛，永不放弃，直至最后一滴血流尽。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21020046_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21020046_Desc",
+              "raw": "造成治疗时，自身共鸣技能伤害提升{0}，持续{1}秒。漂泊者·气动施放共鸣技能·缥缈无相时，附近队伍中登场角色气动伤害加深{2}，持续{3}秒。",
+              "text": "造成治疗时，自身共鸣技能伤害提升{0}，持续{1}秒。漂泊者·气动施放共鸣技能·缥缈无相时，附近队伍中登场角色气动伤害加深{2}，持续{3}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 521
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020046_Name",
+              "raw": "和鸣谐振",
+              "text": "和鸣谐振",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "10%",
+            "6",
+            "10%",
+            "30"
+          ],
+          "rendered": "造成治疗时，自身共鸣技能伤害提升10%，持续6秒。漂泊者·气动施放共鸣技能·缥缈无相时，附近队伍中登场角色气动伤害加深10%，持续30秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 522
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020046_Name",
+              "raw": "和鸣谐振",
+              "text": "和鸣谐振",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "14%",
+            "6",
+            "14%",
+            "30"
+          ],
+          "rendered": "造成治疗时，自身共鸣技能伤害提升14%，持续6秒。漂泊者·气动施放共鸣技能·缥缈无相时，附近队伍中登场角色气动伤害加深14%，持续30秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 523
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020046_Name",
+              "raw": "和鸣谐振",
+              "text": "和鸣谐振",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "6",
+            "18%",
+            "30"
+          ],
+          "rendered": "造成治疗时，自身共鸣技能伤害提升18%，持续6秒。漂泊者·气动施放共鸣技能·缥缈无相时，附近队伍中登场角色气动伤害加深18%，持续30秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 524
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020046_Name",
+              "raw": "和鸣谐振",
+              "text": "和鸣谐振",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "22%",
+            "6",
+            "22%",
+            "30"
+          ],
+          "rendered": "造成治疗时，自身共鸣技能伤害提升22%，持续6秒。漂泊者·气动施放共鸣技能·缥缈无相时，附近队伍中登场角色气动伤害加深22%，持续30秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 525
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020046_Name",
+              "raw": "和鸣谐振",
+              "text": "和鸣谐振",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "26%",
+            "6",
+            "26%",
+            "30"
+          ],
+          "rendered": "造成治疗时，自身共鸣技能伤害提升26%，持续6秒。漂泊者·气动施放共鸣技能·缥缈无相时，附近队伍中登场角色气动伤害加深26%，持续30秒。"
+        }
+      ]
+    }
+  ]
+}

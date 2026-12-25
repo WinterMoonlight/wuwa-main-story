@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001303,
+      "title": "芳华绽烬",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001303
+      },
+      "metadata": {
+        "SkillGroupId": 1603
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001303
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001303_SkillName",
+              "raw": "芳华绽烬",
+              "text": "芳华绽烬",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001303_SkillDescribe",
+              "raw": "攻击目标，造成<color=Dark>湮灭伤害</color>。\n可在低空中施放。",
+              "text": "攻击目标，造成湮灭伤害。\n可在低空中施放。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001303_SkillResume",
+              "raw": "造成<color=Dark>湮灭伤害</color>。",
+              "text": "造成湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001303_SkillDescribe",
+              "raw": "攻击目标，造成<color=Dark>湮灭伤害</color>。\n可在低空中施放。",
+              "text": "攻击目标，造成湮灭伤害。\n可在低空中施放。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

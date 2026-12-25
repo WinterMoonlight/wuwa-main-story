@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400224,
+      "title": "箴言与谎言",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400224
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400224
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400224_Name",
+              "raw": "箴言与谎言",
+              "text": "箴言与谎言",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400224_AttributesDescription",
+              "raw": "芬莱克的掉落物，用于共鸣者突破。",
+              "text": "芬莱克的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400224_BgDescription",
+              "raw": "他在混沌万变中摸索前行，总是时隔很久才能依稀回想起，自己脑海中的黑白颠倒是何时开始出现的：在他成为主座的那一天，自己胸前的这份信仰前所未有的冰冷，冷得他将其攥在手里，手心发烫。",
+              "text": "他在混沌万变中摸索前行，总是时隔很久才能依稀回想起，自己脑海中的黑白颠倒是何时开始出现的：在他成为主座的那一天，自己胸前的这份信仰前所未有的冰冷，冷得他将其攥在手里，手心发烫。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400224_ObtainedShowDescription",
+              "raw": "芬莱克的掉落物，用于共鸣者突破。",
+              "text": "芬莱克的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 7
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_7_Name",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

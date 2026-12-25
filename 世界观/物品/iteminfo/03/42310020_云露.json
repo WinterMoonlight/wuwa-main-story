@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42310020,
+      "title": "云露",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42310020
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310020
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310020_Name",
+              "raw": "云露",
+              "text": "云露",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310020_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310020_BgDescription",
+              "raw": "学名为「绛云露华」的茜色云英，花苞常常承接自然雨露，因此得名云露。\n云露是瑝珑主要蜜源植物之一，云露花蜜具有自然清新的香气，口感鲜亮清甜。",
+              "text": "学名为「绛云露华」的茜色云英，花苞常常承接自然雨露，因此得名云露。\n云露是瑝珑主要蜜源植物之一，云露花蜜具有自然清新的香气，口感鲜亮清甜。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310020_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

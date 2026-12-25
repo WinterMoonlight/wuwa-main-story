@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000540,
+      "title": "探隧重机",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000540
+      },
+      "metadata": {
+        "MonsterId": 6000184,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000540
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000540
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000540_Name",
+              "raw": "探隧重机",
+              "text": "探隧重机",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000540_UndiscoveredDes",
+              "raw": "深空联合开发的大型机器人，兼有防卫与运输功能，移动速度极快。",
+              "text": "深空联合开发的大型机器人，兼有防卫与运输功能，移动速度极快。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000540_DiscoveredDes",
+              "raw": "该敌人<color=Thunder>导电伤害</color><color=HighlightB>抗性提高</color>。\n探隧重机的装甲坚实稳固，机动性极强，同时搭载了威力惊人的电磁炮与能够支援友军的护盾发生器。\n探隧重机在被谐度破坏命中后，护盾发生器会产生故障，移除自身护盾且无法再生成护盾。\n为应对拉海洛的广袤与未知，深空联合开发了兼具运输、储存与防卫功能的探隧重机。其轮腿结构与强力轮胎使其能沿墙疾行，适应城市与野外环境，并以机身仓储箱支援长期科考。",
+              "text": "该敌人导电伤害抗性提高。\n探隧重机的装甲坚实稳固，机动性极强，同时搭载了威力惊人的电磁炮与能够支援友军的护盾发生器。\n探隧重机在被谐度破坏命中后，护盾发生器会产生故障，移除自身护盾且无法再生成护盾。\n为应对拉海洛的广袤与未知，深空联合开发了兼具运输、储存与防卫功能的探隧重机。其轮腿结构与强力轮胎使其能沿墙疾行，适应城市与野外环境，并以机身仓储箱支援长期科考。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

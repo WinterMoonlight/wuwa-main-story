@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41100064,
+      "title": "全频隧花声核",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41100064
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41100064
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41100064_Name",
+              "raw": "全频隧花声核",
+              "text": "全频隧花声核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41100024_AttributesDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41100064_BgDescription",
+              "raw": "特殊的花状声核结构，如同盛放的花朵，仅能在虚质磁暴肆虐的危险区域找到。据说当虚质磁暴掠过拉海洛时，昔日最强大的隧群身上将开满这种花朵。",
+              "text": "特殊的花状声核结构，如同盛放的花朵，仅能在虚质磁暴肆虐的危险区域找到。据说当虚质磁暴掠过拉海洛时，昔日最强大的隧群身上将开满这种花朵。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41100024_ObtainedShowDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 13
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_13_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

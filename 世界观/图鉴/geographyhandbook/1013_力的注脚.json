@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1013,
+      "title": "力的注脚",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1013
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1013
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1013_Name",
+              "raw": "力的注脚",
+              "text": "力的注脚",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1013_Descrtption",
+              "raw": "「角力与火星交错，默契大于胜负。」",
+              "text": "「角力与火星交错，默契大于胜负。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

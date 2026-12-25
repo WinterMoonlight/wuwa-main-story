@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131019,
+      "title": "命运，尽在掌中",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131019
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131019
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_DiceGame",
+              "raw": "命运，尽在掌中",
+              "text": "命运，尽在掌中",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetSourceDesc_DiceGame",
+              "raw": "在活动「方块对决·命运博弈」中，通过提升限时奖励「命运赠礼」等级获得",
+              "text": "在活动「方块对决·命运博弈」中，通过提升限时奖励「命运赠礼」等级获得",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_DiceGame",
+              "raw": "命运沿着不可见的无序轨迹向前滚动，如今，它们已尽在你的掌握之中。",
+              "text": "命运沿着不可见的无序轨迹向前滚动，如今，它们已尽在你的掌握之中。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_DiceGame",
+              "raw": "在活动「方块对决·命运博弈」中，通过提升限时奖励「命运赠礼」等级获得",
+              "text": "在活动「方块对决·命运博弈」中，通过提升限时奖励「命运赠礼」等级获得",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

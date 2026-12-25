@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500115,
+      "title": "那逐浪浮沉的幽寂",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500115
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500115
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500100_Name",
+              "raw": "那逐浪浮沉的幽寂",
+              "text": "那逐浪浮沉的幽寂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500100_AttributesDescription",
+              "raw": "角色附加谐度·偏移时，全队攻击提升30%，暴击伤害提升60%。\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次。",
+              "text": "角色附加谐度·偏移时，全队攻击提升30%，暴击伤害提升60%。\n\n该信物在冥歌海墟中最多使用2次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500100_BgDescription",
+              "raw": "渔人自幼失聪，一生飘零于海上，却未尝听过浪潮之声。但当整个渔村因那轰鸣不止的喧嚣而发狂时，他才意识到这并非咒诅，而是祝福。",
+              "text": "渔人自幼失聪，一生飘零于海上，却未尝听过浪潮之声。但当整个渔村因那轰鸣不止的喧嚣而发狂时，他才意识到这并非咒诅，而是祝福。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500100_ObtainedShowDescription",
+              "raw": "角色附加谐度·偏移时，全队攻击提升30%，暴击伤害提升60%。",
+              "text": "角色附加谐度·偏移时，全队攻击提升30%，暴击伤害提升60%。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

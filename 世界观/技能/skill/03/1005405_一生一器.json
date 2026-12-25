@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005405,
+      "title": "一生一器",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005405
+      },
+      "metadata": {
+        "SkillGroupId": 1610
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005405
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006005_SkillName",
+              "raw": "一生一器",
+              "text": "一生一器",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006005_SkillDescribe",
+              "raw": "秧秧·玄翎施放共鸣解放<color=Highlight>裁羽寂万音</color>命中目标时，附加<color=Highlight>【<te href=850012>虚湮效应</te>】</color>至目标可附加层数的上限。\n<size=10></size>\n附近队伍中的角色对目标附加<color=Highlight>【<te href=850012>虚湮效应</te>】</color>时，秧秧·玄翎获得1层<color=Highlight>风息相依</color>，<color=Highlight>风息相依</color>获得间隔1秒，最多叠加{0}层。\n<size=10></size>\n<color=Highlight>风息相依</color>叠加至{1}层时，秧秧·玄翎移除全部<color=Highlight>风息相依</color>，并获得<color=Highlight>风我同频</color>。\n拥有<color=Highlight>风我同频</color>时，秧秧·玄翎施放<color=Highlight>共鸣技能·剑式流转·苍</color>或<color=Highlight>共鸣技能·剑式流转·羽</color>时，召唤<color=Highlight>释羽·玄翎</color>，为目标附加{2}层<color=Highlight>【<te href=850012>虚湮效应</te>】</color>。\n拥有<color=Highlight>风我同频</color>时，无法获得<color=Highlight>风息相依</color>。\n<size=10></size>\n召唤<color=Highlight>释羽·玄翎</color>后，移除<color=Highlight>风我同频</color>状态。",
+              "text": "秧秧·玄翎施放共鸣解放裁羽寂万音命中目标时，附加【虚湮效应】至目标可附加层数的上限。\n\n附近队伍中的角色对目标附加【虚湮效应】时，秧秧·玄翎获得1层风息相依，风息相依获得间隔1秒，最多叠加{0}层。\n\n风息相依叠加至{1}层时，秧秧·玄翎移除全部风息相依，并获得风我同频。\n拥有风我同频时，秧秧·玄翎施放共鸣技能·剑式流转·苍或共鸣技能·剑式流转·羽时，召唤释羽·玄翎，为目标附加{2}层【虚湮效应】。\n拥有风我同频时，无法获得风息相依。\n\n召唤释羽·玄翎后，移除风我同频状态。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006005_SkillResume",
+              "raw": "共鸣解放对命中目标附加<color=Highlight>【虚湮效应】</color>至目标可附加层数的上限。\n<size=10></size>\n获得<color=Highlight>特殊状态</color>，为目标附加6层<color=Highlight>【虚湮效应】</color>。",
+              "text": "共鸣解放对命中目标附加【虚湮效应】至目标可附加层数的上限。\n\n获得特殊状态，为目标附加6层【虚湮效应】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006005_SkillDescribe",
+              "raw": "秧秧·玄翎施放共鸣解放<color=Highlight>裁羽寂万音</color>命中目标时，附加<color=Highlight>【<te href=850012>虚湮效应</te>】</color>至目标可附加层数的上限。\n<size=10></size>\n附近队伍中的角色对目标附加<color=Highlight>【<te href=850012>虚湮效应</te>】</color>时，秧秧·玄翎获得1层<color=Highlight>风息相依</color>，<color=Highlight>风息相依</color>获得间隔1秒，最多叠加{0}层。\n<size=10></size>\n<color=Highlight>风息相依</color>叠加至{1}层时，秧秧·玄翎移除全部<color=Highlight>风息相依</color>，并获得<color=Highlight>风我同频</color>。\n拥有<color=Highlight>风我同频</color>时，秧秧·玄翎施放<color=Highlight>共鸣技能·剑式流转·苍</color>或<color=Highlight>共鸣技能·剑式流转·羽</color>时，召唤<color=Highlight>释羽·玄翎</color>，为目标附加{2}层<color=Highlight>【<te href=850012>虚湮效应</te>】</color>。\n拥有<color=Highlight>风我同频</color>时，无法获得<color=Highlight>风息相依</color>。\n<size=10></size>\n召唤<color=Highlight>释羽·玄翎</color>后，移除<color=Highlight>风我同频</color>状态。",
+              "text": "秧秧·玄翎施放共鸣解放裁羽寂万音命中目标时，附加【虚湮效应】至目标可附加层数的上限。\n\n附近队伍中的角色对目标附加【虚湮效应】时，秧秧·玄翎获得1层风息相依，风息相依获得间隔1秒，最多叠加{0}层。\n\n风息相依叠加至{1}层时，秧秧·玄翎移除全部风息相依，并获得风我同频。\n拥有风我同频时，秧秧·玄翎施放共鸣技能·剑式流转·苍或共鸣技能·剑式流转·羽时，召唤释羽·玄翎，为目标附加{2}层【虚湮效应】。\n拥有风我同频时，无法获得风息相依。\n\n召唤释羽·玄翎后，移除风我同频状态。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

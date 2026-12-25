@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42310110,
+      "title": "菱果",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42310110
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42310110
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42310110_Title",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310110
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310110_Name",
+              "raw": "菱果",
+              "text": "菱果",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310110_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310110_BgDescription",
+              "raw": "白花菱的果实名为菱果，垂生于密叶下的水中，必须将白花菱全株采收带回，仔细将叶与果分离才能取得。",
+              "text": "白花菱的果实名为菱果，垂生于密叶下的水中，必须将白花菱全株采收带回，仔细将叶与果分离才能取得。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310110_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140013,
+      "title": "“群星”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140013
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140013
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140013_Name",
+              "raw": "“群星”",
+              "text": "“群星”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140013_AttributesDescription",
+              "raw": "寄宿着黑海岸真正最高权限的黑花，黑海岸领导者的象征。",
+              "text": "寄宿着黑海岸真正最高权限的黑花，黑海岸领导者的象征。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140013_BgDescription",
+              "raw": "她将群星遍览，时空穷尽，只有这一颗星星始终流转在她指尖，直至此刻，群星绽放为一朵映照永恒夜空的花，用以照亮海岸的归途。侧耳倾听时，还能听到些许她的回响。",
+              "text": "她将群星遍览，时空穷尽，只有这一颗星星始终流转在她指尖，直至此刻，群星绽放为一朵映照永恒夜空的花，用以照亮海岸的归途。侧耳倾听时，还能听到些许她的回响。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140013_ObtainedShowDescription",
+              "raw": "寄宿着黑海岸真正最高权限的黑花。",
+              "text": "寄宿着黑海岸真正最高权限的黑花。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

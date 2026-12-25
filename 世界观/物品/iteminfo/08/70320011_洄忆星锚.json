@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70320011,
+      "title": "洄忆星锚",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70320011
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70320011
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70320011_Name",
+              "raw": "洄忆星锚",
+              "text": "洄忆星锚",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70320011_AttributesDescription",
+              "raw": "使用后，可从<color=#ffd12f>守岸人、椿、今汐</color>三位共鸣者中任选其一获得，或选择获得频整器*8。",
+              "text": "使用后，可从守岸人、椿、今汐三位共鸣者中任选其一获得，或选择获得频整器*8。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70320011_BgDescription",
+              "raw": "我向着往昔之潮高声呼唤你，你将循着我们的回忆如约而至。",
+              "text": "我向着往昔之潮高声呼唤你，你将循着我们的回忆如约而至。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70320011_ObtainedShowDescription",
+              "raw": "使用后可从<color=#ffd12f>守岸人、椿、今汐</color>或频整器*8中任选其一获得。",
+              "text": "使用后可从守岸人、椿、今汐或频整器*8中任选其一获得。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 59
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_59_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

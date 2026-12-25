@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100017,
+      "title": "昔我悲伤，今却歌唱",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100017
+      },
+      "metadata": {
+        "Type": 10500
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100017
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100017_Name",
+              "raw": "昔我悲伤，今却歌唱",
+              "text": "昔我悲伤，今却歌唱",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100017_Descrtption",
+              "raw": "第二章第三幕",
+              "text": "第二章第三幕",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10500
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10015_TypeDescription",
+              "raw": "第二章 致缄默以欢歌",
+              "text": "第二章 致缄默以欢歌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

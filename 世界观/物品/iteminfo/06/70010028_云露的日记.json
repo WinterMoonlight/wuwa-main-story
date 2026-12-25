@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010028,
+      "title": "云露的日记",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010028
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010028
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010028_Name",
+              "raw": "云露的日记",
+              "text": "云露的日记",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010028_AttributesDescription",
+              "raw": "云露临终前留下的记录了自己心声的资料。",
+              "text": "云露临终前留下的记录了自己心声的资料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010028_BgDescription",
+              "raw": "记录了一位命途多舛的女性一生之痛的信息。",
+              "text": "记录了一位命途多舛的女性一生之痛的信息。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010028_ObtainedShowDescription",
+              "raw": "云露临终前留下的记录了自己心声的资料。",
+              "text": "云露临终前留下的记录了自己心声的资料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050045,
+      "title": "压扁的糖果",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050045
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050045
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050045_Name",
+              "raw": "压扁的糖果",
+              "text": "压扁的糖果",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050045_AttributesDescription",
+              "raw": "声骸吸收概率提升50%，持续时间30分钟。\n来自「画匠」的赠礼：谢谢你，我的「最佳观众」。",
+              "text": "声骸吸收概率提升50%，持续时间30分钟。\n来自「画匠」的赠礼：谢谢你，我的「最佳观众」。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050045_BgDescription",
+              "raw": "怎么会……明明小心翼翼地珍藏了许久，却不慎被坐扁了的糖果——或许是那次的「幻想之夜」不小心摔了一跤。希望你不会嫌弃，这一「片」心意。",
+              "text": "怎么会……明明小心翼翼地珍藏了许久，却不慎被坐扁了的糖果——或许是那次的「幻想之夜」不小心摔了一跤。希望你不会嫌弃，这一「片」心意。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050045_ObtainedShowDescription",
+              "raw": "谢谢你，我的「最佳观众」。",
+              "text": "谢谢你，我的「最佳观众」。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

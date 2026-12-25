@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80900003,
+      "title": "聚乐之约",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80900003
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80900003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80900003_Name",
+              "raw": "聚乐之约",
+              "text": "聚乐之约",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80900003_AttributesDescription",
+              "raw": "遗落在无尽宴会中的信笺，邀请你参加一场收集<color=Highlight>聚乐值</color>的游戏",
+              "text": "遗落在无尽宴会中的信笺，邀请你参加一场收集聚乐值的游戏",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80900003_BgDescription",
+              "raw": "“当宴会充盈着相聚与喜乐，你将看到银河倾落的瞬间。”\n潇洒的笔迹。\n信笺上遗留着蓝橙汁、柠檬皮与石榴糖浆的味道。有人把这种味道称为吹星。",
+              "text": "“当宴会充盈着相聚与喜乐，你将看到银河倾落的瞬间。”\n潇洒的笔迹。\n信笺上遗留着蓝橙汁、柠檬皮与石榴糖浆的味道。有人把这种味道称为吹星。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80900003_ObtainedShowDescription",
+              "raw": "“当宴会充盈着相聚与喜乐，你将看到银河倾落的瞬间。”\n潇洒的笔迹。\n信笺上遗留着蓝橙汁、柠檬皮与石榴糖浆的味道。有人把这种味道称为吹星。",
+              "text": "“当宴会充盈着相聚与喜乐，你将看到银河倾落的瞬间。”\n潇洒的笔迹。\n信笺上遗留着蓝橙汁、柠檬皮与石榴糖浆的味道。有人把这种味道称为吹星。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

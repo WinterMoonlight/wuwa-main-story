@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601450,
+      "title": "狐尾蒲藻",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601450
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601450
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601450_Name",
+              "raw": "狐尾蒲藻",
+              "text": "狐尾蒲藻",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601350_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601450_BgDescription",
+              "raw": "狐尾蒲藻全株无毒，可生食。其长茎极易断裂，常随水流漂至岸边，堆积在一处，形似被人遗落的手杖或水管。\n罗伊人称之为“旅人的手杖”，因为风雪中遇险的旅人若寻到洞窟，便可赖其充饥，直至危险过去。调皮的孩子们也会拿它来玩耍，手持茎秆互相击打，看谁的“手杖”能支持得更久。",
+              "text": "狐尾蒲藻全株无毒，可生食。其长茎极易断裂，常随水流漂至岸边，堆积在一处，形似被人遗落的手杖或水管。\n罗伊人称之为“旅人的手杖”，因为风雪中遇险的旅人若寻到洞窟，便可赖其充饥，直至危险过去。调皮的孩子们也会拿它来玩耍，手持茎秆互相击打，看谁的“手杖”能支持得更久。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601350_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

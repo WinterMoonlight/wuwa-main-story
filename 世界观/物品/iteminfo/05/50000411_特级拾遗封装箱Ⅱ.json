@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000411,
+      "title": "特级拾遗封装箱Ⅱ",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000411
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000411
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000411_Name",
+              "raw": "特级拾遗封装箱Ⅱ",
+              "text": "特级拾遗封装箱Ⅱ",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000411_AttributesDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的特级材料：\n<color=Rare5>全频隧花声核*1</color>\n<color=Rare5>全频锐棱声核*1</color>\n<color=Rare5>完整隧体绳链*1</color>\n<color=Rare5>特制镣环*1</color>\n<color=Rare5>全频呓语声核*1</color>\n<color=Rare5>全频啸叫声核*1</color>\n<color=Rare5>全频聚方声核*1</color>\n<color=Rare5>全频潮蚀帆核*1</color>",
+              "text": "开启后可以自选获得一种武器突破与技能升级的特级材料：\n全频隧花声核*1\n全频锐棱声核*1\n完整隧体绳链*1\n特制镣环*1\n全频呓语声核*1\n全频啸叫声核*1\n全频聚方声核*1\n全频潮蚀帆核*1",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000181_BgDescription",
+              "raw": "黑海岸各个执花外出调查采样时获得的大量勘测素材，由园丁将已完成研究流程的副产物进行记录并封装，可作为补给供人员自由调用。",
+              "text": "黑海岸各个执花外出调查采样时获得的大量勘测素材，由园丁将已完成研究流程的副产物进行记录并封装，可作为补给供人员自由调用。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000181_ObtainedShowDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的特级材料。",
+              "text": "开启后可以自选获得一种武器突破与技能升级的特级材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 45,
+      "title": "向过去",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 45
+      },
+      "metadata": {
+        "Type": 109
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 45
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_45_Name",
+              "raw": "向过去",
+              "text": "向过去",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_45_Descrtption",
+              "raw": "上即是下，过去即是未来。",
+              "text": "上即是下，过去即是未来。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 109
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_109_TypeDescription",
+              "raw": "黑海岸 第一章 行至海岸尽头",
+              "text": "黑海岸 第一章 行至海岸尽头",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

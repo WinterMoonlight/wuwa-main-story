@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 117,
+      "title": "渐湖往事",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 117
+      },
+      "metadata": {
+        "Type": 132
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 117
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_117_Name",
+              "raw": "渐湖往事",
+              "text": "渐湖往事",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_117_Descrtption",
+              "raw": "风雪掩映下，一切令人眷恋的都被模糊。",
+              "text": "风雪掩映下，一切令人眷恋的都被模糊。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 132
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_132_TypeDescription",
+              "raw": "罗伊冰原 第三章 远航星",
+              "text": "罗伊冰原 第三章 远航星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

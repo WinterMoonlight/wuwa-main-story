@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 350000220,
+      "title": "异相·欺诈奇藏",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 350000220
+      },
+      "metadata": {
+        "MonsterId": 6010072,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 350000220
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 350000220
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000220_Name",
+              "raw": "异相·欺诈奇藏",
+              "text": "异相·欺诈奇藏",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000480_UndiscoveredDes",
+              "raw": "拟态为辉光奇藏箱的陷阱残象，诱捕、吞噬着一切渴求奇藏的人类。",
+              "text": "拟态为辉光奇藏箱的陷阱残象，诱捕、吞噬着一切渴求奇藏的人类。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000480_DiscoveredDes",
+              "raw": "该敌人<color=Light>衍射伤害</color><color=HighlightB>抗性提高</color>。\n拟态为辉光奇藏箱的陷阱残象，诱捕、吞噬着一切渴求奇藏的人类。\n迄今为止，没有学者能够确切地量化欺诈奇藏到底能吞下多少东西，甚至有记录表明，欺诈奇藏之间也会互相吞噬，以占有彼此体内的奇藏。先行公约的声态学报导形象地将欺诈奇藏称作「黎那汐塔套娃」。",
+              "text": "该敌人衍射伤害抗性提高。\n拟态为辉光奇藏箱的陷阱残象，诱捕、吞噬着一切渴求奇藏的人类。\n迄今为止，没有学者能够确切地量化欺诈奇藏到底能吞下多少东西，甚至有记录表明，欺诈奇藏之间也会互相吞噬，以占有彼此体内的奇藏。先行公约的声态学报导形象地将欺诈奇藏称作「黎那汐塔套娃」。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

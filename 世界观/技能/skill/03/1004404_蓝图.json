@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004404,
+      "title": "蓝图",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004404
+      },
+      "metadata": {
+        "SkillGroupId": 1209
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004404
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004404_SkillName",
+              "raw": "蓝图",
+              "text": "蓝图",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004404_SkillDescribe",
+              "raw": "莫宁的共鸣效率提升{4}。\n施放<color=Highlight>变奏技能·归敛</color>时，回复自身{0}点协奏能量，每{1}秒可触发1次。\n施放<color=Highlight>普攻·广域观测模式第3段</color>时，回复自身{2}点协奏能量，每{3}秒可触发1次。",
+              "text": "莫宁的共鸣效率提升{4}。\n施放变奏技能·归敛时，回复自身{0}点协奏能量，每{1}秒可触发1次。\n施放普攻·广域观测模式第3段时，回复自身{2}点协奏能量，每{3}秒可触发1次。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004404_SkillResume",
+              "raw": "莫宁的共鸣效率提升。施放<color=Highlight>变奏技能</color>和在空中施放<color=Highlight>普攻第3段</color>时回复协奏能量。",
+              "text": "莫宁的共鸣效率提升。施放变奏技能和在空中施放普攻第3段时回复协奏能量。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004404_SkillDescribe",
+              "raw": "莫宁的共鸣效率提升{4}。\n施放<color=Highlight>变奏技能·归敛</color>时，回复自身{0}点协奏能量，每{1}秒可触发1次。\n施放<color=Highlight>普攻·广域观测模式第3段</color>时，回复自身{2}点协奏能量，每{3}秒可触发1次。",
+              "text": "莫宁的共鸣效率提升{4}。\n施放变奏技能·归敛时，回复自身{0}点协奏能量，每{1}秒可触发1次。\n施放普攻·广域观测模式第3段时，回复自身{2}点协奏能量，每{3}秒可触发1次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

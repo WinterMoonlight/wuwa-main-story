@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42310130,
+      "title": "雨声蜗",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42310130
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42310130
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42310130_Title",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310130
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310130_Name",
+              "raw": "雨声蜗",
+              "text": "雨声蜗",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310130_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310130_BgDescription",
+              "raw": "壳体呈现奇异波形的蜗牛，通常在溯回雨后出现。\n雨声蜗的蜗壳可以储存特定频率的声波，一但碾碎蜗壳，会让附近生物幻听到近似下雨的「哗啦」声，故得名。",
+              "text": "壳体呈现奇异波形的蜗牛，通常在溯回雨后出现。\n雨声蜗的蜗壳可以储存特定频率的声波，一但碾碎蜗壳，会让附近生物幻听到近似下雨的「哗啦」声，故得名。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310130_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

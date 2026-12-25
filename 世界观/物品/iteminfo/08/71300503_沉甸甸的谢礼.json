@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71300503,
+      "title": "沉甸甸的谢礼",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71300503
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71300503
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71300503_Name",
+              "raw": "沉甸甸的谢礼",
+              "text": "沉甸甸的谢礼",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71300503_AttributesDescription",
+              "raw": "玄方城的伤患们赠予白芷的谢礼。",
+              "text": "玄方城的伤患们赠予白芷的谢礼。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71300503_BgDescription",
+              "raw": "玄方城的伤患们赠予白芷的谢礼。礼物被一层层小心包好，沉甸甸的，像是生怕辜负了这番心意。你不曾知晓这其中装着什么，又是否与你那份同样鼓鼓囊囊的包裹相同。但你明白，这份重量里藏着太多祝福和谢意。\n你想，白芷一定会喜欢的。",
+              "text": "玄方城的伤患们赠予白芷的谢礼。礼物被一层层小心包好，沉甸甸的，像是生怕辜负了这番心意。你不曾知晓这其中装着什么，又是否与你那份同样鼓鼓囊囊的包裹相同。但你明白，这份重量里藏着太多祝福和谢意。\n你想，白芷一定会喜欢的。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71300503_ObtainedShowDescription",
+              "raw": "玄方城的伤患们赠予白芷的谢礼。",
+              "text": "玄方城的伤患们赠予白芷的谢礼。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

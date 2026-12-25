@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 40040007,
+      "title": "须轮的青实",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 40040007
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 40040007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_40040007_Name",
+              "raw": "须轮的青实",
+              "text": "须轮的青实",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_40040007_AttributesDescription",
+              "raw": "寻找到走失的日灵时获得的道具，可交给青实归还之碑的巨日灵以兑换奖励。",
+              "text": "寻找到走失的日灵时获得的道具，可交给青实归还之碑的巨日灵以兑换奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_40040007_BgDescription",
+              "raw": "日灵头顶的须轮如同一株植物，不仅会生长，亦会结下果实。日灵会保管好这些果实，并将它交给值得信任的人。",
+              "text": "日灵头顶的须轮如同一株植物，不仅会生长，亦会结下果实。日灵会保管好这些果实，并将它交给值得信任的人。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_40040007_ObtainedShowDescription",
+              "raw": "寻找到走失的日灵时获得的道具，可交给青实归还之碑的巨日灵以兑换奖励。",
+              "text": "寻找到走失的日灵时获得的道具，可交给青实归还之碑的巨日灵以兑换奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

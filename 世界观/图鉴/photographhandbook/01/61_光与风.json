@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 61,
+      "title": "光与风",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 61
+      },
+      "metadata": {
+        "Type": 115
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 61
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_61_Name",
+              "raw": "光与风",
+              "text": "光与风",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_61_Descrtption",
+              "raw": "我将我的力量、我的祝福、我的过去托付给你……至于未来……就让我成为你的剑，一起寻找吧",
+              "text": "我将我的力量、我的祝福、我的过去托付给你……至于未来……就让我成为你的剑，一起寻找吧",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 115
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_115_TypeDescription",
+              "raw": "黎那汐塔 第二章 圣者，忤逆者，告死者",
+              "text": "黎那汐塔 第二章 圣者，忤逆者，告死者",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

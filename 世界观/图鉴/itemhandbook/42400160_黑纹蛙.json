@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42400160,
+      "title": "黑纹蛙",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42400160
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42400160
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42400160_Title",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400160
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400160_Name",
+              "raw": "黑纹蛙",
+              "text": "黑纹蛙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400160_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400160_BgDescription",
+              "raw": "湖泽江畔常见的小型蛙类，多栖居于水草丰茂的滩涂，下雨时会出来觅食蜗牛与蚯蚓，因此雨后时常能见到越过道路，试图返回水泽的黑纹蛙。",
+              "text": "湖泽江畔常见的小型蛙类，多栖居于水草丰茂的滩涂，下雨时会出来觅食蜗牛与蚯蚓，因此雨后时常能见到越过道路，试图返回水泽的黑纹蛙。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400160_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

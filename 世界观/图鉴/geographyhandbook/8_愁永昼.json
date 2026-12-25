@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 8,
+      "title": "愁永昼",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 8
+      },
+      "metadata": {
+        "GeographyTabType": 1,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 8
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyHandBook_8_Name",
+              "raw": "愁永昼",
+              "text": "愁永昼",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "GeographyHandBook8_TypeDescrtption",
+              "raw": "怨鸟泽",
+              "text": "怨鸟泽",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "GeographyHandBook8_Descrtption",
+              "raw": "雾暗云深，哀鸷翼翼。",
+              "text": "雾暗云深，哀鸷翼翼。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

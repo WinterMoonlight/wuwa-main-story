@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001033,
+      "title": "迎春酥",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001033
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001033
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001033_Name",
+              "raw": "迎春酥",
+              "text": "迎春酥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001033_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者36%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者36%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001033_BgDescription",
+              "raw": "乘霄山特色糕点雪莲酥——今汐改良版。\n霜雪无言，星星点点的愿望随着冬日的雪点静静飘落，卧于山林。\n然而千年如一日飘落的白雪终会被迟来的春风吹拂……届时，深埋雪中的愿望将如花蕾般悄然绽放。",
+              "text": "乘霄山特色糕点雪莲酥——今汐改良版。\n霜雪无言，星星点点的愿望随着冬日的雪点静静飘落，卧于山林。\n然而千年如一日飘落的白雪终会被迟来的春风吹拂……届时，深埋雪中的愿望将如花蕾般悄然绽放。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001033_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者36%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者36%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

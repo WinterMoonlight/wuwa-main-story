@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050079,
+      "title": "平安签",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050079
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050079
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050079_Name",
+              "raw": "平安签",
+              "text": "平安签",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050079_AttributesDescription",
+              "raw": "与“佑考符”一样，是偶尔会在某处出现的“神秘幸运小物”。",
+              "text": "与“佑考符”一样，是偶尔会在某处出现的“神秘幸运小物”。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050079_BgDescription",
+              "raw": "与“佑考符”一样，是偶尔会在某处出现的“神秘幸运小物”，用于祝福持有者平安顺遂，在外勤人员中很受欢迎，据传真的有避险消灾的效果。\n但这一只看起来还是未完成品，边缘有些裁剪错位的痕迹，似乎是练习中的阶段性成果。",
+              "text": "与“佑考符”一样，是偶尔会在某处出现的“神秘幸运小物”，用于祝福持有者平安顺遂，在外勤人员中很受欢迎，据传真的有避险消灾的效果。\n但这一只看起来还是未完成品，边缘有些裁剪错位的痕迹，似乎是练习中的阶段性成果。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050079_ObtainedShowDescription",
+              "raw": "与“佑考符”一样，是偶尔会在某处出现的“神秘幸运小物”。",
+              "text": "与“佑考符”一样，是偶尔会在某处出现的“神秘幸运小物”。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

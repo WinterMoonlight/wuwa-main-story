@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010084,
+      "title": "新鲜的鱼条",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010084
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010084
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010084_Name",
+              "raw": "新鲜的鱼条",
+              "text": "新鲜的鱼条",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010084_AttributesDescription",
+              "raw": "新鲜的鱼肉，可以用来喂于连。",
+              "text": "新鲜的鱼肉，可以用来喂于连。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010084_BgDescription",
+              "raw": "于连很喜欢！谢谢喵！",
+              "text": "于连很喜欢！谢谢喵！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010084_ObtainedShowDescription",
+              "raw": "新鲜的鱼肉，可以用来喂于连。",
+              "text": "新鲜的鱼肉，可以用来喂于连。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

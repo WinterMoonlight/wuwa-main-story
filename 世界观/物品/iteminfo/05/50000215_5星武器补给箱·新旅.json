@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000215,
+      "title": "5星武器补给箱·新旅",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000215
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000215
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000215_Name",
+              "raw": "5星武器补给箱·新旅",
+              "text": "5星武器补给箱·新旅",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000215_AttributesDescription",
+              "raw": "使用后，可从<color=Rare5>浩境粼光、千古洑流、停驻之烟、擎渊怒涛、漪澜浮录、镭射切变、源能机锋、相位涟漪、脉冲协臂、玻色星仪</color>中任选其一获得。",
+              "text": "使用后，可从浩境粼光、千古洑流、停驻之烟、擎渊怒涛、漪澜浮录、镭射切变、源能机锋、相位涟漪、脉冲协臂、玻色星仪中任选其一获得。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000215_ObtainedShowDescription",
+              "raw": "使用后，可从<color=Rare5>浩境粼光、千古洑流、停驻之烟、擎渊怒涛、漪澜浮录、镭射切变、源能机锋、相位涟漪、脉冲协臂、玻色星仪</color>中任选其一获得。",
+              "text": "使用后，可从浩境粼光、千古洑流、停驻之烟、擎渊怒涛、漪澜浮录、镭射切变、源能机锋、相位涟漪、脉冲协臂、玻色星仪中任选其一获得。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

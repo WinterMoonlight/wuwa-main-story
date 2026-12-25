@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130002,
+      "title": "我来自深海",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130002
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130002
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_GecaoTower_3",
+              "raw": "我来自深海",
+              "text": "我来自深海",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_GecaoTower_3",
+              "raw": "海墟湍渊中始终有离魂游荡，而你一次次将危机扼杀于起点。在你所点燃的炬火下，他们看清了归家的路。",
+              "text": "海墟湍渊中始终有离魂游荡，而你一次次将危机扼杀于起点。在你所点燃的炬火下，他们看清了归家的路。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_GecaoTower_3",
+              "raw": "累计10期在「冥歌海墟·无尽湍渊」获得SSS级评分",
+              "text": "累计10期在「冥歌海墟·无尽湍渊」获得SSS级评分",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_GecaoTower_3",
+              "raw": "累计10期在「冥歌海墟·无尽湍渊」获得SSS级评分",
+              "text": "累计10期在「冥歌海墟·无尽湍渊」获得SSS级评分",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

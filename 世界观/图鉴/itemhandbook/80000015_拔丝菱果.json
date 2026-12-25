@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 80000015,
+      "title": "拔丝菱果",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 80000015
+      },
+      "metadata": {
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 80000015
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_80000015_Title",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000015_Name",
+              "raw": "拔丝菱果",
+              "text": "拔丝菱果",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000015_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者18%防御力和15%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者18%防御力和15%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000015_BgDescription",
+              "raw": "攀花饭店的著名招牌菜之一。其味甜绵适口，非常受今州城的孩童们喜爱。",
+              "text": "攀花饭店的著名招牌菜之一。其味甜绵适口，非常受今州城的孩童们喜爱。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000015_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者18%防御力和15%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者18%防御力和15%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 2
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_2_Descrtption",
+              "raw": "美食",
+              "text": "美食",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

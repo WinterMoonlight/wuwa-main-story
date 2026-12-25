@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 248,
+      "title": "符法通玄，神鬼咸听",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 248
+      },
+      "metadata": {
+        "GroupId": 1307,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 248
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_248_NodeName",
+              "raw": "符法通玄，神鬼咸听",
+              "text": "符法通玄，神鬼咸听",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_248_AttributesDescription",
+              "raw": "卜灵进入<color=Highlight>【<te href=130702>阴阳相生</te>】</color>状态时，回复{0}点共鸣能量，该效果每{1}秒可生效1次。",
+              "text": "卜灵进入【阴阳相生】状态时，回复{0}点共鸣能量，该效果每{1}秒可生效1次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

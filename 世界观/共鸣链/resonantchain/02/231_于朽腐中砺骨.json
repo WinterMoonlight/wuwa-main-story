@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 231,
+      "title": "于朽腐中砺骨",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 231
+      },
+      "metadata": {
+        "GroupId": 1306,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 231
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_231_NodeName",
+              "raw": "于朽腐中砺骨",
+              "text": "于朽腐中砺骨",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_231_AttributesDescription",
+              "raw": "以下技能的伤害倍率提升{0}：\n·<color=Highlight>重击·烁雷·后撤</color>、<color=Highlight>闪避反击·烁雷·后撤</color>、<color=Highlight>重击·烁雷·旋切</color>、<color=Highlight>重击·烁雷·升拳</color>。\n·<color=Highlight>共鸣技能·不败恒阳·落袭</color>。\n·<color=Highlight>共鸣解放·赫日威临·烈阳</color>、<color=Highlight>共鸣解放·赫日威临·不朽者之肃</color>。",
+              "text": "以下技能的伤害倍率提升{0}：\n·重击·烁雷·后撤、闪避反击·烁雷·后撤、重击·烁雷·旋切、重击·烁雷·升拳。\n·共鸣技能·不败恒阳·落袭。\n·共鸣解放·赫日威临·烈阳、共鸣解放·赫日威临·不朽者之肃。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 31000022,
+      "title": "广场石碑",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 31000022
+      },
+      "metadata": {
+        "Type": 5246
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 31000022
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 31000022
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_31000022_Title",
+              "raw": "广场石碑",
+              "text": "广场石碑",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_31000022_Text",
+              "raw": "在耸立的碑林中，左下角的这块石碑尤为显眼。\n在不知是风沙还是刀剑留下的斑驳印记之下，可以模糊辨得今州建立时的历史：\n“……黑月蔽日，三军欲摧……纵有陷阵之志，亦有死无生……”\n“……之际，见金瞳异人于云霞明灭之间……将军一时刃如列缺，玉龙自横……”\n“……征人虽望乡，亦不辱命。于此世之关隘始建今州，立此碑以记之。”",
+              "text": "在耸立的碑林中，左下角的这块石碑尤为显眼。\n在不知是风沙还是刀剑留下的斑驳印记之下，可以模糊辨得今州建立时的历史：\n“……黑月蔽日，三军欲摧……纵有陷阵之志，亦有死无生……”\n“……之际，见金瞳异人于云霞明灭之间……将军一时刃如列缺，玉龙自横……”\n“……征人虽望乡，亦不辱命。于此世之关隘始建今州，立此碑以记之。”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5246
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_31000022_Title",
+              "raw": "广场石碑",
+              "text": "广场石碑",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

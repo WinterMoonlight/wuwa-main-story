@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601470,
+      "title": "寒地星苔",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601470
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601470
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601470_Name",
+              "raw": "寒地星苔",
+              "text": "寒地星苔",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601350_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601470_BgDescription",
+              "raw": "寒地星苔的整体结构与联结的神经细胞极为相似。在长久的独立演化后，星苔获得了在共生网络中传递简单电讯号的能力，这能帮助它制定更优的生长策略，并及时修复自身的损伤。\n罗伊人会将干燥后的星苔收集起来，酿制成名为“生命之水”的饮料，但仅允许成年人饮用。",
+              "text": "寒地星苔的整体结构与联结的神经细胞极为相似。在长久的独立演化后，星苔获得了在共生网络中传递简单电讯号的能力，这能帮助它制定更优的生长策略，并及时修复自身的损伤。\n罗伊人会将干燥后的星苔收集起来，酿制成名为“生命之水”的饮料，但仅允许成年人饮用。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601350_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

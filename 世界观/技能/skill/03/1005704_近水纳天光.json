@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005704,
+      "title": "近水纳天光",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005704
+      },
+      "metadata": {
+        "SkillGroupId": 1110
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005704
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005704_SkillName",
+              "raw": "近水纳天光",
+              "text": "近水纳天光",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005704_SkillDescribe",
+              "raw": "<color=Highlight><te href=111001>润物</te></color>被消耗时，该角色还会获得{0}层<color=Highlight><te href=111002>春生</te></color>，上限{1}层。拥有<color=Highlight><te href=111002>春生</te></color>的角色如果当前生命值未达生命上限，则每{2}秒消耗1层<color=Highlight><te href=111002>春生</te></color>，穗穗为其回复{3}+{4}穗穗生命上限的生命值。\n<size=10></size>\n<color=Highlight>共鸣技能·醒春潮</color>和<color=Highlight>变奏技能·泠泠漱玉声</color>命中目标时，额外回复{5}点协奏和{6}点共鸣能量，并使该次攻击的暴击率提升{7}，造成的冷凝伤害提升{8}。每25秒最多触发1次。",
+              "text": "润物被消耗时，该角色还会获得{0}层春生，上限{1}层。拥有春生的角色如果当前生命值未达生命上限，则每{2}秒消耗1层春生，穗穗为其回复{3}+{4}穗穗生命上限的生命值。\n\n共鸣技能·醒春潮和变奏技能·泠泠漱玉声命中目标时，额外回复{5}点协奏和{6}点共鸣能量，并使该次攻击的暴击率提升{7}，造成的冷凝伤害提升{8}。每25秒最多触发1次。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005704_SkillResume",
+              "raw": "<color=Highlight>润物</color>被消耗时，该角色还会获得<color=Highlight>春生</color>。拥有<color=Highlight>春生</color>的角色如果当前生命值未达生命上限，则周期性消耗<color=Highlight>春生</color>并回复生命值。\n<size=10></size>\n<color=Highlight>共鸣技能·醒春潮</color>和<color=Highlight>变奏技能·泠泠漱玉声</color>命中目标时，额外回复协奏和共鸣能量，并使该次攻击的暴击率提升，造成的冷凝伤害提升。",
+              "text": "润物被消耗时，该角色还会获得春生。拥有春生的角色如果当前生命值未达生命上限，则周期性消耗春生并回复生命值。\n\n共鸣技能·醒春潮和变奏技能·泠泠漱玉声命中目标时，额外回复协奏和共鸣能量，并使该次攻击的暴击率提升，造成的冷凝伤害提升。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005704_SkillDescribe",
+              "raw": "<color=Highlight><te href=111001>润物</te></color>被消耗时，该角色还会获得{0}层<color=Highlight><te href=111002>春生</te></color>，上限{1}层。拥有<color=Highlight><te href=111002>春生</te></color>的角色如果当前生命值未达生命上限，则每{2}秒消耗1层<color=Highlight><te href=111002>春生</te></color>，穗穗为其回复{3}+{4}穗穗生命上限的生命值。\n<size=10></size>\n<color=Highlight>共鸣技能·醒春潮</color>和<color=Highlight>变奏技能·泠泠漱玉声</color>命中目标时，额外回复{5}点协奏和{6}点共鸣能量，并使该次攻击的暴击率提升{7}，造成的冷凝伤害提升{8}。每25秒最多触发1次。",
+              "text": "润物被消耗时，该角色还会获得{0}层春生，上限{1}层。拥有春生的角色如果当前生命值未达生命上限，则每{2}秒消耗1层春生，穗穗为其回复{3}+{4}穗穗生命上限的生命值。\n\n共鸣技能·醒春潮和变奏技能·泠泠漱玉声命中目标时，额外回复{5}点协奏和{6}点共鸣能量，并使该次攻击的暴击率提升{7}，造成的冷凝伤害提升{8}。每25秒最多触发1次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

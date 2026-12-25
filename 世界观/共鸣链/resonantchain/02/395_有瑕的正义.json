@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 395,
+      "title": "有瑕的正义",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 395
+      },
+      "metadata": {
+        "GroupId": 1213,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 395
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_395_NodeName",
+              "raw": "有瑕的正义",
+              "text": "有瑕的正义",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_395_AttributesDescription",
+              "raw": "<color=Highlight>共鸣解放·吻以月色</color>的伤害倍率提升{0}。",
+              "text": "共鸣解放·吻以月色的伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

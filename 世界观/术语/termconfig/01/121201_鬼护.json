@@ -1,0 +1,48 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 121201,
+      "title": "鬼护",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 121201
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 121201
+          },
+          "fields": {
+            "名称": {
+              "key": "Term121201_Title",
+              "raw": "鬼护",
+              "text": "鬼护",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term121201_Desc",
+              "raw": "上限为{0}点。\n景燃获得护盾时，景燃可获得{1}点【<color=Highlight>鬼护</color>】，每{2}秒可生效一次。\n景燃施放<color=Highlight>变奏技能·挑灯问冢</color>时，可以将【<color=Highlight>鬼护</color>】转化为热熔伤害加成提升。",
+              "text": "上限为{0}点。\n景燃获得护盾时，景燃可获得{1}点【鬼护】，每{2}秒可生效一次。\n景燃施放变奏技能·挑灯问冢时，可以将【鬼护】转化为热熔伤害加成提升。",
+              "status": "ok"
+            }
+          },
+          "term": "鬼护",
+          "arguments": [
+            "50",
+            "1",
+            "0.5"
+          ],
+          "rendered": "上限为50点。\n景燃获得护盾时，景燃可获得1点【鬼护】，每0.5秒可生效一次。\n景燃施放变奏技能·挑灯问冢时，可以将【鬼护】转化为热熔伤害加成提升。"
+        }
+      ]
+    }
+  ]
+}

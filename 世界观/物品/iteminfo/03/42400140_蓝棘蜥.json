@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42400140,
+      "title": "蓝棘蜥",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42400140
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400140
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400140_Name",
+              "raw": "蓝棘蜥",
+              "text": "蓝棘蜥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400140_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400140_BgDescription",
+              "raw": "肉食性的爬行动物，主要生活在水边和湿地环境中，表皮覆盖有革质鳞，通体蓝色，背部生有肉棘，喜欢湿润而温暖的环境，偏爱摄食小型虾蟹。",
+              "text": "肉食性的爬行动物，主要生活在水边和湿地环境中，表皮覆盖有革质鳞，通体蓝色，背部生有肉棘，喜欢湿润而温暖的环境，偏爱摄食小型虾蟹。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400140_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

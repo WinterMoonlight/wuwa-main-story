@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601190,
+      "title": "愚惑金",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601190
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601190
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601190_Name",
+              "raw": "愚惑金",
+              "text": "愚惑金",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601190_AttributesDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601190_BgDescription",
+              "raw": "用途广泛的浅铜色铁矿，常被误认作黄金，但也容易分辨。\n别有用心之人会将这种铁矿打造为珠宝以混淆视听，诱人上当受欺。\n诚然这种过时的骗术早已无人问津，但愚惑金的名字却保留至今。",
+              "text": "用途广泛的浅铜色铁矿，常被误认作黄金，但也容易分辨。\n别有用心之人会将这种铁矿打造为珠宝以混淆视听，诱人上当受欺。\n诚然这种过时的骗术早已无人问津，但愚惑金的名字却保留至今。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601190_ObtainedShowDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 46
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_46_Name",
+              "raw": "印造材料",
+              "text": "印造材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

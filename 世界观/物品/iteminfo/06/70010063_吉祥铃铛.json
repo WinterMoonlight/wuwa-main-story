@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010063,
+      "title": "吉祥铃铛",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010063
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010063
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010063_Name",
+              "raw": "吉祥铃铛",
+              "text": "吉祥铃铛",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010063_AttributesDescription",
+              "raw": "凌阳演出时所佩戴的铃铛。作为一路同行的答谢，凌阳将其赠送给你。",
+              "text": "凌阳演出时所佩戴的铃铛。作为一路同行的答谢，凌阳将其赠送给你。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010063_BgDescription",
+              "raw": "铜制球状铃铛，轻轻晃动即可听到清脆悦耳的声响，据说能为佩戴者带来好运与勇气的祝福。\n事物本身并无意义，独特往往由人赋予。或许，少年在人群中坚定地向你伸出手的那一刻，早已向你表明了他的勇气。",
+              "text": "铜制球状铃铛，轻轻晃动即可听到清脆悦耳的声响，据说能为佩戴者带来好运与勇气的祝福。\n事物本身并无意义，独特往往由人赋予。或许，少年在人群中坚定地向你伸出手的那一刻，早已向你表明了他的勇气。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010063_ObtainedShowDescription",
+              "raw": "凌阳演出时所佩戴的铃铛。作为一路同行的答谢，凌阳将其赠送给你。",
+              "text": "凌阳演出时所佩戴的铃铛。作为一路同行的答谢，凌阳将其赠送给你。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

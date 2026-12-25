@@ -1,0 +1,184 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21030043,
+      "title": "远行者佩枪·洞察",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21030043
+      },
+      "metadata": {
+        "ItemId": 21030043,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21030043
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21030043_WeaponName",
+              "raw": "远行者佩枪·洞察",
+              "text": "远行者佩枪·洞察",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21030043_BgDescription",
+              "raw": "先行公约为远行者提供的佩枪，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
+              "text": "先行公约为远行者提供的佩枪，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21030043_AttributesDescription",
+              "raw": "先行公约为远行者提供的佩枪，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
+              "text": "先行公约为远行者提供的佩枪，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21030043_ObtainedShowDescription",
+              "raw": "先行公约为远行者提供的佩枪，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
+              "text": "先行公约为远行者提供的佩枪，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21030043_TypeDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "效果": {
+              "key": "WeaponConf_21030043_Desc",
+              "raw": "施放共鸣技能时，回复{0}点共鸣能量，每{1}秒可触发{2}次。",
+              "text": "施放共鸣技能时，回复{0}点共鸣能量，每{1}秒可触发{2}次。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 375
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030043_Name",
+              "raw": "远涉",
+              "text": "远涉",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "8",
+            "20",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复8点共鸣能量，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 376
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030043_Name",
+              "raw": "远涉",
+              "text": "远涉",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "9",
+            "20",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复9点共鸣能量，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 377
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030043_Name",
+              "raw": "远涉",
+              "text": "远涉",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "10",
+            "20",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复10点共鸣能量，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 378
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030043_Name",
+              "raw": "远涉",
+              "text": "远涉",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "11",
+            "20",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复11点共鸣能量，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 379
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030043_Name",
+              "raw": "远涉",
+              "text": "远涉",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "12",
+            "20",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复12点共鸣能量，每20秒可触发1次。"
+        }
+      ]
+    }
+  ]
+}

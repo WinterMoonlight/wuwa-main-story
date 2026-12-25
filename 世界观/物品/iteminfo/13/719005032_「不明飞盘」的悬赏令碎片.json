@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 719005032,
+      "title": "「不明飞盘」的悬赏令碎片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 719005032
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 719005032
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_719005032_Name",
+              "raw": "「不明飞盘」的悬赏令碎片",
+              "text": "「不明飞盘」的悬赏令碎片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_719005032_AttributesDescription",
+              "raw": "于各处拾到的悬赏令碎片，上面印有模糊的画像。",
+              "text": "于各处拾到的悬赏令碎片，上面印有模糊的画像。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_719005032_BgDescription",
+              "raw": "画像勾勒出一个不明飞盘的模样，集齐后，可以交给玛吉西林戈。",
+              "text": "画像勾勒出一个不明飞盘的模样，集齐后，可以交给玛吉西林戈。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_719005032_ObtainedShowDescription",
+              "raw": "于各处拾到的悬赏令碎片，上面印有模糊的画像。",
+              "text": "于各处拾到的悬赏令碎片，上面印有模糊的画像。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

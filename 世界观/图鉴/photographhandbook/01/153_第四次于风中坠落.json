@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 153,
+      "title": "第四次于风中坠落",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 153
+      },
+      "metadata": {
+        "Type": 142
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 153
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_153_Name",
+              "raw": "第四次于风中坠落",
+              "text": "第四次于风中坠落",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_153_Descrtption",
+              "raw": "这一次，她于风中接住了那个朝思暮想的人。",
+              "text": "这一次，她于风中接住了那个朝思暮想的人。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 142
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_142_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 玄翎振壑定澜音",
+              "text": "梦州·玄方地界 第四章 玄翎振壑定澜音",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

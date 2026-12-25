@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390070064,
+      "title": "鸣泣战士",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390070064
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390070064
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390070064_Name",
+              "raw": "鸣泣战士",
+              "text": "鸣泣战士",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390070064_TypeDescrtption",
+              "raw": "残象-失序种",
+              "text": "残象-失序种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390070064_Intensity",
+              "raw": "轻波级",
+              "text": "轻波级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390070064_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390070064_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390070064_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【热熔伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【热熔伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390070064_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390070064_Descrtption2",
+              "raw": "变身鸣泣战士，进入格挡状态，在此期间受到敌人攻击可触发格挡反击，反击成功造成热熔伤害，并减少该技能的冷却时间。",
+              "text": "变身鸣泣战士，进入格挡状态，在此期间受到敌人攻击可触发格挡反击，反击成功造成热熔伤害，并减少该技能的冷却时间。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000042
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000060_Name",
+              "raw": "鸣泣战士",
+              "text": "鸣泣战士",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200012
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 301
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200012_DescriptionEx",
+              "raw": "使用声骸技能，幻形为鸣泣战士发动格挡反击，若格挡成功则立刻减少此技能{0}冷却时间，并造成{1}热熔伤害。\n技能冷却：{2}秒",
+              "text": "使用声骸技能，幻形为鸣泣战士发动格挡反击，若格挡成功则立刻减少此技能{0}冷却时间，并造成{1}热熔伤害。\n技能冷却：{2}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200012_SimplyDescription",
+              "raw": "幻形为鸣泣战士，格挡敌人攻击，格挡反击时造成热熔伤害，并减少该技能的冷却时间。",
+              "text": "幻形为鸣泣战士，格挡敌人攻击，格挡反击时造成热熔伤害，并减少该技能的冷却时间。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 130,
+      "title": "再塑的躯骸",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 130
+      },
+      "metadata": {
+        "GroupId": 1305,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 130
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_130_NodeName",
+              "raw": "再塑的躯骸",
+              "text": "再塑的躯骸",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_130_AttributesDescription",
+              "raw": "施放共鸣解放<color=Highlight>思维矩阵</color>时，队伍中的角色共鸣解放伤害加成提升{0}，持续{1}秒。",
+              "text": "施放共鸣解放思维矩阵时，队伍中的角色共鸣解放伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

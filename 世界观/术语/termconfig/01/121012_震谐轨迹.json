@@ -1,0 +1,48 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 121012,
+      "title": "震谐轨迹",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 121012
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 121012
+          },
+          "fields": {
+            "名称": {
+              "key": "Term121012_Title",
+              "raw": "震谐轨迹",
+              "text": "震谐轨迹",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term121012_Desc",
+              "raw": "处于<color=Highlight>共鸣模态·震谐</color>时，施放共鸣技能<color=Highlight>光翼共奏</color>期间，移除附近目标的<color=Highlight>震谐轨迹</color>并额外造成{2}次<color=Highlight>震谐伤害</color>，每次随机选择范围内的1个目标。目标每被移除1层<color=Highlight>震谐轨迹</color>，使其受到共鸣技能<color=Highlight>光翼共奏</color>额外造成的震谐伤害倍率提升{0}，该效果持续{1}秒。额外造成的震谐伤害不受目标的<color=Highlight>【偏谐值】</color>影响。",
+              "text": "处于共鸣模态·震谐时，施放共鸣技能光翼共奏期间，移除附近目标的震谐轨迹并额外造成{2}次震谐伤害，每次随机选择范围内的1个目标。目标每被移除1层震谐轨迹，使其受到共鸣技能光翼共奏额外造成的震谐伤害倍率提升{0}，该效果持续{1}秒。额外造成的震谐伤害不受目标的【偏谐值】影响。",
+              "status": "ok"
+            }
+          },
+          "term": "震谐轨迹",
+          "arguments": [
+            "4%",
+            "1",
+            "5"
+          ],
+          "rendered": "处于共鸣模态·震谐时，施放共鸣技能光翼共奏期间，移除附近目标的震谐轨迹并额外造成5次震谐伤害，每次随机选择范围内的1个目标。目标每被移除1层震谐轨迹，使其受到共鸣技能光翼共奏额外造成的震谐伤害倍率提升4%，该效果持续1秒。额外造成的震谐伤害不受目标的【偏谐值】影响。"
+        }
+      ]
+    }
+  ]
+}

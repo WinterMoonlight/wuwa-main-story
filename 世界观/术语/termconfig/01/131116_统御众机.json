@@ -1,0 +1,70 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 131116,
+      "title": "统御众机",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 131116
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 131116
+          },
+          "fields": {
+            "名称": {
+              "key": "Term131116_Title",
+              "raw": "统御众机",
+              "text": "统御众机",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term131116_Desc",
+              "raw": "<color=Highlight>统御众机</color>状态持续{2}秒。\n该状态持续期间，<color=Highlight>普攻·照世相</color>将替换为<color=Highlight>普攻·照世相·万阙连衡</color>，同时<color=Highlight>闪避反击·照世相</color>替换为<color=Highlight>闪避反击·照世相·万阙连衡</color>。\n<color=Highlight>普攻·照世相·万阙连衡</color>或<color=Highlight>闪避反击·照世相·万阙连衡</color>命中目标时，若心为队伍中登场角色将消耗<color=Highlight>【照世心】</color>。\n退出<color=Highlight>统御众机</color>状态时，清除<color=Highlight>【照世心】</color>。",
+              "text": "统御众机状态持续{2}秒。\n该状态持续期间，普攻·照世相将替换为普攻·照世相·万阙连衡，同时闪避反击·照世相替换为闪避反击·照世相·万阙连衡。\n普攻·照世相·万阙连衡或闪避反击·照世相·万阙连衡命中目标时，若心为队伍中登场角色将消耗【照世心】。\n退出统御众机状态时，清除【照世心】。",
+              "status": "ok"
+            }
+          },
+          "term": "统御众机",
+          "arguments": [
+            "100",
+            "300",
+            "13",
+            "25",
+            "1",
+            "100",
+            "1",
+            "5",
+            "175%",
+            "35%",
+            "300",
+            "150",
+            "5",
+            "60",
+            "100%",
+            "100%",
+            "24",
+            "5",
+            "5",
+            "1",
+            "1",
+            "30",
+            "3%",
+            "2",
+            "50"
+          ],
+          "rendered": "统御众机状态持续13秒。\n该状态持续期间，普攻·照世相将替换为普攻·照世相·万阙连衡，同时闪避反击·照世相替换为闪避反击·照世相·万阙连衡。\n普攻·照世相·万阙连衡或闪避反击·照世相·万阙连衡命中目标时，若心为队伍中登场角色将消耗【照世心】。\n退出统御众机状态时，清除【照世心】。"
+        }
+      ]
+    }
+  ]
+}

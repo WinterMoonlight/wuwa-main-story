@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010031,
+      "title": "流放者武器",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010031
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010031
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010031_Name",
+              "raw": "流放者武器",
+              "text": "流放者武器",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010031_AttributesDescription",
+              "raw": "从流放者身上收缴来的武器。",
+              "text": "从流放者身上收缴来的武器。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010031_BgDescription",
+              "raw": "被猪婆帮盯上的武器，原主人是谁似乎已经不重要了。",
+              "text": "被猪婆帮盯上的武器，原主人是谁似乎已经不重要了。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010031_ObtainedShowDescription",
+              "raw": "从流放者身上收缴来的武器。",
+              "text": "从流放者身上收缴来的武器。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

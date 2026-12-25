@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400204,
+      "title": "鸢尾盛开之日",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400204
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400204
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400204_Name",
+              "raw": "鸢尾盛开之日",
+              "text": "鸢尾盛开之日",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400204_AttributesDescription",
+              "raw": "芙露德莉斯的掉落物，用于技能的升级。",
+              "text": "芙露德莉斯的掉落物，用于技能的升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400204_BgDescription",
+              "raw": "圣女受修会洗礼所赐之物。\n芙露德莉斯，一个精心雕琢的”雕像“被人推向了公众。当神明的躯壳褪去之时，属于她的生命才得以真正被唤醒。\n芙露德莉斯，卡提希娅，她究竟想以哪个名字活下去……",
+              "text": "圣女受修会洗礼所赐之物。\n芙露德莉斯，一个精心雕琢的”雕像“被人推向了公众。当神明的躯壳褪去之时，属于她的生命才得以真正被唤醒。\n芙露德莉斯，卡提希娅，她究竟想以哪个名字活下去……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400204_ObtainedShowDescription",
+              "raw": "芙露德莉斯的掉落物，用于技能的升级。",
+              "text": "芙露德莉斯的掉落物，用于技能的升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 8
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_8_Name",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000080,
+      "title": "绿熔蜥",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000080
+      },
+      "metadata": {
+        "MonsterId": 390077028,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000080
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_320000080_Name",
+              "raw": "绿熔蜥",
+              "text": "绿熔蜥",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_320000080_Descrtption",
+              "raw": "<color=#e15226>【热熔】</color>\n该敌人<color=#e15226>热熔伤害</color><color=#b49f50>抗性较高</color>。\n\n学名“石化崖蜥”，肉食性群居异变生物。成熟体约有1.5成人高，多出没于地表裸岩较多的区域。石化蜥性格凶暴，会群体攻击一切靠近领地的生物，日间一般不易接近。但其鳞片、牙齿等价值较高，因此依然有人铤而走险，利用凌晨其体温下降、活动受限的短暂时间进行狩猎。",
+              "text": "【热熔】\n该敌人热熔伤害抗性较高。\n\n学名“石化崖蜥”，肉食性群居异变生物。成熟体约有1.5成人高，多出没于地表裸岩较多的区域。石化蜥性格凶暴，会群体攻击一切靠近领地的生物，日间一般不易接近。但其鳞片、牙齿等价值较高，因此依然有人铤而走险，利用凌晨其体温下降、活动受限的短暂时间进行狩猎。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000080
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000080_Name",
+              "raw": "绿熔蜥",
+              "text": "绿熔蜥",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000080_UndiscoveredDes",
+              "raw": "出没于林地的拟态巨蜥，其硬皮散发着灼人的高温。\n研究表明，绿熔蜥皮肤的韧性系数与其上升的体温呈正相关。",
+              "text": "出没于林地的拟态巨蜥，其硬皮散发着灼人的高温。\n研究表明，绿熔蜥皮肤的韧性系数与其上升的体温呈正相关。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000080_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n出没于林地的拟态巨蜥，其硬皮散发着灼人的高温。\n研究表明，绿熔蜥皮肤的韧性系数与其上升的体温呈正相关。",
+              "text": "该敌人热熔伤害抗性提高。\n出没于林地的拟态巨蜥，其硬皮散发着灼人的高温。\n研究表明，绿熔蜥皮肤的韧性系数与其上升的体温呈正相关。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040138,
+      "title": "《勘探选址工作报告 · 其一》",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040138
+      },
+      "metadata": {
+        "Type": 5049
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040138
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040138
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040138_Title",
+              "raw": "《勘探选址工作报告 · 其一》",
+              "text": "《勘探选址工作报告 · 其一》",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040138_Text",
+              "raw": "工作概况：初步完成了勘探单元分布图的测绘，可大致确定通往瑝珑关内的新通路修筑方位。采集影像信息时遭遇了小规模残象袭击，夜归特种小队支援及时，勘测小队中仅两名队员受轻伤，但勘探设备受损严重。\n设备补给预计一周后抵达，在此之前全队将暂停所有勘探工作。",
+              "text": "工作概况：初步完成了勘探单元分布图的测绘，可大致确定通往瑝珑关内的新通路修筑方位。采集影像信息时遭遇了小规模残象袭击，夜归特种小队支援及时，勘测小队中仅两名队员受轻伤，但勘探设备受损严重。\n设备补给预计一周后抵达，在此之前全队将暂停所有勘探工作。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5049
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040138_Title",
+              "raw": "《勘探选址工作报告 · 其一》",
+              "text": "《勘探选址工作报告 · 其一》",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

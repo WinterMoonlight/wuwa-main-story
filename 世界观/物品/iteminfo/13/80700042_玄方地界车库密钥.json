@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80700042,
+      "title": "玄方地界车库密钥",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80700042
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80700042
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80700042_Name",
+              "raw": "玄方地界车库密钥",
+              "text": "玄方地界车库密钥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80700042_AttributesDescription",
+              "raw": "可用于将科考摩托的展示场景改为玄方地界的云帛机骑车库。",
+              "text": "可用于将科考摩托的展示场景改为玄方地界的云帛机骑车库。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80700042_BgDescription",
+              "raw": "如果要使用云帛机骑，一定要在每次高空作业前后对其进行检修。——《天工部高空作业指南》",
+              "text": "如果要使用云帛机骑，一定要在每次高空作业前后对其进行检修。——《天工部高空作业指南》",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80700042_ObtainedShowDescription",
+              "raw": "可用于将科考摩托的展示场景改为玄方地界的云帛机骑车库。",
+              "text": "可用于将科考摩托的展示场景改为玄方地界的云帛机骑车库。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 63
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_63_Name",
+              "raw": "科考摩托背景道具",
+              "text": "科考摩托背景道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

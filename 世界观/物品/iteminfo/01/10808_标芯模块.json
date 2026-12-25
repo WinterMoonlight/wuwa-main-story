@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 10808,
+      "title": "标芯模块",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 10808
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 10808
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_10808_Name",
+              "raw": "标芯模块",
+              "text": "标芯模块",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_10808_AttributesDescription",
+              "raw": "用于激活借位信标的定位功能。",
+              "text": "用于激活借位信标的定位功能。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_10808_BgDescription",
+              "raw": "借位信标进行位置信息收集、共享、更新的核心模块，借位信标与信标基站的接口，是启动和维持信标最重要的构件。",
+              "text": "借位信标进行位置信息收集、共享、更新的核心模块，借位信标与信标基站的接口，是启动和维持信标最重要的构件。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_10808_ObtainedShowDescription",
+              "raw": "用于激活借位信标的定位功能。",
+              "text": "用于激活借位信标的定位功能。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

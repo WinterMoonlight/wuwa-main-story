@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001203,
+      "title": "暴烈终曲",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001203
+      },
+      "metadata": {
+        "SkillGroupId": 1204
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001203
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001203_SkillName",
+              "raw": "暴烈终曲",
+              "text": "暴烈终曲",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001203_SkillDescribe",
+              "raw": "造成<color=Fire>热熔伤害</color>，并为队伍中所有角色附加<color=Highlight>浮翼狂想</color>。\n<size=10> </size>\n<size=40><color=Title>浮翼狂想</color></size>\n·队伍中登场角色的<color=Highlight>普攻</color>命中目标时，进行协同攻击，打出{0}发<color=Highlight>加强音</color>；\n·队伍中登场角色的<color=Highlight>重击</color>命中目标时，进行协同攻击，打出{1}发<color=Highlight>加强音</color>；\n·每{2}秒可进行1次协同攻击。\n<size=10> </size>\n<size=40><color=Title>加强音</color></size>\n造成<color=Fire>热熔伤害</color>。",
+              "text": "造成热熔伤害，并为队伍中所有角色附加浮翼狂想。\n \n浮翼狂想\n·队伍中登场角色的普攻命中目标时，进行协同攻击，打出{0}发加强音；\n·队伍中登场角色的重击命中目标时，进行协同攻击，打出{1}发加强音；\n·每{2}秒可进行1次协同攻击。\n \n加强音\n造成热熔伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001203_SkillResume",
+              "raw": "造成<color=Fire>热熔伤害</color>，并为队伍中所有角色附加<color=Highlight>浮翼狂想</color>。\n<size=10></size>\n<size=40><color=Title>浮翼狂想</color></size>\n队伍中登场角色的<color=Highlight>普攻</color>、<color=Highlight>重击</color>命中目标时，进行协同攻击，打出<color=Highlight>加强音</color>。\n<size=10></size>\n<size=40><color=Title>加强音</color></size>\n造成<color=Fire>热熔伤害</color>。",
+              "text": "造成热熔伤害，并为队伍中所有角色附加浮翼狂想。\n\n浮翼狂想\n队伍中登场角色的普攻、重击命中目标时，进行协同攻击，打出加强音。\n\n加强音\n造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001203_SkillDescribe",
+              "raw": "造成<color=Fire>热熔伤害</color>，并为队伍中所有角色附加<color=Highlight>浮翼狂想</color>。\n<size=10> </size>\n<size=40><color=Title>浮翼狂想</color></size>\n·队伍中登场角色的<color=Highlight>普攻</color>命中目标时，进行协同攻击，打出{0}发<color=Highlight>加强音</color>；\n·队伍中登场角色的<color=Highlight>重击</color>命中目标时，进行协同攻击，打出{1}发<color=Highlight>加强音</color>；\n·每{2}秒可进行1次协同攻击。\n<size=10> </size>\n<size=40><color=Title>加强音</color></size>\n造成<color=Fire>热熔伤害</color>。",
+              "text": "造成热熔伤害，并为队伍中所有角色附加浮翼狂想。\n \n浮翼狂想\n·队伍中登场角色的普攻命中目标时，进行协同攻击，打出{0}发加强音；\n·队伍中登场角色的重击命中目标时，进行协同攻击，打出{1}发加强音；\n·每{2}秒可进行1次协同攻击。\n \n加强音\n造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

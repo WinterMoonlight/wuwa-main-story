@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006503,
+      "title": "吻以月色",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006503
+      },
+      "metadata": {
+        "SkillGroupId": 1213
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006503
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006503_SkillName",
+              "raw": "吻以月色",
+              "text": "吻以月色",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006503_SkillDescribe",
+              "raw": "短按<color=Highlight>共鸣解放</color>松开时可施放该技能，攻击范围内的目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "短按共鸣解放松开时可施放该技能，攻击范围内的目标，造成热熔伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006503_SkillResume",
+              "raw": "攻击范围内的目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "攻击范围内的目标，造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006503_SkillDescribe",
+              "raw": "短按<color=Highlight>共鸣解放</color>松开时可施放该技能，攻击范围内的目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "短按共鸣解放松开时可施放该技能，攻击范围内的目标，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

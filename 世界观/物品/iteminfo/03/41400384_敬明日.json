@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400384,
+      "title": "敬明日",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400384
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400384
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400384_Name",
+              "raw": "敬明日",
+              "text": "敬明日",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400384_AttributesDescription",
+              "raw": "沙多里斯的掉落物，用于技能的升级。",
+              "text": "沙多里斯的掉落物，用于技能的升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400384_BgDescription",
+              "raw": "为了那些无法发声者呐喊，为了那些无法安息者战斗。\n旧时代的老人坚信着终会到来的黎明，燃烧自己，行于黑暗。",
+              "text": "为了那些无法发声者呐喊，为了那些无法安息者战斗。\n旧时代的老人坚信着终会到来的黎明，燃烧自己，行于黑暗。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400384_ObtainedShowDescription",
+              "raw": "沙多里斯的掉落物，用于技能的升级。",
+              "text": "沙多里斯的掉落物，用于技能的升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 8
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_8_Name",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

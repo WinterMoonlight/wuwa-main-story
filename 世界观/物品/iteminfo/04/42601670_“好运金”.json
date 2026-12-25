@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601670,
+      "title": "“好运金”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601670
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601670
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601670_Name",
+              "raw": "“好运金”",
+              "text": "“好运金”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601670_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601670_BgDescription",
+              "raw": "罕有的金色四叶草，叶缘闪耀着细碎的金光，淘金客将其视作幸运的象征。\n有人将它夹进帽檐，盼着下一次“淘金”满载而归；有人把它收进怀表，赠给即将远行的亲友；也有足够好运的人轻吻叶片，便继续踏上旅途——他们将“多余”的好运与祝福寄于这一吻，留待给下一位发现它的旅人。",
+              "text": "罕有的金色四叶草，叶缘闪耀着细碎的金光，淘金客将其视作幸运的象征。\n有人将它夹进帽檐，盼着下一次“淘金”满载而归；有人把它收进怀表，赠给即将远行的亲友；也有足够好运的人轻吻叶片，便继续踏上旅途——他们将“多余”的好运与祝福寄于这一吻，留待给下一位发现它的旅人。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601670_ObtainedShowDescription",
+              "raw": "罕有的金色四叶草，叶缘闪耀着细碎的金光，淘金客将其视作幸运的象征。",
+              "text": "罕有的金色四叶草，叶缘闪耀着细碎的金光，淘金客将其视作幸运的象征。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 88,
+      "title": "前行的鼓舞",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 88
+      },
+      "metadata": {
+        "GroupId": 1302,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 88
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_88_NodeName",
+              "raw": "前行的鼓舞",
+              "text": "前行的鼓舞",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_88_AttributesDescription",
+              "raw": "共鸣回路<color=Highlight>审判之雷</color>命中时，队伍中的角色攻击提升{0}，持续{1}秒。",
+              "text": "共鸣回路审判之雷命中时，队伍中的角色攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

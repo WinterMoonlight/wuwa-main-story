@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1009,
+      "title": "直至无岩以怼",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1009
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1009
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1009_Name",
+              "raw": "直至无岩以怼",
+              "text": "直至无岩以怼",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1009_Descrtption",
+              "raw": "「一切都是精确计算的劳作。」",
+              "text": "「一切都是精确计算的劳作。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

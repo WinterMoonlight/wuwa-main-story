@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 330000040,
+      "title": "辉萤军势",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 330000040
+      },
+      "metadata": {
+        "MonsterId": 6000044,
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 330000040
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_330000040_Name",
+              "raw": "辉萤军势",
+              "text": "辉萤军势",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_330000040_Descrtption",
+              "raw": "<color=#1891e7>【冷凝】</color>\n该敌人<color=#1891e7>冷凝伤害</color><color=#b49f50>抗性较高</color>。\n\n辉萤军势由名为“辉萤”的小型类虫残象集聚而成，对不同声音频率有高度敏感性。既可通过声音判断猎物方位，又可吸收猎物的声音频率进行模仿。其“茧”推测为对昆虫生态的模仿。",
+              "text": "【冷凝】\n该敌人冷凝伤害抗性较高。\n\n辉萤军势由名为“辉萤”的小型类虫残象集聚而成，对不同声音频率有高度敏感性。既可通过声音判断猎物方位，又可吸收猎物的声音频率进行模仿。其“茧”推测为对昆虫生态的模仿。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 330000040
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_330000040_Name",
+              "raw": "辉萤军势",
+              "text": "辉萤军势",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_330000040_UndiscoveredDes",
+              "raw": "蛰伏于虎口山脉下的啸叫种残象，藏匿于迷雾中捕获诱来的猎物，危险度隶属于怒涛级。",
+              "text": "蛰伏于虎口山脉下的啸叫种残象，藏匿于迷雾中捕获诱来的猎物，危险度隶属于怒涛级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_330000040_DiscoveredDes",
+              "raw": "该敌人<color=Ice>冷凝伤害</color><color=HighlightB>抗性提高</color>。\n蛰居于寒冷矿洞中的诱捕者，痴迷于收集、模仿声音，能通过震颤的嗡鸣模仿人类的话语。\n辉萤军势以声为饵，将诱来的猎物冻毙于深寒之中。失温与弥留带来的幻觉，会让人类倾吐蕴含着巨大的感情波动的临终之语。\n对辉萤军势而言，这便是无上美味的频率。",
+              "text": "该敌人冷凝伤害抗性提高。\n蛰居于寒冷矿洞中的诱捕者，痴迷于收集、模仿声音，能通过震颤的嗡鸣模仿人类的话语。\n辉萤军势以声为饵，将诱来的猎物冻毙于深寒之中。失温与弥留带来的幻觉，会让人类倾吐蕴含着巨大的感情波动的临终之语。\n对辉萤军势而言，这便是无上美味的频率。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42300090,
+      "title": "傲寒钟",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42300090
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42300090
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42300090_Name",
+              "raw": "傲寒钟",
+              "text": "傲寒钟",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42300090_AttributesDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42300090_BgDescription",
+              "raw": "盛开在高岸的清冷之花。\n传说中，傲寒钟不会真正地枯萎。当云陵谷巨鼍驮负的古钟轰鸣之时，它们便会从冰天雪地中复苏。",
+              "text": "盛开在高岸的清冷之花。\n传说中，傲寒钟不会真正地枯萎。当云陵谷巨鼍驮负的古钟轰鸣之时，它们便会从冰天雪地中复苏。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42300090_ObtainedShowDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

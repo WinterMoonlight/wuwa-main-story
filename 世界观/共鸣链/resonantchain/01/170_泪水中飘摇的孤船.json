@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 170,
+      "title": "泪水中飘摇的孤船",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 170
+      },
+      "metadata": {
+        "GroupId": 1506,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 170
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_170_NodeName",
+              "raw": "泪水中飘摇的孤船",
+              "text": "泪水中飘摇的孤船",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_170_AttributesDescription",
+              "raw": "<color=Highlight>赦罪</color>状态下，延奏技能对拥有<color=Highlight>【<te href=850008>光噪效应</te>】</color>的目标伤害加深{0}。\n<color=Highlight>告解</color>状态下，<color=Highlight>默祷</color>的<color=Highlight>【<te href=850008>光噪效应</te>】</color>伤害加深效果额外提升{1}。",
+              "text": "赦罪状态下，延奏技能对拥有【光噪效应】的目标伤害加深{0}。\n告解状态下，默祷的【光噪效应】伤害加深效果额外提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

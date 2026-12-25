@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43022011,
+      "title": "蛮荒的獠牙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43022011
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43022011
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43022011_Name",
+              "raw": "蛮荒的獠牙",
+              "text": "蛮荒的獠牙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020011_AttributesDescription",
+              "raw": "用于使用迅刀的角色的武器突破与技能升级的初级材料。",
+              "text": "用于使用迅刀的角色的武器突破与技能升级的初级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43022011_BgDescription",
+              "raw": "与洛施密特交战的终末，只剩下蛮荒时的獠牙——那是人类，抑或说动物曾拥有的唯一武器，是一切冲突的起点，也是文明退化后仅剩的残渣。",
+              "text": "与洛施密特交战的终末，只剩下蛮荒时的獠牙——那是人类，抑或说动物曾拥有的唯一武器，是一切冲突的起点，也是文明退化后仅剩的残渣。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020011_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

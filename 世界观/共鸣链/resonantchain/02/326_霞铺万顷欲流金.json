@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 326,
+      "title": "霞铺万顷欲流金",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 326
+      },
+      "metadata": {
+        "GroupId": 1110,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 326
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_326_NodeName",
+              "raw": "霞铺万顷欲流金",
+              "text": "霞铺万顷欲流金",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_326_AttributesDescription",
+              "raw": "<color=Highlight>山河水境</color>内附近队伍中所有角色触发以下效果后，使触发效果的角色暴击伤害提升{0}，持续30秒：\n·为目标附加<color=Highlight>【<te href=850008>光噪效应</te>】</color>、<color=Highlight>【<te href=850011>聚爆效应</te>】</color>、<color=Highlight>【<te href=850010>霜渐效应</te>】</color>、<color=Highlight>【<te href=850009>风蚀效应</te>】</color>、<color=Highlight>【<te href=850013>电磁效应</te>】</color>，或造成对应异常效应伤害。\n·消耗目标<color=Highlight>【<te href=850012>虚湮效应</te>】</color>层数。\n队伍中登场角色不处于<color=Highlight>山河水境</color>内时，该暴击伤害提升效果暂时失效。",
+              "text": "山河水境内附近队伍中所有角色触发以下效果后，使触发效果的角色暴击伤害提升{0}，持续30秒：\n·为目标附加【光噪效应】、【聚爆效应】、【霜渐效应】、【风蚀效应】、【电磁效应】，或造成对应异常效应伤害。\n·消耗目标【虚湮效应】层数。\n队伍中登场角色不处于山河水境内时，该暴击伤害提升效果暂时失效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

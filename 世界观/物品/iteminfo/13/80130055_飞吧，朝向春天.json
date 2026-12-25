@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130055,
+      "title": "飞吧，朝向春天",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130055
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130055
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_47",
+              "raw": "飞吧，朝向春天",
+              "text": "飞吧，朝向春天",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_47",
+              "raw": "那是于儿时便在心中萌发的理想，被折叠出纸制双翼，于春风中翱翔，飞向星海的尽头。\n如今的我，已能与你并肩同行。",
+              "text": "那是于儿时便在心中萌发的理想，被折叠出纸制双翼，于春风中翱翔，飞向星海的尽头。\n如今的我，已能与你并肩同行。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_47",
+              "raw": "激活爱弥斯的全部共鸣链",
+              "text": "激活爱弥斯的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_47",
+              "raw": "激活爱弥斯的全部共鸣链",
+              "text": "激活爱弥斯的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

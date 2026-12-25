@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 99,
+      "title": "开业与星愿",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 99
+      },
+      "metadata": {
+        "Type": 128
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 99
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_99_Name",
+              "raw": "开业与星愿",
+              "text": "开业与星愿",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_99_Descrtption",
+              "raw": "“……希望与朋友相度的时光能化为永恒。”",
+              "text": "“……希望与朋友相度的时光能化为永恒。”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 128
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_128_TypeDescription",
+              "raw": "时隙废都 第二章 星光流转于眼眸之间",
+              "text": "时隙废都 第二章 星光流转于眼眸之间",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

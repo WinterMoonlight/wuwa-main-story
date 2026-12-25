@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 27,
+      "title": "真理的崇奉",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 27
+      },
+      "metadata": {
+        "GroupId": 1103,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 27
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_27_NodeName",
+              "raw": "真理的崇奉",
+              "text": "真理的崇奉",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_27_AttributesDescription",
+              "raw": "施放变奏技能<color=Highlight>覆雪流盈</color>时，白芷的生命上限提升{0}，持续{1}秒。",
+              "text": "施放变奏技能覆雪流盈时，白芷的生命上限提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

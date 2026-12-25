@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000455,
+      "title": "凝素高级物资箱Ⅲ",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000455
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000455
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000455_Name",
+              "raw": "凝素高级物资箱Ⅲ",
+              "text": "凝素高级物资箱Ⅲ",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000455_AttributesDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的高级材料：\n<color=Rare4>旧日的飞弹*1</color>\n<color=Rare4>残响壳体*1</color>\n<color=Rare4>阵雨蚀岩*1</color>\n<color=Rare4>蔓延的羽簇*1</color>\n<color=Rare4>震栗的爆破*1</color>\n......",
+              "text": "开启后可以自选获得一种武器突破与技能升级的高级材料：\n旧日的飞弹*1\n残响壳体*1\n阵雨蚀岩*1\n蔓延的羽簇*1\n震栗的爆破*1\n......",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000175_BgDescription",
+              "raw": "特质的补给箱，其外壳使用了耐高温高压的材质，能够有效保护其中装载的物资。",
+              "text": "特质的补给箱，其外壳使用了耐高温高压的材质，能够有效保护其中装载的物资。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000175_ObtainedShowDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的高级材料。",
+              "text": "开启后可以自选获得一种武器突破与技能升级的高级材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400144,
+      "title": "岁时之角刃",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400144
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400144
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400144_Name",
+              "raw": "岁时之角刃",
+              "text": "岁时之角刃",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400144_AttributesDescription",
+              "raw": "岁主「角」的掉落物，用于技能的升级。",
+              "text": "岁主「角」的掉落物，用于技能的升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400144_BgDescription",
+              "raw": "岁主「角」所予的礼器，以资襄助。\n相传，今州悲鸣起时，时序模棱，昏旦涣散。\n令尹取岁主之角刃，作日晷之晷针，以定历、岁时。",
+              "text": "岁主「角」所予的礼器，以资襄助。\n相传，今州悲鸣起时，时序模棱，昏旦涣散。\n令尹取岁主之角刃，作日晷之晷针，以定历、岁时。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400144_ObtainedShowDescription",
+              "raw": "岁光的掉落物，用于技能的升级。",
+              "text": "岁光的掉落物，用于技能的升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 8
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_8_Name",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

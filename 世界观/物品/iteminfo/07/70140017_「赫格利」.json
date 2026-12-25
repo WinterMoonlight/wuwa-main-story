@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140017,
+      "title": "「赫格利」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140017
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140017
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140017_Name",
+              "raw": "「赫格利」",
+              "text": "「赫格利」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140017_AttributesDescription",
+              "raw": "长剑上散发着如深海般幽邃的气息。",
+              "text": "长剑上散发着如深海般幽邃的气息。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140017_BgDescription",
+              "raw": "异权剑——「赫格利」\n无人知晓来历的长剑，根据卡提希娅的记忆，似乎是解开颠倒塔封印的关键道具。\n长剑上散发着如深海般幽邃的气息。",
+              "text": "异权剑——「赫格利」\n无人知晓来历的长剑，根据卡提希娅的记忆，似乎是解开颠倒塔封印的关键道具。\n长剑上散发着如深海般幽邃的气息。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140017_ObtainedShowDescription",
+              "raw": "无人知晓来历的长剑，根据卡提希娅的记忆，似乎是解开颠倒塔封印的关键道具。",
+              "text": "无人知晓来历的长剑，根据卡提希娅的记忆，似乎是解开颠倒塔封印的关键道具。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

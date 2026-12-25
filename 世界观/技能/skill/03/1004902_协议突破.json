@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004902,
+      "title": "协议突破",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004902
+      },
+      "metadata": {
+        "SkillGroupId": 1511
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004902
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004902_SkillName",
+              "raw": "协议突破",
+              "text": "协议突破",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004902_SkillDescribe",
+              "raw": "<size=40><color=Title>共鸣技能·有效载荷</color></size>\n施放<color=Highlight>共鸣技能·有效载荷</color>向前方突进造成<color=Light>衍射伤害</color>并附加<color=Highlight><te href=151101>【骇破·偏移】</te></color>。命中目标时将自动施放追加攻击，造成<color=Light>衍射伤害</color>，同时激活<color=Highlight>共鸣技能·脉冲干扰</color>。若突进攻击没有命中目标，则减少{0}%的冷却时间。若突进攻击施放过程中被打断或未施放完成，则不会减少冷却时间。\n施放追加攻击后一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻</color>第{1}段。\n追加攻击命中目标后一段时间内长按<color=Highlight>普攻</color>将会施放<color=Highlight>重击</color>第{2}段。\n<size=10></size>\n<size=40><color=Title>共鸣技能·脉冲干扰</color></size>\n施放<color=Highlight>共鸣技能·脉冲干扰</color>穿越目标造成<color=Light>衍射伤害</color>并短暂停滞敌方目标。施放该技能后为露西附加<color=Highlight>非正式握手</color>。\n<color=Highlight>非正式握手</color>：露西未处于<color=Highlight><te href=151102>算法压缩</te></color>状态且为队伍中登场角色时，每秒持续获得<color=Highlight>【<te href=151103>传输协议</te>】</color>，当<color=Highlight>【<te href=151103>传输协议</te>】</color>达到{3}点、施放<color=Highlight>共鸣解放·网络行者</color>或<color=Highlight>共鸣解放·暗网深潜</color>后移除该效果。\n施放该技能后一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻</color>第{4}段。\n<size=10></size>\n<size=40><color=Title>共鸣技能·死锁</color></size>\n当<color=Highlight>【<te href=151103>传输协议</te>】</color>达到{5}点或露西处于<color=Highlight><te href=151102>算法压缩</te></color>状态下时，<color=Highlight>共鸣技能·有效载荷</color>和<color=Highlight>共鸣技能·脉冲干扰</color>替换为<color=Highlight>共鸣技能·死锁</color>。\n施放<color=Highlight>共鸣技能·死锁</color>对目标造成<color=Light>衍射伤害</color>同时附加<color=Highlight><te href=151101>【骇破·偏移】</te></color>，此次伤害为重击伤害。\n施放该技能后一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻·线程撕裂</color>第{6}段。\n施放<color=Highlight>共鸣解放·网络行者</color>或<color=Highlight>共鸣解放·暗网深潜</color>后，将重置<color=Highlight>共鸣技能·死锁</color>的冷却时间。",
+              "text": "共鸣技能·有效载荷\n施放共鸣技能·有效载荷向前方突进造成衍射伤害并附加【骇破·偏移】。命中目标时将自动施放追加攻击，造成衍射伤害，同时激活共鸣技能·脉冲干扰。若突进攻击没有命中目标，则减少{0}%的冷却时间。若突进攻击施放过程中被打断或未施放完成，则不会减少冷却时间。\n施放追加攻击后一定时间内短按普攻将会施放普攻第{1}段。\n追加攻击命中目标后一段时间内长按普攻将会施放重击第{2}段。\n\n共鸣技能·脉冲干扰\n施放共鸣技能·脉冲干扰穿越目标造成衍射伤害并短暂停滞敌方目标。施放该技能后为露西附加非正式握手。\n非正式握手：露西未处于算法压缩状态且为队伍中登场角色时，每秒持续获得【传输协议】，当【传输协议】达到{3}点、施放共鸣解放·网络行者或共鸣解放·暗网深潜后移除该效果。\n施放该技能后一定时间内短按普攻将会施放普攻第{4}段。\n\n共鸣技能·死锁\n当【传输协议】达到{5}点或露西处于算法压缩状态下时，共鸣技能·有效载荷和共鸣技能·脉冲干扰替换为共鸣技能·死锁。\n施放共鸣技能·死锁对目标造成衍射伤害同时附加【骇破·偏移】，此次伤害为重击伤害。\n施放该技能后一定时间内短按普攻将会施放普攻·线程撕裂第{6}段。\n施放共鸣解放·网络行者或共鸣解放·暗网深潜后，将重置共鸣技能·死锁的冷却时间。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004902_SkillResume",
+              "raw": "<size=40><color=Title>共鸣技能·有效载荷</color></size>\n造成<color=Light>衍射伤害</color>，命中目标后激活<color=Highlight>共鸣技能·脉冲干扰</color>。若未命中目标则减少一定比例的冷却时间。\n<size=10></size>\n<size=40><color=Title>共鸣技能·脉冲干扰</color></size>\n造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>共鸣技能·死锁</color></size>\n当特殊能量<color=Highlight>【传输协议】</color>充满或露西处于<color=Highlight>算法压缩</color>状态下时，<color=Highlight>共鸣技能·有效载荷</color>和<color=Highlight>共鸣技能·脉冲干扰</color>替换为<color=Highlight>共鸣技能·死锁</color>。\n造成<color=Light>衍射伤害</color>。",
+              "text": "共鸣技能·有效载荷\n造成衍射伤害，命中目标后激活共鸣技能·脉冲干扰。若未命中目标则减少一定比例的冷却时间。\n\n共鸣技能·脉冲干扰\n造成衍射伤害。\n\n共鸣技能·死锁\n当特殊能量【传输协议】充满或露西处于算法压缩状态下时，共鸣技能·有效载荷和共鸣技能·脉冲干扰替换为共鸣技能·死锁。\n造成衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004902_SkillDescribe",
+              "raw": "<size=40><color=Title>共鸣技能·有效载荷</color></size>\n施放<color=Highlight>共鸣技能·有效载荷</color>向前方突进造成<color=Light>衍射伤害</color>并附加<color=Highlight><te href=151101>【骇破·偏移】</te></color>。命中目标时将自动施放追加攻击，造成<color=Light>衍射伤害</color>，同时激活<color=Highlight>共鸣技能·脉冲干扰</color>。若突进攻击没有命中目标，则减少{0}%的冷却时间。若突进攻击施放过程中被打断或未施放完成，则不会减少冷却时间。\n施放追加攻击后一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻</color>第{1}段。\n追加攻击命中目标后一段时间内长按<color=Highlight>普攻</color>将会施放<color=Highlight>重击</color>第{2}段。\n<size=10></size>\n<size=40><color=Title>共鸣技能·脉冲干扰</color></size>\n施放<color=Highlight>共鸣技能·脉冲干扰</color>穿越目标造成<color=Light>衍射伤害</color>并短暂停滞敌方目标。施放该技能后为露西附加<color=Highlight>非正式握手</color>。\n<color=Highlight>非正式握手</color>：露西未处于<color=Highlight><te href=151102>算法压缩</te></color>状态且为队伍中登场角色时，每秒持续获得<color=Highlight>【<te href=151103>传输协议</te>】</color>，当<color=Highlight>【<te href=151103>传输协议</te>】</color>达到{3}点、施放<color=Highlight>共鸣解放·网络行者</color>或<color=Highlight>共鸣解放·暗网深潜</color>后移除该效果。\n施放该技能后一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻</color>第{4}段。\n<size=10></size>\n<size=40><color=Title>共鸣技能·死锁</color></size>\n当<color=Highlight>【<te href=151103>传输协议</te>】</color>达到{5}点或露西处于<color=Highlight><te href=151102>算法压缩</te></color>状态下时，<color=Highlight>共鸣技能·有效载荷</color>和<color=Highlight>共鸣技能·脉冲干扰</color>替换为<color=Highlight>共鸣技能·死锁</color>。\n施放<color=Highlight>共鸣技能·死锁</color>对目标造成<color=Light>衍射伤害</color>同时附加<color=Highlight><te href=151101>【骇破·偏移】</te></color>，此次伤害为重击伤害。\n施放该技能后一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻·线程撕裂</color>第{6}段。\n施放<color=Highlight>共鸣解放·网络行者</color>或<color=Highlight>共鸣解放·暗网深潜</color>后，将重置<color=Highlight>共鸣技能·死锁</color>的冷却时间。",
+              "text": "共鸣技能·有效载荷\n施放共鸣技能·有效载荷向前方突进造成衍射伤害并附加【骇破·偏移】。命中目标时将自动施放追加攻击，造成衍射伤害，同时激活共鸣技能·脉冲干扰。若突进攻击没有命中目标，则减少{0}%的冷却时间。若突进攻击施放过程中被打断或未施放完成，则不会减少冷却时间。\n施放追加攻击后一定时间内短按普攻将会施放普攻第{1}段。\n追加攻击命中目标后一段时间内长按普攻将会施放重击第{2}段。\n\n共鸣技能·脉冲干扰\n施放共鸣技能·脉冲干扰穿越目标造成衍射伤害并短暂停滞敌方目标。施放该技能后为露西附加非正式握手。\n非正式握手：露西未处于算法压缩状态且为队伍中登场角色时，每秒持续获得【传输协议】，当【传输协议】达到{3}点、施放共鸣解放·网络行者或共鸣解放·暗网深潜后移除该效果。\n施放该技能后一定时间内短按普攻将会施放普攻第{4}段。\n\n共鸣技能·死锁\n当【传输协议】达到{5}点或露西处于算法压缩状态下时，共鸣技能·有效载荷和共鸣技能·脉冲干扰替换为共鸣技能·死锁。\n施放共鸣技能·死锁对目标造成衍射伤害同时附加【骇破·偏移】，此次伤害为重击伤害。\n施放该技能后一定时间内短按普攻将会施放普攻·线程撕裂第{6}段。\n施放共鸣解放·网络行者或共鸣解放·暗网深潜后，将重置共鸣技能·死锁的冷却时间。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

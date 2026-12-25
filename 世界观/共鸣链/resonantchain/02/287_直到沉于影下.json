@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 287,
+      "title": "直到沉于影下",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 287
+      },
+      "metadata": {
+        "GroupId": 1412,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 287
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_287_NodeName",
+              "raw": "直到沉于影下",
+              "text": "直到沉于影下",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_287_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>如那期望般！</color>伤害倍率提升{0}。",
+              "text": "共鸣解放如那期望般！伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21010053,
+      "title": "戍关长刃·定军",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21010053
+      },
+      "metadata": {
+        "ItemId": 21010053,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21010053
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21010053_WeaponName",
+              "raw": "戍关长刃·定军",
+              "text": "戍关长刃·定军",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21010053_BgDescription",
+              "raw": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "text": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21010053_AttributesDescription",
+              "raw": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "text": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21010053_ObtainedShowDescription",
+              "raw": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "text": "初代今州令尹为纪念守住边关、帮助建城的神秘人，根据其指导打造出戍关系列。如今，它已成为新型武器研发绕不开的基石。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21010053_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21010053_Desc",
+              "raw": "普攻和重击伤害加成提升{0}。",
+              "text": "普攻和重击伤害加成提升{0}。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 241
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010053_Name",
+              "raw": "合意",
+              "text": "合意",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%"
+          ],
+          "rendered": "普攻和重击伤害加成提升12%。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 242
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010053_Name",
+              "raw": "合意",
+              "text": "合意",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%"
+          ],
+          "rendered": "普攻和重击伤害加成提升15%。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 243
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010053_Name",
+              "raw": "合意",
+              "text": "合意",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%"
+          ],
+          "rendered": "普攻和重击伤害加成提升18%。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 244
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010053_Name",
+              "raw": "合意",
+              "text": "合意",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%"
+          ],
+          "rendered": "普攻和重击伤害加成提升21%。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 245
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010053_Name",
+              "raw": "合意",
+              "text": "合意",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%"
+          ],
+          "rendered": "普攻和重击伤害加成提升24%。"
+        }
+      ]
+    }
+  ]
+}

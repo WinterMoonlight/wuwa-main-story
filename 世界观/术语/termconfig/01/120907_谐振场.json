@@ -1,0 +1,58 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 120907,
+      "title": "谐振场",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 120907
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 120907
+          },
+          "fields": {
+            "名称": {
+              "key": "Term120907_Title",
+              "raw": "谐振场",
+              "text": "谐振场",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term120907_Desc",
+              "raw": "·<color=Highlight>谐振场</color>持续{1}秒。\n·展开<color=Highlight>谐振场</color>时，造成<color=Fire>热熔伤害</color>，此次伤害为共鸣解放伤害。\n·持续回复<color=Highlight>谐振场</color>生效范围内的附近队伍中登场角色的生命值，每{2}秒可触发1次。\n·<color=Highlight>谐振场</color>生效范围内附近队伍中所有角色<color=Highlight>偏谐值累积效率</color>提升{3}。\n·<color=Highlight>谐振场</color>生效范围内附近队伍中登场角色抗打断提升。",
+              "text": "·谐振场持续{1}秒。\n·展开谐振场时，造成热熔伤害，此次伤害为共鸣解放伤害。\n·持续回复谐振场生效范围内的附近队伍中登场角色的生命值，每{2}秒可触发1次。\n·谐振场生效范围内附近队伍中所有角色偏谐值累积效率提升{3}。\n·谐振场生效范围内附近队伍中登场角色抗打断提升。",
+              "status": "ok"
+            }
+          },
+          "term": "谐振场",
+          "arguments": [
+            "100",
+            "25",
+            "3",
+            "50%",
+            "30",
+            "8",
+            "3",
+            "100%",
+            "1%",
+            "0.26%",
+            "39%",
+            "30",
+            "3"
+          ],
+          "rendered": "·谐振场持续25秒。\n·展开谐振场时，造成热熔伤害，此次伤害为共鸣解放伤害。\n·持续回复谐振场生效范围内的附近队伍中登场角色的生命值，每3秒可触发1次。\n·谐振场生效范围内附近队伍中所有角色偏谐值累积效率提升50%。\n·谐振场生效范围内附近队伍中登场角色抗打断提升。"
+        }
+      ]
+    }
+  ]
+}

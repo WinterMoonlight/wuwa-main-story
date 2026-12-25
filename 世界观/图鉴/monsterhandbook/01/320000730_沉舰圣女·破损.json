@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000730,
+      "title": "沉舰圣女·破损",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000730
+      },
+      "metadata": {
+        "MonsterId": 6000235,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000730
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000730
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000730_Name",
+              "raw": "沉舰圣女·破损",
+              "text": "沉舰圣女·破损",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000730_UndiscoveredDes",
+              "raw": "双鳍受损的“沉舰圣女”，在暗礁与潮涌间凄鸣哀唱。",
+              "text": "双鳍受损的“沉舰圣女”，在暗礁与潮涌间凄鸣哀唱。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000730_DiscoveredDes",
+              "raw": "该敌人<color=Wind>气动伤害</color><color=HighlightB>抗性提高</color>。\n双鳍受损的“沉舰圣女”，拖着锈蚀的舰身在暗流间徘徊。曾象征胜利的舰艏女神像高擎着残破的声呐，在潮声中发出沙哑而不甘的悲鸣。",
+              "text": "该敌人气动伤害抗性提高。\n双鳍受损的“沉舰圣女”，拖着锈蚀的舰身在暗流间徘徊。曾象征胜利的舰艏女神像高擎着残破的声呐，在潮声中发出沙哑而不甘的悲鸣。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

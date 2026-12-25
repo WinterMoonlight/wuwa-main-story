@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42310220,
+      "title": "银雪莲",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42310220
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310220
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310220_Name",
+              "raw": "银雪莲",
+              "text": "银雪莲",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310220_AttributesDescription",
+              "raw": "用于烹饪和合成的材料。",
+              "text": "用于烹饪和合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310220_BgDescription",
+              "raw": "于冰雪中盛放的莲花，与其他食材同煮，有温身散寒之效。",
+              "text": "于冰雪中盛放的莲花，与其他食材同煮，有温身散寒之效。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310220_ObtainedShowDescription",
+              "raw": "用于烹饪和合成的材料。",
+              "text": "用于烹饪和合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80600003,
+      "title": "咖啡积分",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80600003
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80600003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80600003_Name",
+              "raw": "咖啡积分",
+              "text": "咖啡积分",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80600003_AttributesDescription",
+              "raw": "限时奖励的额外积分，用于兑换限时额外奖励。",
+              "text": "限时奖励的额外积分，用于兑换限时额外奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80600003_BgDescription",
+              "raw": "列车长咖啡厅的积分卡片，据说凑够一定数量的印章后将获得特别奖励。",
+              "text": "列车长咖啡厅的积分卡片，据说凑够一定数量的印章后将获得特别奖励。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80600003_ObtainedShowDescription",
+              "raw": "列车长咖啡厅的积分卡片，据说凑够一定数量的印章后将获得特别奖励。",
+              "text": "列车长咖啡厅的积分卡片，据说凑够一定数量的印章后将获得特别奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

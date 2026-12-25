@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000088,
+      "title": "青云鲞",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000088
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000088
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000088_Name",
+              "raw": "青云鲞",
+              "text": "青云鲞",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000088_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者50%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者50%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000088_BgDescription",
+              "raw": "取春日新发的嫩笋，与咸肉一同入锅慢炖。笋的甘甜与咸肉的丰润在汤中交融，成就一道滋味醇厚的经典菜品。\n渊城人视登青云为能保佑孩子耳聪目明，领会人心的吉祥菜肴。孩子入学或节庆之时，家中常会烹饪此菜，以祝愿孩子们如春笋般茁壮成长，直上青云。",
+              "text": "取春日新发的嫩笋，与咸肉一同入锅慢炖。笋的甘甜与咸肉的丰润在汤中交融，成就一道滋味醇厚的经典菜品。\n渊城人视登青云为能保佑孩子耳聪目明，领会人心的吉祥菜肴。孩子入学或节庆之时，家中常会烹饪此菜，以祝愿孩子们如春笋般茁壮成长，直上青云。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000088_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者50%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者50%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

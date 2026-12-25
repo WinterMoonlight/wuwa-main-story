@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71250006,
+      "title": "「剧本」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71250006
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71250006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71250001_Name",
+              "raw": "「剧本」",
+              "text": "「剧本」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71250001_AttributesDescription",
+              "raw": "弗洛洛交予你的剧本。",
+              "text": "弗洛洛交予你的剧本。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71250001_BgDescription",
+              "raw": "编织了某个故事的剧本，书页中的内容正随着情节的变化而逐渐被填充。\n每个人都是剧本中的角色，每个人都按照剧本演绎自己的故事。除非.......",
+              "text": "编织了某个故事的剧本，书页中的内容正随着情节的变化而逐渐被填充。\n每个人都是剧本中的角色，每个人都按照剧本演绎自己的故事。除非.......",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71250001_ObtainedShowDescription",
+              "raw": "弗洛洛交予你的剧本。",
+              "text": "弗洛洛交予你的剧本。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

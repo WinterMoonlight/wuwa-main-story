@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131009,
+      "title": "绮梦织者",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131009
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131009
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_3.3Rogue",
+              "raw": "绮梦织者",
+              "text": "绮梦织者",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetSourcebriefDesc_3.3Rogue",
+              "raw": "在「深坠异想奇境·异构绮梦」中奖励倍率300%或以上通关一次",
+              "text": "在「深坠异想奇境·异构绮梦」中奖励倍率300%或以上通关一次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_3.3Rogue",
+              "raw": "穿梭于错构的绮梦，你是否看清了织者的身份？",
+              "text": "穿梭于错构的绮梦，你是否看清了织者的身份？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourceDesc_3.3Rogue",
+              "raw": "在「深坠异想奇境·异构绮梦」中奖励倍率300%或以上通关一次",
+              "text": "在「深坠异想奇境·异构绮梦」中奖励倍率300%或以上通关一次",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

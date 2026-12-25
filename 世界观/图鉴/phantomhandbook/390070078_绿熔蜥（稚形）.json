@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390070078,
+      "title": "绿熔蜥（稚形）",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390070078
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390070078
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390070078_Name",
+              "raw": "绿熔蜥（稚形）",
+              "text": "绿熔蜥（稚形）",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390070078_TypeDescrtption",
+              "raw": "异变动物",
+              "text": "异变动物",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390070078_Intensity",
+              "raw": "轻波级",
+              "text": "轻波级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390070078_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390070078_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390070078_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【热熔伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【热熔伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390070078_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390070078_Descrtption2",
+              "raw": "召唤幼体石化蜥，砸击前方敌人，造成热熔伤害。",
+              "text": "召唤幼体石化蜥，砸击前方敌人，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000282
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000210_Name",
+              "raw": "绿熔蜥（稚形）",
+              "text": "绿熔蜥（稚形）",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200029
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 541
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200029_DescriptionEx",
+              "raw": "使用声骸技能，幻形为绿熔蜥（稚形），在原地休息，能够缓慢回复生命值。\n技能冷却：{0}秒",
+              "text": "使用声骸技能，幻形为绿熔蜥（稚形），在原地休息，能够缓慢回复生命值。\n技能冷却：{0}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200029_SimplyDescription",
+              "raw": "幻形为绿熔蜥（稚形），在原地休息回复生命值。",
+              "text": "幻形为绿熔蜥（稚形），在原地休息回复生命值。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

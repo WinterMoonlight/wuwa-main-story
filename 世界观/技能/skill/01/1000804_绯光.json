@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000804,
+      "title": "绯光",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000804
+      },
+      "metadata": {
+        "SkillGroupId": 1602
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000804
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000804_SkillName",
+              "raw": "绯光",
+              "text": "绯光",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000804_SkillDescribe",
+              "raw": "以<color=Highlight>闪避反击·逐影</color>触发的共鸣技能<color=Highlight>朱蚀</color>伤害提升{0}，且其消耗的生命值和回复的【<te href=850039>彤华</te>】翻倍。",
+              "text": "以闪避反击·逐影触发的共鸣技能朱蚀伤害提升{0}，且其消耗的生命值和回复的【彤华】翻倍。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000804_SkillResume",
+              "raw": "以<color=Highlight>闪避反击·逐影</color>触发的共鸣技能<color=Highlight>朱蚀</color>伤害提升{0}，且其消耗的生命值和回复的【彤华】翻倍。",
+              "text": "以闪避反击·逐影触发的共鸣技能朱蚀伤害提升{0}，且其消耗的生命值和回复的【彤华】翻倍。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000804_SkillDescribe",
+              "raw": "以<color=Highlight>闪避反击·逐影</color>触发的共鸣技能<color=Highlight>朱蚀</color>伤害提升{0}，且其消耗的生命值和回复的【<te href=850039>彤华</te>】翻倍。",
+              "text": "以闪避反击·逐影触发的共鸣技能朱蚀伤害提升{0}，且其消耗的生命值和回复的【彤华】翻倍。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

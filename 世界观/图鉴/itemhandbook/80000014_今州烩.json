@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 80000014,
+      "title": "今州烩",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 80000014
+      },
+      "metadata": {
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 80000014
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_80000014_Title",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000014_Name",
+              "raw": "今州烩",
+              "text": "今州烩",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000014_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者8%攻击力和6%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者8%攻击力和6%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000014_BgDescription",
+              "raw": "将肉和蔬菜乱炖而成的菜肴。原料自由、做法简单，最大限度保留了肉菜的原始风味，是今州人民最爱的本帮菜。 “今州烩，今州味！”",
+              "text": "将肉和蔬菜乱炖而成的菜肴。原料自由、做法简单，最大限度保留了肉菜的原始风味，是今州人民最爱的本帮菜。 “今州烩，今州味！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000014_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者8%攻击力和6%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者8%攻击力和6%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 2
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_2_Descrtption",
+              "raw": "美食",
+              "text": "美食",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

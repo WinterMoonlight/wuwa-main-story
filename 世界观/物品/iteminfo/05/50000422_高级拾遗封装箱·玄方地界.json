@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000422,
+      "title": "高级拾遗封装箱·玄方地界",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000422
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000422
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000422_Name",
+              "raw": "高级拾遗封装箱·玄方地界",
+              "text": "高级拾遗封装箱·玄方地界",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000422_AttributesDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的高级材料：\n<color=Rare4>高频机傀枢芯*1</color>\n<color=Rare4>改造镣环*1</color>\n<color=Rare4>高频呓语声核*1</color>\n<color=Rare4>高频啸叫声核*1</color>\n<color=Rare4>高频聚方声核*1</color>\n<color=Rare4>高频潮蚀帆核*1</color>",
+              "text": "开启后可以自选获得一种武器突破与技能升级的高级材料：\n高频机傀枢芯*1\n改造镣环*1\n高频呓语声核*1\n高频啸叫声核*1\n高频聚方声核*1\n高频潮蚀帆核*1",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000422_BgDescription",
+              "raw": "由天工打造的封装箱，可以装载各类外出调查采用获得的勘测素材。",
+              "text": "由天工打造的封装箱，可以装载各类外出调查采用获得的勘测素材。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000180_ObtainedShowDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的高级材料。",
+              "text": "开启后可以自选获得一种武器突破与技能升级的高级材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

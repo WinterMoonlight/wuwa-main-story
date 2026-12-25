@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "动物图鉴",
+      "id": 2,
+      "title": "青翎",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "animalhandbook",
+        "id": 2
+      },
+      "metadata": {
+        "MeshId": 390212
+      },
+      "sections": [
+        {
+          "label": "动物图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "animalhandbook",
+            "id": 2
+          },
+          "fields": {
+            "名称": {
+              "key": "AnimalHandBook_2_Name",
+              "raw": "青翎",
+              "text": "青翎",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "AnimalHandBook_2_TypeDescrtption",
+              "raw": "鸟类",
+              "text": "鸟类",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "AnimalHandBook_2_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "AnimalHandBook_2_Descrtption",
+              "raw": "青翎是全身青色的小型鸟类，属于鸠鸽科鸽属。通体青色，羽毛有紫蓝色金属光泽，尤以两翅为最显著，且两翅之上有黑石。虹膜暗红色，嘴深灰色，趾红色。集群性强，广泛分布于林地与废墟。",
+              "text": "青翎是全身青色的小型鸟类，属于鸠鸽科鸽属。通体青色，羽毛有紫蓝色金属光泽，尤以两翅为最显著，且两翅之上有黑石。虹膜暗红色，嘴深灰色，趾红色。集群性强，广泛分布于林地与废墟。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

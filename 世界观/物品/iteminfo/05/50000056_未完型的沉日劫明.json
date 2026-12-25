@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000056,
+      "title": "未完型的沉日劫明",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000056
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000056
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000056_Name",
+              "raw": "未完型的沉日劫明",
+              "text": "未完型的沉日劫明",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000056_AttributesDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "背景": {
+              "key": "ItemInfo_50000056_BgDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000056_ObtainedShowDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 41
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_41_Name",
+              "raw": "随机声骸道具",
+              "text": "随机声骸道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 350000190,
+      "title": "异相·云海妖精",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 350000190
+      },
+      "metadata": {
+        "MonsterId": 6010068,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 350000190
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 350000190
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000190_Name",
+              "raw": "异相·云海妖精",
+              "text": "异相·云海妖精",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000440_UndiscoveredDes",
+              "raw": "本是云海中的回音生物，因频率的衰变成为了残象，为此终日忧伤。",
+              "text": "本是云海中的回音生物，因频率的衰变成为了残象，为此终日忧伤。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000440_DiscoveredDes",
+              "raw": "该敌人<color=Light>衍射伤害</color><color=HighlightB>抗性提高</color>。\n本是云海中的回音生物，因频率的衰变成为了残象，为此终日忧伤。\n自从罗蕾莱将自己隔绝于咏夜歌庭，不再歌唱，原本依附于她的云海妖精们变得惶惶不可终日，四处游荡。",
+              "text": "该敌人衍射伤害抗性提高。\n本是云海中的回音生物，因频率的衰变成为了残象，为此终日忧伤。\n自从罗蕾莱将自己隔绝于咏夜歌庭，不再歌唱，原本依附于她的云海妖精们变得惶惶不可终日，四处游荡。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

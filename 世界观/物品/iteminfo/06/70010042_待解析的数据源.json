@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010042,
+      "title": "待解析的数据源",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010042
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010042
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010042_Name",
+              "raw": "待解析的数据源",
+              "text": "待解析的数据源",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010042_AttributesDescription",
+              "raw": "年代久远的实验室数据源。",
+              "text": "年代久远的实验室数据源。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010042_BgDescription",
+              "raw": "从聚械机偶体内掉落的数据源，似乎存储着有关稷庭实验室的信息，解析后可以被读取。年代久远的实验室数据源。",
+              "text": "从聚械机偶体内掉落的数据源，似乎存储着有关稷庭实验室的信息，解析后可以被读取。年代久远的实验室数据源。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010042_ObtainedShowDescription",
+              "raw": "年代久远的实验室数据源。",
+              "text": "年代久远的实验室数据源。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

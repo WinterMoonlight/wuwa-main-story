@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130061,
+      "title": "喧嚣忤逆",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130061
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130061
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_53",
+              "raw": "喧嚣忤逆",
+              "text": "喧嚣忤逆",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_53",
+              "raw": "一人，一枪，以愤怒和爱，在冰冷的城市上，烙印下须臾的绚烂。",
+              "text": "一人，一枪，以愤怒和爱，在冰冷的城市上，烙印下须臾的绚烂。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_53",
+              "raw": "激活丽贝卡的全部共鸣链",
+              "text": "激活丽贝卡的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_53",
+              "raw": "激活丽贝卡的全部共鸣链",
+              "text": "激活丽贝卡的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

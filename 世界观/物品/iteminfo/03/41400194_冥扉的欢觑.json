@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400194,
+      "title": "冥扉的欢觑",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400194
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400194
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400194_Name",
+              "raw": "冥扉的欢觑",
+              "text": "冥扉的欢觑",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400194_AttributesDescription",
+              "raw": "赫卡忒的掉落物，用于技能的升级。",
+              "text": "赫卡忒的掉落物，用于技能的升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400194_BgDescription",
+              "raw": "欢快的舞步叩响着冥扉，眼神交换是死亡的开始。来自彼岸的凝视化作了圆月，推入了她干涸的右眼——如此，凝固的月相因她的眼神而流转。",
+              "text": "欢快的舞步叩响着冥扉，眼神交换是死亡的开始。来自彼岸的凝视化作了圆月，推入了她干涸的右眼——如此，凝固的月相因她的眼神而流转。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400194_ObtainedShowDescription",
+              "raw": "赫卡忒的掉落物，用于技能的升级。",
+              "text": "赫卡忒的掉落物，用于技能的升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 8
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_8_Name",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

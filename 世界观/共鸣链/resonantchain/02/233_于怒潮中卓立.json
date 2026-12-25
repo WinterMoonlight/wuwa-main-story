@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 233,
+      "title": "于怒潮中卓立",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 233
+      },
+      "metadata": {
+        "GroupId": 1306,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 233
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_233_NodeName",
+              "raw": "于怒潮中卓立",
+              "text": "于怒潮中卓立",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_233_AttributesDescription",
+              "raw": "<color=Highlight>固有技能·荣誉的加护</color>获得护盾量提升{0}。",
+              "text": "固有技能·荣誉的加护获得护盾量提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

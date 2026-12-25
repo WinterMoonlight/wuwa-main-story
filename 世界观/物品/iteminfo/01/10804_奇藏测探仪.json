@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 10804,
+      "title": "奇藏测探仪",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 10804
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 10804
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_10804_Name",
+              "raw": "奇藏测探仪",
+              "text": "奇藏测探仪",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_10804_AttributesDescription",
+              "raw": "用于寻找奇藏箱与潮汐之遗。",
+              "text": "用于寻找奇藏箱与潮汐之遗。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_10804_BgDescription",
+              "raw": "奇藏测探仪通过识别频率，帮助使用者尽快找到附近还未被发现的奇藏箱以及潮汐之遗，是辅助人们户外生存不可或缺的仪器。",
+              "text": "奇藏测探仪通过识别频率，帮助使用者尽快找到附近还未被发现的奇藏箱以及潮汐之遗，是辅助人们户外生存不可或缺的仪器。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_10804_ObtainedShowDescription",
+              "raw": "用于寻找奇藏箱与潮汐之遗。",
+              "text": "用于寻找奇藏箱与潮汐之遗。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 39
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_39_Name",
+              "raw": "探索工具",
+              "text": "探索工具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

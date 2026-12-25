@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040164,
+      "title": "运输车年审电子告示",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040164
+      },
+      "metadata": {
+        "Type": 5075
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040164
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040164
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040164_Title",
+              "raw": "运输车年审电子告示",
+              "text": "运输车年审电子告示",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040164_Text",
+              "raw": "都注意了，近期矿区专用运输车的年审又要开始了，大家记得带上驾照，驾照必须在有效期内。\n凡是证件过期的，不管他是干了几年的老手，统统算无证人员，不准上路。\n送检申请时间是本月月底到下月月中，要年审的带好个人证件到天工办理申请，考核时间之后另行通知。\n年审之前，都看看下面这几个文件，做好准备。别到时候考不合格，叫人家笑话。\n\n附件：1《矿区运输车年审细则》\n2《车辆技术等级评定基本要求》",
+              "text": "都注意了，近期矿区专用运输车的年审又要开始了，大家记得带上驾照，驾照必须在有效期内。\n凡是证件过期的，不管他是干了几年的老手，统统算无证人员，不准上路。\n送检申请时间是本月月底到下月月中，要年审的带好个人证件到天工办理申请，考核时间之后另行通知。\n年审之前，都看看下面这几个文件，做好准备。别到时候考不合格，叫人家笑话。\n\n附件：1《矿区运输车年审细则》\n2《车辆技术等级评定基本要求》",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5075
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040164_Title",
+              "raw": "运输车年审电子告示",
+              "text": "运输车年审电子告示",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

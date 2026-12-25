@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004803,
+      "title": "狂欢时间！",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004803
+      },
+      "metadata": {
+        "SkillGroupId": 1308
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004803
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004803_SkillName",
+              "raw": "狂欢时间！",
+              "text": "狂欢时间！",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004803_SkillDescribe",
+              "raw": "切换为<color=Highlight>【{0}型重机枪】</color>模式，生成停滞领域，{1}秒内：\n丽贝卡使用<color=Highlight>【{2}型重机枪】</color>自动射击，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害，并持续获得<color=Highlight>【<te href=130803>过载</te>】</color>。射击期间，每隔一定时间后<color=Highlight>短按或长按普攻</color>、<color=Highlight>短按共鸣解放</color>，可提升<color=Highlight>【{3}型重机枪】</color>威力，并更快的获得<color=Highlight>【<te href=130803>过载</te>】</color>，至多可触发2次。\n·机枪会自动锁定屏幕中央瞄准框内距离准星最近的敌人，不会攻击瞄准框外的敌人。\n·丽贝卡使用<color=Highlight>【{4}型重机枪】</color>期间无法移动，但受到的伤害降低{5}且免疫打断。\n<size=10></size>\n<size=40><color=Title>【过载】获取规则</color></size>\n<color=Highlight>【<te href=130803>过载</te>】</color>上限为{6}点。\n<color=Highlight>【{7}型重机枪】</color>未提升威力时：命中获得{8}点。\n<color=Highlight>【{9}型重机枪】</color>威力提升1次后：命中获得{10}点。\n<color=Highlight>【{11}型重机枪】</color>威力提升2次后：命中获得{12}点。\n<size=10></size>\n<size=40><color=Title>大烟花！</color></size>\n<color=Highlight>【{13}型重机枪】</color>模式持续时间结束时或<color=Highlight>【<te href=130803>过载</te>】</color>达到上限时，自动施放<color=Highlight>大烟花！</color>，造成<color=Thunder>导电伤害</color>。施放<color=Highlight>大烟花！</color>时，会退出<color=Highlight>【{14}型重机枪】</color>模式。\n·<color=Highlight>【{15}型重机枪】</color>模式下<color=Highlight>长按共鸣解放</color>，可提前施放<color=Highlight>大烟花！</color>。\n·退出<color=Highlight>【{14}型重机枪】</color>模式时，会清除所有<color=Highlight>【<te href=130803>过载</te>】</color>。",
+              "text": "切换为【{0}型重机枪】模式，生成停滞领域，{1}秒内：\n丽贝卡使用【{2}型重机枪】自动射击，造成导电伤害，此次伤害为普攻伤害，并持续获得【过载】。射击期间，每隔一定时间后短按或长按普攻、短按共鸣解放，可提升【{3}型重机枪】威力，并更快的获得【过载】，至多可触发2次。\n·机枪会自动锁定屏幕中央瞄准框内距离准星最近的敌人，不会攻击瞄准框外的敌人。\n·丽贝卡使用【{4}型重机枪】期间无法移动，但受到的伤害降低{5}且免疫打断。\n\n【过载】获取规则\n【过载】上限为{6}点。\n【{7}型重机枪】未提升威力时：命中获得{8}点。\n【{9}型重机枪】威力提升1次后：命中获得{10}点。\n【{11}型重机枪】威力提升2次后：命中获得{12}点。\n\n大烟花！\n【{13}型重机枪】模式持续时间结束时或【过载】达到上限时，自动施放大烟花！，造成导电伤害。施放大烟花！时，会退出【{14}型重机枪】模式。\n·【{15}型重机枪】模式下长按共鸣解放，可提前施放大烟花！。\n·退出【{14}型重机枪】模式时，会清除所有【过载】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004803_SkillResume",
+              "raw": "使用<color=Highlight>【31型重机枪】</color>持续攻击敌人，射击期间，每隔一定时间后<color=Highlight>短按或长按普攻</color>、<color=Highlight>短按共鸣解放</color>可以提升威力，至多提升2次。\n<color=Highlight>【31型重机枪】</color>命中获得<color=Highlight>【过载】</color>，每次提升威力也可提升获取<color=Highlight>【过载】</color>速度。\n当<color=Highlight>【过载】</color>达到上限后，自动施放<color=Highlight>大烟花！</color>，并退出<color=Highlight>【31型重机枪】</color>模式。\n<size=10></size>\n<size=40><color=Title>大烟花！</color></size>\n造成<color=Thunder>导电伤害</color>。",
+              "text": "使用【31型重机枪】持续攻击敌人，射击期间，每隔一定时间后短按或长按普攻、短按共鸣解放可以提升威力，至多提升2次。\n【31型重机枪】命中获得【过载】，每次提升威力也可提升获取【过载】速度。\n当【过载】达到上限后，自动施放大烟花！，并退出【31型重机枪】模式。\n\n大烟花！\n造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004803_SkillDescribe",
+              "raw": "切换为<color=Highlight>【{0}型重机枪】</color>模式，生成停滞领域，{1}秒内：\n丽贝卡使用<color=Highlight>【{2}型重机枪】</color>自动射击，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害，并持续获得<color=Highlight>【<te href=130803>过载</te>】</color>。射击期间，每隔一定时间后<color=Highlight>短按或长按普攻</color>、<color=Highlight>短按共鸣解放</color>，可提升<color=Highlight>【{3}型重机枪】</color>威力，并更快的获得<color=Highlight>【<te href=130803>过载</te>】</color>，至多可触发2次。\n·机枪会自动锁定屏幕中央瞄准框内距离准星最近的敌人，不会攻击瞄准框外的敌人。\n·丽贝卡使用<color=Highlight>【{4}型重机枪】</color>期间无法移动，但受到的伤害降低{5}且免疫打断。\n<size=10></size>\n<size=40><color=Title>【过载】获取规则</color></size>\n<color=Highlight>【<te href=130803>过载</te>】</color>上限为{6}点。\n<color=Highlight>【{7}型重机枪】</color>未提升威力时：命中获得{8}点。\n<color=Highlight>【{9}型重机枪】</color>威力提升1次后：命中获得{10}点。\n<color=Highlight>【{11}型重机枪】</color>威力提升2次后：命中获得{12}点。\n<size=10></size>\n<size=40><color=Title>大烟花！</color></size>\n<color=Highlight>【{13}型重机枪】</color>模式持续时间结束时或<color=Highlight>【<te href=130803>过载</te>】</color>达到上限时，自动施放<color=Highlight>大烟花！</color>，造成<color=Thunder>导电伤害</color>。施放<color=Highlight>大烟花！</color>时，会退出<color=Highlight>【{14}型重机枪】</color>模式。\n·<color=Highlight>【{15}型重机枪】</color>模式下<color=Highlight>长按共鸣解放</color>，可提前施放<color=Highlight>大烟花！</color>。\n·退出<color=Highlight>【{14}型重机枪】</color>模式时，会清除所有<color=Highlight>【<te href=130803>过载</te>】</color>。",
+              "text": "切换为【{0}型重机枪】模式，生成停滞领域，{1}秒内：\n丽贝卡使用【{2}型重机枪】自动射击，造成导电伤害，此次伤害为普攻伤害，并持续获得【过载】。射击期间，每隔一定时间后短按或长按普攻、短按共鸣解放，可提升【{3}型重机枪】威力，并更快的获得【过载】，至多可触发2次。\n·机枪会自动锁定屏幕中央瞄准框内距离准星最近的敌人，不会攻击瞄准框外的敌人。\n·丽贝卡使用【{4}型重机枪】期间无法移动，但受到的伤害降低{5}且免疫打断。\n\n【过载】获取规则\n【过载】上限为{6}点。\n【{7}型重机枪】未提升威力时：命中获得{8}点。\n【{9}型重机枪】威力提升1次后：命中获得{10}点。\n【{11}型重机枪】威力提升2次后：命中获得{12}点。\n\n大烟花！\n【{13}型重机枪】模式持续时间结束时或【过载】达到上限时，自动施放大烟花！，造成导电伤害。施放大烟花！时，会退出【{14}型重机枪】模式。\n·【{15}型重机枪】模式下长按共鸣解放，可提前施放大烟花！。\n·退出【{14}型重机枪】模式时，会清除所有【过载】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

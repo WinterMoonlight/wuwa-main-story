@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002409,
+      "title": "鉴珍",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002409
+      },
+      "metadata": {
+        "SkillGroupId": 1106
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002409
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002409_SkillName",
+              "raw": "鉴珍",
+              "text": "鉴珍",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002409_SkillDescribe",
+              "raw": "下一位登场角色的协同攻击伤害加深{0}，效果持续{1}秒。",
+              "text": "下一位登场角色的协同攻击伤害加深{0}，效果持续{1}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002409_SkillResume",
+              "raw": "下一位登场角色的协同攻击伤害加深{0}。",
+              "text": "下一位登场角色的协同攻击伤害加深{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002409_MultiSkillDescribe_1.3",
+              "raw": "附近队伍中激活釉瑚延奏技能的角色协同攻击伤害加深{0}，效果持续{1}秒。",
+              "text": "附近队伍中激活釉瑚延奏技能的角色协同攻击伤害加深{0}，效果持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

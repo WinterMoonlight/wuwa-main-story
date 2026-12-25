@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 53002,
+      "title": "叱妖诰",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 53002
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 53002
+          },
+          "fields": {
+            "名称": {
+              "key": "RoleSkin_81011102_TitleName",
+              "raw": "叱妖诰",
+              "text": "叱妖诰",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "RoleSkin_AttributesDescription",
+              "raw": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "text": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "RoleSkin_81011102_BgDescription",
+              "raw": "鹤发赤目，雪衣玄裳，面魌而执寒刃，持念咒诰，喑呜叱咤，惊驱疫厉，诸恶皆除。",
+              "text": "鹤发赤目，雪衣玄裳，面魌而执寒刃，持念咒诰，喑呜叱咤，惊驱疫厉，诸恶皆除。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000181_ObtainedShowDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的特级材料。",
+              "text": "开启后可以自选获得一种武器突破与技能升级的特级材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

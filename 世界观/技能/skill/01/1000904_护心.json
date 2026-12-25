@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000904,
+      "title": "护心",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000904
+      },
+      "metadata": {
+        "SkillGroupId": 1601
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000904
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000904_SkillName",
+              "raw": "护心",
+              "text": "护心",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000904_SkillDescribe",
+              "raw": "共鸣技能<color=Highlight>磐岩护壁</color>持续期间，角色的防御提升{0}。",
+              "text": "共鸣技能磐岩护壁持续期间，角色的防御提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000904_SkillResume",
+              "raw": "共鸣技能<color=Highlight>磐岩护壁</color>持续期间，角色的防御提升{0}。",
+              "text": "共鸣技能磐岩护壁持续期间，角色的防御提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000904_SkillDescribe",
+              "raw": "共鸣技能<color=Highlight>磐岩护壁</color>持续期间，角色的防御提升{0}。",
+              "text": "共鸣技能磐岩护壁持续期间，角色的防御提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

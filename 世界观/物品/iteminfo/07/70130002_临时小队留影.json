@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70130002,
+      "title": "临时小队留影",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70130002
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70130002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70130002_Name",
+              "raw": "临时小队留影",
+              "text": "临时小队留影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70130002_AttributesDescription",
+              "raw": "文叔赠予的纪念照片，可放大查阅。",
+              "text": "文叔赠予的纪念照片，可放大查阅。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70130002_BgDescription",
+              "raw": "你与忌炎正在进行赛前准备，细心的摄影师捕捉到了有趣的画面。",
+              "text": "你与忌炎正在进行赛前准备，细心的摄影师捕捉到了有趣的画面。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70130002_ObtainedShowDescription",
+              "raw": "你与忌炎在接力赛的纪念照片。",
+              "text": "你与忌炎在接力赛的纪念照片。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040117
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_11040117_Title",
+              "raw": "临时小队留影",
+              "text": "临时小队留影",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040117_Text",
+              "raw": "“忌炎，下次再一起参加吧。”\n在你的邀请下，忌炎参加了咕咕河豚接力赛，时隔十年，临时小队再次结成。那些被岁月涂抹的记忆，跨越孤寂的长夜重新浮现。那个未完成的约定，也因你而画下句号。",
+              "text": "“忌炎，下次再一起参加吧。”\n在你的邀请下，忌炎参加了咕咕河豚接力赛，时隔十年，临时小队再次结成。那些被岁月涂抹的记忆，跨越孤寂的长夜重新浮现。那个未完成的约定，也因你而画下句号。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

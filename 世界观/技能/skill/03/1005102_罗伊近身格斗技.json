@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005102,
+      "title": "罗伊近身格斗技",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005102
+      },
+      "metadata": {
+        "SkillGroupId": 1412
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005102
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005102_SkillName",
+              "raw": "罗伊近身格斗技",
+              "text": "罗伊近身格斗技",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005102_SkillDescribe",
+              "raw": "<size=40><color=Title>嘭嘭！</color></size>\n攻击目标，造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>嘭嘭！</color>后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第3段</color>。\n<size=10></size>\n<size=40><color=Title>大嘭嘭！</color></size>\n处于<color=Highlight><te href=141207>解读</te></color>状态时，地面<color=Highlight>短按共鸣技能</color>可施放<color=Highlight>大嘭嘭！</color>，造成<color=Wind>气动伤害</color>，本次伤害为声骸技能伤害。\n施放时退出<color=Highlight><te href=141207>解读</te></color>状态。\n<size=10></size>\n<size=40><color=Title>日灵帮帮忙</color></size>\n处于<color=Highlight><te href=141207>解读</te></color>状态时，若西格莉卡至少拥有{0}点<color=Highlight>【<te href=141202>句点</te>】</color>，地面<color=Highlight>短按共鸣技能</color>可施放<color=Highlight>日灵帮帮忙</color>，造成<color=Wind>气动伤害</color>，本次伤害为声骸技能伤害。 \n施放时退出<color=Highlight><te href=141207>解读</te></color>状态。",
+              "text": "嘭嘭！\n攻击目标，造成气动伤害。\n施放嘭嘭！后的一段时间内，短按普攻施放普攻第3段。\n\n大嘭嘭！\n处于解读状态时，地面短按共鸣技能可施放大嘭嘭！，造成气动伤害，本次伤害为声骸技能伤害。\n施放时退出解读状态。\n\n日灵帮帮忙\n处于解读状态时，若西格莉卡至少拥有{0}点【句点】，地面短按共鸣技能可施放日灵帮帮忙，造成气动伤害，本次伤害为声骸技能伤害。 \n施放时退出解读状态。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005102_SkillResume",
+              "raw": "<size=40><color=Title>嘭嘭！</color></size>\n攻击目标，造成<color=Wind>气动伤害</color>。\n<size=10></size>\n<size=40><color=Title>大嘭嘭！</color></size>\n处于<color=Highlight>解读</color>状态时，在地面<color=Highlight>短按共鸣技能</color>可施放<color=Highlight>大嘭嘭！</color>，造成<color=Wind>气动伤害</color>。\n<size=10></size>\n<size=40><color=Title>日灵帮帮忙</color></size>\n处于<color=Highlight>解读</color>状态时，若西格莉卡至少拥有{0}点<color=Highlight>【句点】</color>时，在地面<color=Highlight>短按共鸣技能</color>可施放<color=Highlight>日灵帮帮忙</color>，造成<color=Wind>气动伤害</color>。",
+              "text": "嘭嘭！\n攻击目标，造成气动伤害。\n\n大嘭嘭！\n处于解读状态时，在地面短按共鸣技能可施放大嘭嘭！，造成气动伤害。\n\n日灵帮帮忙\n处于解读状态时，若西格莉卡至少拥有{0}点【句点】时，在地面短按共鸣技能可施放日灵帮帮忙，造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005102_SkillDescribe",
+              "raw": "<size=40><color=Title>嘭嘭！</color></size>\n攻击目标，造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>嘭嘭！</color>后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第3段</color>。\n<size=10></size>\n<size=40><color=Title>大嘭嘭！</color></size>\n处于<color=Highlight><te href=141207>解读</te></color>状态时，地面<color=Highlight>短按共鸣技能</color>可施放<color=Highlight>大嘭嘭！</color>，造成<color=Wind>气动伤害</color>，本次伤害为声骸技能伤害。\n施放时退出<color=Highlight><te href=141207>解读</te></color>状态。\n<size=10></size>\n<size=40><color=Title>日灵帮帮忙</color></size>\n处于<color=Highlight><te href=141207>解读</te></color>状态时，若西格莉卡至少拥有{0}点<color=Highlight>【<te href=141202>句点</te>】</color>，地面<color=Highlight>短按共鸣技能</color>可施放<color=Highlight>日灵帮帮忙</color>，造成<color=Wind>气动伤害</color>，本次伤害为声骸技能伤害。 \n施放时退出<color=Highlight><te href=141207>解读</te></color>状态。",
+              "text": "嘭嘭！\n攻击目标，造成气动伤害。\n施放嘭嘭！后的一段时间内，短按普攻施放普攻第3段。\n\n大嘭嘭！\n处于解读状态时，地面短按共鸣技能可施放大嘭嘭！，造成气动伤害，本次伤害为声骸技能伤害。\n施放时退出解读状态。\n\n日灵帮帮忙\n处于解读状态时，若西格莉卡至少拥有{0}点【句点】，地面短按共鸣技能可施放日灵帮帮忙，造成气动伤害，本次伤害为声骸技能伤害。 \n施放时退出解读状态。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

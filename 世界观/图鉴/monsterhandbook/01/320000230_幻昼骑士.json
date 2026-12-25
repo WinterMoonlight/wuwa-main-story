@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000230,
+      "title": "幻昼骑士",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000230
+      },
+      "metadata": {
+        "MonsterId": 6000074,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000230
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000230
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000230_Name",
+              "raw": "幻昼骑士",
+              "text": "幻昼骑士",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000230_UndiscoveredDes",
+              "raw": "装束华贵，手执利刃的人形拟态残象，只会在白日的光辉中现身。",
+              "text": "装束华贵，手执利刃的人形拟态残象，只会在白日的光辉中现身。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000230_DiscoveredDes",
+              "raw": "该敌人<color=Light>衍射伤害</color><color=HighlightB>抗性提高</color>。\n装束华贵，手执利刃的人形拟态残象，只会在白日的光辉中现身。\n据说是昔日英雄们的影子，即便身为残象，却还是保留着威严的举止。\n身为骑士，早已忘却了被授予的名讳；失去了守护之物，空余对荣耀的偏执。",
+              "text": "该敌人衍射伤害抗性提高。\n装束华贵，手执利刃的人形拟态残象，只会在白日的光辉中现身。\n据说是昔日英雄们的影子，即便身为残象，却还是保留着威严的举止。\n身为骑士，早已忘却了被授予的名讳；失去了守护之物，空余对荣耀的偏执。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

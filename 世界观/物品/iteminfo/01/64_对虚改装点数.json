@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 64,
+      "title": "对虚改装点数",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 64
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 64
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_64_Name",
+              "raw": "对虚改装点数",
+              "text": "对虚改装点数",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_64_AttributesDescription",
+              "raw": "通过完成改装任务获得的数字权限，可用以对科考摩托进行模块拓展。",
+              "text": "通过完成改装任务获得的数字权限，可用以对科考摩托进行模块拓展。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_64_BgDescription",
+              "raw": "“升级然后加点，就像经典RPG那样，这不是挺有意思嘛！”",
+              "text": "“升级然后加点，就像经典RPG那样，这不是挺有意思嘛！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_64_ObtainedShowDescription",
+              "raw": "通过完成改装任务获得的数字权限，可用以对科考摩托进行模块拓展。",
+              "text": "通过完成改装任务获得的数字权限，可用以对科考摩托进行模块拓展。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

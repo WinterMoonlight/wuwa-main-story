@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72010108,
+      "title": "关于所谓“流民”（节选）",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72010108
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72010108
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72010108_Name",
+              "raw": "关于所谓“流民”（节选）",
+              "text": "关于所谓“流民”（节选）",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72010108_AttributesDescription",
+              "raw": "使用后可查看信息",
+              "text": "使用后可查看信息",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72010108_BgDescription",
+              "raw": "可别因流民言语粗犷，行事张狂就误以为他们肌肉发达、头脑简单，罗伊人到底是罗伊人，他们的聪明才智不容小觑，只是用错了地方。",
+              "text": "可别因流民言语粗犷，行事张狂就误以为他们肌肉发达、头脑简单，罗伊人到底是罗伊人，他们的聪明才智不容小觑，只是用错了地方。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72010108_BgDescription",
+              "raw": "可别因流民言语粗犷，行事张狂就误以为他们肌肉发达、头脑简单，罗伊人到底是罗伊人，他们的聪明才智不容小觑，只是用错了地方。",
+              "text": "可别因流民言语粗犷，行事张狂就误以为他们肌肉发达、头脑简单，罗伊人到底是罗伊人，他们的聪明才智不容小觑，只是用错了地方。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

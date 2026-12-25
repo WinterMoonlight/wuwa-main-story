@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000100,
+      "title": "慈悲节使",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000100
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000100
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60001002
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000540_Name",
+              "raw": "慈悲节使",
+              "text": "慈悲节使",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200084
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 200084
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200084_DescriptionEx",
+              "raw": "使用声骸技能，召唤慈悲节使，造成两次每次{0}的气动伤害。\n技能冷却：{1}秒",
+              "text": "使用声骸技能，召唤慈悲节使，造成两次每次{0}的气动伤害。\n技能冷却：{1}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200084_SimplyDescription",
+              "raw": "召唤慈悲节使，对敌人造成气动伤害。",
+              "text": "召唤慈悲节使，对敌人造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

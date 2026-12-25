@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002606,
+      "title": "专项派送",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002606
+      },
+      "metadata": {
+        "SkillGroupId": 1504
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002606
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002606_SkillName",
+              "raw": "专项派送",
+              "text": "专项派送",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002606_SkillDescribe",
+              "raw": "进入<color=Highlight><te href=850043>黄灯模式</te></color>，攻击目标，造成<color=Thunder>导电伤害</color>。",
+              "text": "进入黄灯模式，攻击目标，造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002606_SkillResume",
+              "raw": "进入<color=Highlight>黄灯</color>模式，造成<color=Thunder>导电伤害</color>。",
+              "text": "进入黄灯模式，造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002606_SkillDescribe",
+              "raw": "进入<color=Highlight><te href=850043>黄灯模式</te></color>，攻击目标，造成<color=Thunder>导电伤害</color>。",
+              "text": "进入黄灯模式，攻击目标，造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

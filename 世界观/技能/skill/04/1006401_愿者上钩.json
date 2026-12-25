@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006401,
+      "title": "愿者上钩",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006401
+      },
+      "metadata": {
+        "SkillGroupId": 1513
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006401
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006401_SkillName",
+              "raw": "愿者上钩",
+              "text": "愿者上钩",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006401_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·抛竿技巧</color></size>\n使用黑石钓竿进行最多3段的连续攻击，造成<color=Light>衍射伤害</color>。\n施放<color=Highlight>普攻·抛竿技巧第3段</color>时，露希尔为附近队伍中所有角色回复生命值。\n<size=10></size>\n<size=40><color=Title>重击·抛竿技巧</color></size>\n按住<color=Highlight>普攻</color>，露希尔消耗耐力进入蓄力姿态。松开<color=Highlight>普攻</color>时，根据蓄力的时间，产生以下效果：\n·蓄力一定时间内松开：触发<color=Highlight>拔枪·闪击</color>效果，造成<color=Light>衍射伤害</color>。\n·蓄力一定时间后松开：触发<color=Highlight>拔枪·完美</color>效果，造成<color=Light>衍射伤害</color>。\n·蓄力超过一定时间后松开：触发<color=Highlight>拔枪·过蓄</color>效果，造成<color=Light>衍射伤害</color>。\n蓄力过久后，露希尔会自动触发<color=Highlight>拔枪·过蓄</color>效果。\n<size=10></size>\n<size=40><color=Title>空中攻击·抛竿技巧</color></size>\n消耗耐力进行空中下落攻击，造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·抛竿技巧</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Light>衍射伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·抛竿技巧第3段</color>。",
+              "text": "普攻·抛竿技巧\n使用黑石钓竿进行最多3段的连续攻击，造成衍射伤害。\n施放普攻·抛竿技巧第3段时，露希尔为附近队伍中所有角色回复生命值。\n\n重击·抛竿技巧\n按住普攻，露希尔消耗耐力进入蓄力姿态。松开普攻时，根据蓄力的时间，产生以下效果：\n·蓄力一定时间内松开：触发拔枪·闪击效果，造成衍射伤害。\n·蓄力一定时间后松开：触发拔枪·完美效果，造成衍射伤害。\n·蓄力超过一定时间后松开：触发拔枪·过蓄效果，造成衍射伤害。\n蓄力过久后，露希尔会自动触发拔枪·过蓄效果。\n\n空中攻击·抛竿技巧\n消耗耐力进行空中下落攻击，造成衍射伤害。\n\n闪避反击·抛竿技巧\n成功闪避后一定时间内短按普攻，将会攻击目标，造成衍射伤害。\n施放该技能后在一定时间内短按普攻，将会施放普攻·抛竿技巧第3段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006401_SkillResume",
+              "raw": "<size=40><color=Title>普攻·抛竿技巧</color></size>\n使用黑石钓竿进行最多3段的连续攻击，造成<color=Light>衍射伤害</color>。\n施放<color=Highlight>普攻·抛竿技巧第3段</color>时，露希尔为附近队伍中所有角色回复生命值。\n<size=10></size>\n<size=40><color=Title>重击·抛竿技巧</color></size>\n按住<color=Highlight>普攻</color>进行蓄力，松开<color=Highlight>普攻</color>时，根据蓄力时间触发<color=Highlight>拔枪·闪击</color>、<color=Highlight>拔枪·完美</color>或<color=Highlight>拔枪·过蓄</color>，造成<color=Light>衍射伤害</color>。\n蓄力过久后会自动触发<color=Highlight>拔枪·过蓄</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·抛竿技巧</color></size>\n消耗耐力进行空中下落攻击，造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·抛竿技巧</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，造成<color=Light>衍射伤害</color>。",
+              "text": "普攻·抛竿技巧\n使用黑石钓竿进行最多3段的连续攻击，造成衍射伤害。\n施放普攻·抛竿技巧第3段时，露希尔为附近队伍中所有角色回复生命值。\n\n重击·抛竿技巧\n按住普攻进行蓄力，松开普攻时，根据蓄力时间触发拔枪·闪击、拔枪·完美或拔枪·过蓄，造成衍射伤害。\n蓄力过久后会自动触发拔枪·过蓄。\n\n空中攻击·抛竿技巧\n消耗耐力进行空中下落攻击，造成衍射伤害。\n\n闪避反击·抛竿技巧\n成功闪避后一定时间内短按普攻，造成衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006401_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·抛竿技巧</color></size>\n使用黑石钓竿进行最多3段的连续攻击，造成<color=Light>衍射伤害</color>。\n施放<color=Highlight>普攻·抛竿技巧第3段</color>时，露希尔为附近队伍中所有角色回复生命值。\n<size=10></size>\n<size=40><color=Title>重击·抛竿技巧</color></size>\n按住<color=Highlight>普攻</color>，露希尔消耗耐力进入蓄力姿态。松开<color=Highlight>普攻</color>时，根据蓄力的时间，产生以下效果：\n·蓄力一定时间内松开：触发<color=Highlight>拔枪·闪击</color>效果，造成<color=Light>衍射伤害</color>。\n·蓄力一定时间后松开：触发<color=Highlight>拔枪·完美</color>效果，造成<color=Light>衍射伤害</color>。\n·蓄力超过一定时间后松开：触发<color=Highlight>拔枪·过蓄</color>效果，造成<color=Light>衍射伤害</color>。\n蓄力过久后，露希尔会自动触发<color=Highlight>拔枪·过蓄</color>效果。\n<size=10></size>\n<size=40><color=Title>空中攻击·抛竿技巧</color></size>\n消耗耐力进行空中下落攻击，造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·抛竿技巧</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Light>衍射伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·抛竿技巧第3段</color>。",
+              "text": "普攻·抛竿技巧\n使用黑石钓竿进行最多3段的连续攻击，造成衍射伤害。\n施放普攻·抛竿技巧第3段时，露希尔为附近队伍中所有角色回复生命值。\n\n重击·抛竿技巧\n按住普攻，露希尔消耗耐力进入蓄力姿态。松开普攻时，根据蓄力的时间，产生以下效果：\n·蓄力一定时间内松开：触发拔枪·闪击效果，造成衍射伤害。\n·蓄力一定时间后松开：触发拔枪·完美效果，造成衍射伤害。\n·蓄力超过一定时间后松开：触发拔枪·过蓄效果，造成衍射伤害。\n蓄力过久后，露希尔会自动触发拔枪·过蓄效果。\n\n空中攻击·抛竿技巧\n消耗耐力进行空中下落攻击，造成衍射伤害。\n\n闪避反击·抛竿技巧\n成功闪避后一定时间内短按普攻，将会攻击目标，造成衍射伤害。\n施放该技能后在一定时间内短按普攻，将会施放普攻·抛竿技巧第3段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

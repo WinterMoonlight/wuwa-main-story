@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80004002,
+      "title": "「为你闪烁的星光」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80004002
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80004002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80004002_Name",
+              "raw": "「为你闪烁的星光」",
+              "text": "「为你闪烁的星光」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80004002_AttributesDescription",
+              "raw": "2025年漂泊者专属生日纪念饰品。回过神来，已静静躺在背包中的冠冕。",
+              "text": "2025年漂泊者专属生日纪念饰品。回过神来，已静静躺在背包中的冠冕。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80004002_BgDescription",
+              "raw": "回过神来，已静静躺在背包中的冠冕——我们的情谊如星光般璀璨，我们的故事如星河般绚烂。",
+              "text": "回过神来，已静静躺在背包中的冠冕——我们的情谊如星光般璀璨，我们的故事如星河般绚烂。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80004002_ObtainedShowDescription",
+              "raw": "回过神来，已静静躺在背包中的冠冕。",
+              "text": "回过神来，已静静躺在背包中的冠冕。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 141001,
+      "title": "月相流转",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 141001
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 141001
+          },
+          "fields": {
+            "名称": {
+              "key": "Term141001_Title",
+              "raw": "月相流转",
+              "text": "月相流转",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term141001_Desc",
+              "raw": "可在<color=Highlight>弦月</color>和<color=Highlight>新月</color>状态之间切换。\n弦月状态：攻击命中目标回复特殊能量。\n新月状态：施放普攻、共鸣技能、闪避反击时消耗特殊能量，并提升该次技能造成的伤害的倍率。",
+              "text": "可在弦月和新月状态之间切换。\n弦月状态：攻击命中目标回复特殊能量。\n新月状态：施放普攻、共鸣技能、闪避反击时消耗特殊能量，并提升该次技能造成的伤害的倍率。",
+              "status": "ok"
+            }
+          },
+          "term": "月相流转"
+        }
+      ]
+    }
+  ]
+}

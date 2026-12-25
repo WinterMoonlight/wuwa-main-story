@@ -1,0 +1,56 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器投影",
+      "id": 80080001,
+      "title": "投影·心之锚",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponskin",
+        "id": 80080001
+      },
+      "metadata": {
+        "IsShow": 1,
+        "WeaponSkinType": 2
+      },
+      "sections": [
+        {
+          "label": "武器投影",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponskin",
+            "id": 80080001
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponSkinConf_80080006_Name",
+              "raw": "投影·心之锚",
+              "text": "投影·心之锚",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponSkinConf_80080006_TypeDescription",
+              "raw": "武器投影",
+              "text": "武器投影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "WeaponSkinConf_80080006_AttributesDescription",
+              "raw": "可以更改武器外观的投影道具。",
+              "text": "可以更改武器外观的投影道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponSkinConf_80080006_BgDescription",
+              "raw": "能够改变迅刀外形的概念投影，如同一把可爱的餐刀。\n这把武器的原型是白色守门人用于稳定心之集域的锚定装置。\n在白色守门人被变化为了白猫的形态后，这个装置的外形也发生了一些变化……",
+              "text": "能够改变迅刀外形的概念投影，如同一把可爱的餐刀。\n这把武器的原型是白色守门人用于稳定心之集域的锚定装置。\n在白色守门人被变化为了白猫的形态后，这个装置的外形也发生了一些变化……",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

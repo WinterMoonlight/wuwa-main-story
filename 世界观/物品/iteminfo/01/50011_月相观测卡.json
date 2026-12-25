@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50011,
+      "title": "月相观测卡",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50011
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50011
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50011_Name",
+              "raw": "月相观测卡",
+              "text": "月相观测卡",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50011_AttributesDescription",
+              "raw": "购买后，30天内可每日领取星声。",
+              "text": "购买后，30天内可每日领取星声。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50011_BgDescription",
+              "raw": "在有效期内，凭此卡可自由进出观测中心进行观测活动。",
+              "text": "在有效期内，凭此卡可自由进出观测中心进行观测活动。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50011_ObtainedShowDescription",
+              "raw": "月相观测卡的兑换凭证。",
+              "text": "月相观测卡的兑换凭证。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 19
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_19_Name",
+              "raw": "月相观测凭证",
+              "text": "月相观测凭证",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

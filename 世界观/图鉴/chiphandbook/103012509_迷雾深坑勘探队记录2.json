@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 103012509,
+      "title": "迷雾深坑勘探队记录2",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 103012509
+      },
+      "metadata": {
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 103012509
+          },
+          "fields": {
+            "附注": {
+              "key": "ChipHandBook_103012509_VoiceDescrtption",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 103012509
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_103012509_Title",
+              "raw": "迷雾深坑勘探队记录2",
+              "text": "迷雾深坑勘探队记录2",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_103012509_Text",
+              "raw": "驰速把背包留下给我了，我知道他已经做好了牺牲的准备。我很害怕，怕他回不来，更怕他变成别的什么回来……夜归的武器，不希望使用在战友身上。\n更何况，是他送给我的这把。",
+              "text": "驰速把背包留下给我了，我知道他已经做好了牺牲的准备。我很害怕，怕他回不来，更怕他变成别的什么回来……夜归的武器，不希望使用在战友身上。\n更何况，是他送给我的这把。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 3
+          },
+          "fields": {
+            "分类": {
+              "key": "ChipType_3_TypeDescription",
+              "raw": "迷雾深坑勘探记录",
+              "text": "迷雾深坑勘探记录",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

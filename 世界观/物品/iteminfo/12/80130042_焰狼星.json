@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130042,
+      "title": "焰狼星",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130042
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130042
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_36",
+              "raw": "焰狼星",
+              "text": "焰狼星",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_36",
+              "raw": "火焰引燃整个赛场的欢呼，狂狼将撕碎所有阴影的喉咙。她是赛场上最亮的一颗明星。",
+              "text": "火焰引燃整个赛场的欢呼，狂狼将撕碎所有阴影的喉咙。她是赛场上最亮的一颗明星。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_36",
+              "raw": "激活露帕的全部共鸣链",
+              "text": "激活露帕的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_36",
+              "raw": "激活露帕的全部共鸣链",
+              "text": "激活露帕的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

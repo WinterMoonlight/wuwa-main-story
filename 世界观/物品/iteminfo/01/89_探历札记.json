@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 89,
+      "title": "探历札记",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 89
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 89
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_25_Name",
+              "raw": "探历札记",
+              "text": "探历札记",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_25_AttributesDescription",
+              "raw": "提交各地区游历见闻后所获得的凭证。凭借该道具即可在“踏潮探历”系列活动中兑换\"探历补给\"。",
+              "text": "提交各地区游历见闻后所获得的凭证。凭借该道具即可在“踏潮探历”系列活动中兑换\"探历补给\"。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_25_BgDescription",
+              "raw": "“如果先行公约是文明的眼睛的话……那呜呜物流只要能够成为踏足地面的双脚就好了。”\n过去，呜呜物流的一名员工曾在采访中这么说。",
+              "text": "“如果先行公约是文明的眼睛的话……那呜呜物流只要能够成为踏足地面的双脚就好了。”\n过去，呜呜物流的一名员工曾在采访中这么说。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_25_ObtainedShowDescription",
+              "raw": "提交各地区游历见闻后所获得的凭证。凭借该道具即可在“踏潮探历”系列活动中兑换\"探历补给\"。",
+              "text": "提交各地区游历见闻后所获得的凭证。凭借该道具即可在“踏潮探历”系列活动中兑换\"探历补给\"。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

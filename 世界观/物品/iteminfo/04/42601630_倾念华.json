@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601630,
+      "title": "倾念华",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601630
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601630
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601630_Name",
+              "raw": "倾念华",
+              "text": "倾念华",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601630_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601630_BgDescription",
+              "raw": "相传，神狐为点亮梦州无尽的长夜，曾散尽神力、困于凡尘。为纪念此事，人们在月灯上写下一年幸事，放入水中作为请柬，邀请喜好玩乐的神狐共赏红尘幸事。传说倾念华便是神狐遗落的神力所化，能与众生情绪共鸣：闻悲则萎，遇喜则艳，感怒则放。人们视其为神狐分身，常向花倾诉心事。",
+              "text": "相传，神狐为点亮梦州无尽的长夜，曾散尽神力、困于凡尘。为纪念此事，人们在月灯上写下一年幸事，放入水中作为请柬，邀请喜好玩乐的神狐共赏红尘幸事。传说倾念华便是神狐遗落的神力所化，能与众生情绪共鸣：闻悲则萎，遇喜则艳，感怒则放。人们视其为神狐分身，常向花倾诉心事。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601630_ObtainedShowDescription",
+              "raw": "相传倾念华由神狐散落人间的神力所化，能感众生悲喜怒，人们视其为神狐分身，常向花朵倾诉心事。",
+              "text": "相传倾念华由神狐散落人间的神力所化，能感众生悲喜怒，人们视其为神狐分身，常向花朵倾诉心事。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

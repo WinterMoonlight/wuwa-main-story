@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 125,
+      "title": "庆典上的女孩们",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 125
+      },
+      "metadata": {
+        "Type": 134
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 125
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_125_Name",
+              "raw": "庆典上的女孩们",
+              "text": "庆典上的女孩们",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_125_Descrtption",
+              "raw": "那些欢笑如此迷人、如此温暖。",
+              "text": "那些欢笑如此迷人、如此温暖。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 134
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_134_TypeDescription",
+              "raw": "拉海洛 第三章 影下不落的黄金",
+              "text": "拉海洛 第三章 影下不落的黄金",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

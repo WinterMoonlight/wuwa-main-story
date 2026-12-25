@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500022,
+      "title": "那侵髓蚀骨的血盟",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500022
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500022
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500022_Name",
+              "raw": "那侵髓蚀骨的血盟",
+              "text": "那侵髓蚀骨的血盟",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500022_AttributesDescription",
+              "raw": "队伍中的角色每造成10次伤害，使当前场上角色共鸣解放伤害提升120%，持续20秒\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "队伍中的角色每造成10次伤害，使当前场上角色共鸣解放伤害提升120%，持续20秒\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500022_BgDescription",
+              "raw": "“他感到身体愈发沉重，黑暗将他束缚，缓慢地拖入海底。寂静中，只剩下戒指的低语，你逃不了的，没人逃得了……”",
+              "text": "“他感到身体愈发沉重，黑暗将他束缚，缓慢地拖入海底。寂静中，只剩下戒指的低语，你逃不了的，没人逃得了……”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500022_ObtainedShowDescription",
+              "raw": "队伍中的角色每造成10次伤害，使当前场上角色共鸣解放伤害提升120%，持续20秒",
+              "text": "队伍中的角色每造成10次伤害，使当前场上角色共鸣解放伤害提升120%，持续20秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

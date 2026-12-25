@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 289,
+      "title": "不见春",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 289
+      },
+      "metadata": {
+        "GroupId": 1108,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 289
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_289_NodeName",
+              "raw": "不见春",
+              "text": "不见春",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_289_AttributesDescription",
+              "raw": "<color=Highlight>普攻·预求身</color>、<color=Highlight>重击·预求身</color>、<color=Highlight>空中攻击·预求身</color>、<color=Highlight>闪避反击·预求身</color>的伤害倍率提升{0}。\n<size=10></size>\n<color=Highlight>普攻·预求身第3段</color>的攻击范围提升，且会将攻击范围内的敌人向中心进行牵引。施放<color=Highlight>普攻·预求身第4、5段</color>期间免疫打断。\n<size=10></size>\n施放<color=Highlight>预求我身·见心</color>时，使下一次<color=Highlight>普攻·预求身第1段</color>和下一次<color=Highlight>普攻·预求身第2段</color>命中目标时获得强化，为目标附加1次<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。",
+              "text": "普攻·预求身、重击·预求身、空中攻击·预求身、闪避反击·预求身的伤害倍率提升{0}。\n\n普攻·预求身第3段的攻击范围提升，且会将攻击范围内的敌人向中心进行牵引。施放普攻·预求身第4、5段期间免疫打断。\n\n施放预求我身·见心时，使下一次普攻·预求身第1段和下一次普攻·预求身第2段命中目标时获得强化，为目标附加1次【霜渐效应】。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

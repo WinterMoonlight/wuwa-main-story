@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140086,
+      "title": "快速破解模块",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140086
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140086
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140086_Name",
+              "raw": "快速破解模块",
+              "text": "快速破解模块",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140086_AttributesDescription",
+              "raw": "露西提供的快速骇入模块。可用于快速破解心之集域·夜之城内的机关。",
+              "text": "露西提供的快速骇入模块。可用于快速破解心之集域·夜之城内的机关。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140086_AttributesDescription",
+              "raw": "露西提供的快速骇入模块。可用于快速破解心之集域·夜之城内的机关。",
+              "text": "露西提供的快速骇入模块。可用于快速破解心之集域·夜之城内的机关。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140086_AttributesDescription",
+              "raw": "露西提供的快速骇入模块。可用于快速破解心之集域·夜之城内的机关。",
+              "text": "露西提供的快速骇入模块。可用于快速破解心之集域·夜之城内的机关。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

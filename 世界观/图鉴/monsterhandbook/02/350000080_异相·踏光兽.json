@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 350000080,
+      "title": "异相·踏光兽",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 350000080
+      },
+      "metadata": {
+        "MonsterId": 6010058,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 350000080
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 350000080
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000080_Name",
+              "raw": "异相·踏光兽",
+              "text": "异相·踏光兽",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000210_UndiscoveredDes",
+              "raw": "乘霄山特有的啸叫种残象，以生性孤僻，踵迹留明而著称，危险度隶属于巨浪级。",
+              "text": "乘霄山特有的啸叫种残象，以生性孤僻，踵迹留明而著称，危险度隶属于巨浪级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000210_DiscoveredDes",
+              "raw": "该敌人<color=Light>衍射伤害</color><color=HighlightB>抗性提高</color>。\n大型猫科拟态残象，瑝珑境内仅在乘霄山当地存有目击报告。\n虹镇镇志有云：......生性孤僻，喜独居......四爪、脊背被鳞......踵迹留明，山人谓之踏光。",
+              "text": "该敌人衍射伤害抗性提高。\n大型猫科拟态残象，瑝珑境内仅在乘霄山当地存有目击报告。\n虹镇镇志有云：......生性孤僻，喜独居......四爪、脊背被鳞......踵迹留明，山人谓之踏光。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

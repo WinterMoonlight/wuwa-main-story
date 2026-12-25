@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80004007,
+      "title": "生日大蛋糕！（2027）",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80004007
+      },
+      "metadata": {
+        "ItemType": 60007
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80004007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80004007_Name",
+              "raw": "生日大蛋糕！（2027）",
+              "text": "生日大蛋糕！（2027）",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80004007_AttributesDescription",
+              "raw": "2027年生日纪念入口，使用后可以回顾友人的祝福。",
+              "text": "2027年生日纪念入口，使用后可以回顾友人的祝福。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80004007_BgDescription",
+              "raw": "由伙伴们合力制作的蛋糕，饱含对你的祝福。\n奶油顺着蛋糕倾泻而下，棉花糖阿布也换上了新的造型，尝一口，是甜美清爽的海盐味。愿这份欢欣，会成为你全新旅途的完美开场。",
+              "text": "由伙伴们合力制作的蛋糕，饱含对你的祝福。\n奶油顺着蛋糕倾泻而下，棉花糖阿布也换上了新的造型，尝一口，是甜美清爽的海盐味。愿这份欢欣，会成为你全新旅途的完美开场。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80004007_ObtainedShowDescription",
+              "raw": "2027年生日纪念入口，使用后可以回顾友人的祝福。",
+              "text": "2027年生日纪念入口，使用后可以回顾友人的祝福。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60007
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

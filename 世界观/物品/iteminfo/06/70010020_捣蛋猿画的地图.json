@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010020,
+      "title": "捣蛋猿画的地图",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010020
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010020
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010020_Name",
+              "raw": "捣蛋猿画的地图",
+              "text": "捣蛋猿画的地图",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010020_AttributesDescription",
+              "raw": "标记出东部森林牢笼以及捣蛋猿营地位置的地图。",
+              "text": "标记出东部森林牢笼以及捣蛋猿营地位置的地图。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010020_BgDescription",
+              "raw": "无光之森的捣蛋猿出于对人类的仇恨，会使用树笼禁闭路人。它们使用森林中其他生物的兽皮，比较粗糙地学着人类的样子画出地图提醒树笼的位置。",
+              "text": "无光之森的捣蛋猿出于对人类的仇恨，会使用树笼禁闭路人。它们使用森林中其他生物的兽皮，比较粗糙地学着人类的样子画出地图提醒树笼的位置。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010020_ObtainedShowDescription",
+              "raw": "标记出东部森林牢笼以及捣蛋猿营地位置的地图。",
+              "text": "标记出东部森林牢笼以及捣蛋猿营地位置的地图。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11080107
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_11080107_Title",
+              "raw": "兽皮地图",
+              "text": "兽皮地图",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11080107_Text",
+              "raw": "五个形状像笼子一样的标识，其中某个笼子里似乎关着特殊的东西。\n至于解开笼子的线索，也许可以去额外标记的地方找找看……",
+              "text": "五个形状像笼子一样的标识，其中某个笼子里似乎关着特殊的东西。\n至于解开笼子的线索，也许可以去额外标记的地方找找看……",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

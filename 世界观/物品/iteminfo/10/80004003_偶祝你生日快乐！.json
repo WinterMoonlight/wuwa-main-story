@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80004003,
+      "title": "偶祝你生日快乐！",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80004003
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80004003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80004003_Name",
+              "raw": "偶祝你生日快乐！",
+              "text": "偶祝你生日快乐！",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80004003_AttributesDescription",
+              "raw": "2025生日纪念曲，由布偶小队倾情演奏。",
+              "text": "2025生日纪念曲，由布偶小队倾情演奏。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80004003_BgDescription",
+              "raw": "布偶村的布偶们为你演奏的庆生乐曲，加入了鲜明的黎那汐塔曲风和真诚的祝福。",
+              "text": "布偶村的布偶们为你演奏的庆生乐曲，加入了鲜明的黎那汐塔曲风和真诚的祝福。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80004003_ObtainedShowDescription",
+              "raw": "2025生日纪念曲，由布偶小队倾情演奏。",
+              "text": "2025生日纪念曲，由布偶小队倾情演奏。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

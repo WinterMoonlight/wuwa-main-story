@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 340000320,
+      "title": "天傀劫煞",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 340000320
+      },
+      "metadata": {
+        "MonsterId": 6000221,
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 340000320
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 340000320
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000320_Name",
+              "raw": "天傀劫煞",
+              "text": "天傀劫煞",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_340000320_UndiscoveredDes",
+              "raw": "信步于高天之上的神秘机影，此身即为机关术的极致。",
+              "text": "信步于高天之上的神秘机影，此身即为机关术的极致。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_340000320_DiscoveredDes",
+              "raw": "该敌人<color=Wind>气动伤害</color><color=HighlightB>抗性提高</color>。\n该敌人被施加异常效应时，受到的最终伤害提升20%，持续6秒。\n该敌人受到的最终电磁效应伤害提升100%。\n将意识寄宿于机傀之躯，以众生的残响为燃料，化身为「完美的天人」。\n超越人智的机关术能模拟通天彻地的神通，却终究不能超脱桎梏。\n它行至末途，此身已化作灾劫。",
+              "text": "该敌人气动伤害抗性提高。\n该敌人被施加异常效应时，受到的最终伤害提升20%，持续6秒。\n该敌人受到的最终电磁效应伤害提升100%。\n将意识寄宿于机傀之躯，以众生的残响为燃料，化身为「完美的天人」。\n超越人智的机关术能模拟通天彻地的神通，却终究不能超脱桎梏。\n它行至末途，此身已化作灾劫。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

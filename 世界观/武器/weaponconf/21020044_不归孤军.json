@@ -1,0 +1,179 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21020044,
+      "title": "不归孤军",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21020044
+      },
+      "metadata": {
+        "ItemId": 21020044,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21020044
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21020044_WeaponName",
+              "raw": "不归孤军",
+              "text": "不归孤军",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21020044_BgDescription",
+              "raw": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "text": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21020044_AttributesDescription",
+              "raw": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "text": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21020044_ObtainedShowDescription",
+              "raw": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "text": "为纪念夜归战士的一往无前而打造的迅刀。有诗赞曰：“千音万阙传惊鼓，百兵一心出云陵。”",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21020044_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21020044_Desc",
+              "raw": "施放变奏技能时，自身攻击提升{0}。持续{1}秒。",
+              "text": "施放变奏技能时，自身攻击提升{0}。持续{1}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 174
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_158_Name",
+              "raw": "一往无前",
+              "text": "一往无前",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "15%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升15%。持续15秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 175
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_159_Name",
+              "raw": "一往无前",
+              "text": "一往无前",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "18.75%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升18.75%。持续15秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 176
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_160_Name",
+              "raw": "一往无前",
+              "text": "一往无前",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "22.5%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升22.5%。持续15秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 177
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_161_Name",
+              "raw": "一往无前",
+              "text": "一往无前",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "26.25%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升26.25%。持续15秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 178
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_162_Name",
+              "raw": "一往无前",
+              "text": "一往无前",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "30%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升30%。持续15秒。"
+        }
+      ]
+    }
+  ]
+}

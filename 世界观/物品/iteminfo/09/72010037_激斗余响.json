@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72010037,
+      "title": "激斗余响",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72010037
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72010037
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72010037_Name",
+              "raw": "激斗余响",
+              "text": "激斗余响",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72010037_AttributesDescription",
+              "raw": "内含“荣耀之丘”决斗录像的记忆体，可用于提升“荣耀之丘”玩家的等级。",
+              "text": "内含“荣耀之丘”决斗录像的记忆体，可用于提升“荣耀之丘”玩家的等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72010037_BgDescription",
+              "raw": "利用终端内置的录像功能，决斗家能够将自己的每一盘决斗都记录下来，并随时回看。对于那些希望精进自己决斗技巧的决斗家而言，自己的每一盘决斗都有必要认真进行复盘。",
+              "text": "利用终端内置的录像功能，决斗家能够将自己的每一盘决斗都记录下来，并随时回看。对于那些希望精进自己决斗技巧的决斗家而言，自己的每一盘决斗都有必要认真进行复盘。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72010037_ObtainedShowDescription",
+              "raw": "dnt/经验首次获取描述",
+              "text": "dnt/经验首次获取描述",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

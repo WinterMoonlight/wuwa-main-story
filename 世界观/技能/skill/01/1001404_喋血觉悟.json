@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001404,
+      "title": "喋血觉悟",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001404
+      },
+      "metadata": {
+        "SkillGroupId": 1301
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001404
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001404_SkillName",
+              "raw": "喋血觉悟",
+              "text": "喋血觉悟",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001404_SkillDescribe",
+              "raw": "施放重击<color=Highlight>「仁慈」</color>时，卡卡罗的共鸣解放伤害加成提升{0}，持续{1}秒。",
+              "text": "施放重击「仁慈」时，卡卡罗的共鸣解放伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001404_SkillResume",
+              "raw": "施放重击<color=Highlight>「仁慈」</color>时，卡卡罗的共鸣解放伤害加成提升{0}，持续{1}秒。",
+              "text": "施放重击「仁慈」时，卡卡罗的共鸣解放伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001404_SkillDescribe",
+              "raw": "施放重击<color=Highlight>「仁慈」</color>时，卡卡罗的共鸣解放伤害加成提升{0}，持续{1}秒。",
+              "text": "施放重击「仁慈」时，卡卡罗的共鸣解放伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

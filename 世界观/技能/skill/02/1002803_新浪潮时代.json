@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002803,
+      "title": "新浪潮时代",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002803
+      },
+      "metadata": {
+        "SkillGroupId": 1107
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002803
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002803_SkillName",
+              "raw": "新浪潮时代",
+              "text": "新浪潮时代",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002803_SkillDescribe",
+              "raw": "对范围内的目标造成<color=Ice>冷凝伤害</color>，为命中的目标附加<color=Highlight>解离</color>效果，进入<color=Highlight>枪花轮舞</color>状态，此次伤害为共鸣技能伤害。\n可以在低空中施放。\n<size=10> </size>\n<size=40><color=Title>解离</color></size>\n珂莱塔攻击携带<color=Highlight>解离</color>效果的目标，造成伤害时忽视目标{1}防御。\n<size=10> </size>\n<size=40><color=Title>枪花轮舞</color></size>\n<color=Highlight>枪花轮舞</color>状态下按下<color=Highlight>普攻</color>或<color=Highlight>共鸣解放</color>可施放<color=Highlight>死兆</color>。\n每次施放<color=Highlight>死兆</color>时，获得{3}点【镜向箔】。\n【镜向箔】达到{4}点时，按下<color=Highlight>普攻</color>或<color=Highlight>共鸣解放</color>可施放<color=Highlight>致死以终</color>。\n·进入和退出<color=Highlight>枪花轮舞</color>状态时，清空灵萃，<color=Highlight>枪花轮舞</color>状态下无法施放普攻<color=Highlight>必要性手段</color>、重击<color=Highlight>限制性策略</color>、重击<color=Highlight>末路见行</color>。\n<size=10> </size>\n<size=40><color=Title>死兆</color></size>\n珂莱塔使用铳枪射击并召唤{5}枚晶体攻击目标，造成<color=Ice>冷凝伤害</color>，此次伤害为共鸣技能伤害。\n·每次施放<color=Highlight>死兆</color>时，可以朝方向键方向移动一段距离。\n<size=10> </size>\n<size=40><color=Title>致死以终</color></size>\n对范围内的目标造成<color=Ice>冷凝伤害</color>，此次伤害为共鸣技能伤害。\n·施放<color=Highlight>致死以终</color>后结束<color=Highlight>枪花轮舞</color>状态。",
+              "text": "对范围内的目标造成冷凝伤害，为命中的目标附加解离效果，进入枪花轮舞状态，此次伤害为共鸣技能伤害。\n可以在低空中施放。\n \n解离\n珂莱塔攻击携带解离效果的目标，造成伤害时忽视目标{1}防御。\n \n枪花轮舞\n枪花轮舞状态下按下普攻或共鸣解放可施放死兆。\n每次施放死兆时，获得{3}点【镜向箔】。\n【镜向箔】达到{4}点时，按下普攻或共鸣解放可施放致死以终。\n·进入和退出枪花轮舞状态时，清空灵萃，枪花轮舞状态下无法施放普攻必要性手段、重击限制性策略、重击末路见行。\n \n死兆\n珂莱塔使用铳枪射击并召唤{5}枚晶体攻击目标，造成冷凝伤害，此次伤害为共鸣技能伤害。\n·每次施放死兆时，可以朝方向键方向移动一段距离。\n \n致死以终\n对范围内的目标造成冷凝伤害，此次伤害为共鸣技能伤害。\n·施放致死以终后结束枪花轮舞状态。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002803_SkillResume",
+              "raw": "造成<color=Ice>冷凝伤害</color>，附加<color=Highlight>解离</color>效果，进入<color=Highlight>枪花轮舞</color>状态。\n可以在空中施放。\n<size=10> </size>\n<size=40><color=Title>解离</color></size>\n珂莱塔攻击携带<color=Highlight>解离</color>效果的目标，造成伤害时忽视目标{1}防御。\n<size=10> </size>\n<size=40><color=Title>枪花轮舞</color></size>\n<color=Highlight>枪花轮舞</color>状态下按下<color=Highlight>普攻</color>或<color=Highlight>共鸣解放</color>可施放<color=Highlight>死兆</color>。\n每次施放<color=Highlight>死兆</color>时，获得{3}点【镜向箔】。\n【镜向箔】达到{4}点时，按下<color=Highlight>普攻</color>或<color=Highlight>共鸣解放</color>可施放<color=Highlight>致死以终</color>。\n·进入和退出<color=Highlight>枪花轮舞</color>状态时，清空灵萃，<color=Highlight>枪花轮舞</color>状态下无法施放普攻<color=Highlight>必要性手段</color>、重击<color=Highlight>限制性策略</color>、重击<color=Highlight>末路见行</color>。\n<size=10> </size>\n<size=40><color=Title>死兆</color></size>\n造成<color=Ice>冷凝伤害</color>。\n·每次施放<color=Highlight>死兆</color>时，可以朝方向键方向移动一段距离。\n<size=10> </size>\n<size=40><color=Title>致死以终</color></size>\n对范围内的目标造成<color=Ice>冷凝伤害</color>，此次伤害为共鸣技能伤害。\n·施放<color=Highlight>致死以终</color>后结束<color=Highlight>枪花轮舞</color>状态。",
+              "text": "造成冷凝伤害，附加解离效果，进入枪花轮舞状态。\n可以在空中施放。\n \n解离\n珂莱塔攻击携带解离效果的目标，造成伤害时忽视目标{1}防御。\n \n枪花轮舞\n枪花轮舞状态下按下普攻或共鸣解放可施放死兆。\n每次施放死兆时，获得{3}点【镜向箔】。\n【镜向箔】达到{4}点时，按下普攻或共鸣解放可施放致死以终。\n·进入和退出枪花轮舞状态时，清空灵萃，枪花轮舞状态下无法施放普攻必要性手段、重击限制性策略、重击末路见行。\n \n死兆\n造成冷凝伤害。\n·每次施放死兆时，可以朝方向键方向移动一段距离。\n \n致死以终\n对范围内的目标造成冷凝伤害，此次伤害为共鸣技能伤害。\n·施放致死以终后结束枪花轮舞状态。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002803_SkillDescribe",
+              "raw": "对范围内的目标造成<color=Ice>冷凝伤害</color>，为命中的目标附加<color=Highlight>解离</color>效果，进入<color=Highlight>枪花轮舞</color>状态，此次伤害为共鸣技能伤害。\n可以在低空中施放。\n<size=10> </size>\n<size=40><color=Title>解离</color></size>\n珂莱塔攻击携带<color=Highlight>解离</color>效果的目标，造成伤害时忽视目标{1}防御。\n<size=10> </size>\n<size=40><color=Title>枪花轮舞</color></size>\n<color=Highlight>枪花轮舞</color>状态下按下<color=Highlight>普攻</color>或<color=Highlight>共鸣解放</color>可施放<color=Highlight>死兆</color>。\n每次施放<color=Highlight>死兆</color>时，获得{3}点【镜向箔】。\n【镜向箔】达到{4}点时，按下<color=Highlight>普攻</color>或<color=Highlight>共鸣解放</color>可施放<color=Highlight>致死以终</color>。\n·进入和退出<color=Highlight>枪花轮舞</color>状态时，清空灵萃，<color=Highlight>枪花轮舞</color>状态下无法施放普攻<color=Highlight>必要性手段</color>、重击<color=Highlight>限制性策略</color>、重击<color=Highlight>末路见行</color>。\n<size=10> </size>\n<size=40><color=Title>死兆</color></size>\n珂莱塔使用铳枪射击并召唤{5}枚晶体攻击目标，造成<color=Ice>冷凝伤害</color>，此次伤害为共鸣技能伤害。\n·每次施放<color=Highlight>死兆</color>时，可以朝方向键方向移动一段距离。\n<size=10> </size>\n<size=40><color=Title>致死以终</color></size>\n对范围内的目标造成<color=Ice>冷凝伤害</color>，此次伤害为共鸣技能伤害。\n·施放<color=Highlight>致死以终</color>后结束<color=Highlight>枪花轮舞</color>状态。",
+              "text": "对范围内的目标造成冷凝伤害，为命中的目标附加解离效果，进入枪花轮舞状态，此次伤害为共鸣技能伤害。\n可以在低空中施放。\n \n解离\n珂莱塔攻击携带解离效果的目标，造成伤害时忽视目标{1}防御。\n \n枪花轮舞\n枪花轮舞状态下按下普攻或共鸣解放可施放死兆。\n每次施放死兆时，获得{3}点【镜向箔】。\n【镜向箔】达到{4}点时，按下普攻或共鸣解放可施放致死以终。\n·进入和退出枪花轮舞状态时，清空灵萃，枪花轮舞状态下无法施放普攻必要性手段、重击限制性策略、重击末路见行。\n \n死兆\n珂莱塔使用铳枪射击并召唤{5}枚晶体攻击目标，造成冷凝伤害，此次伤害为共鸣技能伤害。\n·每次施放死兆时，可以朝方向键方向移动一段距离。\n \n致死以终\n对范围内的目标造成冷凝伤害，此次伤害为共鸣技能伤害。\n·施放致死以终后结束枪花轮舞状态。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

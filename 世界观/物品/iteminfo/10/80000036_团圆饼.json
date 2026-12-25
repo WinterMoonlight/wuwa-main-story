@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000036,
+      "title": "团圆饼",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000036
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000036
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000036_Name",
+              "raw": "团圆饼",
+              "text": "团圆饼",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000036_AttributesDescription",
+              "raw": "恢复80点耐力。",
+              "text": "恢复80点耐力。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000036_BgDescription",
+              "raw": "追月节时家家户户都会准备的糕点。\n稚童从大人手中接过糕点，跑到桂树底下照月亮；老人又接过稚童递来的祝福，将追月的故事讲述一遍又一遍。此刻，大家咬下口中糕点，这满满一口沁甜，谓之「团圆」。",
+              "text": "追月节时家家户户都会准备的糕点。\n稚童从大人手中接过糕点，跑到桂树底下照月亮；老人又接过稚童递来的祝福，将追月的故事讲述一遍又一遍。此刻，大家咬下口中糕点，这满满一口沁甜，谓之「团圆」。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000036_ObtainedShowDescription",
+              "raw": "恢复80点耐力。",
+              "text": "恢复80点耐力。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

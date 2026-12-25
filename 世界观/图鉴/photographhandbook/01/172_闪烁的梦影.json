@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 172,
+      "title": "闪烁的梦影",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 172
+      },
+      "metadata": {
+        "Type": 146
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 172
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_172_Name",
+              "raw": "闪烁的梦影",
+              "text": "闪烁的梦影",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_172_Descrtption",
+              "raw": "梦的深处，少女看不清的身影在你眼前闪烁，是她，或者又不是她？",
+              "text": "梦的深处，少女看不清的身影在你眼前闪烁，是她，或者又不是她？",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 146
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_146_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 予以明日的花束",
+              "text": "梦州·玄方地界 第四章 予以明日的花束",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

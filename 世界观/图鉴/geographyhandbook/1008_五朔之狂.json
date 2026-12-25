@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1008,
+      "title": "五朔之狂",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1008
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1008
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1008_Name",
+              "raw": "五朔之狂",
+              "text": "五朔之狂",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1008_Descrtption",
+              "raw": "「Why,this is very midsummer madness.」",
+              "text": "「Why,this is very midsummer madness.」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

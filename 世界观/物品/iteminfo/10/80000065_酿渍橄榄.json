@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000065,
+      "title": "酿渍橄榄",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000065
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000065
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000065_Name",
+              "raw": "酿渍橄榄",
+              "text": "酿渍橄榄",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000065_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者50%共鸣技能伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者50%共鸣技能伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000065_BgDescription",
+              "raw": "聪慧的七丘人有无数种料理橄榄的方法，但唯有酿渍的橄榄最能征服七丘人的舌尖。\n食几颗橄榄，开一瓶佳酿，有时候，这便是属于七丘人最简单的快乐与幸福。",
+              "text": "聪慧的七丘人有无数种料理橄榄的方法，但唯有酿渍的橄榄最能征服七丘人的舌尖。\n食几颗橄榄，开一瓶佳酿，有时候，这便是属于七丘人最简单的快乐与幸福。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000065_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者50%共鸣技能伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者50%共鸣技能伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

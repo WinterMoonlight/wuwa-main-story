@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000608,
+      "title": "步测索拉",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000608
+      },
+      "metadata": {
+        "SkillGroupId": 1501
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000608
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000608_SkillName",
+              "raw": "步测索拉",
+              "text": "步测索拉",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000608_SkillDescribe",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "技能简述": {
+              "key": "Skill_1000608_SkillResume",
+              "raw": "test/游泳时耐力消耗降低20%",
+              "text": "test/游泳时耐力消耗降低20%",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000608_SkillDescribe",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005209,
+      "title": "挽雪照身",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005209
+      },
+      "metadata": {
+        "SkillGroupId": 1108
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005209
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005209_SkillName",
+              "raw": "挽雪照身",
+              "text": "挽雪照身",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005209_SkillDescribe",
+              "raw": "附近队伍中除绯雪以外的角色对拥有<color=Highlight>【<te href=850010>霜渐效应</te>】</color>的敌人造成的冷凝伤害加深{0}，持续{1}秒。",
+              "text": "附近队伍中除绯雪以外的角色对拥有【霜渐效应】的敌人造成的冷凝伤害加深{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005209_SkillResume",
+              "raw": "附近队伍中除绯雪以外的角色对拥有<color=Highlight>【霜渐效应】</color>的敌人造成的冷凝伤害加深。",
+              "text": "附近队伍中除绯雪以外的角色对拥有【霜渐效应】的敌人造成的冷凝伤害加深。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005209_MultiSkillDescribe",
+              "raw": "附近队伍中除绯雪以外的角色对拥有<color=Highlight>【<te href=850010>霜渐效应</te>】</color>的敌人造成的冷凝伤害加深{0}，持续{1}秒。",
+              "text": "附近队伍中除绯雪以外的角色对拥有【霜渐效应】的敌人造成的冷凝伤害加深{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

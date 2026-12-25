@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 130704,
+      "title": "雷法·三才合一",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 130704
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 130704
+          },
+          "fields": {
+            "名称": {
+              "key": "Term130704_Title",
+              "raw": "雷法·三才合一",
+              "text": "雷法·三才合一",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term130704_Desc",
+              "raw": "<color=Highlight>【雷法·三才合一】</color>状态持续期间，使队伍中登场的角色<color=Highlight>共鸣技能</color>伤害加成提升{0}。",
+              "text": "【雷法·三才合一】状态持续期间，使队伍中登场的角色共鸣技能伤害加成提升{0}。",
+              "status": "ok"
+            }
+          },
+          "term": "雷法·三才合一",
+          "arguments": [
+            "25%"
+          ],
+          "rendered": "【雷法·三才合一】状态持续期间，使队伍中登场的角色共鸣技能伤害加成提升25%。"
+        }
+      ]
+    }
+  ]
+}

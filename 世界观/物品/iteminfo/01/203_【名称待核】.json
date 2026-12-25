@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 203,
+      "title": "【名称待核】",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 203
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 203
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_202_Name",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "用途": {
+              "key": "ItemInfo_76_AttributesDescription",
+              "raw": "散落在冰原地下的数据芯片，推测是由此前来到此地的科考人员所留，可凭此在探索寻迹中积攒进度。",
+              "text": "散落在冰原地下的数据芯片，推测是由此前来到此地的科考人员所留，可凭此在探索寻迹中积攒进度。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_76_BgDescription",
+              "raw": "散落在冰原地下的数据芯片，外观上有虚质磁暴的侵蚀痕迹，如同探索者们留给索拉里斯的最后遗言。漫长的时间不会抹去一切，曾发生、经历过的证明正随着那些无畏的灵魂一起，缓缓沉淀。",
+              "text": "散落在冰原地下的数据芯片，外观上有虚质磁暴的侵蚀痕迹，如同探索者们留给索拉里斯的最后遗言。漫长的时间不会抹去一切，曾发生、经历过的证明正随着那些无畏的灵魂一起，缓缓沉淀。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

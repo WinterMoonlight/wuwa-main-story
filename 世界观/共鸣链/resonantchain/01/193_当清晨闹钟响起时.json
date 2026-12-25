@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 193,
+      "title": "当清晨闹钟响起时",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 193
+      },
+      "metadata": {
+        "GroupId": 1507,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 193
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_193_NodeName",
+              "raw": "当清晨闹钟响起时",
+              "text": "当清晨闹钟响起时",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_193_AttributesDescription",
+              "raw": "施放<color=Highlight>集中压制</color>或<color=Highlight>破袭反击</color>时，衍射伤害加成提升{0}，持续{1}秒。\n<color=Highlight>重斩·终夜</color>免疫打断。",
+              "text": "施放集中压制或破袭反击时，衍射伤害加成提升{0}，持续{1}秒。\n重斩·终夜免疫打断。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

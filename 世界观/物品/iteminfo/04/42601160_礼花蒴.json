@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601160,
+      "title": "礼花蒴",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601160
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601160
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601160_Name",
+              "raw": "礼花蒴",
+              "text": "礼花蒴",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601160_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601160_BgDescription",
+              "raw": "容姿艳丽的旋花，其形状宛若绽放的礼花。\n只要轻轻地晃动礼花蒴，饱满的蒴果就会“膨”地爆裂——\n其中的种实随之四散飞溅，如同真正的花炮。",
+              "text": "容姿艳丽的旋花，其形状宛若绽放的礼花。\n只要轻轻地晃动礼花蒴，饱满的蒴果就会“膨”地爆裂——\n其中的种实随之四散飞溅，如同真正的花炮。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601160_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

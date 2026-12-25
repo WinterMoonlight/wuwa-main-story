@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040132,
+      "title": "《物资申领登记表模板》",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040132
+      },
+      "metadata": {
+        "Type": 5043
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040132
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040132
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040132_Title",
+              "raw": "《物资申领登记表模板》",
+              "text": "《物资申领登记表模板》",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040132_Text",
+              "raw": "《物资申领登记表模板》\n\n申请人：逸竹（示例）      申请部门：巡尉（示例）\n申领的物资及数量：新式干扰弹十枚（示例）\n申领缘由：港口快速路发现流放者集群（示例，80字内概述）\n\n请使用本人终端提交。\n申领物资在当日发放完毕，紧急情况移步至仓库进行快速办理。",
+              "text": "《物资申领登记表模板》\n\n申请人：逸竹（示例）      申请部门：巡尉（示例）\n申领的物资及数量：新式干扰弹十枚（示例）\n申领缘由：港口快速路发现流放者集群（示例，80字内概述）\n\n请使用本人终端提交。\n申领物资在当日发放完毕，紧急情况移步至仓库进行快速办理。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5043
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040132_Title",
+              "raw": "《物资申领登记表模板》",
+              "text": "《物资申领登记表模板》",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

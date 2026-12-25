@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80300002,
+      "title": "“残象杀手“奖券",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80300002
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80300002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80300002_Name",
+              "raw": "“残象杀手“奖券",
+              "text": "“残象杀手“奖券",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80300002_AttributesDescription",
+              "raw": "库伊贡为参与「潮蚀模拟」的黑海岸人员所准备的兑换券，可用于在「潮蚀模拟」活动中换取奖励。",
+              "text": "库伊贡为参与「潮蚀模拟」的黑海岸人员所准备的兑换券，可用于在「潮蚀模拟」活动中换取奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80300002_BgDescription",
+              "raw": "“恭喜你，又干掉一个！”",
+              "text": "“恭喜你，又干掉一个！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80300002_ObtainedShowDescription",
+              "raw": "库伊贡为参与「潮蚀模拟」的黑海岸人员所准备的兑换券，可用于在「潮蚀模拟」活动中换取奖励。",
+              "text": "库伊贡为参与「潮蚀模拟」的黑海岸人员所准备的兑换券，可用于在「潮蚀模拟」活动中换取奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

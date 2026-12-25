@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390070065,
+      "title": "审判战士",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390070065
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390070065
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390070065_Name",
+              "raw": "审判战士",
+              "text": "审判战士",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390070065_TypeDescrtption",
+              "raw": "残象-失序种",
+              "text": "残象-失序种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390070065_Intensity",
+              "raw": "轻波级",
+              "text": "轻波级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390070065_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390070065_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390070065_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【湮灭伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【湮灭伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390070065_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390070065_Descrtption2",
+              "raw": "召唤审判战士发动上挑攻击，造成湮灭伤害并击飞敌人。",
+              "text": "召唤审判战士发动上挑攻击，造成湮灭伤害并击飞敌人。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000052
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000070_Name",
+              "raw": "审判战士",
+              "text": "审判战士",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200013
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 321
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200013_DescriptionEx",
+              "raw": "使用声骸技能，幻形为审判战士进行攻击，可连续使用最多3次，每段造成{0}湮灭伤害。\n技能冷却：{1}秒",
+              "text": "使用声骸技能，幻形为审判战士进行攻击，可连续使用最多3次，每段造成{0}湮灭伤害。\n技能冷却：{1}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200013_SimplyDescription",
+              "raw": "幻形为审判战士，连续对敌人进行攻击造成湮灭伤害。",
+              "text": "幻形为审判战士，连续对敌人进行攻击造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11030107,
+      "title": "残破的日记本4",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11030107
+      },
+      "metadata": {
+        "Type": 5105
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11030107
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11030107
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_31000038_Title",
+              "raw": "残破的日记本4",
+              "text": "残破的日记本4",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_31000038_Text",
+              "raw": "7月15日\n谁会想到地下会突然冒出那些黑石呢……\n营地已经没办法再待下去了，连辛辛苦苦收集到的物资都只能放弃……\n大家都疯了。他们都逼我把小优丢掉，可是如果没有小优，我踏上这趟列车的意义又是什么呢……",
+              "text": "7月15日\n谁会想到地下会突然冒出那些黑石呢……\n营地已经没办法再待下去了，连辛辛苦苦收集到的物资都只能放弃……\n大家都疯了。他们都逼我把小优丢掉，可是如果没有小优，我踏上这趟列车的意义又是什么呢……",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5105
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_31000038_Title",
+              "raw": "残破的日记本4",
+              "text": "残破的日记本4",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

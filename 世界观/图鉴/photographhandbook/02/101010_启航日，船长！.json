@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 101010,
+      "title": "启航日，船长！",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 101010
+      },
+      "metadata": {
+        "Type": 10600
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 101010
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_101010_Name",
+              "raw": "启航日，船长！",
+              "text": "启航日，船长！",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_101010_Descrtption",
+              "raw": "布兰特",
+              "text": "布兰特",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10600
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10016_TypeDescription",
+              "raw": "黎那汐塔",
+              "text": "黎那汐塔",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

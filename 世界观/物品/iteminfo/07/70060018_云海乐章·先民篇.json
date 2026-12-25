@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70060018,
+      "title": "云海乐章·先民篇",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70060018
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70060018
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70060018_Name",
+              "raw": "云海乐章·先民篇",
+              "text": "云海乐章·先民篇",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70060015_AttributesDescription",
+              "raw": "在氤柔水境中寻得的乐谱残章，这乐曲早在修会建立前就为黎那汐塔的人们传唱。",
+              "text": "在氤柔水境中寻得的乐谱残章，这乐曲早在修会建立前就为黎那汐塔的人们传唱。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70060018_BgDescription",
+              "raw": "「感谢每一位从陆地踏上甲板的先祖，他们深知自己不会再回到陆地。漫长的岁月将摧毁他们的身躯，但坚韧的意志令他们永不返航。」",
+              "text": "「感谢每一位从陆地踏上甲板的先祖，他们深知自己不会再回到陆地。漫长的岁月将摧毁他们的身躯，但坚韧的意志令他们永不返航。」",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70060018_ObtainedShowDescription",
+              "raw": "在氤柔水境中寻得的乐谱残章，这乐曲早在修会建立前就为黎那汐塔的人们传唱。",
+              "text": "在氤柔水境中寻得的乐谱残章，这乐曲早在修会建立前就为黎那汐塔的人们传唱。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80020001,
+      "title": "清汤",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80020001
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80020001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80020001_Name",
+              "raw": "清汤",
+              "text": "清汤",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80020001_AttributesDescription",
+              "raw": "需要通过美食研究获取的配料。",
+              "text": "需要通过美食研究获取的配料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80020001_BgDescription",
+              "raw": "常见的辅助原料，常在烹饪时作为水的替代，加入到菜肴或汤羹中，使味道更浓郁。",
+              "text": "常见的辅助原料，常在烹饪时作为水的替代，加入到菜肴或汤羹中，使味道更浓郁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80020001_ObtainedShowDescription",
+              "raw": "需要通过美食研究获取的配料。",
+              "text": "需要通过美食研究获取的配料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 25
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_25_Name",
+              "raw": "加工品",
+              "text": "加工品",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

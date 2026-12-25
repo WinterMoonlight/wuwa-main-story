@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050056,
+      "title": "「过去」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050056
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050056
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050056_Name",
+              "raw": "「过去」",
+              "text": "「过去」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050056_AttributesDescription",
+              "raw": "一本奇怪的书籍，陈旧而斑驳，有被海水侵蚀的痕迹。",
+              "text": "一本奇怪的书籍，陈旧而斑驳，有被海水侵蚀的痕迹。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050056_BgDescription",
+              "raw": "「幽灵之海」中浮现的奇怪书籍，似乎记录着过去的事。封面被海水侵蚀得很严重，死死黏住书页，无法打开。往事不可追，而深渊偏要你们深陷过往。\n「过去」和「现在」共同延续，可以通向「未来」。",
+              "text": "「幽灵之海」中浮现的奇怪书籍，似乎记录着过去的事。封面被海水侵蚀得很严重，死死黏住书页，无法打开。往事不可追，而深渊偏要你们深陷过往。\n「过去」和「现在」共同延续，可以通向「未来」。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050056_ObtainedShowDescription",
+              "raw": "一本奇怪的书籍，陈旧而斑驳，有被海水侵蚀的痕迹。",
+              "text": "一本奇怪的书籍，陈旧而斑驳，有被海水侵蚀的痕迹。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

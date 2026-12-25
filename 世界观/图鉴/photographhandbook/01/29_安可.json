@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 29,
+      "title": "安可",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 29
+      },
+      "metadata": {
+        "Type": 105
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 29
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_18_Name",
+              "raw": "安可",
+              "text": "安可",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_18_Descrtption",
+              "raw": "黑咩白咩，安可没跟丢噢！",
+              "text": "黑咩白咩，安可没跟丢噢！",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 105
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_105_TypeDescription",
+              "raw": "瑝珑 第一章 欲知天将雨",
+              "text": "瑝珑 第一章 欲知天将雨",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

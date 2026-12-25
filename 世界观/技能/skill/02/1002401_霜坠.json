@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002401,
+      "title": "霜坠",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002401
+      },
+      "metadata": {
+        "SkillGroupId": 1106
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002401
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002401_SkillName",
+              "raw": "霜坠",
+              "text": "霜坠",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002401_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Ice>冷凝伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n·当【霜色】达到上限时，长按<color=Highlight>普攻</color>，将施放<color=Highlight>落霜坠</color>。\n·处于<color=Highlight>摇匣</color>状态并攒满【霜色】时，松开<color=Highlight>普攻</color>，将直接施放<color=Highlight>落霜坠</color>。若釉瑚此时无法施放<color=Highlight>落霜坠</color>，则直接进行一次<color=Highlight><te href=850045>问祯</te></color>。\n<color=Highlight>【霜色】的获取规则：</color>\n·当【霜色】未达到上限时，按住<color=Highlight>普攻</color>，进入<color=Highlight>摇匣</color>状态，持续积攒【霜色】。\n·<color=Highlight>普攻</color>命中敌人时，获得【霜色】。\n<size=10> </size>\n<size=40><color=Title>重击·落霜坠</color></size>\n釉瑚将向前冲击，造成<color=Ice>冷凝伤害</color>，并进行一次<color=Highlight><te href=850045>问祯</te></color>。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Ice>冷凝伤害</color>。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后，釉瑚未拥有<color=Highlight>祯祥</color>的情况下，一定时间内短按<color=Highlight>普攻</color>，将会向前冲击，造成<color=Ice>冷凝伤害</color>，并进行一次<color=Highlight><te href=850045>问祯</te></color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成冷凝伤害。\n \n重击\n·当【霜色】达到上限时，长按普攻，将施放落霜坠。\n·处于摇匣状态并攒满【霜色】时，松开普攻，将直接施放落霜坠。若釉瑚此时无法施放落霜坠，则直接进行一次问祯。\n【霜色】的获取规则：\n·当【霜色】未达到上限时，按住普攻，进入摇匣状态，持续积攒【霜色】。\n·普攻命中敌人时，获得【霜色】。\n \n重击·落霜坠\n釉瑚将向前冲击，造成冷凝伤害，并进行一次问祯。\n \n空中攻击\n消耗耐力进行空中下落攻击，造成冷凝伤害。\n \n闪避反击\n成功闪避后，釉瑚未拥有祯祥的情况下，一定时间内短按普攻，将会向前冲击，造成冷凝伤害，并进行一次问祯。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002401_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Ice>冷凝伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n·当【霜色】达到上限时，长按<color=Highlight>普攻</color>，将施放<color=Highlight>落霜坠</color>。\n<color=Highlight>【霜色】的获取规则：</color>\n·当【霜色】未达到上限时，按住<color=Highlight>普攻</color>，进入<color=Highlight>摇匣</color>状态，持续积攒【霜色】。\n·<color=Highlight>普攻</color>命中敌人时，获得【霜色】。\n<size=10></size>\n<size=40><color=Title>重击·落霜坠</color></size>\n造成<color=Ice>冷凝伤害</color>，并进行一次<color=Highlight>问祯</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力，造成<color=Ice>冷凝伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n造成<color=Ice>冷凝伤害</color>，并进行一次<color=Highlight>问祯</color>。",
+              "text": "普攻\n造成冷凝伤害。\n\n重击\n·当【霜色】达到上限时，长按普攻，将施放落霜坠。\n【霜色】的获取规则：\n·当【霜色】未达到上限时，按住普攻，进入摇匣状态，持续积攒【霜色】。\n·普攻命中敌人时，获得【霜色】。\n\n重击·落霜坠\n造成冷凝伤害，并进行一次问祯。\n\n空中攻击\n消耗耐力，造成冷凝伤害。\n\n闪避反击\n造成冷凝伤害，并进行一次问祯。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002401_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Ice>冷凝伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n·当【霜色】达到上限时，长按<color=Highlight>普攻</color>，将施放<color=Highlight>落霜坠</color>。\n·处于<color=Highlight>摇匣</color>状态并攒满【霜色】时，松开<color=Highlight>普攻</color>，将直接施放<color=Highlight>落霜坠</color>。若釉瑚此时无法施放<color=Highlight>落霜坠</color>，则直接进行一次<color=Highlight><te href=850045>问祯</te></color>。\n<color=Highlight>【霜色】的获取规则：</color>\n·当【霜色】未达到上限时，按住<color=Highlight>普攻</color>，进入<color=Highlight>摇匣</color>状态，持续积攒【霜色】。\n·<color=Highlight>普攻</color>命中敌人时，获得【霜色】。\n<size=10> </size>\n<size=40><color=Title>重击·落霜坠</color></size>\n釉瑚将向前冲击，造成<color=Ice>冷凝伤害</color>，并进行一次<color=Highlight><te href=850045>问祯</te></color>。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Ice>冷凝伤害</color>。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后，釉瑚未拥有<color=Highlight>祯祥</color>的情况下，一定时间内短按<color=Highlight>普攻</color>，将会向前冲击，造成<color=Ice>冷凝伤害</color>，并进行一次<color=Highlight><te href=850045>问祯</te></color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成冷凝伤害。\n \n重击\n·当【霜色】达到上限时，长按普攻，将施放落霜坠。\n·处于摇匣状态并攒满【霜色】时，松开普攻，将直接施放落霜坠。若釉瑚此时无法施放落霜坠，则直接进行一次问祯。\n【霜色】的获取规则：\n·当【霜色】未达到上限时，按住普攻，进入摇匣状态，持续积攒【霜色】。\n·普攻命中敌人时，获得【霜色】。\n \n重击·落霜坠\n釉瑚将向前冲击，造成冷凝伤害，并进行一次问祯。\n \n空中攻击\n消耗耐力进行空中下落攻击，造成冷凝伤害。\n \n闪避反击\n成功闪避后，釉瑚未拥有祯祥的情况下，一定时间内短按普攻，将会向前冲击，造成冷凝伤害，并进行一次问祯。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

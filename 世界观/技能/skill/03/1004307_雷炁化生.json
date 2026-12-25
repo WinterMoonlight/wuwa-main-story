@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004307,
+      "title": "雷炁化生",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004307
+      },
+      "metadata": {
+        "SkillGroupId": 1307
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004307
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004307_SkillName",
+              "raw": "雷炁化生",
+              "text": "雷炁化生",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004307_SkillDescribe",
+              "raw": "<size=40><color=Title>阴阳相生</color></size>\n拥有【少阴】和【少阳】时，卜灵进入<color=Highlight>【阴阳相生】</color>状态，<color=Highlight>共鸣解放·飞雷诀</color>替换为<color=Highlight>共鸣解放·飞雷诀·归一</color>。\n<size=10></size>\n<size=40><color=Title>飞雷诀·归一</color></size>\n攻击目标，造成<color=Thunder>导电伤害</color>，并在目标位置生成<color=Highlight>【五雷荡煞阵】</color>，每{0}秒对范围内所有目标造成<color=Thunder>导电伤害</color>，并添加{1}层<color=Highlight>【<te href=850013>电磁效应</te>】</color>，持续{2}秒。<color=Highlight>【五雷荡煞阵】</color>持续期间，队伍中的角色获得<color=Highlight>【雷法·一气初动】</color>状态。\n·<color=Highlight>【雷法·一气初动】</color>状态持续期间，队伍中的角色施放<color=Highlight>变奏技能</color>后，<color=Highlight>【雷法·一气初动】</color>替换为<color=Highlight>【雷法·两仪交泰】</color>。\n·<color=Highlight>【雷法·两仪交泰】</color>状态持续期间，使队伍中登场的角色<color=Highlight>共鸣技能</color>伤害加成提升{3}。队伍中的角色施放<color=Highlight>变奏技能</color>后，<color=Highlight>【雷法·两仪交泰】</color>替换为<color=Highlight>【雷法·三才合一】</color>。\n·<color=Highlight>【雷法·三才合一】</color>状态持续期间，使队伍中登场的角色<color=Highlight>共鸣技能</color>伤害加成提升{4}。\n<size=10></size>\n<size=40><color=Title>【少阳】和【少阴】获取规则</color></size>\n·释放<color=Highlight>重击·山雷颐</color>或<color=Highlight>重击·雷山小过</color>后获得【少阳】。\n·释放<color=Highlight>重击·艮为山</color>或<color=Highlight>重击·震为雷</color>后获得【少阴】。",
+              "text": "阴阳相生\n拥有【少阴】和【少阳】时，卜灵进入【阴阳相生】状态，共鸣解放·飞雷诀替换为共鸣解放·飞雷诀·归一。\n\n飞雷诀·归一\n攻击目标，造成导电伤害，并在目标位置生成【五雷荡煞阵】，每{0}秒对范围内所有目标造成导电伤害，并添加{1}层【电磁效应】，持续{2}秒。【五雷荡煞阵】持续期间，队伍中的角色获得【雷法·一气初动】状态。\n·【雷法·一气初动】状态持续期间，队伍中的角色施放变奏技能后，【雷法·一气初动】替换为【雷法·两仪交泰】。\n·【雷法·两仪交泰】状态持续期间，使队伍中登场的角色共鸣技能伤害加成提升{3}。队伍中的角色施放变奏技能后，【雷法·两仪交泰】替换为【雷法·三才合一】。\n·【雷法·三才合一】状态持续期间，使队伍中登场的角色共鸣技能伤害加成提升{4}。\n\n【少阳】和【少阴】获取规则\n·释放重击·山雷颐或重击·雷山小过后获得【少阳】。\n·释放重击·艮为山或重击·震为雷后获得【少阴】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004307_SkillResume",
+              "raw": "<size=40><color=Title>阴阳相生</color></size>\n拥有【少阴】和【少阳】时，卜灵进入<color=Highlight>【阴阳相生】</color>状态，<color=Highlight>共鸣解放·飞雷诀</color>替换为<color=Highlight>共鸣解放·飞雷诀·归一</color>。\n<size=10></size>\n<size=40><color=Title>飞雷诀·归一</color></size>\n攻击目标，造成<color=Thunder>导电伤害</color>，并在目标位置生成<color=Highlight>【五雷荡煞阵】</color>，持续对范围内所有目标造成<color=Thunder>导电伤害</color>并添加<color=Highlight>【电磁效应】</color>。<color=Highlight>【五雷荡煞阵】</color>持续期间，队伍中的角色获得<color=Highlight>【雷法·一气初动】</color>状态。\n·<color=Highlight>【雷法·一气初动】</color>状态持续期间，队伍中的角色施放<color=Highlight>变奏技能</color>后，<color=Highlight>【雷法·一气初动】</color>替换为<color=Highlight>【雷法·两仪交泰】</color>。\n·<color=Highlight>【雷法·两仪交泰】</color>状态持续期间，使队伍中登场的角色<color=Highlight>共鸣技能</color>伤害加成提升。队伍中的角色施放<color=Highlight>变奏技能</color>后，<color=Highlight>【雷法·两仪交泰】</color>替换为<color=Highlight>【雷法·三才合一】</color>。\n·<color=Highlight>【雷法·三才合一】</color>状态持续期间，使队伍中登场的角色<color=Highlight>共鸣技能</color>伤害加成再次提升。\n<size=10></size>\n<size=40><color=Title>【少阳】和【少阴】获取规则</color></size>\n·释放<color=Highlight>重击·山雷颐</color>或<color=Highlight>重击·雷山小过</color>后获得【少阳】。\n·释放<color=Highlight>重击·艮为山</color>或<color=Highlight>重击·震为雷</color>后获得【少阴】。",
+              "text": "阴阳相生\n拥有【少阴】和【少阳】时，卜灵进入【阴阳相生】状态，共鸣解放·飞雷诀替换为共鸣解放·飞雷诀·归一。\n\n飞雷诀·归一\n攻击目标，造成导电伤害，并在目标位置生成【五雷荡煞阵】，持续对范围内所有目标造成导电伤害并添加【电磁效应】。【五雷荡煞阵】持续期间，队伍中的角色获得【雷法·一气初动】状态。\n·【雷法·一气初动】状态持续期间，队伍中的角色施放变奏技能后，【雷法·一气初动】替换为【雷法·两仪交泰】。\n·【雷法·两仪交泰】状态持续期间，使队伍中登场的角色共鸣技能伤害加成提升。队伍中的角色施放变奏技能后，【雷法·两仪交泰】替换为【雷法·三才合一】。\n·【雷法·三才合一】状态持续期间，使队伍中登场的角色共鸣技能伤害加成再次提升。\n\n【少阳】和【少阴】获取规则\n·释放重击·山雷颐或重击·雷山小过后获得【少阳】。\n·释放重击·艮为山或重击·震为雷后获得【少阴】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004307_SkillDescribe",
+              "raw": "<size=40><color=Title>阴阳相生</color></size>\n拥有【少阴】和【少阳】时，卜灵进入<color=Highlight>【阴阳相生】</color>状态，<color=Highlight>共鸣解放·飞雷诀</color>替换为<color=Highlight>共鸣解放·飞雷诀·归一</color>。\n<size=10></size>\n<size=40><color=Title>飞雷诀·归一</color></size>\n攻击目标，造成<color=Thunder>导电伤害</color>，并在目标位置生成<color=Highlight>【五雷荡煞阵】</color>，每{0}秒对范围内所有目标造成<color=Thunder>导电伤害</color>，并添加{1}层<color=Highlight>【<te href=850013>电磁效应</te>】</color>，持续{2}秒。<color=Highlight>【五雷荡煞阵】</color>持续期间，队伍中的角色获得<color=Highlight>【雷法·一气初动】</color>状态。\n·<color=Highlight>【雷法·一气初动】</color>状态持续期间，队伍中的角色施放<color=Highlight>变奏技能</color>后，<color=Highlight>【雷法·一气初动】</color>替换为<color=Highlight>【雷法·两仪交泰】</color>。\n·<color=Highlight>【雷法·两仪交泰】</color>状态持续期间，使队伍中登场的角色<color=Highlight>共鸣技能</color>伤害加成提升{3}。队伍中的角色施放<color=Highlight>变奏技能</color>后，<color=Highlight>【雷法·两仪交泰】</color>替换为<color=Highlight>【雷法·三才合一】</color>。\n·<color=Highlight>【雷法·三才合一】</color>状态持续期间，使队伍中登场的角色<color=Highlight>共鸣技能</color>伤害加成提升{4}。\n<size=10></size>\n<size=40><color=Title>【少阳】和【少阴】获取规则</color></size>\n·释放<color=Highlight>重击·山雷颐</color>或<color=Highlight>重击·雷山小过</color>后获得【少阳】。\n·释放<color=Highlight>重击·艮为山</color>或<color=Highlight>重击·震为雷</color>后获得【少阴】。",
+              "text": "阴阳相生\n拥有【少阴】和【少阳】时，卜灵进入【阴阳相生】状态，共鸣解放·飞雷诀替换为共鸣解放·飞雷诀·归一。\n\n飞雷诀·归一\n攻击目标，造成导电伤害，并在目标位置生成【五雷荡煞阵】，每{0}秒对范围内所有目标造成导电伤害，并添加{1}层【电磁效应】，持续{2}秒。【五雷荡煞阵】持续期间，队伍中的角色获得【雷法·一气初动】状态。\n·【雷法·一气初动】状态持续期间，队伍中的角色施放变奏技能后，【雷法·一气初动】替换为【雷法·两仪交泰】。\n·【雷法·两仪交泰】状态持续期间，使队伍中登场的角色共鸣技能伤害加成提升{3}。队伍中的角色施放变奏技能后，【雷法·两仪交泰】替换为【雷法·三才合一】。\n·【雷法·三才合一】状态持续期间，使队伍中登场的角色共鸣技能伤害加成提升{4}。\n\n【少阳】和【少阴】获取规则\n·释放重击·山雷颐或重击·雷山小过后获得【少阳】。\n·释放重击·艮为山或重击·震为雷后获得【少阴】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

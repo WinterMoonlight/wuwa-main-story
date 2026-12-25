@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006604,
+      "title": "共鸣构振",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006604
+      },
+      "metadata": {
+        "SkillGroupId": 7101
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006604
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006604_SkillName",
+              "raw": "共鸣构振",
+              "text": "共鸣构振",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006604_SkillDescribe",
+              "raw": "按住<color=Highlight>共鸣技能</color>进入<color=Highlight>抵力制动</color>。处于<color=Highlight>抵力制动</color>且<color=Highlight>【弧闪能率】</color>至少有{0}点时，若受到敌方目标攻击将消耗{1}点<color=Highlight>【弧闪能率】</color>免疫此次伤害，随后一定时间内免疫打断且受到的伤害降低{2}。期间松开<color=Highlight>共鸣技能</color>施放<color=Highlight>刃震锋破</color>，造成<color=Thunder>导电伤害</color>。",
+              "text": "按住共鸣技能进入抵力制动。处于抵力制动且【弧闪能率】至少有{0}点时，若受到敌方目标攻击将消耗{1}点【弧闪能率】免疫此次伤害，随后一定时间内免疫打断且受到的伤害降低{2}。期间松开共鸣技能施放刃震锋破，造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006604_SkillResume",
+              "raw": "按住<color=Highlight>共鸣技能</color>进入<color=Highlight>格挡状态</color>。处于<color=Highlight>格挡状态</color>且<color=Highlight>特殊能量·紫</color>足够时，受到敌方目标攻击消耗<color=Highlight>特殊能量·紫</color>，免疫此次伤害且一定时间内免疫打断且受到伤害降低。格挡期间松开<color=Highlight>共鸣技能</color>反击造成<color=Thunder>导电伤害</color>。",
+              "text": "按住共鸣技能进入格挡状态。处于格挡状态且特殊能量·紫足够时，受到敌方目标攻击消耗特殊能量·紫，免疫此次伤害且一定时间内免疫打断且受到伤害降低。格挡期间松开共鸣技能反击造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006604_SkillDescribe",
+              "raw": "按住<color=Highlight>共鸣技能</color>进入<color=Highlight>抵力制动</color>。处于<color=Highlight>抵力制动</color>且<color=Highlight>【弧闪能率】</color>至少有{0}点时，若受到敌方目标攻击将消耗{1}点<color=Highlight>【弧闪能率】</color>免疫此次伤害，随后一定时间内免疫打断且受到的伤害降低{2}。期间松开<color=Highlight>共鸣技能</color>施放<color=Highlight>刃震锋破</color>，造成<color=Thunder>导电伤害</color>。",
+              "text": "按住共鸣技能进入抵力制动。处于抵力制动且【弧闪能率】至少有{0}点时，若受到敌方目标攻击将消耗{1}点【弧闪能率】免疫此次伤害，随后一定时间内免疫打断且受到的伤害降低{2}。期间松开共鸣技能施放刃震锋破，造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

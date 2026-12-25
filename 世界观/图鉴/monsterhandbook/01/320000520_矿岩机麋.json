@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000520,
+      "title": "矿岩机麋",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000520
+      },
+      "metadata": {
+        "MonsterId": 6000182,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000520
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000520
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000520_Name",
+              "raw": "矿岩机麋",
+              "text": "矿岩机麋",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000520_UndiscoveredDes",
+              "raw": "由隧者零件生长成的机械拟态麋鹿，常帮助罗伊人采集矿岩。",
+              "text": "由隧者零件生长成的机械拟态麋鹿，常帮助罗伊人采集矿岩。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000520_DiscoveredDes",
+              "raw": "该敌人<color=Thunder>导电伤害</color><color=HighlightB>抗性提高</color>。\n矿岩机麋发射的脉冲光束可被弹回，对机麋自己造成伤害。\n矿岩机麋头顶的机械鹿角可通过逆势回击进行破坏，成功破坏该位置后，可使机麋的攻击下降。\n隧者通过扫描拉海洛地区过往生态动物的数据，以自身的机械零件增殖、分化、生长成了独特的机械拟态麋鹿。该机麋与罗伊人为伴，在罗伊人的部族生活中替他们承担部分采集矿岩的工作。",
+              "text": "该敌人导电伤害抗性提高。\n矿岩机麋发射的脉冲光束可被弹回，对机麋自己造成伤害。\n矿岩机麋头顶的机械鹿角可通过逆势回击进行破坏，成功破坏该位置后，可使机麋的攻击下降。\n隧者通过扫描拉海洛地区过往生态动物的数据，以自身的机械零件增殖、分化、生长成了独特的机械拟态麋鹿。该机麋与罗伊人为伴，在罗伊人的部族生活中替他们承担部分采集矿岩的工作。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

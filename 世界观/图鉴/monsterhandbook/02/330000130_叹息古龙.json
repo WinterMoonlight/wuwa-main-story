@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 330000130,
+      "title": "叹息古龙",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 330000130
+      },
+      "metadata": {
+        "MonsterId": 6000084,
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 330000130
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 330000130
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_330000130_Name",
+              "raw": "叹息古龙",
+              "text": "叹息古龙",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_330000130_UndiscoveredDes",
+              "raw": "不知为何栖息在悲叹墓岛岛首，无差别吞噬一切频率的龙形残象。",
+              "text": "不知为何栖息在悲叹墓岛岛首，无差别吞噬一切频率的龙形残象。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_330000130_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n不知为何栖息在悲叹墓岛岛首，无差别吞噬一切频率的龙形残象。因吸收了大量关乎衰败与死亡的频率，最终化为了如骨架般可怖的模样。\n昔日神圣的祭礼地，也因之成为凄苦悲恸的坟茔。救赎之道不在此处，凡进入者，当领受审判的火，接受它的定夺。\n盖希诺姆，它的火焰焚毁生灵，它的苦痛深入骨髓，它的灵魂仍在渴望解脱。",
+              "text": "该敌人热熔伤害抗性提高。\n不知为何栖息在悲叹墓岛岛首，无差别吞噬一切频率的龙形残象。因吸收了大量关乎衰败与死亡的频率，最终化为了如骨架般可怖的模样。\n昔日神圣的祭礼地，也因之成为凄苦悲恸的坟茔。救赎之道不在此处，凡进入者，当领受审判的火，接受它的定夺。\n盖希诺姆，它的火焰焚毁生灵，它的苦痛深入骨髓，它的灵魂仍在渴望解脱。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139328,
+      "title": "心火羽挂饰",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139328
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139328
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139328_Name",
+              "raw": "心火羽挂饰",
+              "text": "心火羽挂饰",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139328_AttributesDescription",
+              "raw": "一枚温暖的火羽，是长离赠予你的饰物，似乎代表了某种珍重的情感。",
+              "text": "一枚温暖的火羽，是长离赠予你的饰物，似乎代表了某种珍重的情感。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139328_BgDescription",
+              "raw": "共鸣能力爆发至极致时催生出的最为绚烂的火焰，经过日复一日、朝夕积累的苦修，被精准地凝练为躺在掌心的火羽，有着与其主人双手相似的熨帖温度，得之则永远不会受到离火所伤，是只会赠予重要之人的礼物。",
+              "text": "共鸣能力爆发至极致时催生出的最为绚烂的火焰，经过日复一日、朝夕积累的苦修，被精准地凝练为躺在掌心的火羽，有着与其主人双手相似的熨帖温度，得之则永远不会受到离火所伤，是只会赠予重要之人的礼物。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139328_ObtainedShowDescription",
+              "raw": "一枚温暖的火羽，是长离赠予你的饰物，似乎代表了某种珍重的情感。",
+              "text": "一枚温暖的火羽，是长离赠予你的饰物，似乎代表了某种珍重的情感。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

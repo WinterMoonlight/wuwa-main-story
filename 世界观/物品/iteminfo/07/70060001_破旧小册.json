@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70060001,
+      "title": "破旧小册",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70060001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70060001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70060001_Name",
+              "raw": "破旧小册",
+              "text": "破旧小册",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70060001_AttributesDescription",
+              "raw": "记载月亮童谣的破旧小册",
+              "text": "记载月亮童谣的破旧小册",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70060001_BgDescription",
+              "raw": "巧木和吼吼在紫月榕的人造月亮上找到的小册子。其中记载的童谣似乎和人造月亮有关。",
+              "text": "巧木和吼吼在紫月榕的人造月亮上找到的小册子。其中记载的童谣似乎和人造月亮有关。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70060001_ObtainedShowDescription",
+              "raw": "记载月亮童谣的破旧小册",
+              "text": "记载月亮童谣的破旧小册",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 102801001
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_102801001_Title",
+              "raw": "破旧小册",
+              "text": "破旧小册",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_102801001_Text",
+              "raw": "紫色巨榕不见光，外婆带我挂月亮。\n金色弯月树上挂，从此森林亮堂堂。\n月亮月亮在哪里？<color=yellow>瀑布之后洞穴里。</color>\n捡回月亮给外婆，外婆为我梳毛发。\n月亮月亮在哪里？<color=yellow>巨榕旁边月池底。</color>\n捡回月亮给外婆，外婆教我念诗书。\n月亮月亮在哪里，<color=yellow>挂在半截树桩顶。</color>\n捣蛋猿猴悄悄看，要把月亮捞到底。\n月亮月亮在哪里，<color=yellow>洞下枯枝生林意。</color>\n所有月亮捡回来，不见外婆人踪影。\n金色弯月挂树顶，从此巨榕无阴翳。\n小孩看着月亮林，离开乡林人间去。",
+              "text": "紫色巨榕不见光，外婆带我挂月亮。\n金色弯月树上挂，从此森林亮堂堂。\n月亮月亮在哪里？瀑布之后洞穴里。\n捡回月亮给外婆，外婆为我梳毛发。\n月亮月亮在哪里？巨榕旁边月池底。\n捡回月亮给外婆，外婆教我念诗书。\n月亮月亮在哪里，挂在半截树桩顶。\n捣蛋猿猴悄悄看，要把月亮捞到底。\n月亮月亮在哪里，洞下枯枝生林意。\n所有月亮捡回来，不见外婆人踪影。\n金色弯月挂树顶，从此巨榕无阴翳。\n小孩看着月亮林，离开乡林人间去。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

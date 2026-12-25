@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000110,
+      "title": "呜咔咔",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000110
+      },
+      "metadata": {
+        "MonsterId": 390070069,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000110
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_310000110_Name",
+              "raw": "呜咔咔",
+              "text": "呜咔咔",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_310000110_Descrtption",
+              "raw": "<color=#7e1f57>【湮灭】</color>\n该敌人<color=#7e1f57>湮灭伤害</color><color=#b49f50>抗性较高</color>。\n\n学名“气动相毁伤噬声体”，失序属失序种。与其他“猎手”序列残象凝聚能量发动攻击不同，巡徊猎手的投掷武器是身体结构的一部分，掷出后可利用自身气动能量进行回收。",
+              "text": "【湮灭】\n该敌人湮灭伤害抗性较高。\n\n学名“气动相毁伤噬声体”，失序属失序种。与其他“猎手”序列残象凝聚能量发动攻击不同，巡徊猎手的投掷武器是身体结构的一部分，掷出后可利用自身气动能量进行回收。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000110
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000110_Name",
+              "raw": "呜咔咔",
+              "text": "呜咔咔",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000110_UndiscoveredDes",
+              "raw": "广泛分布于野外的呓语种残象，可驱动少量湮灭属性能量进行攻击，危险度隶属于轻波级。",
+              "text": "广泛分布于野外的呓语种残象，可驱动少量湮灭属性能量进行攻击，危险度隶属于轻波级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000110_DiscoveredDes",
+              "raw": "该敌人<color=Dark>湮灭伤害</color><color=HighlightB>抗性提高</color>。\n稚形的类人残象，或许是模仿着人类的笑声，当它见到人类时，总会发出“呜咔咔”的声音......也许它是想说”呜哈哈”。",
+              "text": "该敌人湮灭伤害抗性提高。\n稚形的类人残象，或许是模仿着人类的笑声，当它见到人类时，总会发出“呜咔咔”的声音......也许它是想说”呜哈哈”。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

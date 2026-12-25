@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139300,
+      "title": "「瑝览类书」路线图",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139300
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139300
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139300_Name",
+              "raw": "「瑝览类书」路线图",
+              "text": "「瑝览类书」路线图",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139300_AttributesDescription",
+              "raw": "路线图的「左上角」以红圈做了标识，这或许是机关所在之处。",
+              "text": "路线图的「左上角」以红圈做了标识，这或许是机关所在之处。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139300_BgDescription",
+              "raw": "从日晷机关盒中取出的一小卷卷轴，是边庭内大型数据库中枢「瑝览类书」的路线图。路线图的「左上角」以红圈做了标识，这或许是机关所在之处。兜兜转转，层层叠叠，应许之地，应约而至。",
+              "text": "从日晷机关盒中取出的一小卷卷轴，是边庭内大型数据库中枢「瑝览类书」的路线图。路线图的「左上角」以红圈做了标识，这或许是机关所在之处。兜兜转转，层层叠叠，应许之地，应约而至。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139300_ObtainedShowDescription",
+              "raw": "路线图的「左上角」以红圈做了标识，这或许是机关所在之处。",
+              "text": "路线图的「左上角」以红圈做了标识，这或许是机关所在之处。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 31000024
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_31000024_Title",
+              "raw": "「瑝览类书」路线图",
+              "text": "「瑝览类书」路线图",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_31000024_Text",
+              "raw": "路线图的「左上角」以红圈做了标识，这或许是机关所在之处。",
+              "text": "路线图的「左上角」以红圈做了标识，这或许是机关所在之处。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

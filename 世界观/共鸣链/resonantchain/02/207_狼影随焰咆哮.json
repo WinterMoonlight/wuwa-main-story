@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 207,
+      "title": "狼影随焰咆哮",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 207
+      },
+      "metadata": {
+        "GroupId": 1207,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 207
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_207_NodeName",
+              "raw": "狼影随焰咆哮",
+              "text": "狼影随焰咆哮",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_207_AttributesDescription",
+              "raw": "·变奏技能<color=Highlight>你无法逃离！</color>的伤害倍率提升{0}。\n·共鸣解放<color=Highlight><te href=850176>追猎</te></color>额外效果不再需要队伍中的热熔属性角色达到{3}名。\n·共鸣解放<color=Highlight><te href=850178>荣光</te></color>效果替换为：\n施放共鸣解放<color=Highlight>荣光欢酣于火</color>时，额外获得<color=Highlight><te href=850178>荣光</te></color>效果，{1}秒内：队伍中的角色攻击时无视{2}热熔抗性。",
+              "text": "·变奏技能你无法逃离！的伤害倍率提升{0}。\n·共鸣解放追猎额外效果不再需要队伍中的热熔属性角色达到{3}名。\n·共鸣解放荣光效果替换为：\n施放共鸣解放荣光欢酣于火时，额外获得荣光效果，{1}秒内：队伍中的角色攻击时无视{2}热熔抗性。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

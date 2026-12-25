@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000280,
+      "title": "浮灵偶",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000280
+      },
+      "metadata": {
+        "MonsterId": 6000079,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000280
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000280
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000280_Name",
+              "raw": "浮灵偶",
+              "text": "浮灵偶",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000280_UndiscoveredDes",
+              "raw": "盘踞在巨大建筑之上的浮灵偶，狐假虎威地把建筑扮作躯体，远观仿若建筑睁开了眼睛、伸出了双手，化作了可怖的巨人。",
+              "text": "盘踞在巨大建筑之上的浮灵偶，狐假虎威地把建筑扮作躯体，远观仿若建筑睁开了眼睛、伸出了双手，化作了可怖的巨人。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000280_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n不断寻找着合适「身躯」的残象们。\n有传言称，黎那汐塔的巨人残象被骑士斩落后，其遗留的残响化作了游荡的浮灵偶，试图找回寻找着昔日的伟岸身躯。\n盘踞在巨大建筑之上的浮灵偶，狐假虎威地把建筑扮作躯体，远观仿若建筑睁开了眼睛、伸出了双手，化作了可怖的巨人。",
+              "text": "该敌人热熔伤害抗性提高。\n不断寻找着合适「身躯」的残象们。\n有传言称，黎那汐塔的巨人残象被骑士斩落后，其遗留的残响化作了游荡的浮灵偶，试图找回寻找着昔日的伟岸身躯。\n盘踞在巨大建筑之上的浮灵偶，狐假虎威地把建筑扮作躯体，远观仿若建筑睁开了眼睛、伸出了双手，化作了可怖的巨人。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

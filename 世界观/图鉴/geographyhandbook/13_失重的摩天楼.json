@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 13,
+      "title": "失重的摩天楼",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 13
+      },
+      "metadata": {
+        "GeographyTabType": 1,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 13
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyHandBook_13_Name",
+              "raw": "失重的摩天楼",
+              "text": "失重的摩天楼",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "GeographyHandBook13_TypeDescrtption",
+              "raw": "归墟港市",
+              "text": "归墟港市",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "GeographyHandBook13_Descrtption",
+              "raw": "焚焰花逐渐凋零，天空中的焰色也一并褪去。",
+              "text": "焚焰花逐渐凋零，天空中的焰色也一并褪去。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "cards",
+      "kind": "羁旅印章",
+      "id": 80065022,
+      "title": "潮岸回音",
+      "source": {
+        "file": "db_personal_card.db",
+        "table": "backgroundcard",
+        "id": 80065022
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "羁旅印章",
+          "source": {
+            "file": "db_personal_card.db",
+            "table": "backgroundcard",
+            "id": 80065022
+          },
+          "fields": {
+            "名称": {
+              "key": "BackgroundCard_80065022_Title",
+              "raw": "潮岸回音",
+              "text": "潮岸回音",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "BackgroundCard_80065022_AttributesDescription",
+              "raw": "遥远的潮声传来回应，你的声音穿过寂冷的宇宙，在你爱的这颗星球上轻轻回响。",
+              "text": "遥远的潮声传来回应，你的声音穿过寂冷的宇宙，在你爱的这颗星球上轻轻回响。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "BackgroundCard_80060000_TypeDescription",
+              "raw": "羁旅印章",
+              "text": "羁旅印章",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "BackgroundCard_80070001_BgDescription",
+              "raw": "见证漂泊者旅途的印章，可展示给其他旅者。\n在漂泊者信息中可更换羁旅印章。",
+              "text": "见证漂泊者旅途的印章，可展示给其他旅者。\n在漂泊者信息中可更换羁旅印章。",
+              "status": "ok"
+            },
+            "获取提示": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 216,
+      "title": "尽一线挣扎自由",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 216
+      },
+      "metadata": {
+        "GroupId": 1409,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 216
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_216_NodeName",
+              "raw": "尽一线挣扎自由",
+              "text": "尽一线挣扎自由",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_216_AttributesDescription",
+              "raw": "施放<color=Highlight>共鸣解放·看潮怒风哮之刃</color>对命中的目标附加<color=Wind>【<te href=850009>风蚀效应</te>】</color>至层数上限，且施放<color=Highlight>共鸣解放·看潮怒风哮之刃</color>命中目标后，不再清空目标拥有的<color=Wind>【<te href=850009>风蚀效应</te>】</color>。\n 施放<color=Highlight>变奏技能·此剑，为潮水的过去</color>、<color=Highlight>变奏技能·此剑，为自由的未来</color>、<color=Highlight>共鸣解放·听骑士从心祈愿</color>、<color=Highlight>共鸣解放·看潮怒风哮之刃</color>后，{0}秒内，队伍中的角色对<color=Wind>【<te href=850009>风蚀效应</te>】</color>层数到达上限的目标再次附加<color=Wind>【<te href=850009>风蚀效应</te>】</color>时，立即结算一次<color=Wind>【<te href=850009>风蚀效应</te>】</color>。\n目标受到<color=Highlight>【芙露德莉斯】</color>的伤害提升{1}。",
+              "text": "施放共鸣解放·看潮怒风哮之刃对命中的目标附加【风蚀效应】至层数上限，且施放共鸣解放·看潮怒风哮之刃命中目标后，不再清空目标拥有的【风蚀效应】。\n 施放变奏技能·此剑，为潮水的过去、变奏技能·此剑，为自由的未来、共鸣解放·听骑士从心祈愿、共鸣解放·看潮怒风哮之刃后，{0}秒内，队伍中的角色对【风蚀效应】层数到达上限的目标再次附加【风蚀效应】时，立即结算一次【风蚀效应】。\n目标受到【芙露德莉斯】的伤害提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

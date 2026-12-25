@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 7,
+      "title": "剧院的英雄戏",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 7
+      },
+      "metadata": {
+        "GroupId": 1202,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 7
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_7_NodeName",
+              "raw": "剧院的英雄戏",
+              "text": "剧院的英雄戏",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_7_AttributesDescription",
+              "raw": "施放共鸣技能<color=Highlight>轰轰</color>时，必定暴击。",
+              "text": "施放共鸣技能轰轰时，必定暴击。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

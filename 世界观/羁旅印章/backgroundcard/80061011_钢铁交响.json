@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "cards",
+      "kind": "羁旅印章",
+      "id": 80061011,
+      "title": "钢铁交响",
+      "source": {
+        "file": "db_personal_card.db",
+        "table": "backgroundcard",
+        "id": 80061011
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "羁旅印章",
+          "source": {
+            "file": "db_personal_card.db",
+            "table": "backgroundcard",
+            "id": 80061011
+          },
+          "fields": {
+            "名称": {
+              "key": "AchievementGroup_1011_Title",
+              "raw": "钢铁交响",
+              "text": "钢铁交响",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "AchievementGroup_1011_TitleDesc",
+              "raw": "钢铁的碰撞！",
+              "text": "钢铁的碰撞！",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "BackgroundCard_80060000_TypeDescription",
+              "raw": "羁旅印章",
+              "text": "羁旅印章",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "BackgroundCard_80070001_BgDescription",
+              "raw": "见证漂泊者旅途的印章，可展示给其他旅者。\n在漂泊者信息中可更换羁旅印章。",
+              "text": "见证漂泊者旅途的印章，可展示给其他旅者。\n在漂泊者信息中可更换羁旅印章。",
+              "status": "ok"
+            },
+            "获取提示": {
+              "key": "BackgroundCard_80061002_Tips",
+              "raw": "达成相应成就获得。",
+              "text": "达成相应成就获得。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 86,
+      "title": "为人的荣光",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 86
+      },
+      "metadata": {
+        "Type": 124
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 86
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_86_Name",
+              "raw": "为人的荣光",
+              "text": "为人的荣光",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_86_Descrtption",
+              "raw": "命运的终点没有为他解围的天降之神，因那齿轮转动伊始，就不属于他自己。但他仍能选择，守护自己最后的荣光。",
+              "text": "命运的终点没有为他解围的天降之神，因那齿轮转动伊始，就不属于他自己。但他仍能选择，守护自己最后的荣光。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 124
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_124_TypeDescription",
+              "raw": "黎那汐塔 第二章 已逝的必将归来",
+              "text": "黎那汐塔 第二章 已逝的必将归来",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

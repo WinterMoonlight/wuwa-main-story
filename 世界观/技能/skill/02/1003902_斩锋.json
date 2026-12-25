@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003902,
+      "title": "斩锋",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003902
+      },
+      "metadata": {
+        "SkillGroupId": 1306
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003902
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003902_SkillName",
+              "raw": "斩锋",
+              "text": "斩锋",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003902_SkillDescribe",
+              "raw": "奥古斯塔挥刀跳劈，造成<color=Thunder>导电伤害</color>。",
+              "text": "奥古斯塔挥刀跳劈，造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003902_SkillResume",
+              "raw": "造成<color=Thunder>导电伤害</color>。",
+              "text": "造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003902_SkillDescribe",
+              "raw": "奥古斯塔挥刀跳劈，造成<color=Thunder>导电伤害</color>。",
+              "text": "奥古斯塔挥刀跳劈，造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

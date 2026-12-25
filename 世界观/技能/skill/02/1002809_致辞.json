@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002809,
+      "title": "致辞",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002809
+      },
+      "metadata": {
+        "SkillGroupId": 1107
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002809
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002809_SkillName",
+              "raw": "致辞",
+              "text": "致辞",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002809_SkillDescribe",
+              "raw": "攻击目标，造成珂莱塔{0}攻击的<color=Ice>冷凝伤害</color>。",
+              "text": "攻击目标，造成珂莱塔{0}攻击的冷凝伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002809_SkillResume",
+              "raw": "造成珂莱塔{0}攻击的<color=Ice>冷凝伤害</color>。",
+              "text": "造成珂莱塔{0}攻击的冷凝伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002809_MultiSkillDescribe",
+              "raw": "攻击目标，造成珂莱塔{0}攻击的<color=Ice>冷凝伤害</color>。",
+              "text": "攻击目标，造成珂莱塔{0}攻击的冷凝伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003305,
+      "title": "无惧苦痛",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003305
+      },
+      "metadata": {
+        "SkillGroupId": 1507
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003305
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003305_SkillName",
+              "raw": "无惧苦痛",
+              "text": "无惧苦痛",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003305_SkillDescribe",
+              "raw": "<color=Highlight><te href=850173>准备架势</te></color>期间，受到伤害降低{0}。",
+              "text": "准备架势期间，受到伤害降低{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003305_SkillResume",
+              "raw": "<color=Highlight>蓄力</color>时，受到伤害降低。",
+              "text": "蓄力时，受到伤害降低。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003305_SkillDescribe",
+              "raw": "<color=Highlight><te href=850173>准备架势</te></color>期间，受到伤害降低{0}。",
+              "text": "准备架势期间，受到伤害降低{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

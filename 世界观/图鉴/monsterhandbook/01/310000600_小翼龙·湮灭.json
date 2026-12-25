@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000600,
+      "title": "小翼龙·湮灭",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000600
+      },
+      "metadata": {
+        "MonsterId": 6000109,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000600
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000600
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000600_Name",
+              "raw": "小翼龙·湮灭",
+              "text": "小翼龙·湮灭",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000600_UndiscoveredDes",
+              "raw": "雏形的拟态翼龙残象，鳞爪间缠绕着诡谲暗流，多以群居的形式活跃于野外。",
+              "text": "雏形的拟态翼龙残象，鳞爪间缠绕着诡谲暗流，多以群居的形式活跃于野外。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000600_DiscoveredDes",
+              "raw": "该敌人<color=Dark>湮灭伤害</color><color=HighlightB>抗性提高</color>。\n雏形的拟态翼龙残象，鳞爪间缠绕着诡谲暗流，多以群居的形式活跃于野外。\n拥有着与身形不相匹配的领地意识，利用吐息与撕咬进行攻击，在将擅闯者驱离前绝不善罢甘休。",
+              "text": "该敌人湮灭伤害抗性提高。\n雏形的拟态翼龙残象，鳞爪间缠绕着诡谲暗流，多以群居的形式活跃于野外。\n拥有着与身形不相匹配的领地意识，利用吐息与撕咬进行攻击，在将擅闯者驱离前绝不善罢甘休。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 347,
+      "title": "变转之理",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 347
+      },
+      "metadata": {
+        "GroupId": 1309,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 347
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_347_NodeName",
+              "raw": "变转之理",
+              "text": "变转之理",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_347_AttributesDescription",
+              "raw": "<color=Highlight>临界共鸣</color>状态期间暴击伤害提升{0}。",
+              "text": "临界共鸣状态期间暴击伤害提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

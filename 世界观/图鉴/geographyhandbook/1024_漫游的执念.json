@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1024,
+      "title": "漫游的执念",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1024
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1024
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1024_Name",
+              "raw": "漫游的执念",
+              "text": "漫游的执念",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1024_Descrtption",
+              "raw": "「它更愿化作漫游寰宇的尘埃。」",
+              "text": "「它更愿化作漫游寰宇的尘埃。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

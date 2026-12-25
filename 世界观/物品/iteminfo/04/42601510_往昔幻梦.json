@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601510,
+      "title": "往昔幻梦",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601510
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601510
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601510_Name",
+              "raw": "往昔幻梦",
+              "text": "往昔幻梦",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601510_AttributesDescription",
+              "raw": "用于露西和丽贝卡突破的材料。",
+              "text": "用于露西和丽贝卡突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601510_BgDescription",
+              "raw": "储存着某人经历的卡带。它记录着昔日的美好，回不去的过往，和一段传奇的落幕。",
+              "text": "储存着某人经历的卡带。它记录着昔日的美好，回不去的过往，和一段传奇的落幕。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601510_ObtainedShowDescription",
+              "raw": "用于露西和丽贝卡突破的材料。",
+              "text": "用于露西和丽贝卡突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

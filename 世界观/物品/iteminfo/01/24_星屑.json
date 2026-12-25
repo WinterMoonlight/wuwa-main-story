@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 24,
+      "title": "星屑",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 24
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 24
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_24_Name",
+              "raw": "星屑",
+              "text": "星屑",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_24_AttributesDescription",
+              "raw": "一种特别的物质，收集一定数量后可以获得奖励。",
+              "text": "一种特别的物质，收集一定数量后可以获得奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_24_BgDescription",
+              "raw": "「群星」的碎屑，早已消逝的闪烁弧光。\n长久的推演和观测中，即便是最微细的碎屑，也写满了索拉里斯的历史。\n“自很久前起，她便独自一人，照顾着历代的星辰。”",
+              "text": "「群星」的碎屑，早已消逝的闪烁弧光。\n长久的推演和观测中，即便是最微细的碎屑，也写满了索拉里斯的历史。\n“自很久前起，她便独自一人，照顾着历代的星辰。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_24_ObtainedShowDescription",
+              "raw": "一种特别的物质，收集一定数量后可以获得奖励。",
+              "text": "一种特别的物质，收集一定数量后可以获得奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

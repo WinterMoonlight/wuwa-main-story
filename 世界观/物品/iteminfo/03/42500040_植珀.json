@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42500040,
+      "title": "植珀",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42500040
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42500040
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42500040_Name",
+              "raw": "植珀",
+              "text": "植珀",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42500040_AttributesDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42500040_BgDescription",
+              "raw": "无音区中死亡的植物融入地表、石块或石壁中所形成的矿物。由于取出的矿物外观上依旧保持了类似木本植物的原生结构而被称为「植珀」，但实际上和琥珀并没有任何关系。",
+              "text": "无音区中死亡的植物融入地表、石块或石壁中所形成的矿物。由于取出的矿物外观上依旧保持了类似木本植物的原生结构而被称为「植珀」，但实际上和琥珀并没有任何关系。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42500040_ObtainedShowDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 46
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_46_Name",
+              "raw": "印造材料",
+              "text": "印造材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

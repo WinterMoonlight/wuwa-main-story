@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42310170,
+      "title": "龙衔珠",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42310170
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310170
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310170_Name",
+              "raw": "龙衔珠",
+              "text": "龙衔珠",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310170_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310170_BgDescription",
+              "raw": "形似宝珠的浆果，色泽鲜红、酸甜多汁，无论是直接食用还是加工制作成酱料都大受欢迎。",
+              "text": "形似宝珠的浆果，色泽鲜红、酸甜多汁，无论是直接食用还是加工制作成酱料都大受欢迎。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310170_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

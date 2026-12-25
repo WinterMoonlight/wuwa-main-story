@@ -1,0 +1,68 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "名词图鉴",
+      "id": 133001003,
+      "title": "黑海岸机器人",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "nounhandbook",
+        "id": 133001003
+      },
+      "metadata": {
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "名词图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nounhandbook",
+            "id": 133001003
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 133001003
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_133001003_Title",
+              "raw": "黑海岸机器人",
+              "text": "黑海岸机器人",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_133001003_Text",
+              "raw": "在黑海岸各处存在的一种特殊终端，构造和性能极限完全不明。\n这些机器人被视为泰缇斯系统的终端机，除了泰缇斯系统的管理员之外，拥有着直接接入泰缇斯系统的权限，在黑海岸成员的日常行动中，作为帮手和工具一般的角色存在。\n据说这些机器人也有着各自不同的思想和性格，甚至有在其基础上发展出来的认知心理学。",
+              "text": "在黑海岸各处存在的一种特殊终端，构造和性能极限完全不明。\n这些机器人被视为泰缇斯系统的终端机，除了泰缇斯系统的管理员之外，拥有着直接接入泰缇斯系统的权限，在黑海岸成员的日常行动中，作为帮手和工具一般的角色存在。\n据说这些机器人也有着各自不同的思想和性格，甚至有在其基础上发展出来的认知心理学。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nountype",
+            "id": 3
+          },
+          "fields": {
+            "分类": {
+              "key": "ChipType_103_TypeDescription",
+              "raw": "黑海岸",
+              "text": "黑海岸",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

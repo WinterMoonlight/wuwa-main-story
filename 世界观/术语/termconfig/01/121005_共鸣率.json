@@ -1,0 +1,49 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 121005,
+      "title": "共鸣率",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 121005
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 121005
+          },
+          "fields": {
+            "名称": {
+              "key": "Term121005_Title",
+              "raw": "共鸣率",
+              "text": "共鸣率",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term121005_Desc",
+              "raw": "<color=Highlight>【共鸣率】</color>上限{0}点。\n施放共鸣技能<color=Highlight>光翼共奏</color>时，获得{1}点<color=Highlight>【共鸣率】</color>。\n施放共鸣解放<color=Highlight>星辉破界而来·过载</color>时，获得{2}点<color=Highlight>【共鸣率】</color>。\n处于<color=Highlight>流光增幅</color>状态，施放共鸣解放<color=Highlight>星辉破界而来·过载</color>时，可额外获得{3}点<color=Highlight>【共鸣率】</color>。",
+              "text": "【共鸣率】上限{0}点。\n施放共鸣技能光翼共奏时，获得{1}点【共鸣率】。\n施放共鸣解放星辉破界而来·过载时，获得{2}点【共鸣率】。\n处于流光增幅状态，施放共鸣解放星辉破界而来·过载时，可额外获得{3}点【共鸣率】。",
+              "status": "ok"
+            }
+          },
+          "term": "共鸣率",
+          "arguments": [
+            "4",
+            "1",
+            "1",
+            "1"
+          ],
+          "rendered": "【共鸣率】上限4点。\n施放共鸣技能光翼共奏时，获得1点【共鸣率】。\n施放共鸣解放星辉破界而来·过载时，获得1点【共鸣率】。\n处于流光增幅状态，施放共鸣解放星辉破界而来·过载时，可额外获得1点【共鸣率】。"
+        }
+      ]
+    }
+  ]
+}

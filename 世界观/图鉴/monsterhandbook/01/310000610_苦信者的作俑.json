@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000610,
+      "title": "苦信者的作俑",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000610
+      },
+      "metadata": {
+        "MonsterId": 6000110,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000610
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000610
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000610_Name",
+              "raw": "苦信者的作俑",
+              "text": "苦信者的作俑",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000610_UndiscoveredDes",
+              "raw": "以珊瑚为骨，海草为肉，愚信为引，它们共塑着黑潮信仰的模因之躯，是残骸拼缀成的弥留之壳。",
+              "text": "以珊瑚为骨，海草为肉，愚信为引，它们共塑着黑潮信仰的模因之躯，是残骸拼缀成的弥留之壳。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000610_DiscoveredDes",
+              "raw": "该敌人<color=Wind>气动伤害</color><color=HighlightB>抗性提高</color>。\n以珊瑚为骨，海草为肉，愚信为引，它们共塑着黑潮信仰的模因之躯。\n它们是虔信者，是被遗忘的作俑，是残骸拼缀成的弥留之壳。无人能解的低语与吟诵在空洞的躯壳内回荡，它们虔诚地巡游，不知疲倦，只为乞得黑潮的垂怜与接引。",
+              "text": "该敌人气动伤害抗性提高。\n以珊瑚为骨，海草为肉，愚信为引，它们共塑着黑潮信仰的模因之躯。\n它们是虔信者，是被遗忘的作俑，是残骸拼缀成的弥留之壳。无人能解的低语与吟诵在空洞的躯壳内回荡，它们虔诚地巡游，不知疲倦，只为乞得黑潮的垂怜与接引。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

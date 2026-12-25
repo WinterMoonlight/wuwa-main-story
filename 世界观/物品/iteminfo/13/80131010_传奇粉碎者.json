@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131010,
+      "title": "传奇粉碎者",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131010
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131010
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_3.4YaDang",
+              "raw": "传奇粉碎者",
+              "text": "传奇粉碎者",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetSourcebriefDesc_3.4YaDang",
+              "raw": "在「夜都漫游」中，通关「梦魇亚当·重锤」 难度5",
+              "text": "在「夜都漫游」中，通关「梦魇亚当·重锤」 难度5",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_3.4YaDang",
+              "raw": "无名小卒还是名扬天下？真正的传奇，永不消逝！",
+              "text": "无名小卒还是名扬天下？真正的传奇，永不消逝！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourceDesc_3.4YaDang",
+              "raw": "在「夜都漫游」中，通关「梦魇亚当·重锤」 难度5",
+              "text": "在「夜都漫游」中，通关「梦魇亚当·重锤」 难度5",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

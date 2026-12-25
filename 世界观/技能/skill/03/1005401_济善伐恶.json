@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005401,
+      "title": "济善伐恶",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005401
+      },
+      "metadata": {
+        "SkillGroupId": 1610
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005401
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006001_SkillName",
+              "raw": "济善伐恶",
+              "text": "济善伐恶",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006001_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·苍剑式</color></size>\n连续短按或按住<color=Highlight>普攻</color>，进行最多4段的连续攻击，造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。<color=Highlight>普攻·苍剑式</color>造成伤害时，若<color=Highlight>【<te href=161001>流响</te>】</color>未耗尽，共鸣效率提升{0}。\n<color=Highlight>普攻·苍剑式</color>第4段造成伤害时，会为目标附加1层<color=Highlight>【<te href=850012>虚湮效应</te>】</color>。\n<size=10></size>\n<size=40><color=Title>普攻·羽剑式</color></size>\n连续短按或按住<color=Highlight>普攻</color>，进行最多4段的连续攻击，造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。<color=Highlight>普攻·羽剑式</color>造成伤害时，若<color=Highlight>【<te href=161001>流响</te>】</color>未耗尽，共鸣效率提升{1}。\n<color=Highlight>普攻·羽剑式</color>第4段造成伤害时，会为目标附加1层<color=Highlight>【<te href=850012>虚湮效应</te>】</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·苍剑式</color></size>\n消耗耐力进行空中下落攻击，造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·苍剑式</color>第2段。\n<size=10></size>\n<size=40><color=Title>空中攻击·羽剑式</color></size>\n消耗耐力进行空中下落攻击，造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·羽剑式</color>第2段。\n<size=10></size>\n<size=40><color=Title>闪避反击·苍剑式</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，攻击目标造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·苍剑式</color>第3段。\n施放<color=Highlight>闪避反击·苍剑式</color>时，视为<color=Highlight>普攻·苍剑式</color>第2段连段。\n<size=10></size>\n<size=40><color=Title>闪避反击·羽剑式</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，攻击目标造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·羽剑式</color>第3段。\n施放<color=Highlight>闪避反击·羽剑式</color>时，视为<color=Highlight>普攻·羽剑式</color>第2段连段。",
+              "text": "普攻·苍剑式\n连续短按或按住普攻，进行最多4段的连续攻击，造成湮灭伤害，并消耗【流响】。普攻·苍剑式造成伤害时，若【流响】未耗尽，共鸣效率提升{0}。\n普攻·苍剑式第4段造成伤害时，会为目标附加1层【虚湮效应】。\n\n普攻·羽剑式\n连续短按或按住普攻，进行最多4段的连续攻击，造成湮灭伤害，并消耗【流响】。普攻·羽剑式造成伤害时，若【流响】未耗尽，共鸣效率提升{1}。\n普攻·羽剑式第4段造成伤害时，会为目标附加1层【虚湮效应】。\n\n空中攻击·苍剑式\n消耗耐力进行空中下落攻击，造成湮灭伤害，并消耗【流响】。\n施放该技能后在一定时间内短按普攻，将会施放普攻·苍剑式第2段。\n\n空中攻击·羽剑式\n消耗耐力进行空中下落攻击，造成湮灭伤害，并消耗【流响】。\n施放该技能后在一定时间内短按普攻，将会施放普攻·羽剑式第2段。\n\n闪避反击·苍剑式\n成功闪避后一定时间内短按普攻，攻击目标造成湮灭伤害，并消耗【流响】。\n施放该技能后在一定时间内短按普攻，将会施放普攻·苍剑式第3段。\n施放闪避反击·苍剑式时，视为普攻·苍剑式第2段连段。\n\n闪避反击·羽剑式\n成功闪避后一定时间内短按普攻，攻击目标造成湮灭伤害，并消耗【流响】。\n施放该技能后在一定时间内短按普攻，将会施放普攻·羽剑式第3段。\n施放闪避反击·羽剑式时，视为普攻·羽剑式第2段连段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006001_SkillResume",
+              "raw": "<size=40><color=Title>普攻·苍剑式</color></size>\n造成<color=Dark>湮灭伤害</color>，对目标附加<color=Highlight>【虚湮效应】</color>。\n<size=10></size>\n<size=40><color=Title>普攻·羽剑式</color></size>\n造成<color=Dark>湮灭伤害</color>，对目标附加<color=Highlight>【虚湮效应】</color>。",
+              "text": "普攻·苍剑式\n造成湮灭伤害，对目标附加【虚湮效应】。\n\n普攻·羽剑式\n造成湮灭伤害，对目标附加【虚湮效应】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006001_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·苍剑式</color></size>\n连续短按或按住<color=Highlight>普攻</color>，进行最多4段的连续攻击，造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。<color=Highlight>普攻·苍剑式</color>造成伤害时，若<color=Highlight>【<te href=161001>流响</te>】</color>未耗尽，共鸣效率提升{0}。\n<color=Highlight>普攻·苍剑式</color>第4段造成伤害时，会为目标附加1层<color=Highlight>【<te href=850012>虚湮效应</te>】</color>。\n<size=10></size>\n<size=40><color=Title>普攻·羽剑式</color></size>\n连续短按或按住<color=Highlight>普攻</color>，进行最多4段的连续攻击，造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。<color=Highlight>普攻·羽剑式</color>造成伤害时，若<color=Highlight>【<te href=161001>流响</te>】</color>未耗尽，共鸣效率提升{1}。\n<color=Highlight>普攻·羽剑式</color>第4段造成伤害时，会为目标附加1层<color=Highlight>【<te href=850012>虚湮效应</te>】</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·苍剑式</color></size>\n消耗耐力进行空中下落攻击，造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·苍剑式</color>第2段。\n<size=10></size>\n<size=40><color=Title>空中攻击·羽剑式</color></size>\n消耗耐力进行空中下落攻击，造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·羽剑式</color>第2段。\n<size=10></size>\n<size=40><color=Title>闪避反击·苍剑式</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，攻击目标造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·苍剑式</color>第3段。\n施放<color=Highlight>闪避反击·苍剑式</color>时，视为<color=Highlight>普攻·苍剑式</color>第2段连段。\n<size=10></size>\n<size=40><color=Title>闪避反击·羽剑式</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，攻击目标造成<color=Dark>湮灭伤害</color>，并消耗<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·羽剑式</color>第3段。\n施放<color=Highlight>闪避反击·羽剑式</color>时，视为<color=Highlight>普攻·羽剑式</color>第2段连段。",
+              "text": "普攻·苍剑式\n连续短按或按住普攻，进行最多4段的连续攻击，造成湮灭伤害，并消耗【流响】。普攻·苍剑式造成伤害时，若【流响】未耗尽，共鸣效率提升{0}。\n普攻·苍剑式第4段造成伤害时，会为目标附加1层【虚湮效应】。\n\n普攻·羽剑式\n连续短按或按住普攻，进行最多4段的连续攻击，造成湮灭伤害，并消耗【流响】。普攻·羽剑式造成伤害时，若【流响】未耗尽，共鸣效率提升{1}。\n普攻·羽剑式第4段造成伤害时，会为目标附加1层【虚湮效应】。\n\n空中攻击·苍剑式\n消耗耐力进行空中下落攻击，造成湮灭伤害，并消耗【流响】。\n施放该技能后在一定时间内短按普攻，将会施放普攻·苍剑式第2段。\n\n空中攻击·羽剑式\n消耗耐力进行空中下落攻击，造成湮灭伤害，并消耗【流响】。\n施放该技能后在一定时间内短按普攻，将会施放普攻·羽剑式第2段。\n\n闪避反击·苍剑式\n成功闪避后一定时间内短按普攻，攻击目标造成湮灭伤害，并消耗【流响】。\n施放该技能后在一定时间内短按普攻，将会施放普攻·苍剑式第3段。\n施放闪避反击·苍剑式时，视为普攻·苍剑式第2段连段。\n\n闪避反击·羽剑式\n成功闪避后一定时间内短按普攻，攻击目标造成湮灭伤害，并消耗【流响】。\n施放该技能后在一定时间内短按普攻，将会施放普攻·羽剑式第3段。\n施放闪避反击·羽剑式时，视为普攻·羽剑式第2段连段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

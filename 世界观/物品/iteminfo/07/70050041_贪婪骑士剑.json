@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050041,
+      "title": "贪婪骑士剑",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050041
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050041
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050041_Name",
+              "raw": "贪婪骑士剑",
+              "text": "贪婪骑士剑",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050041_AttributesDescription",
+              "raw": "寄宿慷慨执念的骑士佩剑，需要放进正确的剑槽将其封印。",
+              "text": "寄宿慷慨执念的骑士佩剑，需要放进正确的剑槽将其封印。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050041_BgDescription",
+              "raw": "每个贪婪的人都在抱怨世界不够慷慨。",
+              "text": "每个贪婪的人都在抱怨世界不够慷慨。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050041_ObtainedShowDescription",
+              "raw": "寄宿慷慨执念的骑士佩剑，需要放进正确的剑槽将其封印。",
+              "text": "寄宿慷慨执念的骑士佩剑，需要放进正确的剑槽将其封印。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

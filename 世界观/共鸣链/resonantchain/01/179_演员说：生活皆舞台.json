@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 179,
+      "title": "演员说：生活皆舞台",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 179
+      },
+      "metadata": {
+        "GroupId": 1206,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 179
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_179_NodeName",
+              "raw": "演员说：生活皆舞台",
+              "text": "演员说：生活皆舞台",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_179_AttributesDescription",
+              "raw": "造成普攻伤害时，<color=Highlight>普攻伤害加成</color>提升{0}，持续{1}秒。",
+              "text": "造成普攻伤害时，普攻伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

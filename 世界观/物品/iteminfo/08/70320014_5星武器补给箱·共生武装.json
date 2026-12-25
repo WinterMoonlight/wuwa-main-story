@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70320014,
+      "title": "5星武器补给箱·共生武装",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70320014
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70320014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70320012_Name",
+              "raw": "5星武器补给箱·共生武装",
+              "text": "5星武器补给箱·共生武装",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70320012_AttributesDescription",
+              "raw": "使用后，可从<color=#ffd12f>镭射切变、源能机锋、相位涟漪、脉冲协臂、玻色星仪</color>中任选其一获得。",
+              "text": "使用后，可从镭射切变、源能机锋、相位涟漪、脉冲协臂、玻色星仪中任选其一获得。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70320012_BgDescription",
+              "raw": "深空联合定制的武装补给箱，其中装载着每个学生和研究员都梦想拥有的共生武装系列装备。",
+              "text": "深空联合定制的武装补给箱，其中装载着每个学生和研究员都梦想拥有的共生武装系列装备。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70320012_ObtainedShowDescription",
+              "raw": "使用后，可自选获得一把共生武装系列武器。",
+              "text": "使用后，可自选获得一把共生武装系列武器。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 60
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_60_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

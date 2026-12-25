@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 5,
+      "title": "结晶波片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 5
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 5
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_5_Name",
+              "raw": "结晶波片",
+              "text": "结晶波片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_5_AttributesDescription",
+              "raw": "结晶波片会随时间恢复，且存在存储上限，当达到或超出上限时将不再随时间恢复。\n可消耗星声换取结晶波片。",
+              "text": "结晶波片会随时间恢复，且存在存储上限，当达到或超出上限时将不再随时间恢复。\n可消耗星声换取结晶波片。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_5_BgDescription",
+              "raw": "反映共鸣者当前状态的数据值。共鸣者进行活动时会令结晶波片降低，降低至一定程度后将出现无法进行特殊行动的情况。",
+              "text": "反映共鸣者当前状态的数据值。共鸣者进行活动时会令结晶波片降低，降低至一定程度后将出现无法进行特殊行动的情况。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

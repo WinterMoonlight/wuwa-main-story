@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70290007,
+      "title": "新日之下的合影",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70290007
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70290007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70290007_Name",
+              "raw": "新日之下的合影",
+              "text": "新日之下的合影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70290007_AttributesDescription",
+              "raw": "你与琳奈、莫宁在新日之下的三人合影。",
+              "text": "你与琳奈、莫宁在新日之下的三人合影。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70290007_BgDescription",
+              "raw": "你与琳奈、莫宁在新日之下的三人合影。「赫利俄斯」的光辉之下，更为广阔的未来正在眼前展开。\n\n“敬自由，敬文明，敬新生！”",
+              "text": "你与琳奈、莫宁在新日之下的三人合影。「赫利俄斯」的光辉之下，更为广阔的未来正在眼前展开。\n\n“敬自由，敬文明，敬新生！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70290007_ObtainedShowDescription",
+              "raw": "你与琳奈、莫宁在新日之下的三人合影。",
+              "text": "你与琳奈、莫宁在新日之下的三人合影。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

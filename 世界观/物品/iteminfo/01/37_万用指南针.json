@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 37,
+      "title": "万用指南针",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 37
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 37
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_37_Name",
+              "raw": "万用指南针",
+              "text": "万用指南针",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_37_AttributesDescription",
+              "raw": "神秘的指南针，用于解锁核心捕捞能力。",
+              "text": "神秘的指南针，用于解锁核心捕捞能力。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_37_BgDescription",
+              "raw": "指针乱转飘忽不定的指南针能用来干什么？指的到底是哪儿？",
+              "text": "指针乱转飘忽不定的指南针能用来干什么？指的到底是哪儿？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_37_ObtainedShowDescription",
+              "raw": "神秘的指南针，用于解锁核心捕捞能力。",
+              "text": "神秘的指南针，用于解锁核心捕捞能力。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

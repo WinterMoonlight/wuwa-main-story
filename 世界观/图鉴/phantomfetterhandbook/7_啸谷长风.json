@@ -1,0 +1,62 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "合鸣图鉴",
+      "id": 7,
+      "title": "啸谷长风",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomfetterhandbook",
+        "id": 7
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "合鸣图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomfetterhandbook",
+            "id": 7
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomfetter",
+            "id": 7
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomFetter_4_Name",
+              "raw": "啸谷长风",
+              "text": "啸谷长风",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PhantomFetter_7_EffectDefineDescription",
+              "raw": "让人心中涌上悲痛的哀切和鸣，属于孤独的失偶者。当呼唤始终得不到回应，曾经高飞天空的翅膀也只能坠落地面。",
+              "text": "让人心中涌上悲痛的哀切和鸣，属于孤独的失偶者。当呼唤始终得不到回应，曾经高飞天空的翅膀也只能坠落地面。",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "PhantomFetter_7_EffectDescription",
+              "raw": "气动伤害提升10%",
+              "text": "气动伤害提升10%",
+              "status": "ok"
+            },
+            "效果简述": {
+              "key": "PhantomFetter_7_SimplyEffectDesc",
+              "raw": "气动伤害提升",
+              "text": "气动伤害提升",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

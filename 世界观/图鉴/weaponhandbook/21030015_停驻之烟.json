@@ -1,0 +1,74 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "武器图鉴",
+      "id": 21030015,
+      "title": "停驻之烟",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "weaponhandbook",
+        "id": 21030015
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "武器图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "weaponhandbook",
+            "id": 21030015
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21030015
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21030015_WeaponName",
+              "raw": "停驻之烟",
+              "text": "停驻之烟",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21030015_BgDescription",
+              "raw": "抓住它——在凄清的枪身之中，仿佛能抓住那宛若静止的万里湖烟，瞬间冻结的冰砾停于指缝。握住这佩枪的扳机，让喷吐出的浓厚湖烟，蔓延在战场的每一个角落。",
+              "text": "抓住它——在凄清的枪身之中，仿佛能抓住那宛若静止的万里湖烟，瞬间冻结的冰砾停于指缝。握住这佩枪的扳机，让喷吐出的浓厚湖烟，蔓延在战场的每一个角落。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21030015_AttributesDescription",
+              "raw": "抓住它——在凄清的枪身之中，仿佛能抓住那宛若静止的万里湖烟，瞬间冻结的冰砾停于指缝。握住这佩枪的扳机，让喷吐出的浓厚湖烟，蔓延在战场的每一个角落。",
+              "text": "抓住它——在凄清的枪身之中，仿佛能抓住那宛若静止的万里湖烟，瞬间冻结的冰砾停于指缝。握住这佩枪的扳机，让喷吐出的浓厚湖烟，蔓延在战场的每一个角落。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21030015_ObtainedShowDescription",
+              "raw": "抓住它——在凄清的枪身之中，仿佛能抓住那宛若静止的万里湖烟，瞬间冻结的冰砾停于指缝。握住这佩枪的扳机，让喷吐出的浓厚湖烟，蔓延在战场的每一个角落。",
+              "text": "抓住它——在凄清的枪身之中，仿佛能抓住那宛若静止的万里湖烟，瞬间冻结的冰砾停于指缝。握住这佩枪的扳机，让喷吐出的浓厚湖烟，蔓延在战场的每一个角落。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21030015_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21030015_Desc",
+              "raw": "共鸣效率提升{0}。施放延奏技能后，入场角色攻击提升{1}，可叠加{2}层，持续{3}秒。",
+              "text": "共鸣效率提升{0}。施放延奏技能后，入场角色攻击提升{1}，可叠加{2}层，持续{3}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21020096,
+      "title": "天之苍苍",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21020096
+      },
+      "metadata": {
+        "ItemId": 21020096,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21020096
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21020096_WeaponName",
+              "raw": "天之苍苍",
+              "text": "天之苍苍",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21020096_BgDescription",
+              "raw": "流风铸刃，苍天为鞘，剑锋既出，万籁俱寂。\n永不褪色的那抹青蓝，是她的决意、誓言与理想。",
+              "text": "流风铸刃，苍天为鞘，剑锋既出，万籁俱寂。\n永不褪色的那抹青蓝，是她的决意、誓言与理想。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21020096_AttributesDescription",
+              "raw": "流风铸刃，苍天为鞘，剑锋既出，万籁俱寂。\n永不褪色的那抹青蓝，是她的决意、誓言与理想。",
+              "text": "流风铸刃，苍天为鞘，剑锋既出，万籁俱寂。\n永不褪色的那抹青蓝，是她的决意、誓言与理想。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21020096_ObtainedShowDescription",
+              "raw": "流风铸刃，苍天为鞘，剑锋既出，万籁俱寂。\n永不褪色的那抹青蓝，是她的决意、誓言与理想。",
+              "text": "流风铸刃，苍天为鞘，剑锋既出，万籁俱寂。\n永不褪色的那抹青蓝，是她的决意、誓言与理想。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21020096_TypeDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "效果": {
+              "key": "WeaponConf_21020096_Desc",
+              "raw": "全属性伤害加成提升{0}。附加虚湮效应后，重击伤害加深{1}，重击伤害无视目标{2}防御，持续{3}秒。",
+              "text": "全属性伤害加成提升{0}。附加虚湮效应后，重击伤害加深{1}，重击伤害无视目标{2}防御，持续{3}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 676
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020096_Name",
+              "raw": "千仞无枝",
+              "text": "千仞无枝",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "36%",
+            "12%",
+            "8"
+          ],
+          "rendered": "全属性伤害加成提升12%。附加虚湮效应后，重击伤害加深36%，重击伤害无视目标12%防御，持续8秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 677
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020096_Name",
+              "raw": "千仞无枝",
+              "text": "千仞无枝",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "45%",
+            "15%",
+            "8"
+          ],
+          "rendered": "全属性伤害加成提升15%。附加虚湮效应后，重击伤害加深45%，重击伤害无视目标15%防御，持续8秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 678
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020096_Name",
+              "raw": "千仞无枝",
+              "text": "千仞无枝",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "54%",
+            "18%",
+            "8"
+          ],
+          "rendered": "全属性伤害加成提升18%。附加虚湮效应后，重击伤害加深54%，重击伤害无视目标18%防御，持续8秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 679
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020096_Name",
+              "raw": "千仞无枝",
+              "text": "千仞无枝",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "63%",
+            "21%",
+            "8"
+          ],
+          "rendered": "全属性伤害加成提升21%。附加虚湮效应后，重击伤害加深63%，重击伤害无视目标21%防御，持续8秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 680
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020096_Name",
+              "raw": "千仞无枝",
+              "text": "千仞无枝",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "72%",
+            "24%",
+            "8"
+          ],
+          "rendered": "全属性伤害加成提升24%。附加虚湮效应后，重击伤害加深72%，重击伤害无视目标24%防御，持续8秒。"
+        }
+      ]
+    }
+  ]
+}

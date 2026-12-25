@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 101012,
+      "title": "夜行的焰光",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 101012
+      },
+      "metadata": {
+        "Type": 10600
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 101012
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_101012_Name",
+              "raw": "夜行的焰光",
+              "text": "夜行的焰光",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_101012_Descrtption",
+              "raw": "赞妮",
+              "text": "赞妮",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10600
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10016_TypeDescription",
+              "raw": "黎那汐塔",
+              "text": "黎那汐塔",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

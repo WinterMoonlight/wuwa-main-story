@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 89500001,
+      "title": "经验磁片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 89500001
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 89500001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_89500001_Name",
+              "raw": "经验磁片",
+              "text": "经验磁片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_89500001_AttributesDescription",
+              "raw": "记录着航行数据与战斗回路的小磁片，可用于提升人格弹珠的经验。",
+              "text": "记录着航行数据与战斗回路的小磁片，可用于提升人格弹珠的经验。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_89500001_BgDescription",
+              "raw": "小小的磁片，对弹珠们而言却有着大大的吸引力。“为了航行到更远的地方——！”",
+              "text": "小小的磁片，对弹珠们而言却有着大大的吸引力。“为了航行到更远的地方——！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_89500001_ObtainedShowDescription",
+              "raw": "记录着航行数据与战斗回路的小磁片，可用于提升人格弹珠的经验。",
+              "text": "记录着航行数据与战斗回路的小磁片，可用于提升人格弹珠的经验。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

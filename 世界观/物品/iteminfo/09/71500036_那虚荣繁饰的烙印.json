@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500036,
+      "title": "那虚荣繁饰的烙印",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500036
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500036
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500036_Name",
+              "raw": "那虚荣繁饰的烙印",
+              "text": "那虚荣繁饰的烙印",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500036_AttributesDescription",
+              "raw": "队伍中的角色处于空中时，伤害加深80%\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "队伍中的角色处于空中时，伤害加深80%\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500036_BgDescription",
+              "raw": "“人们应该回归过去的生活，并停留在那里，拒绝一切傲慢的所谓变革。昨天永远比今天更好，今天永远比明天更好。唯有如此，我们才不会对陌生之物感到恐惧，亦不会迷惘。”",
+              "text": "“人们应该回归过去的生活，并停留在那里，拒绝一切傲慢的所谓变革。昨天永远比今天更好，今天永远比明天更好。唯有如此，我们才不会对陌生之物感到恐惧，亦不会迷惘。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500036_ObtainedShowDescription",
+              "raw": "队伍中的角色处于空中时，伤害加深80%",
+              "text": "队伍中的角色处于空中时，伤害加深80%",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

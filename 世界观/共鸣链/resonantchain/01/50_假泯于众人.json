@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 50,
+      "title": "假泯于众人",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 50
+      },
+      "metadata": {
+        "GroupId": 1601,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 50
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_50_NodeName",
+              "raw": "假泯于众人",
+              "text": "假泯于众人",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_50_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>不动如山</color>的暴击提升{0}，暴击伤害提升{1}。",
+              "text": "共鸣解放不动如山的暴击提升{0}，暴击伤害提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

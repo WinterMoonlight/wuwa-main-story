@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000204,
+      "title": "寰宇开拓物资箱Ⅱ",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000204
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000204
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000204_Name",
+              "raw": "寰宇开拓物资箱Ⅱ",
+              "text": "寰宇开拓物资箱Ⅱ",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000204_AttributesDescription",
+              "raw": "开启后可以自选获得一把<color=Rare4>恒金烙印系列武器</color>或<color=Rare4>逐猎之咆系列武器</color>或<color=Rare5>特级调谐器*200</color>奖励。",
+              "text": "开启后可以自选获得一把恒金烙印系列武器或逐猎之咆系列武器或特级调谐器*200奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000164_BgDescription",
+              "raw": "先行公约为自身探险者挑选的强力武器已置入其中。",
+              "text": "先行公约为自身探险者挑选的强力武器已置入其中。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000043_ObtainedShowDescription",
+              "raw": "联觉等级达到要求后可领取的特供补给包。",
+              "text": "联觉等级达到要求后可领取的特供补给包。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

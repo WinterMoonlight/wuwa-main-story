@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000103,
+      "title": "朔风旋涌",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000103
+      },
+      "metadata": {
+        "SkillGroupId": 1402
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000103
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000103_SkillName",
+              "raw": "朔风旋涌",
+              "text": "朔风旋涌",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000103_SkillDescribe",
+              "raw": "挥刃制造旋风，将周围的目标牵引至旋风中心，造成<color=Wind>气动伤害</color>。",
+              "text": "挥刃制造旋风，将周围的目标牵引至旋风中心，造成气动伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000103_SkillResume",
+              "raw": "牵引目标，造成<color=Wind>气动伤害</color>。",
+              "text": "牵引目标，造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000103_SkillDescribe",
+              "raw": "挥刃制造旋风，将周围的目标牵引至旋风中心，造成<color=Wind>气动伤害</color>。",
+              "text": "挥刃制造旋风，将周围的目标牵引至旋风中心，造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

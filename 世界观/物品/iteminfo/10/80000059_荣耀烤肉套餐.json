@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000059,
+      "title": "荣耀烤肉套餐",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000059
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000059
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000059_Name",
+              "raw": "荣耀烤肉套餐",
+              "text": "荣耀烤肉套餐",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000059_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者50%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者50%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000059_BgDescription",
+              "raw": "烤肉串、禽肉腿，再加几个豪华烤肉卷，一份荣耀烤肉套餐就做好了！\n来，角斗的英雄，赛场的明星，吃下这份「荣耀」，让我们在顶峰相见吧！",
+              "text": "烤肉串、禽肉腿，再加几个豪华烤肉卷，一份荣耀烤肉套餐就做好了！\n来，角斗的英雄，赛场的明星，吃下这份「荣耀」，让我们在顶峰相见吧！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000059_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者50%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者50%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

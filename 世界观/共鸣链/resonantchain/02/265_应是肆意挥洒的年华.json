@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 265,
+      "title": "应是肆意挥洒的年华",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 265
+      },
+      "metadata": {
+        "GroupId": 1509,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 265
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_265_NodeName",
+              "raw": "应是肆意挥洒的年华",
+              "text": "应是肆意挥洒的年华",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_265_AttributesDescription",
+              "raw": "<color=Highlight>普攻·幻光折跃</color>的伤害倍率提升{0}。\n<color=Highlight><te href=150904>颜料</te></color>的持续时间提升{1}，每{2}秒将处于<color=Highlight><te href=150904>颜料</te></color>范围内的敌人向<color=Highlight><te href=150904>颜料</te></color>中心进行一次<color=Highlight>牵引</color>。\n施放<color=Highlight>普攻·幻光折跃</color>和<color=Highlight>普攻·视觉冲击</color>期间免疫打断。\n<color=Highlight><te href=150901>「光学取样」阶段</te></color>期间，处于非战斗状态大于{3}秒时，回复{4}点<color=Highlight>【<te href=150905>溢彩</te>】</color>，每{3}秒触发一次。",
+              "text": "普攻·幻光折跃的伤害倍率提升{0}。\n颜料的持续时间提升{1}，每{2}秒将处于颜料范围内的敌人向颜料中心进行一次牵引。\n施放普攻·幻光折跃和普攻·视觉冲击期间免疫打断。\n「光学取样」阶段期间，处于非战斗状态大于{3}秒时，回复{4}点【溢彩】，每{3}秒触发一次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

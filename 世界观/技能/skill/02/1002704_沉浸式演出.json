@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002704,
+      "title": "沉浸式演出",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002704
+      },
+      "metadata": {
+        "SkillGroupId": 1606
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002704
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002704_SkillName",
+              "raw": "沉浸式演出",
+              "text": "沉浸式演出",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002704_SkillDescribe",
+              "raw": "施放共鸣技能或重击时，洛可可攻击提升{0}，持续{1}秒。",
+              "text": "施放共鸣技能或重击时，洛可可攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002704_SkillResume",
+              "raw": "施放共鸣技能或重击时，洛可可攻击提升{0}，持续{1}秒。",
+              "text": "施放共鸣技能或重击时，洛可可攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002704_SkillDescribe",
+              "raw": "施放共鸣技能或重击时，洛可可攻击提升{0}，持续{1}秒。",
+              "text": "施放共鸣技能或重击时，洛可可攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

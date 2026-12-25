@@ -1,0 +1,74 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "武器图鉴",
+      "id": 21030012,
+      "title": "原初佩枪·穿林",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "weaponhandbook",
+        "id": 21030012
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "武器图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "weaponhandbook",
+            "id": 21030012
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21030012
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21030012_WeaponName",
+              "raw": "原初佩枪·穿林",
+              "text": "原初佩枪·穿林",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21030012_BgDescription",
+              "raw": "专为新手共鸣者特制的佩枪，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "text": "专为新手共鸣者特制的佩枪，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21030012_AttributesDescription",
+              "raw": "专为新手共鸣者特制的佩枪，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "text": "专为新手共鸣者特制的佩枪，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21030012_ObtainedShowDescription",
+              "raw": "专为新手共鸣者特制的佩枪，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "text": "专为新手共鸣者特制的佩枪，低调朴实的外表下，蕴含着不容小觑的战斗力。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21030012_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21030012_Desc",
+              "raw": "攻击提升{0}。",
+              "text": "攻击提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

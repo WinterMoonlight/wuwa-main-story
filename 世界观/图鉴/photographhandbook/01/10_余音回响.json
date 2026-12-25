@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 10,
+      "title": "余音回响",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 10
+      },
+      "metadata": {
+        "Type": 100
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 10
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_10_Name",
+              "raw": "余音回响",
+              "text": "余音回响",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_10_Descrtption",
+              "raw": "群星尽处，一个世界的祝福。",
+              "text": "群星尽处，一个世界的祝福。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 100
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_100_TypeDescription",
+              "raw": "序幕 万象新声",
+              "text": "序幕 万象新声",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000058,
+      "title": "踏光兽",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000058
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000058
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000582
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000210_Name",
+              "raw": "踏光兽",
+              "text": "踏光兽",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200052
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 200052
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200052_DescriptionEx",
+              "raw": "使用声骸技能，幻形为踏光兽，向前进行一段扑击，造成{0}的衍射伤害。命中目标时生成{1}个「遗光」，「遗光」爆炸时造成{2}的衍射伤害。\n长按声骸技能，持续幻形，向前飞跃后空中漫步一段距离。\n技能冷却：{3}秒",
+              "text": "使用声骸技能，幻形为踏光兽，向前进行一段扑击，造成{0}的衍射伤害。命中目标时生成{1}个「遗光」，「遗光」爆炸时造成{2}的衍射伤害。\n长按声骸技能，持续幻形，向前飞跃后空中漫步一段距离。\n技能冷却：{3}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200052_SimplyDescription",
+              "raw": "幻形为踏光兽向前扑击，造成衍射伤害。\n长按持续幻形，向前飞跃。",
+              "text": "幻形为踏光兽向前扑击，造成衍射伤害。\n长按持续幻形，向前飞跃。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

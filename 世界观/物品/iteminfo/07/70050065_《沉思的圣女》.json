@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050065,
+      "title": "《沉思的圣女》",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050065
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050065
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050065_Name",
+              "raw": "《沉思的圣女》",
+              "text": "《沉思的圣女》",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050065_AttributesDescription",
+              "raw": "在阿维纽林遗址发现的完整的圣女画像，可放大查看。",
+              "text": "在阿维纽林遗址发现的完整的圣女画像，可放大查看。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050065_BgDescription",
+              "raw": "画作上刻画着昔日圣女在神学院里凝神沉思的场景，即使时光流逝，这份圣洁也未曾改变。",
+              "text": "画作上刻画着昔日圣女在神学院里凝神沉思的场景，即使时光流逝，这份圣洁也未曾改变。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050065_ObtainedShowDescription",
+              "raw": "仿佛未曾受到岁月侵蚀的圣女画像。",
+              "text": "仿佛未曾受到岁月侵蚀的圣女画像。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 70050065
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_70050065_Title",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "正文": {
+              "key": "InfoDisplay_70050065_Text",
+              "raw": "这幅画像完成于圣女加冕前月，曾在阿维纽林内部引起过诸多讨论。画上的圣女究竟在沉思什么？有人说她想起了过去的一些趣事，有人说她正在思索信仰更深层的命题，还有人说她在思考拉古那乃至整个黎那汐塔的未来……\n\n真正的答案，或许只有询问本人才能知晓了。",
+              "text": "这幅画像完成于圣女加冕前月，曾在阿维纽林内部引起过诸多讨论。画上的圣女究竟在沉思什么？有人说她想起了过去的一些趣事，有人说她正在思索信仰更深层的命题，还有人说她在思考拉古那乃至整个黎那汐塔的未来……\n\n真正的答案，或许只有询问本人才能知晓了。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

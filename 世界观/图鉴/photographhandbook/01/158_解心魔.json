@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 158,
+      "title": "解心魔",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 158
+      },
+      "metadata": {
+        "Type": 143
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 158
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_158_Name",
+              "raw": "解心魔",
+              "text": "解心魔",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_158_Descrtption",
+              "raw": "自此，清宵仍是清宵。",
+              "text": "自此，清宵仍是清宵。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 143
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_143_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 烟云幽远心剑鸣",
+              "text": "梦州·玄方地界 第四章 烟云幽远心剑鸣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

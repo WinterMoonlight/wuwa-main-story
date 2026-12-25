@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "动物图鉴",
+      "id": 9,
+      "title": "白雪",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "animalhandbook",
+        "id": 9
+      },
+      "metadata": {
+        "MeshId": 390200
+      },
+      "sections": [
+        {
+          "label": "动物图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "animalhandbook",
+            "id": 9
+          },
+          "fields": {
+            "名称": {
+              "key": "AnimalHandBook_9_Name",
+              "raw": "白雪",
+              "text": "白雪",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "AnimalHandBook_9_TypeDescrtption",
+              "raw": "兽类",
+              "text": "兽类",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "AnimalHandBook_9_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "AnimalHandBook_9_Descrtption",
+              "raw": "白雪是全世界家庭中最常见的宠物之一，属于猫科。头圆面短，通体雪白，毛发短而光亮滑润。活泼好动，需要较大的活动空间，大多出现在城镇中的空旷地带。",
+              "text": "白雪是全世界家庭中最常见的宠物之一，属于猫科。头圆面短，通体雪白，毛发短而光亮滑润。活泼好动，需要较大的活动空间，大多出现在城镇中的空旷地带。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

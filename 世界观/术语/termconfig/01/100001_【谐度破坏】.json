@@ -1,0 +1,42 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 100001,
+      "title": "【谐度破坏】",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 100001
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 100001
+          },
+          "fields": {
+            "名称": {
+              "key": "Term100001_Title",
+              "raw": "【谐度破坏】",
+              "text": "【谐度破坏】",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term100001_Desc",
+              "raw": "目标<color=Highlight>【偏谐值】</color>满时，将进入<color=Highlight>失谐</color>状态：\n队伍中登场角色可对其施放<color=Highlight>【谐度破坏技】</color>造成伤害，随后目标退出<color=Highlight>失谐</color>状态。\n若目标为轻波级，队伍中的角色部分技能命中目标时将直接造成一次<color=Highlight>谐度破坏伤害</color>，随后目标退出<color=Highlight>失谐</color>状态。",
+              "text": "目标【偏谐值】满时，将进入失谐状态：\n队伍中登场角色可对其施放【谐度破坏技】造成伤害，随后目标退出失谐状态。\n若目标为轻波级，队伍中的角色部分技能命中目标时将直接造成一次谐度破坏伤害，随后目标退出失谐状态。",
+              "status": "ok"
+            }
+          },
+          "term": "【谐度破坏】"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010003,
+      "title": "吸热装置",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010003_Name",
+              "raw": "吸热装置",
+              "text": "吸热装置",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010003_AttributesDescription",
+              "raw": "装备后可以减弱焚焰海的负面效果。",
+              "text": "装备后可以减弱焚焰海的负面效果。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010003_BgDescription",
+              "raw": "免疫装置共计两种，全部携带后可大幅减弱焚焰海对人的伤害，但如果长时间在焚焰海停留，仍旧会积累伤害值，请留意不要踩到花朵上。",
+              "text": "免疫装置共计两种，全部携带后可大幅减弱焚焰海对人的伤害，但如果长时间在焚焰海停留，仍旧会积累伤害值，请留意不要踩到花朵上。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010003_ObtainedShowDescription",
+              "raw": "装备后可以减弱焚焰海的负面效果。",
+              "text": "装备后可以减弱焚焰海的负面效果。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

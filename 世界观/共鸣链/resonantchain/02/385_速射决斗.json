@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 385,
+      "title": "速射决斗",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 385
+      },
+      "metadata": {
+        "GroupId": 1513,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 385
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_385_NodeName",
+              "raw": "速射决斗",
+              "text": "速射决斗",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_385_AttributesDescription",
+              "raw": "露希尔施放<color=Highlight>共鸣解放·钓个大的</color>时，为附近队伍中所有角色附加<color=Highlight><te href=151307>塑心·同调</te></color>和<color=Highlight><te href=151308>塑心·追缉</te></color>。\n露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，使自身下一次的<color=Highlight>拔枪·完美</color>获得以下效果：最后一击命中目标时，额外造成{0}偏谐系数的<color=Light>衍射伤害</color>，此次伤害视为震谐伤害，且不受目标的<color=Highlight>【偏谐值】</color>影响。\n每次回复<color=Highlight>【<te href=151304>塑心</te>】</color>时，露希尔获得1层<color=Highlight><te href=151306>回音庇护</te></color>。",
+              "text": "露希尔施放共鸣解放·钓个大的时，为附近队伍中所有角色附加塑心·同调和塑心·追缉。\n露希尔每次脱离战斗状态或恢复意识后，处于非战斗状态达到4秒时，使自身下一次的拔枪·完美获得以下效果：最后一击命中目标时，额外造成{0}偏谐系数的衍射伤害，此次伤害视为震谐伤害，且不受目标的【偏谐值】影响。\n每次回复【塑心】时，露希尔获得1层回音庇护。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

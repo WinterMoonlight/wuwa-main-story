@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80200001,
+      "title": "团子特制曲奇",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80200001
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80200001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80200001_Name",
+              "raw": "团子特制曲奇",
+              "text": "团子特制曲奇",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80200001_AttributesDescription",
+              "raw": "能够在团子世界中找到的曲奇，可用于提升团子的经验。",
+              "text": "能够在团子世界中找到的曲奇，可用于提升团子的经验。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80200001_BgDescription",
+              "raw": "按理说这么高油高糖又好吃的点心简直是身材管理的大敌……但毕竟这是游戏嘛。无论吃多少都没关系！",
+              "text": "按理说这么高油高糖又好吃的点心简直是身材管理的大敌……但毕竟这是游戏嘛。无论吃多少都没关系！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80200001_ObtainedShowDescription",
+              "raw": "能够在团子世界中找到的曲奇，可用于提升团子的经验。",
+              "text": "能够在团子世界中找到的曲奇，可用于提升团子的经验。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

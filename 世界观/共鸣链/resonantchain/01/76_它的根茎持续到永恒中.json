@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 76,
+      "title": "它的根茎持续到永恒中",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 76
+      },
+      "metadata": {
+        "GroupId": 1603,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 76
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_76_NodeName",
+              "raw": "它的根茎持续到永恒中",
+              "text": "它的根茎持续到永恒中",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_76_AttributesDescription",
+              "raw": "施放变奏技能<color=Highlight>八千春秋</color>后，队伍中的角色普攻伤害加成提升{0}，持续{1}秒。",
+              "text": "施放变奏技能八千春秋后，队伍中的角色普攻伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

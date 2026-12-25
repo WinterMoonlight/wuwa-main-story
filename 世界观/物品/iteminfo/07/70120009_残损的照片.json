@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70120009,
+      "title": "残损的照片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70120009
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70120009
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70120009_Name",
+              "raw": "残损的照片",
+              "text": "残损的照片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70120009_AttributesDescription",
+              "raw": "一叠被抓拍下的老照片，大部分画面已因磨损而毁坏。",
+              "text": "一叠被抓拍下的老照片，大部分画面已因磨损而毁坏。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70120009_BgDescription",
+              "raw": "照片上的椿坐在椅子上，似乎正在对身边的人说着什么。这是某个黑海岸举行庆祝仪式的日子，金色的细飘带在空中飞舞，柔软的光镀在花上、砖石上、海面上。 那时候她脸孔上的神情，如今已经无人记得。",
+              "text": "照片上的椿坐在椅子上，似乎正在对身边的人说着什么。这是某个黑海岸举行庆祝仪式的日子，金色的细飘带在空中飞舞，柔软的光镀在花上、砖石上、海面上。 那时候她脸孔上的神情，如今已经无人记得。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70120009_ObtainedShowDescription",
+              "raw": "一叠被抓拍下的老照片，大部分画面已因磨损而毁坏。",
+              "text": "一叠被抓拍下的老照片，大部分画面已因磨损而毁坏。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

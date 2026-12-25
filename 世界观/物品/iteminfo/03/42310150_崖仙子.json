@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42310150,
+      "title": "崖仙子",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42310150
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310150
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310150_Name",
+              "raw": "崖仙子",
+              "text": "崖仙子",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310150_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310150_BgDescription",
+              "raw": "峭壁上盛开的花朵，在习风的吹拂下自在摇曳。\n花株随风摆动时，轻盈的姿态令人过目难忘。",
+              "text": "峭壁上盛开的花朵，在习风的吹拂下自在摇曳。\n花株随风摆动时，轻盈的姿态令人过目难忘。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310150_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

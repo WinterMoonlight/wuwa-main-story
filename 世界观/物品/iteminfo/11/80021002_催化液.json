@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80021002,
+      "title": "催化液",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80021002
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80021002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80021002_Name",
+              "raw": "催化液",
+              "text": "催化液",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80021001_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80021002_BgDescription",
+              "raw": "催化液能够加快各类制剂起效速度。",
+              "text": "催化液能够加快各类制剂起效速度。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80021001_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 25
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_25_Name",
+              "raw": "加工品",
+              "text": "加工品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

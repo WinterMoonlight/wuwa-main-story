@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 113,
+      "title": "换日仪式",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 113
+      },
+      "metadata": {
+        "Type": 131
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 113
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_113_Name",
+              "raw": "换日仪式",
+              "text": "换日仪式",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_113_Descrtption",
+              "raw": "神明将坠落，如今托起拉海洛的是人类的双手。",
+              "text": "神明将坠落，如今托起拉海洛的是人类的双手。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 131
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_131_TypeDescription",
+              "raw": "拉海洛 第三章 致第二次日出",
+              "text": "拉海洛 第三章 致第二次日出",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

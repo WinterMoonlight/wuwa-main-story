@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601280,
+      "title": "石蔷薇",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601280
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601280
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601280_Name",
+              "raw": "石蔷薇",
+              "text": "石蔷薇",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601280_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601280_BgDescription",
+              "raw": "黑潮退去之地生出的奇异花朵，被白钙化完全侵蚀的花蕊，虽然褪色却依然留存着某种芬芳——永远不要轻视生命的力量。",
+              "text": "黑潮退去之地生出的奇异花朵，被白钙化完全侵蚀的花蕊，虽然褪色却依然留存着某种芬芳——永远不要轻视生命的力量。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601280_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

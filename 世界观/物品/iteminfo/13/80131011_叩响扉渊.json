@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131011,
+      "title": "叩响扉渊",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131011
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131011
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_3.4Rogue_2",
+              "raw": "叩响扉渊",
+              "text": "叩响扉渊",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetSourcebriefDesc_3.4Rogue_2",
+              "raw": "在单次「扉渊梦居」挑战中击败3名扉渊守卫",
+              "text": "在单次「扉渊梦居」挑战中击败3名扉渊守卫",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_3.4Rogue_2",
+              "raw": "寻梦者啊，叩响门扉，向那梦中的国度攀升吧。",
+              "text": "寻梦者啊，叩响门扉，向那梦中的国度攀升吧。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourceDesc_3.4Rogue_2",
+              "raw": "在单次「扉渊梦居」挑战中击败3名扉渊守卫",
+              "text": "在单次「扉渊梦居」挑战中击败3名扉渊守卫",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

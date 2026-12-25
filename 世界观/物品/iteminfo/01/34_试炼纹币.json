@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 34,
+      "title": "试炼纹币",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 34
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 34
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_34_Name",
+              "raw": "试炼纹币",
+              "text": "试炼纹币",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_34_AttributesDescription",
+              "raw": "由翡萨烈的财富熔铸而成特殊纹币，通过在全息战略·幻痛内的试炼获得，可用于交换翡萨烈一族为通过试炼者准备的各类物资。",
+              "text": "由翡萨烈的财富熔铸而成特殊纹币，通过在全息战略·幻痛内的试炼获得，可用于交换翡萨烈一族为通过试炼者准备的各类物资。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "获得说明": {
+              "key": "ItemInfo_34_ObtainedShowDescription",
+              "raw": "由翡萨烈的财富熔铸而成特殊纹币，通过在全息战略·幻痛内的试炼获得，可用于交换翡萨烈一族为通过试炼者准备的各类物资。",
+              "text": "由翡萨烈的财富熔铸而成特殊纹币，通过在全息战略·幻痛内的试炼获得，可用于交换翡萨烈一族为通过试炼者准备的各类物资。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

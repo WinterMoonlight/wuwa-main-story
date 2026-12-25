@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42100028,
+      "title": "弦乐溶剂",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42100028
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42100028
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42100028_Name",
+              "raw": "弦乐溶剂",
+              "text": "弦乐溶剂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42100028_AttributesDescription",
+              "raw": "可使队伍中指定共鸣者每秒回复1点协奏值，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "text": "可使队伍中指定共鸣者每秒回复1点协奏值，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42100028_BgDescription",
+              "raw": "使用特殊工艺制造的固体溶剂，只需一枚便能让整个小队的置身于悠扬的旋律中，跟随着音乐优雅地完成战斗。",
+              "text": "使用特殊工艺制造的固体溶剂，只需一枚便能让整个小队的置身于悠扬的旋律中，跟随着音乐优雅地完成战斗。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42100028_AttributesDescription",
+              "raw": "可使队伍中指定共鸣者每秒回复1点协奏值，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "text": "可使队伍中指定共鸣者每秒回复1点协奏值，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 20
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_20_Name",
+              "raw": "药品",
+              "text": "药品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

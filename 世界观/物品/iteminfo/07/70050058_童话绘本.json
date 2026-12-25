@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050058,
+      "title": "童话绘本",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050058
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050058
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050058_Name",
+              "raw": "童话绘本",
+              "text": "童话绘本",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050058_AttributesDescription",
+              "raw": "一本温馨的童话绘本，纸张有些泛黄，似乎是曾经的少女们所作。",
+              "text": "一本温馨的童话绘本，纸张有些泛黄，似乎是曾经的少女们所作。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050058_BgDescription",
+              "raw": "一本温馨的童话绘本，记录了公主们冒险的故事。即便身在囚笼，少女们的头脑中还是充满了积极的幻想。",
+              "text": "一本温馨的童话绘本，记录了公主们冒险的故事。即便身在囚笼，少女们的头脑中还是充满了积极的幻想。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050058_ObtainedShowDescription",
+              "raw": "一本温馨的童话绘本，纸张有些泛黄，似乎是曾经的少女们所作。",
+              "text": "一本温馨的童话绘本，纸张有些泛黄，似乎是曾经的少女们所作。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

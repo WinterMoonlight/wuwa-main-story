@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42310060,
+      "title": "清芬草",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42310060
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310060
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310060_Name",
+              "raw": "清芬草",
+              "text": "清芬草",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310060_AttributesDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310060_BgDescription",
+              "raw": "茕茕孑立的高大草本植物，似乎面对怎样的风刀霜剑都能淡然处之，是今州人心目中的冷美人。\n也是出于这种原因，时常有人将其与华胥的某位研究员进行比较，尽管当事人和当事花都不予置评。",
+              "text": "茕茕孑立的高大草本植物，似乎面对怎样的风刀霜剑都能淡然处之，是今州人心目中的冷美人。\n也是出于这种原因，时常有人将其与华胥的某位研究员进行比较，尽管当事人和当事花都不予置评。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310060_ObtainedShowDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

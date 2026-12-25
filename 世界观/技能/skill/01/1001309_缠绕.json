@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001309,
+      "title": "缠绕",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001309
+      },
+      "metadata": {
+        "SkillGroupId": 1603
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001309
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001309_SkillName",
+              "raw": "缠绕",
+              "text": "缠绕",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001309_SkillDescribe",
+              "raw": "攻击目标，造成椿{0}攻击的<color=Dark>湮灭伤害</color>。\n施放共鸣回路<color=Highlight>一日花</color>后，下次延奏技能<color=Highlight>缠绕</color>额外造成椿{1}攻击的<color=Dark>湮灭伤害</color>。",
+              "text": "攻击目标，造成椿{0}攻击的湮灭伤害。\n施放共鸣回路一日花后，下次延奏技能缠绕额外造成椿{1}攻击的湮灭伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001309_SkillResume",
+              "raw": "造成椿{0}攻击的<color=Dark>湮灭伤害</color>。\n施放共鸣回路<color=Highlight>一日花</color>后，下次延奏技能<color=Highlight>缠绕</color>额外造成椿{1}攻击的<color=Dark>湮灭伤害</color>。",
+              "text": "造成椿{0}攻击的湮灭伤害。\n施放共鸣回路一日花后，下次延奏技能缠绕额外造成椿{1}攻击的湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001309_MultiSkillDescribe_1.4",
+              "raw": "攻击目标，造成椿{0}攻击的<color=Dark>湮灭伤害</color>。\n施放共鸣回路<color=Highlight>一日花</color>后，下次延奏技能<color=Highlight>缠绕</color>额外造成椿{1}攻击的<color=Dark>湮灭伤害</color>。",
+              "text": "攻击目标，造成椿{0}攻击的湮灭伤害。\n施放共鸣回路一日花后，下次延奏技能缠绕额外造成椿{1}攻击的湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

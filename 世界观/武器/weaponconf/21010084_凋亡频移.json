@@ -1,0 +1,189 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21010084,
+      "title": "凋亡频移",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21010084
+      },
+      "metadata": {
+        "ItemId": 21010084,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21010084
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21010084_WeaponName",
+              "raw": "凋亡频移",
+              "text": "凋亡频移",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21010084_BgDescription",
+              "raw": "黑海岸为资深战斗人员研发的实验型武器，以耀变体的命运为名的长刃。“耀变”是特殊类星体的名字，它们迸发的光辉仅仅投向此处——即使相隔百亿光年，也能观测到它们的痕迹。",
+              "text": "黑海岸为资深战斗人员研发的实验型武器，以耀变体的命运为名的长刃。“耀变”是特殊类星体的名字，它们迸发的光辉仅仅投向此处——即使相隔百亿光年，也能观测到它们的痕迹。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21010084_AttributesDescription",
+              "raw": "黑海岸为资深战斗人员研发的实验型武器，以耀变体的命运为名的长刃。“耀变”是特殊类星体的名字，它们迸发的光辉仅仅投向此处——即使相隔百亿光年，也能观测到它们的痕迹。",
+              "text": "黑海岸为资深战斗人员研发的实验型武器，以耀变体的命运为名的长刃。“耀变”是特殊类星体的名字，它们迸发的光辉仅仅投向此处——即使相隔百亿光年，也能观测到它们的痕迹。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21010084_ObtainedShowDescription",
+              "raw": "黑海岸为资深战斗人员研发的实验型武器，以耀变体的命运为名的长刃。“耀变”是特殊类星体的名字，它们迸发的光辉仅仅投向此处——即使相隔百亿光年，也能观测到它们的痕迹。",
+              "text": "黑海岸为资深战斗人员研发的实验型武器，以耀变体的命运为名的长刃。“耀变”是特殊类星体的名字，它们迸发的光辉仅仅投向此处——即使相隔百亿光年，也能观测到它们的痕迹。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21010084_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21010084_Desc",
+              "raw": "施放共鸣技能时，获得{0}点共鸣能量，且攻击提升{1}，持续{2}秒。该效果每{3}秒可触发1次。",
+              "text": "施放共鸣技能时，获得{0}点共鸣能量，且攻击提升{1}，持续{2}秒。该效果每{3}秒可触发1次。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 333
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010084_Name",
+              "raw": "彼岸眼瞳",
+              "text": "彼岸眼瞳",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "6",
+            "10%",
+            "16",
+            "20"
+          ],
+          "rendered": "施放共鸣技能时，获得6点共鸣能量，且攻击提升10%，持续16秒。该效果每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 334
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010084_Name",
+              "raw": "彼岸眼瞳",
+              "text": "彼岸眼瞳",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "7",
+            "12.5%",
+            "16",
+            "20"
+          ],
+          "rendered": "施放共鸣技能时，获得7点共鸣能量，且攻击提升12.5%，持续16秒。该效果每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 335
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010084_Name",
+              "raw": "彼岸眼瞳",
+              "text": "彼岸眼瞳",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "8",
+            "15%",
+            "16",
+            "20"
+          ],
+          "rendered": "施放共鸣技能时，获得8点共鸣能量，且攻击提升15%，持续16秒。该效果每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 336
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010084_Name",
+              "raw": "彼岸眼瞳",
+              "text": "彼岸眼瞳",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "9",
+            "17.5%",
+            "16",
+            "20"
+          ],
+          "rendered": "施放共鸣技能时，获得9点共鸣能量，且攻击提升17.5%，持续16秒。该效果每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 337
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010084_Name",
+              "raw": "彼岸眼瞳",
+              "text": "彼岸眼瞳",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "10",
+            "20%",
+            "16",
+            "20"
+          ],
+          "rendered": "施放共鸣技能时，获得10点共鸣能量，且攻击提升20%，持续16秒。该效果每20秒可触发1次。"
+        }
+      ]
+    }
+  ]
+}

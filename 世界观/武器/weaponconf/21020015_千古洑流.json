@@ -1,0 +1,189 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21020015,
+      "title": "千古洑流",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21020015
+      },
+      "metadata": {
+        "ItemId": 21020015,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21020015
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21020015_WeaponName",
+              "raw": "千古洑流",
+              "text": "千古洑流",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21020015_BgDescription",
+              "raw": "倾听它——在冷峭的刀刃之下，仿佛能听见极寒冰流暗涌的声音，思想渐渐如水般聚流成涡。跟随此流向翻飞，手中的迅刀将吞噬一切落入其中的敌人。",
+              "text": "倾听它——在冷峭的刀刃之下，仿佛能听见极寒冰流暗涌的声音，思想渐渐如水般聚流成涡。跟随此流向翻飞，手中的迅刀将吞噬一切落入其中的敌人。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21020015_AttributesDescription",
+              "raw": "倾听它——在冷峭的刀刃之下，仿佛能听见极寒冰流暗涌的声音，思想渐渐如水般聚流成涡。跟随此流向翻飞，手中的迅刀将吞噬一切落入其中的敌人。",
+              "text": "倾听它——在冷峭的刀刃之下，仿佛能听见极寒冰流暗涌的声音，思想渐渐如水般聚流成涡。跟随此流向翻飞，手中的迅刀将吞噬一切落入其中的敌人。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21020015_ObtainedShowDescription",
+              "raw": "倾听它——在冷峭的刀刃之下，仿佛能听见极寒冰流暗涌的声音，思想渐渐如水般聚流成涡。跟随此流向翻飞，手中的迅刀将吞噬一切落入其中的敌人。",
+              "text": "倾听它——在冷峭的刀刃之下，仿佛能听见极寒冰流暗涌的声音，思想渐渐如水般聚流成涡。跟随此流向翻飞，手中的迅刀将吞噬一切落入其中的敌人。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21020015_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21020015_Desc",
+              "raw": "共鸣效率提升{0}。施放共鸣技能时，攻击提升{1}，可叠加{2}层，持续{3}秒。",
+              "text": "共鸣效率提升{0}。施放共鸣技能时，攻击提升{1}，可叠加{2}层，持续{3}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 36
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_36_Name",
+              "raw": "流涡无垠",
+              "text": "流涡无垠",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12.8%",
+            "6%",
+            "2",
+            "10"
+          ],
+          "rendered": "共鸣效率提升12.8%。施放共鸣技能时，攻击提升6%，可叠加2层，持续10秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 37
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_37_Name",
+              "raw": "流涡无垠",
+              "text": "流涡无垠",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "16%",
+            "7.5%",
+            "2",
+            "10"
+          ],
+          "rendered": "共鸣效率提升16%。施放共鸣技能时，攻击提升7.5%，可叠加2层，持续10秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 38
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_38_Name",
+              "raw": "流涡无垠",
+              "text": "流涡无垠",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "19.2%",
+            "9%",
+            "2",
+            "10"
+          ],
+          "rendered": "共鸣效率提升19.2%。施放共鸣技能时，攻击提升9%，可叠加2层，持续10秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 39
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_39_Name",
+              "raw": "流涡无垠",
+              "text": "流涡无垠",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "22.4%",
+            "10.5%",
+            "2",
+            "10"
+          ],
+          "rendered": "共鸣效率提升22.4%。施放共鸣技能时，攻击提升10.5%，可叠加2层，持续10秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 40
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_40_Name",
+              "raw": "流涡无垠",
+              "text": "流涡无垠",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "25.6%",
+            "12%",
+            "2",
+            "10"
+          ],
+          "rendered": "共鸣效率提升25.6%。施放共鸣技能时，攻击提升12%，可叠加2层，持续10秒。"
+        }
+      ]
+    }
+  ]
+}

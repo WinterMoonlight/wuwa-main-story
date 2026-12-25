@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11020101,
+      "title": "新东春西典·其一",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11020101
+      },
+      "metadata": {
+        "Type": 2004
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11020101
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11020101
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11020101_Title",
+              "raw": "新东春西典·其一",
+              "text": "新东春西典·其一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11020101_Text",
+              "raw": "并肩子：兄弟、老兄、朋友。\n甩/报个蔓：报上名来。\n闷条子，不亮钢：不便通报名号。\n大/响蔓：名头大的人。\n空子：不懂行话的小白。\n团春：用行话交流。\n腿儿：受敬仰的人。\n瓢把子：老大，首领。\n端碗水来：钱财交出来。\n招路把合：眼睛放亮点，看仔细。\n招子：眼睛。\n顺风子：耳朵。\n金杆子：腿。\n青子：刀兵。\n棍子：枪械。\n……",
+              "text": "并肩子：兄弟、老兄、朋友。\n甩/报个蔓：报上名来。\n闷条子，不亮钢：不便通报名号。\n大/响蔓：名头大的人。\n空子：不懂行话的小白。\n团春：用行话交流。\n腿儿：受敬仰的人。\n瓢把子：老大，首领。\n端碗水来：钱财交出来。\n招路把合：眼睛放亮点，看仔细。\n招子：眼睛。\n顺风子：耳朵。\n金杆子：腿。\n青子：刀兵。\n棍子：枪械。\n……",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 2004
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11020101_Title",
+              "raw": "新东春西典·其一",
+              "text": "新东春西典·其一",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80700041,
+      "title": "星炬学院车库密钥",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80700041
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80700041
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80700041_Name",
+              "raw": "星炬学院车库密钥",
+              "text": "星炬学院车库密钥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80700041_AttributesDescription",
+              "raw": "可用于将科考摩托的展示场景改为星炬学院的科考摩托车库。",
+              "text": "可用于将科考摩托的展示场景改为星炬学院的科考摩托车库。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80700041_BgDescription",
+              "raw": "谁不想在星炬学院里有一个专属车位呢？",
+              "text": "谁不想在星炬学院里有一个专属车位呢？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80700041_ObtainedShowDescription",
+              "raw": "可用于将科考摩托的展示场景改为星炬学院的科考摩托车库。",
+              "text": "可用于将科考摩托的展示场景改为星炬学院的科考摩托车库。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 63
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_63_Name",
+              "raw": "科考摩托背景道具",
+              "text": "科考摩托背景道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

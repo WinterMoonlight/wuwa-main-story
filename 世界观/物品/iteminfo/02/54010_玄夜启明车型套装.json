@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 54010,
+      "title": "玄夜启明车型套装",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 54010
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 54010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_54010_Name",
+              "raw": "玄夜启明车型套装",
+              "text": "玄夜启明车型套装",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "FlySkinSet_AttributesDescription",
+              "raw": "获得后可以解锁对应的声骸换影套装",
+              "text": "获得后可以解锁对应的声骸换影套装",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "FlySkinSet_84000002_BgDescription",
+              "raw": "缠绕荆棘的羽翼挣开桎梏，奔向浩瀚云海的怀中。\n无需再在意繁琐纲常，它会带你去最自由的远方。",
+              "text": "缠绕荆棘的羽翼挣开桎梏，奔向浩瀚云海的怀中。\n无需再在意繁琐纲常，它会带你去最自由的远方。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1008,
+      "title": "小小羊咩大冒险",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1008
+      },
+      "metadata": {
+        "Type": 1008
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1008
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1008_Name",
+              "raw": "小小羊咩大冒险",
+              "text": "小小羊咩大冒险",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1008_Descrtption",
+              "raw": "这是一个非常幸福的结局。",
+              "text": "这是一个非常幸福的结局。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1008
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1008_TypeDescription",
+              "raw": "伴星任务 小小羊咩大冒险",
+              "text": "伴星任务 小小羊咩大冒险",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

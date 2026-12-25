@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 41400094,
+      "title": "碑趺古钟",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 41400094
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 41400094
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_41400094_Title",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400094
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400094_Name",
+              "raw": "碑趺古钟",
+              "text": "碑趺古钟",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400094_AttributesDescription",
+              "raw": "鸣钟之龟掉落物，用于技能的升级。",
+              "text": "鸣钟之龟掉落物，用于技能的升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400094_BgDescription",
+              "raw": "寒潭巨鼋背负的古钟。钟声响起，甦醒的往日将在这个时代留下新的印记。",
+              "text": "寒潭巨鼋背负的古钟。钟声响起，甦醒的往日将在这个时代留下新的印记。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400094_ObtainedShowDescription",
+              "raw": "鸣钟之龟掉落物，用于技能的升级。",
+              "text": "鸣钟之龟掉落物，用于技能的升级。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

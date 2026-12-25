@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42300080,
+      "title": "云芝",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42300080
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42300080
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42300080_Name",
+              "raw": "云芝",
+              "text": "云芝",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42300080_AttributesDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42300080_BgDescription",
+              "raw": "与古木伴生的特殊菌类，在今州的各种医典中都有记载其药性和疗效。\n华胥研究院里保存着一株云芝标本，其历史获悉可以追溯到无光之森的中央巨榕还未长成的时候。",
+              "text": "与古木伴生的特殊菌类，在今州的各种医典中都有记载其药性和疗效。\n华胥研究院里保存着一株云芝标本，其历史获悉可以追溯到无光之森的中央巨榕还未长成的时候。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42300080_ObtainedShowDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

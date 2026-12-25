@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 111002,
+      "title": "春生",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 111002
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 111002
+          },
+          "fields": {
+            "名称": {
+              "key": "Term111002_Title",
+              "raw": "春生",
+              "text": "春生",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term111002_Desc",
+              "raw": "解锁<color=Highlight>固有技能·近水纳天光</color>后，<color=Highlight>润物</color>被消耗时，该角色还会获得{0}层<color=Highlight>春生</color>，上限{1}层。拥有<color=Highlight>春生</color>的角色如果当前生命值未达生命上限，则每{2}秒消耗1层<color=Highlight>春生</color>，穗穗为其回复{3}+{4}穗穗生命上限的生命值。",
+              "text": "解锁固有技能·近水纳天光后，润物被消耗时，该角色还会获得{0}层春生，上限{1}层。拥有春生的角色如果当前生命值未达生命上限，则每{2}秒消耗1层春生，穗穗为其回复{3}+{4}穗穗生命上限的生命值。",
+              "status": "ok"
+            }
+          },
+          "term": "春生",
+          "arguments": [
+            "10",
+            "10",
+            "2",
+            "62",
+            "0.34%"
+          ],
+          "rendered": "解锁固有技能·近水纳天光后，润物被消耗时，该角色还会获得10层春生，上限10层。拥有春生的角色如果当前生命值未达生命上限，则每2秒消耗1层春生，穗穗为其回复62+0.34%穗穗生命上限的生命值。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000010,
+      "title": "香汁鸡",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000010
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000010_Name",
+              "raw": "香汁鸡",
+              "text": "香汁鸡",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000010_AttributesDescription",
+              "raw": "减少队伍中指定共鸣者15%钩索冷却时间，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中指定共鸣者15%钩索冷却时间，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000010_BgDescription",
+              "raw": "攀花饭馆必点菜品，加入特调酱汁的水煮鸡。总有人想要复刻攀花饭馆香汁鸡的口味，但总有出入。毕竟一个饭店总要有点立身的本事。",
+              "text": "攀花饭馆必点菜品，加入特调酱汁的水煮鸡。总有人想要复刻攀花饭馆香汁鸡的口味，但总有出入。毕竟一个饭店总要有点立身的本事。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000010_ObtainedShowDescription",
+              "raw": "减少队伍中指定共鸣者15%钩索冷却时间，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中指定共鸣者15%钩索冷却时间，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 215,
+      "title": "将烈风重塑希望",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 215
+      },
+      "metadata": {
+        "GroupId": 1409,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 215
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_214_NodeName",
+              "raw": "将烈风重塑希望",
+              "text": "将烈风重塑希望",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_214_AttributesDescription",
+              "raw": "<color=Highlight>【卡提希娅】</color>或<color=Highlight>【芙露德莉斯】</color>受到致命伤害时，此次伤害不会使<color=Highlight>【卡提希娅】</color>或<color=Highlight>【芙露德莉斯】</color>倒下，并获得<color=Highlight>【卡提希娅】</color>{0}生命上限的护盾，持续{1}秒，该效果每10分钟可触发1次。\n施放<color=Highlight>共鸣解放·听骑士从心祈愿</color>消耗的自身生命值降至生命上限的{2}。",
+              "text": "【卡提希娅】或【芙露德莉斯】受到致命伤害时，此次伤害不会使【卡提希娅】或【芙露德莉斯】倒下，并获得【卡提希娅】{0}生命上限的护盾，持续{1}秒，该效果每10分钟可触发1次。\n施放共鸣解放·听骑士从心祈愿消耗的自身生命值降至生命上限的{2}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

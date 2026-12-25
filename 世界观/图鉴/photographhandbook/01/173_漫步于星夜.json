@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 173,
+      "title": "漫步于星夜",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 173
+      },
+      "metadata": {
+        "Type": 146
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 173
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_173_Name",
+              "raw": "漫步于星夜",
+              "text": "漫步于星夜",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_173_Descrtption",
+              "raw": "漫天的星光倒映在你们眼中，在梦的星夜里，藏着星星们耀眼的色彩，也藏着她想告诉你的话语。",
+              "text": "漫天的星光倒映在你们眼中，在梦的星夜里，藏着星星们耀眼的色彩，也藏着她想告诉你的话语。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 146
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_146_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 予以明日的花束",
+              "text": "梦州·玄方地界 第四章 予以明日的花束",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110563,
+      "title": "不落的夕阳",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110563
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110563
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110563_Name",
+              "raw": "不落的夕阳",
+              "text": "不落的夕阳",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110563_AttributesDescription",
+              "raw": "收集齐乐谱残片后的背景音乐。",
+              "text": "收集齐乐谱残片后的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110563_BgDescription",
+              "raw": "完成纪闻任务「未尽之曲」后解锁。",
+              "text": "完成纪闻任务「未尽之曲」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110563_ObtainedShowDescription",
+              "raw": "收集齐乐谱残片后的背景音乐。完成纪闻任务「未尽之曲」后解锁。",
+              "text": "收集齐乐谱残片后的背景音乐。完成纪闻任务「未尽之曲」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

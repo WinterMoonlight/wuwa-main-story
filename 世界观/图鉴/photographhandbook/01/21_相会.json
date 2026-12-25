@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 21,
+      "title": "相会",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 21
+      },
+      "metadata": {
+        "Type": 104
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 21
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_15_Name",
+              "raw": "相会",
+              "text": "相会",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_15_Descrtption",
+              "raw": "这是，只属于你我的秘密。",
+              "text": "这是，只属于你我的秘密。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 104
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_104_TypeDescription",
+              "raw": "瑝珑 第一章 庭际刀刃鸣",
+              "text": "瑝珑 第一章 庭际刀刃鸣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

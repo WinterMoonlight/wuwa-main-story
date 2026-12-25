@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001202,
+      "title": "激昂变奏",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001202
+      },
+      "metadata": {
+        "SkillGroupId": 1204
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001202
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001202_SkillName",
+              "raw": "激昂变奏",
+              "text": "激昂变奏",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001202_SkillDescribe",
+              "raw": "向正前方打出高速火焰闪电，造成<color=Fire>热熔伤害</color>。",
+              "text": "向正前方打出高速火焰闪电，造成热熔伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001202_SkillResume",
+              "raw": "造成<color=Fire>热熔伤害</color>。",
+              "text": "造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001202_SkillDescribe",
+              "raw": "向正前方打出高速火焰闪电，造成<color=Fire>热熔伤害</color>。",
+              "text": "向正前方打出高速火焰闪电，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130064,
+      "title": "浮岚暖翠间",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130064
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130064
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_56",
+              "raw": "浮岚暖翠间",
+              "text": "浮岚暖翠间",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_56",
+              "raw": "她行经万里，见炊烟袅处即是人间，灯火亮处即是盛世。山河锦绣入目，春风十里入心——这便是她愿以一生去描摹和守护的光景。",
+              "text": "她行经万里，见炊烟袅处即是人间，灯火亮处即是盛世。山河锦绣入目，春风十里入心——这便是她愿以一生去描摹和守护的光景。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_56",
+              "raw": "激活穗穗的全部共鸣链",
+              "text": "激活穗穗的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_56",
+              "raw": "激活穗穗的全部共鸣链",
+              "text": "激活穗穗的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

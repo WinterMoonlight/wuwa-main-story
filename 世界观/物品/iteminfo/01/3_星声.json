@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 3,
+      "title": "星声",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 3
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 3
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_3_Name",
+              "raw": "星声",
+              "text": "星声",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_3_AttributesDescription",
+              "raw": "文明的珍稀余音在其中流转……也许它能带来无限的可能。",
+              "text": "文明的珍稀余音在其中流转……也许它能带来无限的可能。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_3_BgDescription",
+              "raw": "从宇宙中漂泊而至的，来自其他星球的回声。星空中奏响的，是无数光年外文明的乐章。",
+              "text": "从宇宙中漂泊而至的，来自其他星球的回声。星空中奏响的，是无数光年外文明的乐章。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 3
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_3_Name",
+              "raw": "高级货币",
+              "text": "高级货币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

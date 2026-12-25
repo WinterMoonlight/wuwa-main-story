@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001507,
+      "title": "千面魅影",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001507
+      },
+      "metadata": {
+        "SkillGroupId": 1302
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001507
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001507_SkillName",
+              "raw": "千面魅影",
+              "text": "千面魅影",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001507_SkillDescribe",
+              "raw": "<size=40><color=Title>千面魅影</color></size>\n当吟霖【审判值】满时，<color=Highlight>重击</color>将替换为<color=Highlight>千面魅影</color>，消耗所有【审判值】攻击目标，造成<color=Thunder>导电伤害</color>，命中携带<color=Highlight>缚罪标记</color>的目标时，<color=Highlight>缚罪标记</color>被替换为<color=Highlight>惩罚印记</color>，持续{0}秒。<color=Highlight>千面魅影</color>造成的伤害为重击伤害。\n<size=10> </size>\n<size=40><color=Title>缚罪标记</color></size>\n常态攻击<color=Highlight>悬丝华刃舞</color>、共鸣解放<color=Highlight>破天雷灭击</color>或变奏技能<color=Highlight>狂雷飓风</color>命中目标时，附加<color=Highlight>缚罪标记</color>。\n吟霖离场时<color=Highlight>缚罪标记</color>消失。\n<size=10> </size>\n<size=40><color=Title>惩罚印记</color></size>\n携带<color=Highlight>惩罚印记</color>的目标受到伤害时会降下<color=Highlight>审判之雷</color>，对所有携带<color=Highlight>惩罚印记</color>的目标造成<color=Thunder>导电伤害</color>，每秒最多可触发1次。<color=Highlight>审判之雷</color>造成的伤害为共鸣技能伤害。\n<size=10> </size>\n<size=40><color=Title>审判值</color></size>\n【审判值】上限{1}点。\n施放变奏技能<color=Highlight>狂雷飓风</color>时，回复【审判值】。\n常态攻击<color=Highlight>悬丝华刃舞</color>命中目标时，回复【审判值】。\n施放共鸣技能<color=Highlight>磁殛咆哮</color>时，回复【审判值】。\n共鸣技能<color=Highlight>磁殛爆发</color>命中目标时，回复【审判值】。\n施放共鸣技能<color=Highlight>召雷磁爆</color>时，回复【审判值】。",
+              "text": "千面魅影\n当吟霖【审判值】满时，重击将替换为千面魅影，消耗所有【审判值】攻击目标，造成导电伤害，命中携带缚罪标记的目标时，缚罪标记被替换为惩罚印记，持续{0}秒。千面魅影造成的伤害为重击伤害。\n \n缚罪标记\n常态攻击悬丝华刃舞、共鸣解放破天雷灭击或变奏技能狂雷飓风命中目标时，附加缚罪标记。\n吟霖离场时缚罪标记消失。\n \n惩罚印记\n携带惩罚印记的目标受到伤害时会降下审判之雷，对所有携带惩罚印记的目标造成导电伤害，每秒最多可触发1次。审判之雷造成的伤害为共鸣技能伤害。\n \n审判值\n【审判值】上限{1}点。\n施放变奏技能狂雷飓风时，回复【审判值】。\n常态攻击悬丝华刃舞命中目标时，回复【审判值】。\n施放共鸣技能磁殛咆哮时，回复【审判值】。\n共鸣技能磁殛爆发命中目标时，回复【审判值】。\n施放共鸣技能召雷磁爆时，回复【审判值】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001507_SkillResume",
+              "raw": "<size=40><color=Title>千面魅影</color></size>\n【审判值】满时，<color=Highlight>重击</color>将替换为<color=Highlight>千面魅影</color>，消耗所有【审判值】攻击目标，造成<color=Thunder>导电伤害</color>，将命中目标的<color=Highlight>缚罪标记</color>替换为<color=Highlight>惩罚印记</color>。\n<size=10></size>\n<size=40><color=Title>缚罪标记</color></size>\n常态攻击<color=Highlight>悬丝华刃舞</color>、共鸣解放<color=Highlight>破天雷灭击</color>或变奏技能<color=Highlight>狂雷飓风</color>命中目标时，附加<color=Highlight>缚罪标记</color>。\n吟霖离场时<color=Highlight>缚罪标记</color>消失。\n<size=10></size>\n<size=40><color=Title>惩罚印记</color></size>\n携带<color=Highlight>惩罚印记</color>的目标受到伤害时会受到额外的<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>审判值的获取规则</color></size>\n【审判值】上限{1}点。\n【审判值】的获取途径：<color=Highlight>变奏技能</color>、<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>。",
+              "text": "千面魅影\n【审判值】满时，重击将替换为千面魅影，消耗所有【审判值】攻击目标，造成导电伤害，将命中目标的缚罪标记替换为惩罚印记。\n\n缚罪标记\n常态攻击悬丝华刃舞、共鸣解放破天雷灭击或变奏技能狂雷飓风命中目标时，附加缚罪标记。\n吟霖离场时缚罪标记消失。\n\n惩罚印记\n携带惩罚印记的目标受到伤害时会受到额外的导电伤害。\n\n审判值的获取规则\n【审判值】上限{1}点。\n【审判值】的获取途径：变奏技能、常态攻击、共鸣技能。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001507_SkillDescribe",
+              "raw": "<size=40><color=Title>千面魅影</color></size>\n当吟霖【审判值】满时，<color=Highlight>重击</color>将替换为<color=Highlight>千面魅影</color>，消耗所有【审判值】攻击目标，造成<color=Thunder>导电伤害</color>，命中携带<color=Highlight>缚罪标记</color>的目标时，<color=Highlight>缚罪标记</color>被替换为<color=Highlight>惩罚印记</color>，持续{0}秒。<color=Highlight>千面魅影</color>造成的伤害为重击伤害。\n<size=10> </size>\n<size=40><color=Title>缚罪标记</color></size>\n常态攻击<color=Highlight>悬丝华刃舞</color>、共鸣解放<color=Highlight>破天雷灭击</color>或变奏技能<color=Highlight>狂雷飓风</color>命中目标时，附加<color=Highlight>缚罪标记</color>。\n吟霖离场时<color=Highlight>缚罪标记</color>消失。\n<size=10> </size>\n<size=40><color=Title>惩罚印记</color></size>\n携带<color=Highlight>惩罚印记</color>的目标受到伤害时会降下<color=Highlight>审判之雷</color>，对所有携带<color=Highlight>惩罚印记</color>的目标造成<color=Thunder>导电伤害</color>，每秒最多可触发1次。<color=Highlight>审判之雷</color>造成的伤害为共鸣技能伤害。\n<size=10> </size>\n<size=40><color=Title>审判值</color></size>\n【审判值】上限{1}点。\n施放变奏技能<color=Highlight>狂雷飓风</color>时，回复【审判值】。\n常态攻击<color=Highlight>悬丝华刃舞</color>命中目标时，回复【审判值】。\n施放共鸣技能<color=Highlight>磁殛咆哮</color>时，回复【审判值】。\n共鸣技能<color=Highlight>磁殛爆发</color>命中目标时，回复【审判值】。\n施放共鸣技能<color=Highlight>召雷磁爆</color>时，回复【审判值】。",
+              "text": "千面魅影\n当吟霖【审判值】满时，重击将替换为千面魅影，消耗所有【审判值】攻击目标，造成导电伤害，命中携带缚罪标记的目标时，缚罪标记被替换为惩罚印记，持续{0}秒。千面魅影造成的伤害为重击伤害。\n \n缚罪标记\n常态攻击悬丝华刃舞、共鸣解放破天雷灭击或变奏技能狂雷飓风命中目标时，附加缚罪标记。\n吟霖离场时缚罪标记消失。\n \n惩罚印记\n携带惩罚印记的目标受到伤害时会降下审判之雷，对所有携带惩罚印记的目标造成导电伤害，每秒最多可触发1次。审判之雷造成的伤害为共鸣技能伤害。\n \n审判值\n【审判值】上限{1}点。\n施放变奏技能狂雷飓风时，回复【审判值】。\n常态攻击悬丝华刃舞命中目标时，回复【审判值】。\n施放共鸣技能磁殛咆哮时，回复【审判值】。\n共鸣技能磁殛爆发命中目标时，回复【审判值】。\n施放共鸣技能召雷磁爆时，回复【审判值】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

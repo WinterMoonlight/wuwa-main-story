@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 24,
+      "title": "曙色天光",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 24
+      },
+      "metadata": {
+        "GroupId": 1102,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 24
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_24_NodeName",
+              "raw": "曙色天光",
+              "text": "曙色天光",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_24_AttributesDescription",
+              "raw": "引爆【<te href=850035>冰棱</te>】或【<te href=850037>冰川</te>】后，队伍中的角色攻击提升{0}，持续{1}秒，可叠加{2}层。",
+              "text": "引爆【冰棱】或【冰川】后，队伍中的角色攻击提升{0}，持续{1}秒，可叠加{2}层。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42200029,
+      "title": "鼓手溶剂配方",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42200029
+      },
+      "metadata": {
+        "ItemType": 60003
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42200029
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42200029_Name",
+              "raw": "鼓手溶剂配方",
+              "text": "鼓手溶剂配方",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42100029_AttributesDescription",
+              "raw": "可使队伍中所有共鸣者的共鸣效率提升30%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "text": "可使队伍中所有共鸣者的共鸣效率提升30%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42200029_BgDescription",
+              "raw": "一张精致小巧的配比数据卡，其中的数据被合成台读取后即可获得合成对应产品的权限。",
+              "text": "一张精致小巧的配比数据卡，其中的数据被合成台读取后即可获得合成对应产品的权限。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42100029_AttributesDescription",
+              "raw": "可使队伍中所有共鸣者的共鸣效率提升30%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "text": "可使队伍中所有共鸣者的共鸣效率提升30%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60003
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 35
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_35_Name",
+              "raw": "合成配方-制药",
+              "text": "合成配方-制药",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 80000019,
+      "title": "清芬鱼汤",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 80000019
+      },
+      "metadata": {
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 80000019
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_80000019_Title",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000019
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000019_Name",
+              "raw": "清芬鱼汤",
+              "text": "清芬鱼汤",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000019_AttributesDescription",
+              "raw": "恢复40点耐力。",
+              "text": "恢复40点耐力。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000019_BgDescription",
+              "raw": "会让人觉得全身变得暖融融的鱼汤，似乎喝下就不怕冷了。瑝珑的部分家庭常将其作为病号餐提供给生病的家人。",
+              "text": "会让人觉得全身变得暖融融的鱼汤，似乎喝下就不怕冷了。瑝珑的部分家庭常将其作为病号餐提供给生病的家人。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000019_ObtainedShowDescription",
+              "raw": "恢复40点耐力。",
+              "text": "恢复40点耐力。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 2
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_2_Descrtption",
+              "raw": "美食",
+              "text": "美食",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

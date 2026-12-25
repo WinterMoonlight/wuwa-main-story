@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130071,
+      "title": "执妄独芳",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130071
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130071
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_63",
+              "raw": "执妄独芳",
+              "text": "执妄独芳",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_63",
+              "raw": "不渴求原谅，不奢望救赎，不畏惧毁灭。\n若罪恶能换来明日，她甘愿踏入这欲望的泥沼。",
+              "text": "不渴求原谅，不奢望救赎，不畏惧毁灭。\n若罪恶能换来明日，她甘愿踏入这欲望的泥沼。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_63",
+              "raw": "激活安娜的全部共鸣链",
+              "text": "激活安娜的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_63",
+              "raw": "激活安娜的全部共鸣链",
+              "text": "激活安娜的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

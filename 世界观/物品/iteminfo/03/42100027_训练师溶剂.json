@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42100027,
+      "title": "训练师溶剂",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42100027
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42100027
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42100026_Name",
+              "raw": "训练师溶剂",
+              "text": "训练师溶剂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42100027_AttributesDescription",
+              "raw": "可使队伍中所有共鸣者释放的声骸技能伤害提升40%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "text": "可使队伍中所有共鸣者释放的声骸技能伤害提升40%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42100027_BgDescription",
+              "raw": "使用特殊工艺制造的固体溶剂，可以提升你使用的声骸的技能威力。\n据说其配方由一位梦想成为声骸训练大师的人发明。",
+              "text": "使用特殊工艺制造的固体溶剂，可以提升你使用的声骸的技能威力。\n据说其配方由一位梦想成为声骸训练大师的人发明。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42100027_AttributesDescription",
+              "raw": "可使队伍中所有共鸣者释放的声骸技能伤害提升40%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "text": "可使队伍中所有共鸣者释放的声骸技能伤害提升40%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 20
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_20_Name",
+              "raw": "药品",
+              "text": "药品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 300,
+      "title": "祝愿你于静默中，得到太阳",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 300
+      },
+      "metadata": {
+        "GroupId": 1211,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 300
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_300_NodeName",
+              "raw": "祝愿你于静默中，得到太阳",
+              "text": "祝愿你于静默中，得到太阳",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_300_AttributesDescription",
+              "raw": "处于<color=Highlight><te href=121106>熵变强化</te></color>时，攻击提升{0}，热熔伤害加成提升{1}。\n<size=10></size>\n处于<color=Highlight>共鸣模态·聚爆</color>时，<color=Highlight>蚀域</color>对目标造成伤害后，根据<color=Highlight>【<te href=850011>聚爆效应</te>】</color>层数上限引爆<color=Highlight>【<te href=850011>聚爆效应</te>】</color>，本次引爆对<color=Highlight>【<te href=850011>聚爆效应</te>】</color>主目标的伤害倍率提升{2}，且不移除<color=Highlight>【<te href=850011>聚爆效应</te>】</color>层数。同一目标最多可受到{3}次该效果，目标受到共鸣解放<color=Highlight>帷幕终景·幻灭之形</color>的伤害后，重置该次数，重置效果对同一目标{4}秒内只能触发1次。\n<size=10></size>\n处于<color=Highlight>共鸣模态·集谐</color>时，队伍中的角色对拥有<color=Highlight><te href=100003>【集谐·偏移】</te></color>的<color=Highlight>【失谐】</color>目标造成<color=Highlight>谐度破坏伤害</color>时，将额外附加{5}层<color=Highlight><te href=100005>【集谐·干涉】</te></color>，该效果对同一目标{6}秒内只能触发1次。",
+              "text": "处于熵变强化时，攻击提升{0}，热熔伤害加成提升{1}。\n\n处于共鸣模态·聚爆时，蚀域对目标造成伤害后，根据【聚爆效应】层数上限引爆【聚爆效应】，本次引爆对【聚爆效应】主目标的伤害倍率提升{2}，且不移除【聚爆效应】层数。同一目标最多可受到{3}次该效果，目标受到共鸣解放帷幕终景·幻灭之形的伤害后，重置该次数，重置效果对同一目标{4}秒内只能触发1次。\n\n处于共鸣模态·集谐时，队伍中的角色对拥有【集谐·偏移】的【失谐】目标造成谐度破坏伤害时，将额外附加{5}层【集谐·干涉】，该效果对同一目标{6}秒内只能触发1次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

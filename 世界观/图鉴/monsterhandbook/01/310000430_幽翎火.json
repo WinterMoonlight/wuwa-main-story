@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000430,
+      "title": "幽翎火",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000430
+      },
+      "metadata": {
+        "MonsterId": 6000067,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000430
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000430
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000430_Name",
+              "raw": "幽翎火",
+              "text": "幽翎火",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000430_UndiscoveredDes",
+              "raw": "出没于悲叹墓岛的异鸟残象，能够在晦暗的环境下隐匿身形，仅余头部燃烧的假面幽幽悬浮，如同传说中的鬼火。",
+              "text": "出没于悲叹墓岛的异鸟残象，能够在晦暗的环境下隐匿身形，仅余头部燃烧的假面幽幽悬浮，如同传说中的鬼火。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000430_DiscoveredDes",
+              "raw": "该敌人<color=Dark>湮灭伤害</color><color=HighlightB>抗性提高</color>。\n出没于悲叹墓岛的异鸟残象，能够在晦暗的环境下隐匿身形，仅余头部燃烧的假面幽幽悬浮，如同传说中的鬼火。\n幽翎火会利用头部的磷火点燃周遭事物，并“观赏”自己的杰作。此举时常引发其它残象的暴走，也时常导致来往旅人的财产损失。",
+              "text": "该敌人湮灭伤害抗性提高。\n出没于悲叹墓岛的异鸟残象，能够在晦暗的环境下隐匿身形，仅余头部燃烧的假面幽幽悬浮，如同传说中的鬼火。\n幽翎火会利用头部的磷火点燃周遭事物，并“观赏”自己的杰作。此举时常引发其它残象的暴走，也时常导致来往旅人的财产损失。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

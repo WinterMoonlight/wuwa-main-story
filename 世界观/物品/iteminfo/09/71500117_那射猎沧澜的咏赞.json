@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500117,
+      "title": "那射猎沧澜的咏赞",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500117
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500117
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500102_Name",
+              "raw": "那射猎沧澜的咏赞",
+              "text": "那射猎沧澜的咏赞",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500102_AttributesDescription",
+              "raw": "角色造成的声骸伤害最终提升50%。\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次。",
+              "text": "角色造成的声骸伤害最终提升50%。\n\n该信物在冥歌海墟中最多使用2次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500102_BgDescription",
+              "raw": "书生屹立于船头之上，将弓拉得浑似圆月。当箭簇射中恶蛟头颅时，他耳边响起了那自愿成为诱饵之人的肯定。",
+              "text": "书生屹立于船头之上，将弓拉得浑似圆月。当箭簇射中恶蛟头颅时，他耳边响起了那自愿成为诱饵之人的肯定。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500102_ObtainedShowDescription",
+              "raw": "角色造成的声骸伤害最终提升50%。",
+              "text": "角色造成的声骸伤害最终提升50%。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

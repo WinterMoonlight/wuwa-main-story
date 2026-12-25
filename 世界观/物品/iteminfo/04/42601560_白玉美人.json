@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601560,
+      "title": "白玉美人",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601560
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601560
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601560_Name",
+              "raw": "白玉美人",
+              "text": "白玉美人",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601560_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601560_BgDescription",
+              "raw": "白玉美人不易保存。一旦被触碰或损伤，伤处便会迅速沁出鲜明的青蓝色痕迹，宛若美玉生晕、白璧见痕。\n它味道鲜美，但具有微毒，生食可令人眩晕呕吐，必须烹饪熟透方可食用。常有食肆为防客人难忍馋虫，烹饪菌子时会收走食客碗筷，以确保安全。",
+              "text": "白玉美人不易保存。一旦被触碰或损伤，伤处便会迅速沁出鲜明的青蓝色痕迹，宛若美玉生晕、白璧见痕。\n它味道鲜美，但具有微毒，生食可令人眩晕呕吐，必须烹饪熟透方可食用。常有食肆为防客人难忍馋虫，烹饪菌子时会收走食客碗筷，以确保安全。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601560_ObtainedShowDescription",
+              "raw": "生长于湿润林地间的菌菇，因其通体如玉、菌裙垂落如雪纱长裙，风致楚楚，故得名 “白玉美人”。",
+              "text": "生长于湿润林地间的菌菇，因其通体如玉、菌裙垂落如雪纱长裙，风致楚楚，故得名 “白玉美人”。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

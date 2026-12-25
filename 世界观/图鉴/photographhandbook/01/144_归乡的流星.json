@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 144,
+      "title": "归乡的流星",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 144
+      },
+      "metadata": {
+        "Type": 140
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 144
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_144_Name",
+              "raw": "归乡的流星",
+              "text": "归乡的流星",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_144_Descrtption",
+              "raw": "待会见，老师！",
+              "text": "待会见，老师！",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 140
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_140_TypeDescription",
+              "raw": "拉海洛 第三章 我们选择天空",
+              "text": "拉海洛 第三章 我们选择天空",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

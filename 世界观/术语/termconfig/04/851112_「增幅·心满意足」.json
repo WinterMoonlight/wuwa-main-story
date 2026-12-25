@@ -1,0 +1,48 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 851112,
+      "title": "「增幅·心满意足」",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 851112
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 851112
+          },
+          "fields": {
+            "名称": {
+              "key": "Term851112_Title",
+              "raw": "「增幅·心满意足」",
+              "text": "「增幅·心满意足」",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term851112_Desc",
+              "raw": "「增幅·心满意足」：所有伤害加成提升<color=Highlight>{0}</color>，持续<color=Highlight>{1}</color>秒，可叠加<color=Highlight>{2}</color>层。",
+              "text": "「增幅·心满意足」：所有伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "status": "ok"
+            }
+          },
+          "term": "「增幅·心满意足」",
+          "arguments": [
+            "25%",
+            "10",
+            "3"
+          ],
+          "rendered": "「增幅·心满意足」：所有伤害加成提升25%，持续10秒，可叠加3层。"
+        }
+      ]
+    }
+  ]
+}

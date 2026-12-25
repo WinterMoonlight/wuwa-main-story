@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601300,
+      "title": "辉光金盏",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601300
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601300
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601300_Name",
+              "raw": "辉光金盏",
+              "text": "辉光金盏",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601300_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601300_BgDescription",
+              "raw": "只在狩原生长的奇特花种，传说只在勇士用热血浇灌的大地上盛开。\n来到七丘狩猎的角斗士们，若英勇战死，则会由同伴摘一朵辉光金盏放在墓前以寄哀思。",
+              "text": "只在狩原生长的奇特花种，传说只在勇士用热血浇灌的大地上盛开。\n来到七丘狩猎的角斗士们，若英勇战死，则会由同伴摘一朵辉光金盏放在墓前以寄哀思。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601300_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

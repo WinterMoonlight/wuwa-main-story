@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100049,
+      "title": "幽客销残声",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100049
+      },
+      "metadata": {
+        "Type": 10800
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100049
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100049_Name",
+              "raw": "幽客销残声",
+              "text": "幽客销残声",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100049_Descrtption",
+              "raw": "幕间",
+              "text": "幕间",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10800
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10018_TypeDescription",
+              "raw": "第四章 新生之作，将涌于渊",
+              "text": "第四章 新生之作，将涌于渊",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

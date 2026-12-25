@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 12,
+      "title": "安全第一！",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 12
+      },
+      "metadata": {
+        "GeographyTabType": 1,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 12
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyHandBook_12_Name",
+              "raw": "安全第一！",
+              "text": "安全第一！",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "GeographyHandBook12_TypeDescrtption",
+              "raw": "虎口山脉",
+              "text": "虎口山脉",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "GeographyHandBook12_Descrtption",
+              "raw": "精炼塔明灭的炉光，如同虎口跳动的心脏。",
+              "text": "精炼塔明灭的炉光，如同虎口跳动的心脏。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

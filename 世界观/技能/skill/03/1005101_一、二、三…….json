@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005101,
+      "title": "一、二、三……",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005101
+      },
+      "metadata": {
+        "SkillGroupId": 1412
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005101
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005101_SkillName",
+              "raw": "一、二、三……",
+              "text": "一、二、三……",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005101_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>普攻第4段</color>后进入<color=Highlight>解读</color>状态，持续{0}秒，若切换至其他角色则该效果提前结束。\n若西格莉卡至少拥有{1}点<color=Highlight>【<te href=141202>句点</te>】</color>，普攻从第2段开始。\n<size=10></size>\n<size=40><color=Title>普攻·明悟</color></size>\n处于<color=Highlight><te href=141207>解读</te></color>状态时，地面短按普攻施放<color=Highlight>普攻·明悟</color>，造成<color=Wind>气动伤害</color>，本次伤害为声骸技能伤害。\n施放时退出<color=Highlight><te href=141207>解读</te></color>状态。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>重击</color>后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Wind>气动伤害</color>。\n施放空中下落攻击后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n在地面成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会攻击目标，造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>闪避反击</color>后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第4段</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·解读</color></size>\n处于<color=Highlight><te href=141207>解读</te></color>状态时，在地面成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会施放<color=Highlight>闪避反击·解读</color>，攻击目标，造成<color=Wind>气动伤害</color>，本次伤害为声骸技能伤害。\n施放时退出<color=Highlight><te href=141207>解读</te></color>状态。\n<size=10></size>\n<size=40><color=Title>空中闪避反击</color></size>\n在空中成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会攻击目标，造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>空中闪避反击</color>后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第2段</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成气动伤害。\n施放普攻第4段后进入解读状态，持续{0}秒，若切换至其他角色则该效果提前结束。\n若西格莉卡至少拥有{1}点【句点】，普攻从第2段开始。\n\n普攻·明悟\n处于解读状态时，地面短按普攻施放普攻·明悟，造成气动伤害，本次伤害为声骸技能伤害。\n施放时退出解读状态。\n\n重击\n消耗耐力攻击目标，造成气动伤害。\n施放重击后的一段时间内，短按普攻施放普攻第2段。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成气动伤害。\n施放空中下落攻击后的一段时间内，短按普攻施放普攻第2段。\n\n闪避反击\n在地面成功闪避后一定时间内短按普攻，将会攻击目标，造成气动伤害。\n施放闪避反击后的一段时间内，短按普攻施放普攻第4段。\n\n闪避反击·解读\n处于解读状态时，在地面成功闪避后一定时间内短按普攻，将会施放闪避反击·解读，攻击目标，造成气动伤害，本次伤害为声骸技能伤害。\n施放时退出解读状态。\n\n空中闪避反击\n在空中成功闪避后一定时间内短按普攻，将会攻击目标，造成气动伤害。\n施放空中闪避反击后的一段时间内，短按普攻施放普攻第2段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005101_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>普攻第4段</color>后进入<color=Highlight>解读</color>状态。<color=Highlight>解读</color>状态下可以施放<color=Highlight>强化普攻</color>。",
+              "text": "普攻\n造成气动伤害。\n施放普攻第4段后进入解读状态。解读状态下可以施放强化普攻。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005101_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>普攻第4段</color>后进入<color=Highlight>解读</color>状态，持续{0}秒，若切换至其他角色则该效果提前结束。\n若西格莉卡至少拥有{1}点<color=Highlight>【<te href=141202>句点</te>】</color>，普攻从第2段开始。\n<size=10></size>\n<size=40><color=Title>普攻·明悟</color></size>\n处于<color=Highlight><te href=141207>解读</te></color>状态时，地面短按普攻施放<color=Highlight>普攻·明悟</color>，造成<color=Wind>气动伤害</color>，本次伤害为声骸技能伤害。\n施放时退出<color=Highlight><te href=141207>解读</te></color>状态。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>重击</color>后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Wind>气动伤害</color>。\n施放空中下落攻击后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n在地面成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会攻击目标，造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>闪避反击</color>后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第4段</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·解读</color></size>\n处于<color=Highlight><te href=141207>解读</te></color>状态时，在地面成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会施放<color=Highlight>闪避反击·解读</color>，攻击目标，造成<color=Wind>气动伤害</color>，本次伤害为声骸技能伤害。\n施放时退出<color=Highlight><te href=141207>解读</te></color>状态。\n<size=10></size>\n<size=40><color=Title>空中闪避反击</color></size>\n在空中成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会攻击目标，造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>空中闪避反击</color>后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第2段</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成气动伤害。\n施放普攻第4段后进入解读状态，持续{0}秒，若切换至其他角色则该效果提前结束。\n若西格莉卡至少拥有{1}点【句点】，普攻从第2段开始。\n\n普攻·明悟\n处于解读状态时，地面短按普攻施放普攻·明悟，造成气动伤害，本次伤害为声骸技能伤害。\n施放时退出解读状态。\n\n重击\n消耗耐力攻击目标，造成气动伤害。\n施放重击后的一段时间内，短按普攻施放普攻第2段。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成气动伤害。\n施放空中下落攻击后的一段时间内，短按普攻施放普攻第2段。\n\n闪避反击\n在地面成功闪避后一定时间内短按普攻，将会攻击目标，造成气动伤害。\n施放闪避反击后的一段时间内，短按普攻施放普攻第4段。\n\n闪避反击·解读\n处于解读状态时，在地面成功闪避后一定时间内短按普攻，将会施放闪避反击·解读，攻击目标，造成气动伤害，本次伤害为声骸技能伤害。\n施放时退出解读状态。\n\n空中闪避反击\n在空中成功闪避后一定时间内短按普攻，将会攻击目标，造成气动伤害。\n施放空中闪避反击后的一段时间内，短按普攻施放普攻第2段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040143,
+      "title": "博古盆景店",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040143
+      },
+      "metadata": {
+        "Type": 5054
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040143
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040143
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040143_Title",
+              "raw": "博古盆景店",
+              "text": "博古盆景店",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040143_Text",
+              "raw": "“采撷，春花入景，见一奁山水，一隅故乡。”\n\n【岁时造景主题：月】\n\n命题一：\n——摇光落萤海，玉宇探烟波。\n\n命题二：\n——乌啼西楼武陵色。\n\n命题三：\n——烛阴。",
+              "text": "“采撷，春花入景，见一奁山水，一隅故乡。”\n\n【岁时造景主题：月】\n\n命题一：\n——摇光落萤海，玉宇探烟波。\n\n命题二：\n——乌啼西楼武陵色。\n\n命题三：\n——烛阴。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5054
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040143_Title",
+              "raw": "博古盆景店",
+              "text": "博古盆景店",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

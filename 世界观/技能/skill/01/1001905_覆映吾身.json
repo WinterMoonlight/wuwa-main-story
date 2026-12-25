@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001905,
+      "title": "覆映吾身",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001905
+      },
+      "metadata": {
+        "SkillGroupId": 1405
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001905
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001905_SkillName",
+              "raw": "覆映吾身",
+              "text": "覆映吾身",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001905_SkillDescribe",
+              "raw": "重击<color=Highlight>混元气旋</color>获得的护盾量提升{0}。",
+              "text": "重击混元气旋获得的护盾量提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001905_SkillResume",
+              "raw": "重击<color=Highlight>混元气旋</color>获得的护盾量提升{0}。",
+              "text": "重击混元气旋获得的护盾量提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001905_SkillDescribe",
+              "raw": "重击<color=Highlight>混元气旋</color>获得的护盾量提升{0}。",
+              "text": "重击混元气旋获得的护盾量提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

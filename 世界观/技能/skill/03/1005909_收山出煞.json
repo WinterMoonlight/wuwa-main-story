@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005909,
+      "title": "收山出煞",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005909
+      },
+      "metadata": {
+        "SkillGroupId": 1212
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005909
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005909_SkillName",
+              "raw": "收山出煞",
+              "text": "收山出煞",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005909_SkillDescribe",
+              "raw": "造成景燃{0}攻击的<color=Fire>热熔伤害</color>。",
+              "text": "造成景燃{0}攻击的热熔伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005909_SkillResume",
+              "raw": "造成<color=Fire>热熔伤害</color>。",
+              "text": "造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005909_SkillDescribe",
+              "raw": "造成景燃{0}攻击的<color=Fire>热熔伤害</color>。",
+              "text": "造成景燃{0}攻击的热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

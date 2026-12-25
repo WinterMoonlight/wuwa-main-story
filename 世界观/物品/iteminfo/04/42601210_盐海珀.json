@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601210,
+      "title": "盐海珀",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601210
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601210
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601210_Name",
+              "raw": "盐海珀",
+              "text": "盐海珀",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601210_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601210_BgDescription",
+              "raw": "于七丘海岸带或海浸谷底分布生长的盐矿石，为立方晶系晶体，通透性较高，矿面上生有独特的漩涡状纹路。\n七丘人会将这些矿石研磨成嗅盐，也会用它们打磨成珠宝。",
+              "text": "于七丘海岸带或海浸谷底分布生长的盐矿石，为立方晶系晶体，通透性较高，矿面上生有独特的漩涡状纹路。\n七丘人会将这些矿石研磨成嗅盐，也会用它们打磨成珠宝。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601210_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

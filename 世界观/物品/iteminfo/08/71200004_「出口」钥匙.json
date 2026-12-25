@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200004,
+      "title": "「出口」钥匙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200004
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200004_Name",
+              "raw": "「出口」钥匙",
+              "text": "「出口」钥匙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200004_AttributesDescription",
+              "raw": "通往洛瑟菈记忆宫殿出口的「钥匙」",
+              "text": "通往洛瑟菈记忆宫殿出口的「钥匙」",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200004_BgDescription",
+              "raw": "标记有洛瑟菈记忆宫殿出口的「钥匙」——想要从记忆中解困，必先于记忆中沉沦。",
+              "text": "标记有洛瑟菈记忆宫殿出口的「钥匙」——想要从记忆中解困，必先于记忆中沉沦。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200004_ObtainedShowDescription",
+              "raw": "通往洛瑟菈记忆宫殿出口的「钥匙」",
+              "text": "通往洛瑟菈记忆宫殿出口的「钥匙」",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

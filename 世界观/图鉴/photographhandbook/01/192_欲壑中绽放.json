@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 192,
+      "title": "欲壑中绽放",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 192
+      },
+      "metadata": {
+        "Type": 147
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 192
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_192_Name",
+              "raw": "欲壑中绽放",
+              "text": "欲壑中绽放",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_192_Descrtption",
+              "raw": "尽管身陷泥沼，但她希望每次出现在你面前时，都是最美的模样。",
+              "text": "尽管身陷泥沼，但她希望每次出现在你面前时，都是最美的模样。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 147
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_147_TypeDescription",
+              "raw": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "text": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

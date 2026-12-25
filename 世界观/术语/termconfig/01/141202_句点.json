@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 141202,
+      "title": "句点",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 141202
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 141202
+          },
+          "fields": {
+            "名称": {
+              "key": "Term141202_Title",
+              "raw": "句点",
+              "text": "句点",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term141202_Desc",
+              "raw": "施放<color=Highlight>重击·符语本源</color>后可以获得{0}点<color=Highlight>【句点】</color>，上限100点。",
+              "text": "施放重击·符语本源后可以获得{0}点【句点】，上限100点。",
+              "status": "ok"
+            }
+          },
+          "term": "句点",
+          "arguments": [
+            "50"
+          ],
+          "rendered": "施放重击·符语本源后可以获得50点【句点】，上限100点。"
+        }
+      ]
+    }
+  ]
+}

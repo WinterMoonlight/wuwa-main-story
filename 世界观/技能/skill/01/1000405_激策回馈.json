@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000405,
+      "title": "激策回馈",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000405
+      },
+      "metadata": {
+        "SkillGroupId": 1103
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000405
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000405_SkillName",
+              "raw": "激策回馈",
+              "text": "激策回馈",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000405_SkillDescribe",
+              "raw": "<color=Highlight>重击</color>每次命中目标时，都能为附近队伍中生命值最少的角色回复生命值，回复量为白芷自身{0}生命上限。",
+              "text": "重击每次命中目标时，都能为附近队伍中生命值最少的角色回复生命值，回复量为白芷自身{0}生命上限。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000405_SkillResume",
+              "raw": "<color=Highlight>重击</color>每次命中目标时，都能为附近队伍中生命值最少的角色回复生命值，回复量为白芷自身{0}生命上限。",
+              "text": "重击每次命中目标时，都能为附近队伍中生命值最少的角色回复生命值，回复量为白芷自身{0}生命上限。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000405_SkillDescribe",
+              "raw": "<color=Highlight>重击</color>每次命中目标时，都能为附近队伍中生命值最少的角色回复生命值，回复量为白芷自身{0}生命上限。",
+              "text": "重击每次命中目标时，都能为附近队伍中生命值最少的角色回复生命值，回复量为白芷自身{0}生命上限。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

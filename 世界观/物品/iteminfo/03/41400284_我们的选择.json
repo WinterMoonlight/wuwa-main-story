@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400284,
+      "title": "我们的选择",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400284
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400284
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400284_Name",
+              "raw": "我们的选择",
+              "text": "我们的选择",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400284_AttributesDescription",
+              "raw": "无铭探索者的掉落物，用于共鸣者突破。",
+              "text": "无铭探索者的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400284_BgDescription",
+              "raw": "探索者已经破损的头盔，内侧没有任何能用来标识身份的字符，只镌刻着一行数字，1957104192825。\n那是旧时代的入口，新时代的迷惘，星光曾在它身上折射而照彻寰宇，也曾在它身上留下如同深渊的裂痕，即便如此，我们依然会做出这个选择。",
+              "text": "探索者已经破损的头盔，内侧没有任何能用来标识身份的字符，只镌刻着一行数字，1957104192825。\n那是旧时代的入口，新时代的迷惘，星光曾在它身上折射而照彻寰宇，也曾在它身上留下如同深渊的裂痕，即便如此，我们依然会做出这个选择。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400274_ObtainedShowDescription",
+              "raw": "炉芯机骸的掉落物，用于共鸣者突破。",
+              "text": "炉芯机骸的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 7
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_7_Name",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

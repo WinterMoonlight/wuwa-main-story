@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110470,
+      "title": "于风最近的乐声",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110470
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110470
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110470_Name",
+              "raw": "于风最近的乐声",
+              "text": "于风最近的乐声",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110470_AttributesDescription",
+              "raw": "石化的游空鲼再度翱翔时的背景音乐。",
+              "text": "石化的游空鲼再度翱翔时的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110470_BgDescription",
+              "raw": "完成危行任务「失落的乐声」后解锁。",
+              "text": "完成危行任务「失落的乐声」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110470_ObtainedShowDescription",
+              "raw": "石化的游空鲼再度翱翔时的背景音乐，完成危行任务「深空测界台·望域工程」后解锁。",
+              "text": "石化的游空鲼再度翱翔时的背景音乐，完成危行任务「深空测界台·望域工程」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

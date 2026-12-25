@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71210002,
+      "title": "希望之花冠",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71210002
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71210002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71210002_Name",
+              "raw": "希望之花冠",
+              "text": "希望之花冠",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71210002_AttributesDescription",
+              "raw": "用「感受」编织而成的花冠，代表着羊咩冒险小队的再次启程。",
+              "text": "用「感受」编织而成的花冠，代表着羊咩冒险小队的再次启程。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71210002_BgDescription",
+              "raw": "这顶花冠汇聚着朋友们对冒险不同的感受和情感，看着这顶花冠，似乎就有了前进的勇气。\n提议编织这顶花冠的女孩和你约定：故事是生活的延伸。只要相信，故事就永远不会结束。你们会一起经历一次又一次冒险，一起写下一个又一个故事。",
+              "text": "这顶花冠汇聚着朋友们对冒险不同的感受和情感，看着这顶花冠，似乎就有了前进的勇气。\n提议编织这顶花冠的女孩和你约定：故事是生活的延伸。只要相信，故事就永远不会结束。你们会一起经历一次又一次冒险，一起写下一个又一个故事。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71210002_ObtainedShowDescription",
+              "raw": "用「感受」编织而成的花冠，代表着羊咩冒险小队的再次启程。",
+              "text": "用「感受」编织而成的花冠，代表着羊咩冒险小队的再次启程。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

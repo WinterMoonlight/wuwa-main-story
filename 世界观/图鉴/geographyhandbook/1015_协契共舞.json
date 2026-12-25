@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1015,
+      "title": "协契共舞",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1015
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1015
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1015_Name",
+              "raw": "协契共舞",
+              "text": "协契共舞",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1015_Descrtption",
+              "raw": "「忘记了一切，但没有忘记与你交错的步履。」",
+              "text": "「忘记了一切，但没有忘记与你交错的步履。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

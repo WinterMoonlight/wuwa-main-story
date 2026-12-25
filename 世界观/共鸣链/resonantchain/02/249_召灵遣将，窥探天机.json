@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 249,
+      "title": "召灵遣将，窥探天机",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 249
+      },
+      "metadata": {
+        "GroupId": 1307,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 249
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_249_NodeName",
+              "raw": "召灵遣将，窥探天机",
+              "text": "召灵遣将，窥探天机",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_249_AttributesDescription",
+              "raw": "<color=Highlight>【<te href=130703>五雷荡煞阵</te>】</color>持续期间，队伍中的角色生命值低于{0}时，立即回复{1}+{2}卜灵攻击的生命值，该效果每24秒可生效1次。",
+              "text": "【五雷荡煞阵】持续期间，队伍中的角色生命值低于{0}时，立即回复{1}+{2}卜灵攻击的生命值，该效果每24秒可生效1次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

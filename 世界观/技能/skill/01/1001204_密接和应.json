@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001204,
+      "title": "密接和应",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001204
+      },
+      "metadata": {
+        "SkillGroupId": 1204
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001204
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001204_SkillName",
+              "raw": "密接和应",
+              "text": "密接和应",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001204_SkillDescribe",
+              "raw": "施放共鸣技能<color=Highlight>激昂变奏</color>后{0}秒内，共鸣技能<color=Highlight>怒火赋格</color>的伤害提升{1}。",
+              "text": "施放共鸣技能激昂变奏后{0}秒内，共鸣技能怒火赋格的伤害提升{1}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001204_SkillResume",
+              "raw": "施放共鸣技能<color=Highlight>激昂变奏</color>后{0}秒内，共鸣技能<color=Highlight>怒火赋格</color>的伤害提升{1}。",
+              "text": "施放共鸣技能激昂变奏后{0}秒内，共鸣技能怒火赋格的伤害提升{1}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001204_SkillDescribe",
+              "raw": "施放共鸣技能<color=Highlight>激昂变奏</color>后{0}秒内，共鸣技能<color=Highlight>怒火赋格</color>的伤害提升{1}。",
+              "text": "施放共鸣技能激昂变奏后{0}秒内，共鸣技能怒火赋格的伤害提升{1}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

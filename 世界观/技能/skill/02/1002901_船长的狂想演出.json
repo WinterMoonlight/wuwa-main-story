@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002901,
+      "title": "船长的狂想演出",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002901
+      },
+      "metadata": {
+        "SkillGroupId": 1206
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002901
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002901_SkillName",
+              "raw": "船长的狂想演出",
+              "text": "船长的狂想演出",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002901_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击·狂想即兴</color></size>\n消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n·施放普攻<color=Highlight>第2段</color>或<color=Highlight>第4段</color>后，长按普攻，可以释放<color=Highlight>重击·狂想即兴</color>。\n·施放<color=Highlight>空中攻击第4段</color>后，短按普攻，可以施放<color=Highlight>重击·狂想即兴</color>。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n进行最多4段连续攻击，造成<color=Fire>热熔伤害</color>。<color=Highlight>空中攻击第1段</color>或<color=Highlight>第2段</color>按下普攻时，布兰特向目标发起钩索冲荡，触及目标后会向目标发起攻击，若在动作持续期间松开普攻，则会在攻击命中目标后向后<color=Highlight>空翻</color>；若持续按住，则会持续攻击目标，持续时间结束后，向后<color=Highlight>空翻</color>。<color=Highlight>空中攻击第3段</color>攻击后会向后<color=Highlight>空翻</color>。<color=Highlight>空中攻击</color>每次<color=Highlight>空翻</color>后，按下普攻可施放下一段<color=Highlight>空中攻击</color>，<color=Highlight>空翻</color>可重置空中闪避次数。\n·若<color=Highlight>空中攻击第1段</color>钩索冲荡未触及目标，则向前进行一次斩击，造成<color=Fire>热熔伤害</color>。\n·若<color=Highlight>空中攻击第1段</color>或<color=Highlight>第2段</color>钩索冲荡触及目标，但是发起攻击未命中目标，则会短暂悬停后下落。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后，一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成热熔伤害。\n \n重击\n消耗耐力攻击目标，造成热熔伤害。\n \n重击·狂想即兴\n消耗耐力攻击目标，造成热熔伤害。\n·施放普攻第2段或第4段后，长按普攻，可以释放重击·狂想即兴。\n·施放空中攻击第4段后，短按普攻，可以施放重击·狂想即兴。\n \n空中攻击\n进行最多4段连续攻击，造成热熔伤害。空中攻击第1段或第2段按下普攻时，布兰特向目标发起钩索冲荡，触及目标后会向目标发起攻击，若在动作持续期间松开普攻，则会在攻击命中目标后向后空翻；若持续按住，则会持续攻击目标，持续时间结束后，向后空翻。空中攻击第3段攻击后会向后空翻。空中攻击每次空翻后，按下普攻可施放下一段空中攻击，空翻可重置空中闪避次数。\n·若空中攻击第1段钩索冲荡未触及目标，则向前进行一次斩击，造成热熔伤害。\n·若空中攻击第1段或第2段钩索冲荡触及目标，但是发起攻击未命中目标，则会短暂悬停后下落。\n \n闪避反击\n成功闪避后，一定时间内短按普攻，将会攻击目标，造成热熔伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002901_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Fire>热熔伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n消耗耐力，造成<color=Fire>热熔伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击·狂想即兴</color></size>\n消耗耐力，造成<color=Fire>热熔伤害</color>。\n·可以在普攻<color=Highlight>第2段</color>、<color=Highlight>第4段</color>后长按普攻施放或在空中攻击<color=Highlight>第4段</color>后短按普攻施放。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n造成<color=Fire>热熔伤害</color>。<color=Highlight>空中攻击第1段</color>或<color=Highlight>第2段</color>可以短按或保持按住持续攻击目标，前3段<color=Highlight>空中攻击</color>每次攻击都会向后<color=Highlight>空翻</color>。<color=Highlight>空中攻击</color>每次<color=Highlight>空翻</color>后，按下普攻可施放下一段<color=Highlight>空中攻击</color>。\n·<color=Highlight>空中攻击第1段</color>攻击没有命中敌人，则向前进行一次斩击，造成<color=Fire>热熔伤害</color>。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n造成<color=Fire>热熔伤害</color>。",
+              "text": "普攻\n造成热熔伤害。\n \n重击\n消耗耐力，造成热熔伤害。\n \n重击·狂想即兴\n消耗耐力，造成热熔伤害。\n·可以在普攻第2段、第4段后长按普攻施放或在空中攻击第4段后短按普攻施放。\n \n空中攻击\n造成热熔伤害。空中攻击第1段或第2段可以短按或保持按住持续攻击目标，前3段空中攻击每次攻击都会向后空翻。空中攻击每次空翻后，按下普攻可施放下一段空中攻击。\n·空中攻击第1段攻击没有命中敌人，则向前进行一次斩击，造成热熔伤害。\n \n闪避反击\n造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002901_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击·狂想即兴</color></size>\n消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n·施放普攻<color=Highlight>第2段</color>或<color=Highlight>第4段</color>后，长按普攻，可以释放<color=Highlight>重击·狂想即兴</color>。\n·施放<color=Highlight>空中攻击第4段</color>后，短按普攻，可以施放<color=Highlight>重击·狂想即兴</color>。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n进行最多4段连续攻击，造成<color=Fire>热熔伤害</color>。<color=Highlight>空中攻击第1段</color>或<color=Highlight>第2段</color>按下普攻时，布兰特向目标发起钩索冲荡，触及目标后会向目标发起攻击，若在动作持续期间松开普攻，则会在攻击命中目标后向后<color=Highlight>空翻</color>；若持续按住，则会持续攻击目标，持续时间结束后，向后<color=Highlight>空翻</color>。<color=Highlight>空中攻击第3段</color>攻击后会向后<color=Highlight>空翻</color>。<color=Highlight>空中攻击</color>每次<color=Highlight>空翻</color>后，按下普攻可施放下一段<color=Highlight>空中攻击</color>，<color=Highlight>空翻</color>可重置空中闪避次数。\n·若<color=Highlight>空中攻击第1段</color>钩索冲荡未触及目标，则向前进行一次斩击，造成<color=Fire>热熔伤害</color>。\n·若<color=Highlight>空中攻击第1段</color>或<color=Highlight>第2段</color>钩索冲荡触及目标，但是发起攻击未命中目标，则会短暂悬停后下落。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后，一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成热熔伤害。\n \n重击\n消耗耐力攻击目标，造成热熔伤害。\n \n重击·狂想即兴\n消耗耐力攻击目标，造成热熔伤害。\n·施放普攻第2段或第4段后，长按普攻，可以释放重击·狂想即兴。\n·施放空中攻击第4段后，短按普攻，可以施放重击·狂想即兴。\n \n空中攻击\n进行最多4段连续攻击，造成热熔伤害。空中攻击第1段或第2段按下普攻时，布兰特向目标发起钩索冲荡，触及目标后会向目标发起攻击，若在动作持续期间松开普攻，则会在攻击命中目标后向后空翻；若持续按住，则会持续攻击目标，持续时间结束后，向后空翻。空中攻击第3段攻击后会向后空翻。空中攻击每次空翻后，按下普攻可施放下一段空中攻击，空翻可重置空中闪避次数。\n·若空中攻击第1段钩索冲荡未触及目标，则向前进行一次斩击，造成热熔伤害。\n·若空中攻击第1段或第2段钩索冲荡触及目标，但是发起攻击未命中目标，则会短暂悬停后下落。\n \n闪避反击\n成功闪避后，一定时间内短按普攻，将会攻击目标，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

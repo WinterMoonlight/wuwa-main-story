@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500020,
+      "title": "那前赴后继的风帆",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500020
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500020
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500020_Name",
+              "raw": "那前赴后继的风帆",
+              "text": "那前赴后继的风帆",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500020_AttributesDescription",
+              "raw": "施放共鸣解放后，使当前角色共鸣技能伤害加深90%，持续15秒\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "施放共鸣解放后，使当前角色共鸣技能伤害加深90%，持续15秒\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500020_BgDescription",
+              "raw": "时间太过紧急，他只来得及护住一样东西便坠入了大海。肺部的空气逐渐排空，但他却笑得愈发得意。“我一定是世上最杰出的商人吧，只用区区自己的生命，就买到了家族的未来。”",
+              "text": "时间太过紧急，他只来得及护住一样东西便坠入了大海。肺部的空气逐渐排空，但他却笑得愈发得意。“我一定是世上最杰出的商人吧，只用区区自己的生命，就买到了家族的未来。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500020_ObtainedShowDescription",
+              "raw": "施放共鸣解放后，使当前角色共鸣技能伤害加深90%，持续15秒",
+              "text": "施放共鸣解放后，使当前角色共鸣技能伤害加深90%，持续15秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

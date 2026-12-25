@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 27,
+      "title": "黎乔利渔业币",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 27
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 27
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_27_Name",
+              "raw": "黎乔利渔业币",
+              "text": "黎乔利渔业币",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_27_AttributesDescription",
+              "raw": "黎乔利群岛内部通行的渔业币，用于购买渔材和平时花费。",
+              "text": "黎乔利群岛内部通行的渔业币，用于购买渔材和平时花费。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_27_BgDescription",
+              "raw": "黎乔利群岛仍然归属于黎那汐塔，也流通贝币，但渔民和水手们自有一套通行于海上的交易方法。",
+              "text": "黎乔利群岛仍然归属于黎那汐塔，也流通贝币，但渔民和水手们自有一套通行于海上的交易方法。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_27_ObtainedShowDescription",
+              "raw": "黎乔利群岛内部通行的渔业币，用于购买渔材和平时花费。",
+              "text": "黎乔利群岛内部通行的渔业币，用于购买渔材和平时花费。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

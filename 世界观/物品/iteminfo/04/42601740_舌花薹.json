@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601740,
+      "title": "舌花薹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601740
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601740
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601740_Name",
+              "raw": "舌花薹",
+              "text": "舌花薹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601740_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601740_BgDescription",
+              "raw": "舌花薹浑身是宝。淘金客喜欢将它的根茎加入菜肴中提味，或将其与腌菜一同装罐，以便留住罐中食材的风味。它的顶生花序香气浓郁，常引得其他生物争相取食。舌花陆鼍的“舌花”模拟了花序的外形，能引诱糊涂的生物自投罗网，是它“张口有饭”的关键。",
+              "text": "舌花薹浑身是宝。淘金客喜欢将它的根茎加入菜肴中提味，或将其与腌菜一同装罐，以便留住罐中食材的风味。它的顶生花序香气浓郁，常引得其他生物争相取食。舌花陆鼍的“舌花”模拟了花序的外形，能引诱糊涂的生物自投罗网，是它“张口有饭”的关键。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601740_ObtainedShowDescription",
+              "raw": "舌花薹的顶生花序和根茎香气浓郁，能为食物增添独特的风味。",
+              "text": "舌花薹的顶生花序和根茎香气浓郁，能为食物增添独特的风味。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

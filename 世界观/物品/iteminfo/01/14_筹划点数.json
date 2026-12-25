@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 14,
+      "title": "筹划点数",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 14
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 14
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_14_Name",
+              "raw": "筹划点数",
+              "text": "筹划点数",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_14_AttributesDescription",
+              "raw": "调用物资的书面申请与计划清单，用于进行委托。每日凌晨4:00自动恢复至100。",
+              "text": "调用物资的书面申请与计划清单，用于进行委托。每日凌晨4:00自动恢复至100。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_14_BgDescription",
+              "raw": "为宵月会所准备的物资需要进行周密的规划和分配，以保证它们被用来满足尽可能多的愿望。",
+              "text": "为宵月会所准备的物资需要进行周密的规划和分配，以保证它们被用来满足尽可能多的愿望。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

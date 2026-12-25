@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004410,
+      "title": "解耦",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004410
+      },
+      "metadata": {
+        "SkillGroupId": 1209
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004410
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004410_SkillName",
+              "raw": "解耦",
+              "text": "解耦",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004410_SkillDescribe",
+              "raw": "莫宁拥有响应<color=Highlight><te href=100004>【震谐·干涉】</te></color>和<color=Highlight><te href=100005>【集谐·干涉】</te></color>的能力。\n响应<color=Highlight><te href=100004>【震谐·干涉】</te></color>：队伍中的角色对目标造成<color=Highlight><te href=100001>【谐度破坏】</te></color>伤害并使其进入<color=Highlight><te href=100004>【震谐·干涉】</te></color>状态时，莫宁将施放<color=Highlight>震谐响应·粒子射流</color>，同一目标每{0}秒仅可受到1次该伤害。\n响应<color=Highlight><te href=100005>【集谐·干涉】</te></color>：目标每有一层<color=Highlight><te href=100005>【集谐·干涉】</te></color>可使莫宁对其造成的最终伤害提升，莫宁的每点<color=Highlight>谐度破坏增幅</color>计入{1}的最终伤害提升。莫宁处于编队中时，目标的<color=Highlight><te href=100005>【集谐·干涉】</te></color>层数上限增加{2}层。\n此外，目标<color=Highlight>【偏谐值】</color>满时，莫宁可对其施放<color=Highlight><te href=100001>【谐度破坏】</te></color>。",
+              "text": "莫宁拥有响应【震谐·干涉】和【集谐·干涉】的能力。\n响应【震谐·干涉】：队伍中的角色对目标造成【谐度破坏】伤害并使其进入【震谐·干涉】状态时，莫宁将施放震谐响应·粒子射流，同一目标每{0}秒仅可受到1次该伤害。\n响应【集谐·干涉】：目标每有一层【集谐·干涉】可使莫宁对其造成的最终伤害提升，莫宁的每点谐度破坏增幅计入{1}的最终伤害提升。莫宁处于编队中时，目标的【集谐·干涉】层数上限增加{2}层。\n此外，目标【偏谐值】满时，莫宁可对其施放【谐度破坏】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004410_SkillResume",
+              "raw": "莫宁拥有响应<color=Highlight>【震谐·干涉】</color>和<color=Highlight>【集谐·干涉】</color>的能力。\n此外，目标<color=Highlight>【偏谐值】</color>满时，莫宁可对其施放<color=Highlight>【谐度破坏】</color>。",
+              "text": "莫宁拥有响应【震谐·干涉】和【集谐·干涉】的能力。\n此外，目标【偏谐值】满时，莫宁可对其施放【谐度破坏】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004410_SkillDescribe",
+              "raw": "莫宁拥有响应<color=Highlight><te href=100004>【震谐·干涉】</te></color>和<color=Highlight><te href=100005>【集谐·干涉】</te></color>的能力。\n响应<color=Highlight><te href=100004>【震谐·干涉】</te></color>：队伍中的角色对目标造成<color=Highlight><te href=100001>【谐度破坏】</te></color>伤害并使其进入<color=Highlight><te href=100004>【震谐·干涉】</te></color>状态时，莫宁将施放<color=Highlight>震谐响应·粒子射流</color>，同一目标每{0}秒仅可受到1次该伤害。\n响应<color=Highlight><te href=100005>【集谐·干涉】</te></color>：目标每有一层<color=Highlight><te href=100005>【集谐·干涉】</te></color>可使莫宁对其造成的最终伤害提升，莫宁的每点<color=Highlight>谐度破坏增幅</color>计入{1}的最终伤害提升。莫宁处于编队中时，目标的<color=Highlight><te href=100005>【集谐·干涉】</te></color>层数上限增加{2}层。\n此外，目标<color=Highlight>【偏谐值】</color>满时，莫宁可对其施放<color=Highlight><te href=100001>【谐度破坏】</te></color>。",
+              "text": "莫宁拥有响应【震谐·干涉】和【集谐·干涉】的能力。\n响应【震谐·干涉】：队伍中的角色对目标造成【谐度破坏】伤害并使其进入【震谐·干涉】状态时，莫宁将施放震谐响应·粒子射流，同一目标每{0}秒仅可受到1次该伤害。\n响应【集谐·干涉】：目标每有一层【集谐·干涉】可使莫宁对其造成的最终伤害提升，莫宁的每点谐度破坏增幅计入{1}的最终伤害提升。莫宁处于编队中时，目标的【集谐·干涉】层数上限增加{2}层。\n此外，目标【偏谐值】满时，莫宁可对其施放【谐度破坏】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

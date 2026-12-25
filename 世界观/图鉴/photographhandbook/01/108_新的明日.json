@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 108,
+      "title": "新的明日",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 108
+      },
+      "metadata": {
+        "Type": 130
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 108
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_108_Name",
+              "raw": "新的明日",
+              "text": "新的明日",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_108_Descrtption",
+              "raw": "“从现在开始的，就是属于琳奈的人生！”",
+              "text": "“从现在开始的，就是属于琳奈的人生！”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 130
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_130_TypeDescription",
+              "raw": "拉海洛 第三章 冰原下的星炬",
+              "text": "拉海洛 第三章 冰原下的星炬",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

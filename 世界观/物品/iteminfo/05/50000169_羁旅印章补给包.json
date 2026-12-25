@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000169,
+      "title": "羁旅印章补给包",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000169
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000169
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000169_Name",
+              "raw": "羁旅印章补给包",
+              "text": "羁旅印章补给包",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000169_AttributesDescription",
+              "raw": "开启后可获得一张先约电台提供的专属羁旅印章。",
+              "text": "开启后可获得一张先约电台提供的专属羁旅印章。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000169_BgDescription",
+              "raw": "“您是否想要拥有一张让人眼前一亮的专属羁旅印章？成为寰宇频道的特约用户吧，我们将提供您梦寐以求的一切！”",
+              "text": "“您是否想要拥有一张让人眼前一亮的专属羁旅印章？成为寰宇频道的特约用户吧，我们将提供您梦寐以求的一切！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

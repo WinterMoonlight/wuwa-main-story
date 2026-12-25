@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 107,
+      "title": "“一起回去吧”",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 107
+      },
+      "metadata": {
+        "Type": 130
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 107
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_107_Name",
+              "raw": "“一起回去吧”",
+              "text": "“一起回去吧”",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_107_Descrtption",
+              "raw": "晴空中倾泻而下的虹色之雨。",
+              "text": "晴空中倾泻而下的虹色之雨。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 130
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_130_TypeDescription",
+              "raw": "拉海洛 第三章 冰原下的星炬",
+              "text": "拉海洛 第三章 冰原下的星炬",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

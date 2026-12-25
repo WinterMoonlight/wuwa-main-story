@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 85,
+      "title": "稷廷密锁",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 85
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 85
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_85_Name",
+              "raw": "稷廷密锁",
+              "text": "稷廷密锁",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_85_AttributesDescription",
+              "raw": "稷廷人使用的储存工具之一，可凭此在梦构匣中活动中积攒进度。",
+              "text": "稷廷人使用的储存工具之一，可凭此在梦构匣中活动中积攒进度。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_85_BgDescription",
+              "raw": "金白为匣，方寸之间藏万卷玄机。稷廷将典籍、图谱与记忆尽纳其中，盘古终端可读取封存的信息。虽不过盈掌之物，却足以承载浩瀚学识。",
+              "text": "金白为匣，方寸之间藏万卷玄机。稷廷将典籍、图谱与记忆尽纳其中，盘古终端可读取封存的信息。虽不过盈掌之物，却足以承载浩瀚学识。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

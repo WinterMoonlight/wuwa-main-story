@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001409,
+      "title": "掠影奇袭",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001409
+      },
+      "metadata": {
+        "SkillGroupId": 1301
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001409
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001409_SkillName",
+              "raw": "掠影奇袭",
+              "text": "掠影奇袭",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001409_SkillDescribe",
+              "raw": "卡卡罗召唤<color=Highlight>猎杀影</color>支援共鸣者，挥刀肃清前方的目标。<color=Highlight>猎杀影</color>的攻击将造成卡卡罗{0}攻击的<color=Thunder>导电伤害</color>。",
+              "text": "卡卡罗召唤猎杀影支援共鸣者，挥刀肃清前方的目标。猎杀影的攻击将造成卡卡罗{0}攻击的导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001409_SkillResume",
+              "raw": "召唤<color=Highlight>猎杀影</color>，造成卡卡罗{0}攻击的<color=Thunder>导电伤害</color>。",
+              "text": "召唤猎杀影，造成卡卡罗{0}攻击的导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001409_MultiSkillDescribe_1.1",
+              "raw": "卡卡罗召唤<color=Highlight>猎杀影</color>支援共鸣者，挥刀肃清前方的目标。<color=Highlight>猎杀影</color>的攻击将造成卡卡罗{0}攻击的<color=Thunder>导电伤害</color>。",
+              "text": "卡卡罗召唤猎杀影支援共鸣者，挥刀肃清前方的目标。猎杀影的攻击将造成卡卡罗{0}攻击的导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

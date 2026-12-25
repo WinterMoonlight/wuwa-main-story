@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000096,
+      "title": "玉脂清醴",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000096
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000096
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000096_Name",
+              "raw": "玉脂清醴",
+              "text": "玉脂清醴",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000096_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者30%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000096_BgDescription",
+              "raw": "取细面如银丝者，投入滚水，一汆即起，码入碗中。以小火焖透的大块兽肉，状若凝脂，颤巍巍卧于面上。用白玉美人与高汤同吊的汤底，汤色澄澈，酒香隐隐。\n它是玄方地界最常见的餐食，看似平凡至极，入口却自有深味。有人为此赞道：淡极含真意，至味是清欢。",
+              "text": "取细面如银丝者，投入滚水，一汆即起，码入碗中。以小火焖透的大块兽肉，状若凝脂，颤巍巍卧于面上。用白玉美人与高汤同吊的汤底，汤色澄澈，酒香隐隐。\n它是玄方地界最常见的餐食，看似平凡至极，入口却自有深味。有人为此赞道：淡极含真意，至味是清欢。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000096_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者30%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%攻击力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

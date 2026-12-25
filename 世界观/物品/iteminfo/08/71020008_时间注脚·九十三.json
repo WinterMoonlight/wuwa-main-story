@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71020008,
+      "title": "时间注脚·九十三",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71020008
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71020008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71020008_Name",
+              "raw": "时间注脚·九十三",
+              "text": "时间注脚·九十三",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71020008_AttributesDescription",
+              "raw": "在归墟港市拾取的数据资料。",
+              "text": "在归墟港市拾取的数据资料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71020008_BgDescription",
+              "raw": "名为时间注脚的记录，其中记载着某位自称度量者的人所经历的故事。",
+              "text": "名为时间注脚的记录，其中记载着某位自称度量者的人所经历的故事。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71020008_ObtainedShowDescription",
+              "raw": "在归墟港市拾取的数据资料。",
+              "text": "在归墟港市拾取的数据资料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 29
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_29_Name",
+              "raw": "回音残片",
+              "text": "回音残片",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

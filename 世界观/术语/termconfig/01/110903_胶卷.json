@@ -1,0 +1,63 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 110903,
+      "title": "胶卷",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 110903
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 110903
+          },
+          "fields": {
+            "名称": {
+              "key": "Term110903_Title",
+              "raw": "胶卷",
+              "text": "胶卷",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term110903_Desc",
+              "raw": "队伍中除洛瑟菈以外的登场角色为目标附加<color=Highlight>【霜渐效应】</color>时，洛瑟菈将消耗{3}层<color=Highlight>胶卷</color>，为周围的目标附加{4}次<color=Highlight>【霜渐效应】</color>，每{5}秒可触发1次。",
+              "text": "队伍中除洛瑟菈以外的登场角色为目标附加【霜渐效应】时，洛瑟菈将消耗{3}层胶卷，为周围的目标附加{4}次【霜渐效应】，每{5}秒可触发1次。",
+              "status": "ok"
+            }
+          },
+          "term": "胶卷",
+          "arguments": [
+            "4",
+            "30",
+            "4",
+            "1",
+            "2",
+            "0.5",
+            "1",
+            "30",
+            "1",
+            "10%",
+            "5",
+            "1",
+            "150",
+            "100",
+            "50",
+            "25",
+            "3",
+            "50"
+          ],
+          "rendered": "队伍中除洛瑟菈以外的登场角色为目标附加【霜渐效应】时，洛瑟菈将消耗1层胶卷，为周围的目标附加2次【霜渐效应】，每0.5秒可触发1次。"
+        }
+      ]
+    }
+  ]
+}

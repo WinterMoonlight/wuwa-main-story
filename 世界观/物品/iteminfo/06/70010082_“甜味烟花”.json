@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010082,
+      "title": "“甜味烟花”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010082
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010082
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010082_Name",
+              "raw": "“甜味烟花”",
+              "text": "“甜味烟花”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010082_AttributesDescription",
+              "raw": "用于破坏特定礁石的砰砰河豚",
+              "text": "用于破坏特定礁石的砰砰河豚",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010082_BgDescription",
+              "raw": "斯塔巴克斯原本准备和某条鱼结婚时使用的烟花，然而这种砰砰河豚威力惊人，也可以用来炸碎礁石。",
+              "text": "斯塔巴克斯原本准备和某条鱼结婚时使用的烟花，然而这种砰砰河豚威力惊人，也可以用来炸碎礁石。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010082_ObtainedShowDescription",
+              "raw": "用于破坏特定礁石的砰砰河豚",
+              "text": "用于破坏特定礁石的砰砰河豚",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005806,
+      "title": "改韵易调",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005806
+      },
+      "metadata": {
+        "SkillGroupId": 1413
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005806
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005806_SkillName",
+              "raw": "改韵易调",
+              "text": "改韵易调",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005806_SkillDescribe",
+              "raw": "造成<color=Wind>气动伤害</color>，施放时获得{0}点<color=Highlight>【<te href=141302>剑韵</te>】</color>，并获得<color=Highlight><te href=141305>金声玉振</te></color>。\n<size=10></size>\n<size=40><color=Title>金声玉振</color></size>\n施放<color=Highlight>共鸣技能·浮声一刹·行罚</color>时，可获得{1}点<color=Highlight>【<te href=141301>琴心</te>】</color>并移除<color=Highlight>金声玉振</color>。",
+              "text": "造成气动伤害，施放时获得{0}点【剑韵】，并获得金声玉振。\n\n金声玉振\n施放共鸣技能·浮声一刹·行罚时，可获得{1}点【琴心】并移除金声玉振。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005806_SkillResume",
+              "raw": "造成<color=Wind>气动伤害</color>，获得<color=Highlight>特殊能量·蓝</color>。\n下次施放共鸣技能·绿时，获得额外的<color=Highlight>特殊能量·绿</color>。",
+              "text": "造成气动伤害，获得特殊能量·蓝。\n下次施放共鸣技能·绿时，获得额外的特殊能量·绿。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005806_SkillDescribe",
+              "raw": "造成<color=Wind>气动伤害</color>，施放时获得{0}点<color=Highlight>【<te href=141302>剑韵</te>】</color>，并获得<color=Highlight><te href=141305>金声玉振</te></color>。\n<size=10></size>\n<size=40><color=Title>金声玉振</color></size>\n施放<color=Highlight>共鸣技能·浮声一刹·行罚</color>时，可获得{1}点<color=Highlight>【<te href=141301>琴心</te>】</color>并移除<color=Highlight>金声玉振</color>。",
+              "text": "造成气动伤害，施放时获得{0}点【剑韵】，并获得金声玉振。\n\n金声玉振\n施放共鸣技能·浮声一刹·行罚时，可获得{1}点【琴心】并移除金声玉振。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

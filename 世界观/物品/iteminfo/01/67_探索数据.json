@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 67,
+      "title": "探索数据",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 67
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 67
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_67_Name",
+              "raw": "探索数据",
+              "text": "探索数据",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_67_AttributesDescription",
+              "raw": "通过对拉海洛地区展开实地科考所获得探索数据，可用于提升在拉海洛先行计划中的等级。",
+              "text": "通过对拉海洛地区展开实地科考所获得探索数据，可用于提升在拉海洛先行计划中的等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_67_BgDescription",
+              "raw": "可以被观测的就可以被感知，可以被感知的就可以被理解。",
+              "text": "可以被观测的就可以被感知，可以被感知的就可以被理解。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_67_ObtainedShowDescription",
+              "raw": "通过对拉海洛地区展开实地科考所获得探索数据，可用于提升在拉海洛先行计划中的等级。",
+              "text": "通过对拉海洛地区展开实地科考所获得探索数据，可用于提升在拉海洛先行计划中的等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

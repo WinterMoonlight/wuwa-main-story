@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 87,
+      "title": "旧弹壳",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 87
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 87
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_87_Name",
+              "raw": "旧弹壳",
+              "text": "旧弹壳",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_87_AttributesDescription",
+              "raw": "探索布法罗地区时收集的旧弹壳，可用于提升活动「布法罗淘金记」的等级。",
+              "text": "探索布法罗地区时收集的旧弹壳，可用于提升活动「布法罗淘金记」的等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_87_BgDescription",
+              "raw": "在布法罗山脉，战场遗留的旧弹壳是备受淘金客青睐的拾荒物。经由市场流通，它们被熔炼后，成为各类改造用具的基础部件。这些旧时代的遗物，以这样的方式迎来新生。\n“旧的疮疤在愈合，新的故事在发生。”",
+              "text": "在布法罗山脉，战场遗留的旧弹壳是备受淘金客青睐的拾荒物。经由市场流通，它们被熔炼后，成为各类改造用具的基础部件。这些旧时代的遗物，以这样的方式迎来新生。\n“旧的疮疤在愈合，新的故事在发生。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_87_ObtainedShowDescription",
+              "raw": "昔日战区遗留的旧弹壳，硝烟尽散后，在淘金客手中化作新生活的烟火。收集旧弹壳可提升「布法罗淘金记」的活动等级。",
+              "text": "昔日战区遗留的旧弹壳，硝烟尽散后，在淘金客手中化作新生活的烟火。收集旧弹壳可提升「布法罗淘金记」的活动等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

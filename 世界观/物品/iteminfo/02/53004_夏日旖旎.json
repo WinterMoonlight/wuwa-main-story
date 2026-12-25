@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 53004,
+      "title": "夏日旖旎",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 53004
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 53004
+          },
+          "fields": {
+            "名称": {
+              "key": "RoleSkin_81011107_TitleName",
+              "raw": "夏日旖旎",
+              "text": "夏日旖旎",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "RoleSkin_AttributesDescription",
+              "raw": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "text": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "RoleSkin_81011107_BgDescription",
+              "raw": "轻柔的织纱勾勒出曼妙的身姿，闪烁的水滴凝聚成华丽的宝石，落进泳池中，落进少女心里，泛起阵阵涟漪。",
+              "text": "轻柔的织纱勾勒出曼妙的身姿，闪烁的水滴凝聚成华丽的宝石，落进泳池中，落进少女心里，泛起阵阵涟漪。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

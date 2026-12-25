@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139311,
+      "title": "已解开的日晷",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139311
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139311
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139311_Name",
+              "raw": "已解开的日晷",
+              "text": "已解开的日晷",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139311_AttributesDescription",
+              "raw": "今汐给予的信物之三",
+              "text": "今汐给予的信物之三",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139311_BgDescription",
+              "raw": "被破解的日晷样式机关匣，晷面的方位、时间信息已被打乱重组，自己已经从中拿到了令尹传递的关键信息。\n它现在看起来像个平平无奇的小型日晷。\n仔细端详之下才能发现顶部有微小的光源射下，晷针形成的阴影晦暗不明，宛若谁人的低声密语。",
+              "text": "被破解的日晷样式机关匣，晷面的方位、时间信息已被打乱重组，自己已经从中拿到了令尹传递的关键信息。\n它现在看起来像个平平无奇的小型日晷。\n仔细端详之下才能发现顶部有微小的光源射下，晷针形成的阴影晦暗不明，宛若谁人的低声密语。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139311_ObtainedShowDescription",
+              "raw": "今汐给予的信物之三",
+              "text": "今汐给予的信物之三",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

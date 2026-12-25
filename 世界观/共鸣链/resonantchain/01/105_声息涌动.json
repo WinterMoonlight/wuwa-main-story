@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 105,
+      "title": "声息涌动",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 105
+      },
+      "metadata": {
+        "GroupId": 1604,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 105
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_105_NodeName",
+              "raw": "声息涌动",
+              "text": "声息涌动",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_105_AttributesDescription",
+              "raw": "处于<color=Highlight><te href=850034>暗涌</te></color>状态时，<color=Highlight>第5段普攻</color>命中敌人时，可回复已损失生命值{0}的生命值。",
+              "text": "处于暗涌状态时，第5段普攻命中敌人时，可回复已损失生命值{0}的生命值。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

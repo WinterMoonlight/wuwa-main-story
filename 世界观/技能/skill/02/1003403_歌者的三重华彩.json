@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003403,
+      "title": "歌者的三重华彩",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003403
+      },
+      "metadata": {
+        "SkillGroupId": 1407
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003403
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003403_SkillName",
+              "raw": "歌者的三重华彩",
+              "text": "歌者的三重华彩",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003403_SkillDescribe",
+              "raw": "夏空与<color=Highlight><te href=850059>合奏音影</te></color>共同演绎<color=Highlight>即兴的交响诗</color>，对周围目标造成一次<color=Wind>气动伤害</color>并进入<color=Highlight>演绎状态</color>。\n\n<size=40><color=Title> 演绎状态</color></size>\n演绎状态下，当音波进入判定圈范围时，短按绿色或黄色按钮可生成对应颜色的<color=Highlight>交响诗·主音</color>，并回复一定协奏能量。\n·演绎状态持续期间，切换至其他角色不会结束演绎状态并可自动生成<color=Highlight>交响诗·主音</color>，自动生成的主音的颜色由切换角色前最后一个生成的主音的颜色决定。在未通过按钮交互生成<color=Highlight>交响诗·主音</color>时直接切换至其他角色，默认自动生成绿色的主音。\n·演绎状态持续期间，夏空免疫受击，受到的伤害降低{0}。\n·演绎状态持续期间，再次短按共鸣解放，或在切换至其他角色后再切换至夏空，可提前结束演绎状态。\n·演绎状态下的<color=Highlight><te href=850059>合奏音影</te></color>可触发<color=Highlight><te href=850060>音律独奏</te></color>的气动伤害加成提升效果。\n\n<size=40><color=Title> 交响诗·主音</color></size>\n主音为绿色时：对周围的目标造成<color=Wind>气动伤害</color>，并为命中的目标添加一层<color=Highlight>【<te href=850009>风蚀效应</te>】</color>。\n主音为黄色时：对周围的目标造成<color=Wind>气动伤害</color>，并为命中的目标添加一层<color=Highlight>【<te href=850008>光噪效应</te>】</color>。",
+              "text": "夏空与合奏音影共同演绎即兴的交响诗，对周围目标造成一次气动伤害并进入演绎状态。\n\n 演绎状态\n演绎状态下，当音波进入判定圈范围时，短按绿色或黄色按钮可生成对应颜色的交响诗·主音，并回复一定协奏能量。\n·演绎状态持续期间，切换至其他角色不会结束演绎状态并可自动生成交响诗·主音，自动生成的主音的颜色由切换角色前最后一个生成的主音的颜色决定。在未通过按钮交互生成交响诗·主音时直接切换至其他角色，默认自动生成绿色的主音。\n·演绎状态持续期间，夏空免疫受击，受到的伤害降低{0}。\n·演绎状态持续期间，再次短按共鸣解放，或在切换至其他角色后再切换至夏空，可提前结束演绎状态。\n·演绎状态下的合奏音影可触发音律独奏的气动伤害加成提升效果。\n\n 交响诗·主音\n主音为绿色时：对周围的目标造成气动伤害，并为命中的目标添加一层【风蚀效应】。\n主音为黄色时：对周围的目标造成气动伤害，并为命中的目标添加一层【光噪效应】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003403_SkillResume",
+              "raw": "<size=40><color=Title>共鸣解放</color></size>\n造成<color=Wind>气动伤害</color>，进入<color=Highlight>强化状态</color>。\n<size=10></size>\n<size=40><color=Title>强化状态</color></size>\n在恰当时机点击按钮可造成<color=Wind>气动伤害</color>，并根据点击按钮颜色附加效果：\n·绿色：对目标附加<color=Highlight>【风蚀效应】</color>。\n·黄色：对目标附加<color=Highlight>【光噪效应】</color>。\n切换至其他角色，夏空将保持<color=Highlight>强化状态</color>，自动触发切换前最后一次点击按钮的效果。\n<color=Highlight>强化状态</color>下可触发<color=Highlight>合奏音影</color>的气动伤害加成提升效果。",
+              "text": "共鸣解放\n造成气动伤害，进入强化状态。\n\n强化状态\n在恰当时机点击按钮可造成气动伤害，并根据点击按钮颜色附加效果：\n·绿色：对目标附加【风蚀效应】。\n·黄色：对目标附加【光噪效应】。\n切换至其他角色，夏空将保持强化状态，自动触发切换前最后一次点击按钮的效果。\n强化状态下可触发合奏音影的气动伤害加成提升效果。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003403_SkillDescribe",
+              "raw": "夏空与<color=Highlight><te href=850059>合奏音影</te></color>共同演绎<color=Highlight>即兴的交响诗</color>，对周围目标造成一次<color=Wind>气动伤害</color>并进入<color=Highlight>演绎状态</color>。\n\n<size=40><color=Title> 演绎状态</color></size>\n演绎状态下，当音波进入判定圈范围时，短按绿色或黄色按钮可生成对应颜色的<color=Highlight>交响诗·主音</color>，并回复一定协奏能量。\n·演绎状态持续期间，切换至其他角色不会结束演绎状态并可自动生成<color=Highlight>交响诗·主音</color>，自动生成的主音的颜色由切换角色前最后一个生成的主音的颜色决定。在未通过按钮交互生成<color=Highlight>交响诗·主音</color>时直接切换至其他角色，默认自动生成绿色的主音。\n·演绎状态持续期间，夏空免疫受击，受到的伤害降低{0}。\n·演绎状态持续期间，再次短按共鸣解放，或在切换至其他角色后再切换至夏空，可提前结束演绎状态。\n·演绎状态下的<color=Highlight><te href=850059>合奏音影</te></color>可触发<color=Highlight><te href=850060>音律独奏</te></color>的气动伤害加成提升效果。\n\n<size=40><color=Title> 交响诗·主音</color></size>\n主音为绿色时：对周围的目标造成<color=Wind>气动伤害</color>，并为命中的目标添加一层<color=Highlight>【<te href=850009>风蚀效应</te>】</color>。\n主音为黄色时：对周围的目标造成<color=Wind>气动伤害</color>，并为命中的目标添加一层<color=Highlight>【<te href=850008>光噪效应</te>】</color>。",
+              "text": "夏空与合奏音影共同演绎即兴的交响诗，对周围目标造成一次气动伤害并进入演绎状态。\n\n 演绎状态\n演绎状态下，当音波进入判定圈范围时，短按绿色或黄色按钮可生成对应颜色的交响诗·主音，并回复一定协奏能量。\n·演绎状态持续期间，切换至其他角色不会结束演绎状态并可自动生成交响诗·主音，自动生成的主音的颜色由切换角色前最后一个生成的主音的颜色决定。在未通过按钮交互生成交响诗·主音时直接切换至其他角色，默认自动生成绿色的主音。\n·演绎状态持续期间，夏空免疫受击，受到的伤害降低{0}。\n·演绎状态持续期间，再次短按共鸣解放，或在切换至其他角色后再切换至夏空，可提前结束演绎状态。\n·演绎状态下的合奏音影可触发音律独奏的气动伤害加成提升效果。\n\n 交响诗·主音\n主音为绿色时：对周围的目标造成气动伤害，并为命中的目标添加一层【风蚀效应】。\n主音为黄色时：对周围的目标造成气动伤害，并为命中的目标添加一层【光噪效应】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

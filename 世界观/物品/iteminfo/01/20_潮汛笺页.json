@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 20,
+      "title": "潮汛笺页",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 20
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 20
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_20_Name",
+              "raw": "潮汛笺页",
+              "text": "潮汛笺页",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_20_AttributesDescription",
+              "raw": "书笺页，绘制有记载了索拉里斯独特曲目的谱面。\n收集一定数量后，可以在活动页面获得奖励。",
+              "text": "书笺页，绘制有记载了索拉里斯独特曲目的谱面。\n收集一定数量后，可以在活动页面获得奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_20_BgDescription",
+              "raw": "在能量与谐振构建的世界中，一切言语和故事都可以化为音符。\n”我来到这个世界上，只带着纸，绳索和身影。“",
+              "text": "在能量与谐振构建的世界中，一切言语和故事都可以化为音符。\n”我来到这个世界上，只带着纸，绳索和身影。“",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 40
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_40_Name",
+              "raw": "活跃度",
+              "text": "活跃度",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

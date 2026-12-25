@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71550013,
+      "title": "灵魂百合",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71550013
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71550013
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71550013_Name",
+              "raw": "灵魂百合",
+              "text": "灵魂百合",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71550013_AttributesDescription",
+              "raw": "一朵由战士们残留频率汇聚而成的百合花。",
+              "text": "一朵由战士们残留频率汇聚而成的百合花。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71550013_BgDescription",
+              "raw": "一朵由战士们残留频率汇聚而成的百合花，上面藏着战士们想要告诉莉莉的话语。",
+              "text": "一朵由战士们残留频率汇聚而成的百合花，上面藏着战士们想要告诉莉莉的话语。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71550013_ObtainedShowDescription",
+              "raw": "一朵散发着奇异光芒的百合花。",
+              "text": "一朵散发着奇异光芒的百合花。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

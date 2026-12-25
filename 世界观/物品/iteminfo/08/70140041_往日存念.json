@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140041,
+      "title": "往日存念",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140041
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140041
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140041_Name",
+              "raw": "往日存念",
+              "text": "往日存念",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140041_AttributesDescription",
+              "raw": "漂泊者·衍射的技能已得到强化，可前往共鸣者-技能界面查看详情。",
+              "text": "漂泊者·衍射的技能已得到强化，可前往共鸣者-技能界面查看详情。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140041_BgDescription",
+              "raw": "你在过去为自己设立了“路标”，也为自己朝着“路标”前行留下了足够的力量与信念。",
+              "text": "你在过去为自己设立了“路标”，也为自己朝着“路标”前行留下了足够的力量与信念。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140041_ObtainedShowDescription",
+              "raw": "你在过去为自己设立了“路标”，也为自己朝着“路标”前行留下了足够的力量与信念。",
+              "text": "你在过去为自己设立了“路标”，也为自己朝着“路标”前行留下了足够的力量与信念。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

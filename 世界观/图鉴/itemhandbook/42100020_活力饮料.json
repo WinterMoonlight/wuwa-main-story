@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42100020,
+      "title": "活力饮料",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42100020
+      },
+      "metadata": {
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42100020
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42100020_Title",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42100020
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42100020_Name",
+              "raw": "活力饮料",
+              "text": "活力饮料",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42100020_AttributesDescription",
+              "raw": "饮用后为当前共鸣者回复生命上限20%的生命值和160点固定生命值。",
+              "text": "饮用后为当前共鸣者回复生命上限20%的生命值和160点固定生命值。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42100020_BgDescription",
+              "raw": "蕴含丰富维生素的功能饮料，有助于提神醒脑。",
+              "text": "蕴含丰富维生素的功能饮料，有助于提神醒脑。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42100020_AttributesDescription",
+              "raw": "饮用后为当前共鸣者回复生命上限20%的生命值和160点固定生命值。",
+              "text": "饮用后为当前共鸣者回复生命上限20%的生命值和160点固定生命值。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 3
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_3_Descrtption",
+              "raw": "制剂",
+              "text": "制剂",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

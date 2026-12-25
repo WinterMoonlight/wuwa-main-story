@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 301,
+      "title": "遥远的晌午",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 301
+      },
+      "metadata": {
+        "GroupId": 1109,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 301
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_301_NodeName",
+              "raw": "遥远的晌午",
+              "text": "遥远的晌午",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_301_AttributesDescription",
+              "raw": "施放<color=Highlight>共鸣技能·幻象定帧</color>展开<color=Highlight>聚焦环</color>期间，指针首次进入<color=Highlight>完美焦距</color>时将立即使<color=Highlight>完美焦距</color>充满<color=Highlight>聚焦环</color>。\n施放<color=Highlight>共鸣技能·追光</color>时，洛瑟菈的暴击提升{0}，持续{1}秒。\n<color=Highlight>共鸣技能·幻象定帧</color>、<color=Highlight>普攻·溯念留形第3段</color>免疫打断。",
+              "text": "施放共鸣技能·幻象定帧展开聚焦环期间，指针首次进入完美焦距时将立即使完美焦距充满聚焦环。\n施放共鸣技能·追光时，洛瑟菈的暴击提升{0}，持续{1}秒。\n共鸣技能·幻象定帧、普攻·溯念留形第3段免疫打断。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

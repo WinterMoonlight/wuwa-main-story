@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601550,
+      "title": "六合瑛",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601550
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601550
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601550_Name",
+              "raw": "六合瑛",
+              "text": "六合瑛",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601550_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601550_BgDescription",
+              "raw": "六合瑛坚硬致密，是良好的能量传导载体，常被开采用于机关术和民居建造。机傀工厂选址时，考虑到自动化运转需要，特地选择六合瑛的富集矿区作为建造地点。",
+              "text": "六合瑛坚硬致密，是良好的能量传导载体，常被开采用于机关术和民居建造。机傀工厂选址时，考虑到自动化运转需要，特地选择六合瑛的富集矿区作为建造地点。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601550_ObtainedShowDescription",
+              "raw": "被岩壳与水晶层包裹的晶莹绿玉，多为六面体的方块状，常见于崖壁之上。",
+              "text": "被岩壳与水晶层包裹的晶莹绿玉，多为六面体的方块状，常见于崖壁之上。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100052,
+      "title": "风沙尽处的喧嚣",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100052
+      },
+      "metadata": {
+        "Type": 10900
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100052
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100052_Name",
+              "raw": "风沙尽处的喧嚣",
+              "text": "风沙尽处的喧嚣",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100052_Descrtption",
+              "raw": "第五章序幕",
+              "text": "第五章序幕",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10900
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10019_TypeDescription",
+              "raw": "第五章 旧日于暮色重燃",
+              "text": "第五章 旧日于暮色重燃",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

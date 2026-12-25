@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390077033,
+      "title": "暗鬃狼",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390077033
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390077033
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390077033_Name",
+              "raw": "暗鬃狼",
+              "text": "暗鬃狼",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390077033_TypeDescrtption",
+              "raw": "异变植物",
+              "text": "异变植物",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390077033_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390077033_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390077033_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390077033_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【湮灭伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【湮灭伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390077033_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390077033_Descrtption2",
+              "raw": "变身暗鬃狼，发动甩尾攻击造成湮灭伤害，同时向前形成气刃，造成湮灭伤害。",
+              "text": "变身暗鬃狼，发动甩尾攻击造成湮灭伤害，同时向前形成气刃，造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000352
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000100_Name",
+              "raw": "暗鬃狼",
+              "text": "暗鬃狼",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200037
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 681
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200037_DescriptionEx",
+              "raw": "使用声骸技能，幻形为暗鬃狼进行尾部打击，可连续使用最多2次。每次攻击造成{0}湮灭伤害，命中敌人时会额外生成一次湮灭打击，造成{1}湮灭伤害。\n技能冷却：{2}秒",
+              "text": "使用声骸技能，幻形为暗鬃狼进行尾部打击，可连续使用最多2次。每次攻击造成{0}湮灭伤害，命中敌人时会额外生成一次湮灭打击，造成{1}湮灭伤害。\n技能冷却：{2}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200037_SimplyDescription",
+              "raw": "幻形为暗鬃狼，发动甩尾攻击，造成湮灭伤害。",
+              "text": "幻形为暗鬃狼，发动甩尾攻击，造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

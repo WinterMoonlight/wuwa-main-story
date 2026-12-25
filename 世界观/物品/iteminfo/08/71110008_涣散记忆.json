@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71110008,
+      "title": "涣散记忆",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71110008
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71110008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71110008_Name",
+              "raw": "涣散记忆",
+              "text": "涣散记忆",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71110008_AttributesDescription",
+              "raw": "<color=#c19f51>【瘫痪】</color>对范围内的目标造成伤害，并可瘫痪的目标进入瘫痪状态，冷却10秒。\n被动：目标处于瘫痪状态时，受到的最终伤害提升50%。\n可使用次数：2",
+              "text": "【瘫痪】对范围内的目标造成伤害，并可瘫痪的目标进入瘫痪状态，冷却10秒。\n被动：目标处于瘫痪状态时，受到的最终伤害提升50%。\n可使用次数：2",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71110008_BgDescription",
+              "raw": "它可以帮助人们忘却那些不愉快的回忆——虽然手段相对而言粗暴了一些。",
+              "text": "它可以帮助人们忘却那些不愉快的回忆——虽然手段相对而言粗暴了一些。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 74
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_74_Name",
+              "raw": "沉淀物",
+              "text": "沉淀物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

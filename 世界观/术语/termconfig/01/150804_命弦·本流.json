@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 150804,
+      "title": "命弦·本流",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 150804
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 150804
+          },
+          "fields": {
+            "名称": {
+              "key": "Term150804_Title",
+              "raw": "命弦·本流",
+              "text": "命弦·本流",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term150804_Desc",
+              "raw": "<color=Highlight>【命弦·本流】</color>上限{0}点。\n随时间持续获得<color=Highlight>【命弦·本流】</color>。\n千咲自身击败目标获得{1}点<color=Highlight>【命弦·本流】</color>。\n退出<color=Highlight>电锯模式</color>时，重置<color=Highlight>【命弦·本流】</color>至上限。\n施放<color=Highlight>命弦·掠行</color>一定时间内无法随时间持续获得<color=Highlight>【命弦·本流】</color>。",
+              "text": "【命弦·本流】上限{0}点。\n随时间持续获得【命弦·本流】。\n千咲自身击败目标获得{1}点【命弦·本流】。\n退出电锯模式时，重置【命弦·本流】至上限。\n施放命弦·掠行一定时间内无法随时间持续获得【命弦·本流】。",
+              "status": "ok"
+            }
+          },
+          "term": "命弦·本流",
+          "arguments": [
+            "100",
+            "100"
+          ],
+          "rendered": "【命弦·本流】上限100点。\n随时间持续获得【命弦·本流】。\n千咲自身击败目标获得100点【命弦·本流】。\n退出电锯模式时，重置【命弦·本流】至上限。\n施放命弦·掠行一定时间内无法随时间持续获得【命弦·本流】。"
+        }
+      ]
+    }
+  ]
+}

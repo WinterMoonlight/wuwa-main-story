@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80095005,
+      "title": "曙光-隧铠推进器涂装",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80095005
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80095005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80095005_Name",
+              "raw": "曙光-隧铠推进器涂装",
+              "text": "曙光-隧铠推进器涂装",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80095005_AttributesDescription",
+              "raw": "适用于隧铠推进器的染色道具，可以用于修改隧铠套装的涂装",
+              "text": "适用于隧铠推进器的染色道具，可以用于修改隧铠套装的涂装",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "MechaColor_Background_NewFederation",
+              "raw": "遥望曙光，静待黎明。",
+              "text": "遥望曙光，静待黎明。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 76
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_76_Name",
+              "raw": "隧铠涂装模块",
+              "text": "隧铠涂装模块",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

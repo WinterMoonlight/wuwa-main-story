@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000044,
+      "title": "云凝肉酱烩面",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000044
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000044
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000044_Name",
+              "raw": "云凝肉酱烩面",
+              "text": "云凝肉酱烩面",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000044_AttributesDescription",
+              "raw": "减少队伍中所有共鸣者30%纵跑、游泳耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者30%纵跑、游泳耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000044_BgDescription",
+              "raw": "加入云凝乳香的烩面，香气扑鼻。据说云凝乳香散发的香气能够吸引树海中全心歌唱的妖精，人们踩着晨曦去采集未坠入云海中的云凝乳香，是为了听凝固在其中的自然的乐音。",
+              "text": "加入云凝乳香的烩面，香气扑鼻。据说云凝乳香散发的香气能够吸引树海中全心歌唱的妖精，人们踩着晨曦去采集未坠入云海中的云凝乳香，是为了听凝固在其中的自然的乐音。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000044_ObtainedShowDescription",
+              "raw": "减少队伍中所有共鸣者30%纵跑、游泳耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者30%纵跑、游泳耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

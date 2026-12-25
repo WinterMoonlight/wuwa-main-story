@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000103,
+      "title": "水牛足迹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000103
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000103
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000103_Name",
+              "raw": "水牛足迹",
+              "text": "水牛足迹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000103_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者1000点生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者1000点生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000103_BgDescription",
+              "raw": "以布法罗山脉特产的油棘果和守夜参酿成的醇厚佳品，兼具刺激头脑的烈度，以及提神并缓解疲惫的功能。这款饮品在普罗维亚也很受欢迎。",
+              "text": "以布法罗山脉特产的油棘果和守夜参酿成的醇厚佳品，兼具刺激头脑的烈度，以及提神并缓解疲惫的功能。这款饮品在普罗维亚也很受欢迎。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000103_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者1000点生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者1000点生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

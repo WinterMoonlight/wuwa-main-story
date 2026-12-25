@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42100026,
+      "title": "超音速溶剂",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42100026
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42100026
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42100027_Name",
+              "raw": "超音速溶剂",
+              "text": "超音速溶剂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42100026_AttributesDescription",
+              "raw": "可使队伍中指定共鸣者的声骸技能冷却时间缩短30%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "text": "可使队伍中指定共鸣者的声骸技能冷却时间缩短30%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42100026_BgDescription",
+              "raw": "使用特殊工艺制造的固体溶剂，可以帮助你更加高频率地使用声骸的能力。\n“如果我感觉自己速度变快了，那就是我轻了，那我就是瘦了。所以这个东西是不是可以拿来减肥？”",
+              "text": "使用特殊工艺制造的固体溶剂，可以帮助你更加高频率地使用声骸的能力。\n“如果我感觉自己速度变快了，那就是我轻了，那我就是瘦了。所以这个东西是不是可以拿来减肥？”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42100026_AttributesDescription",
+              "raw": "可使队伍中指定共鸣者的声骸技能冷却时间缩短30%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "text": "可使队伍中指定共鸣者的声骸技能冷却时间缩短30%，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 20
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_20_Name",
+              "raw": "药品",
+              "text": "药品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

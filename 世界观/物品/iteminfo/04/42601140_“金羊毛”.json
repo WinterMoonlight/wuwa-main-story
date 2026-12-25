@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601140,
+      "title": "“金羊毛”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601140
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601140
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601140_Name",
+              "raw": "“金羊毛”",
+              "text": "“金羊毛”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601140_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601140_BgDescription",
+              "raw": "针簇状的金色硫矿集合体，多形成于热源丰沛的洞窟岩壁，如同神话中毒龙看守的金色羊毛。\n将「金羊毛」研磨成粉，再混入少许焰色金属，「金羊毛」便能化身舞台上盛放的礼花与烟火。",
+              "text": "针簇状的金色硫矿集合体，多形成于热源丰沛的洞窟岩壁，如同神话中毒龙看守的金色羊毛。\n将「金羊毛」研磨成粉，再混入少许焰色金属，「金羊毛」便能化身舞台上盛放的礼花与烟火。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601140_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

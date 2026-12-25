@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050080,
+      "title": "古旧的罗伊刻石",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050080
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050080
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050080_Name",
+              "raw": "古旧的罗伊刻石",
+              "text": "古旧的罗伊刻石",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050080_AttributesDescription",
+              "raw": "刻有图画和罗伊文字的石头。",
+              "text": "刻有图画和罗伊文字的石头。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050080_BgDescription",
+              "raw": "石头上画着三个小动物：雪衫帝、冠顶鼹雀和旅鼠，正在兴高采烈地围着一个罗伊族少女。少女手拿刻刀，正在雕刻石像。\n\n“致我最好的朋友：喜欢跳舞的芬尼尔，喜欢吃鱼的达拉斯，爱花的布里。\n我把你们刻在这块石头上，这样我们就会一直一直在一起，直到永远。”",
+              "text": "石头上画着三个小动物：雪衫帝、冠顶鼹雀和旅鼠，正在兴高采烈地围着一个罗伊族少女。少女手拿刻刀，正在雕刻石像。\n\n“致我最好的朋友：喜欢跳舞的芬尼尔，喜欢吃鱼的达拉斯，爱花的布里。\n我把你们刻在这块石头上，这样我们就会一直一直在一起，直到永远。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050080_ObtainedShowDescription",
+              "raw": "刻有图画和罗伊文字的石头。",
+              "text": "刻有图画和罗伊文字的石头。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

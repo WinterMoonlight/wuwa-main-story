@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 36000002,
+      "title": "中级密音筒",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 36000002
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 36000002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_36000002_Name",
+              "raw": "中级密音筒",
+              "text": "中级密音筒",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_36000002_AttributesDescription",
+              "raw": "中型声骸经验道具，可提供1000点经验。",
+              "text": "中型声骸经验道具，可提供1000点经验。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_36000002_BgDescription",
+              "raw": "收录标准频率集的筒形存储器，需要将加密转轮旋至正确的位置才能激活。其存储的信息量更大，这也意味着可供训练的资料库更完整，可以更高效地调优声骸。",
+              "text": "收录标准频率集的筒形存储器，需要将加密转轮旋至正确的位置才能激活。其存储的信息量更大，这也意味着可供训练的资料库更完整，可以更高效地调优声骸。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_36000002_ObtainedShowDescription",
+              "raw": "中型声骸经验道具。",
+              "text": "中型声骸经验道具。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 22
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_22_Name",
+              "raw": "声骸养成材料",
+              "text": "声骸养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

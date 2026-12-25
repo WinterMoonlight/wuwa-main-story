@@ -1,0 +1,68 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "名词图鉴",
+      "id": 133002013,
+      "title": "氤柔水境",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "nounhandbook",
+        "id": 133002013
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "名词图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nounhandbook",
+            "id": 133002013
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 133002013
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_133002013_Title",
+              "raw": "氤柔水境",
+              "text": "氤柔水境",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_133002013_Text",
+              "raw": "氤柔水境是唯一一片存在于现实世界的索诺拉。这里的云雾实际上由高浓度的回音能量构成。\n氤柔水境中的「云海」据说是第一次黑潮留下的残迹。云海逐渐上涨，淹没了被称为「旧神学院」的隐海修会中枢机构，修会因此迁移至拉古那城的水星天教堂。\n在拉古那的传说中，氤柔水境的中心有一片宁静如镜面的水域，它可以净化人们内心的恶念，将它们化为云海的一部分。一些相信此传说的信徒踏上了朝圣之旅，希望能以此得到心灵的平静。",
+              "text": "氤柔水境是唯一一片存在于现实世界的索诺拉。这里的云雾实际上由高浓度的回音能量构成。\n氤柔水境中的「云海」据说是第一次黑潮留下的残迹。云海逐渐上涨，淹没了被称为「旧神学院」的隐海修会中枢机构，修会因此迁移至拉古那城的水星天教堂。\n在拉古那的传说中，氤柔水境的中心有一片宁静如镜面的水域，它可以净化人们内心的恶念，将它们化为云海的一部分。一些相信此传说的信徒踏上了朝圣之旅，希望能以此得到心灵的平静。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nountype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ChipType_104_TypeDescription",
+              "raw": "黎那汐塔",
+              "text": "黎那汐塔",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

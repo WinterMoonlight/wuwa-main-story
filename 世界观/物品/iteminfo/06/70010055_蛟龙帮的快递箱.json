@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010055,
+      "title": "蛟龙帮的快递箱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010055
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010055
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010055_Name",
+              "raw": "蛟龙帮的快递箱",
+              "text": "蛟龙帮的快递箱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010055_AttributesDescription",
+              "raw": "装着蛟龙帮发明的快递箱。",
+              "text": "装着蛟龙帮发明的快递箱。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010055_BgDescription",
+              "raw": "七对打包的快递箱，装着蛟龙帮的奇怪发明。为了承载奇怪的本体，用了奇怪的打包方式。",
+              "text": "七对打包的快递箱，装着蛟龙帮的奇怪发明。为了承载奇怪的本体，用了奇怪的打包方式。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010055_ObtainedShowDescription",
+              "raw": "交给指定客人",
+              "text": "交给指定客人",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

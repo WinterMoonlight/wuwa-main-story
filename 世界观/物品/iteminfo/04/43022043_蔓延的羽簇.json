@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43022043,
+      "title": "蔓延的羽簇",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43022043
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43022043
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43022043_Name",
+              "raw": "蔓延的羽簇",
+              "text": "蔓延的羽簇",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020043_AttributesDescription",
+              "raw": "用于使用长刃的角色的武器突破与技能升级的高级材料。",
+              "text": "用于使用长刃的角色的武器突破与技能升级的高级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43022043_BgDescription",
+              "raw": "祂的眼睛曾洞悉一切，为文明辨清敌人的所在，如今却被自己曾深爱的他们所遮蔽。",
+              "text": "祂的眼睛曾洞悉一切，为文明辨清敌人的所在，如今却被自己曾深爱的他们所遮蔽。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020043_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

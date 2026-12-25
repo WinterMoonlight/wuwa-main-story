@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010026,
+      "title": "半块玉佩",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010026
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010026
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010026_Name",
+              "raw": "半块玉佩",
+              "text": "半块玉佩",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010026_AttributesDescription",
+              "raw": "云露的妹妹所持有的半块玉佩，看上去与云露持有的玉佩成对。",
+              "text": "云露的妹妹所持有的半块玉佩，看上去与云露持有的玉佩成对。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010026_BgDescription",
+              "raw": "一块藏有秘密信息的玉佩，曾对某人来说意义重大。",
+              "text": "一块藏有秘密信息的玉佩，曾对某人来说意义重大。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010026_ObtainedShowDescription",
+              "raw": "云露的妹妹所持有的半块玉佩，看上去与云露持有的玉佩成对。",
+              "text": "云露的妹妹所持有的半块玉佩，看上去与云露持有的玉佩成对。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

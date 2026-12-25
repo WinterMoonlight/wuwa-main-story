@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71110007,
+      "title": "无序命运",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71110007
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71110007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71110007_Name",
+              "raw": "无序命运",
+              "text": "无序命运",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71110007_AttributesDescription",
+              "raw": "<color=#c19f51>【伤害提升】</color><color=#b94f4e>剩余时间减少15秒</color>，全队造成的最终伤害提升400%，可叠加3层，持续10秒，冷却8秒。\n可使用次数：3",
+              "text": "【伤害提升】剩余时间减少15秒，全队造成的最终伤害提升400%，可叠加3层，持续10秒，冷却8秒。\n可使用次数：3",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71110007_BgDescription",
+              "raw": "投出它是大多数人所能做出的唯一选择，即使结果如同命运本身般不可捉摸。",
+              "text": "投出它是大多数人所能做出的唯一选择，即使结果如同命运本身般不可捉摸。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 74
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_74_Name",
+              "raw": "沉淀物",
+              "text": "沉淀物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

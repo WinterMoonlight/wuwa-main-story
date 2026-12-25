@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 330000120,
+      "title": "异构武装",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 330000120
+      },
+      "metadata": {
+        "MonsterId": 6000083,
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 330000120
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 330000120
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_330000120_Name",
+              "raw": "异构武装",
+              "text": "异构武装",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_330000120_UndiscoveredDes",
+              "raw": "全副武装、专为战斗而生的人造兵器，是经某种特殊技术加工而成的改造声骸。",
+              "text": "全副武装、专为战斗而生的人造兵器，是经某种特殊技术加工而成的改造声骸。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_330000120_DiscoveredDes",
+              "raw": "该敌人<color=Ice>冷凝伤害</color><color=HighlightB>抗性提高</color>。\n全副武装、专为战斗而生的人造兵器，是经某种特殊技术加工而成的改造声骸。会如机器般严格遵循所有者的命令行动。\n声骸的原型早已无法识别，只有战斗技巧和敏锐的本能还保留在频率中。作为守卫的性能非常优秀，能够适配不同战术环境，必要时会解放体内的特殊机关大幅提高机动性，或释放全部能量进行毁灭性的炮击。\n莫塔里家族远渡重洋后见识到了更加广阔的世界。只要能获得复兴家乡的力量，他们愿意为此付出代价。",
+              "text": "该敌人冷凝伤害抗性提高。\n全副武装、专为战斗而生的人造兵器，是经某种特殊技术加工而成的改造声骸。会如机器般严格遵循所有者的命令行动。\n声骸的原型早已无法识别，只有战斗技巧和敏锐的本能还保留在频率中。作为守卫的性能非常优秀，能够适配不同战术环境，必要时会解放体内的特殊机关大幅提高机动性，或释放全部能量进行毁灭性的炮击。\n莫塔里家族远渡重洋后见识到了更加广阔的世界。只要能获得复兴家乡的力量，他们愿意为此付出代价。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

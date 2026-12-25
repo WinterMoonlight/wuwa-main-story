@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010053,
+      "title": "土法潮石",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010053
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010053
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010053_Name",
+              "raw": "土法潮石",
+              "text": "土法潮石",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010053_AttributesDescription",
+              "raw": "流放者首领的武器能源。",
+              "text": "流放者首领的武器能源。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010053_BgDescription",
+              "raw": "去掉黑石外壳后获得的黄色矿石，形似潮石，但实际上还是黑石，通常被流放者首领使用。",
+              "text": "去掉黑石外壳后获得的黄色矿石，形似潮石，但实际上还是黑石，通常被流放者首领使用。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010053_ObtainedShowDescription",
+              "raw": "流放者首领的武器能源。",
+              "text": "流放者首领的武器能源。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

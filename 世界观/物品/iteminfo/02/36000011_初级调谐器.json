@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 36000011,
+      "title": "初级调谐器",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 36000011
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 36000011
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_36000011_Name",
+              "raw": "初级调谐器",
+              "text": "初级调谐器",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_36000011_AttributesDescription",
+              "raw": "可用于调谐二星声骸的初级装置，调谐后可激活一条辅音属性。",
+              "text": "可用于调谐二星声骸的初级装置，调谐后可激活一条辅音属性。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_36000011_BgDescription",
+              "raw": "调整声骸的频率，去除其中的杂音，可以解放声骸中潜在的力量。",
+              "text": "调整声骸的频率，去除其中的杂音，可以解放声骸中潜在的力量。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_36000011_ObtainedShowDescription",
+              "raw": "可用于调谐二星声骸。",
+              "text": "可用于调谐二星声骸。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 22
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_22_Name",
+              "raw": "声骸养成材料",
+              "text": "声骸养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

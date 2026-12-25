@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42310120,
+      "title": "锦色贝",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42310120
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42310120
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42310120_Title",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310120
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310120_Name",
+              "raw": "锦色贝",
+              "text": "锦色贝",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310120_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310120_BgDescription",
+              "raw": "锦色贝是一种珍珠贝。光线的照射下，其珍珠层会散发奇异的虹彩光泽。\n每到退潮时，沙滩上就会出现大量锦色贝。",
+              "text": "锦色贝是一种珍珠贝。光线的照射下，其珍珠层会散发奇异的虹彩光泽。\n每到退潮时，沙滩上就会出现大量锦色贝。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310120_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

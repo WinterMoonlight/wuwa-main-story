@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400304,
+      "title": "质问的我们",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400304
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400304
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400304_Name",
+              "raw": "质问的我们",
+              "text": "质问的我们",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400304_AttributesDescription",
+              "raw": "达妮娅的掉落物，用于技能的升级。",
+              "text": "达妮娅的掉落物，用于技能的升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400304_BgDescription",
+              "raw": "远处的阿列夫一正注视着她。\n令人作呕的死寂里，她存在的每一秒，被蚀刻的每一秒，虚质都在灼烧她的肺腑。\n褪去所有光鲜易碎的外壳后，她却只是试图拉住你，向这个世界发出诘问：\n“为什么，人们总是会期盼明天？”",
+              "text": "远处的阿列夫一正注视着她。\n令人作呕的死寂里，她存在的每一秒，被蚀刻的每一秒，虚质都在灼烧她的肺腑。\n褪去所有光鲜易碎的外壳后，她却只是试图拉住你，向这个世界发出诘问：\n“为什么，人们总是会期盼明天？”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400304_ObtainedShowDescription",
+              "raw": "达妮娅的掉落物，用于技能的升级。",
+              "text": "达妮娅的掉落物，用于技能的升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 8
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_8_Name",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

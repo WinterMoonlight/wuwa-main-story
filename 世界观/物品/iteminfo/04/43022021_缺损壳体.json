@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43022021,
+      "title": "缺损壳体",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43022021
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43022021
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43022021_Name",
+              "raw": "缺损壳体",
+              "text": "缺损壳体",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020021_AttributesDescription",
+              "raw": "用于使用佩枪的角色的武器突破与技能升级的初级材料。",
+              "text": "用于使用佩枪的角色的武器突破与技能升级的初级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43022021_BgDescription",
+              "raw": "它从祂的叹息中诞生，如一颗被错误埋下的种子。",
+              "text": "它从祂的叹息中诞生，如一颗被错误埋下的种子。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020021_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

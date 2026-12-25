@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71210001,
+      "title": "「勇气之宝剑」藏宝图",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71210001
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71210001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71210001_Name",
+              "raw": "「勇气之宝剑」藏宝图",
+              "text": "「勇气之宝剑」藏宝图",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71210001_AttributesDescription",
+              "raw": "绘制着「勇气之宝剑」所在地的藏宝图。根据这张地图，可以找到「勇气之宝剑」的所在地。",
+              "text": "绘制着「勇气之宝剑」所在地的藏宝图。根据这张地图，可以找到「勇气之宝剑」的所在地。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71210001_BgDescription",
+              "raw": "木制的地图，似乎绘制着「勇气之宝剑」的所在地。\n这是小盈的妈妈留给她的最后的礼物。无论故事中的愿望门是否存在，这张地图都代表着一个约定。",
+              "text": "木制的地图，似乎绘制着「勇气之宝剑」的所在地。\n这是小盈的妈妈留给她的最后的礼物。无论故事中的愿望门是否存在，这张地图都代表着一个约定。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71210001_ObtainedShowDescription",
+              "raw": "绘制着「勇气之宝剑」所在地的藏宝图。根据这张地图，可以找到「勇气之宝剑」的所在地。",
+              "text": "绘制着「勇气之宝剑」所在地的藏宝图。根据这张地图，可以找到「勇气之宝剑」的所在地。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

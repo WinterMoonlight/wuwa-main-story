@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001707,
+      "title": "永夜开明",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001707
+      },
+      "metadata": {
+        "SkillGroupId": 1604
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001707
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001707_SkillName",
+              "raw": "永夜开明",
+              "text": "永夜开明",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001707_SkillDescribe",
+              "raw": "<size=40><color=Title>灭音</color></size>\n【暗流】充满时，长按<color=Highlight>普攻</color>将会施放<color=Highlight>灭音</color>攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为重击伤害。\n<size=10> </size>\n<size=40><color=Title>暗涌状态</color></size>\n施放<color=Highlight>灭音</color>后，进入<color=Highlight>暗涌</color>状态，在该状态下：\n·<color=Highlight>普攻</color>替换为<color=Highlight>强化普攻</color>，可进行最多5段的连续攻击，造成<color=Dark>湮灭伤害</color>； \n·<color=Highlight>重击</color>替换为<color=Highlight>强化重击</color>；\n·施放<color=Highlight>强化重击</color>后短按<color=Highlight>普攻</color>，将会施放重击<color=Highlight>鸣刃</color>攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为重击伤害；\n·施放重击<color=Highlight>鸣刃</color>后短按<color=Highlight>普攻</color>，将会施放<color=Highlight>第3段强化普攻</color>攻击目标，造成<color=Dark>湮灭伤害</color>；\n·共鸣技能<color=Highlight>行刃</color>替换为共鸣技能<color=Highlight>破命</color>，化音为刃攻击目标，造成<color=Dark>湮灭伤害</color>。\n<size=10> </size>\n<size=40><color=Title>暗流获取规则</color></size>\n【暗流】上限100点。\n常态攻击<color=Highlight>裁羽弑音</color>命中目标时，可积攒【暗流】。\n施放共鸣技能<color=Highlight>行刃</color>时，可积攒【暗流】。\n施放共鸣技能<color=Highlight>破命</color>时，可积攒【暗流】。\n施放变奏技能<color=Highlight>化刹</color>时，可积攒【暗流】。",
+              "text": "灭音\n【暗流】充满时，长按普攻将会施放灭音攻击目标，造成湮灭伤害，此次伤害为重击伤害。\n \n暗涌状态\n施放灭音后，进入暗涌状态，在该状态下：\n·普攻替换为强化普攻，可进行最多5段的连续攻击，造成湮灭伤害； \n·重击替换为强化重击；\n·施放强化重击后短按普攻，将会施放重击鸣刃攻击目标，造成湮灭伤害，此次伤害为重击伤害；\n·施放重击鸣刃后短按普攻，将会施放第3段强化普攻攻击目标，造成湮灭伤害；\n·共鸣技能行刃替换为共鸣技能破命，化音为刃攻击目标，造成湮灭伤害。\n \n暗流获取规则\n【暗流】上限100点。\n常态攻击裁羽弑音命中目标时，可积攒【暗流】。\n施放共鸣技能行刃时，可积攒【暗流】。\n施放共鸣技能破命时，可积攒【暗流】。\n施放变奏技能化刹时，可积攒【暗流】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001707_SkillResume",
+              "raw": "<size=40><color=Title>灭音</color></size>\n【暗流】充满时，长按<color=Highlight>普攻</color>将会施放<color=Highlight>灭音</color>，造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>暗涌状态</color></size>\n施放<color=Highlight>灭音</color>后，进入<color=Highlight>暗涌</color>状态，在该状态下：\n·<color=Highlight>普攻</color>替换为<color=Highlight>强化普攻</color>；\n·<color=Highlight>重击</color>替换为<color=Highlight>强化重击</color>；\n·施放<color=Highlight>强化重击</color>后短按<color=Highlight>普攻</color>，将会施放重击<color=Highlight>鸣刃</color>攻击目标，造成<color=Dark>湮灭伤害</color>；\n·施放重击<color=Highlight>鸣刃</color>后短按<color=Highlight>普攻</color>，将会施放<color=Highlight>第3段强化普攻</color>，造成<color=Dark>湮灭伤害</color>；\n·共鸣技能<color=Highlight>行刃</color>替换为共鸣技能<color=Highlight>破命</color>，造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>暗流获取规则</color></size>\n【暗流】上限100点。\n【暗流】获取途径：<color=Highlight>常态攻击</color>、<color=Highlight>共鸣技能</color>、<color=Highlight>变奏技能</color>。",
+              "text": "灭音\n【暗流】充满时，长按普攻将会施放灭音，造成湮灭伤害。\n\n暗涌状态\n施放灭音后，进入暗涌状态，在该状态下：\n·普攻替换为强化普攻；\n·重击替换为强化重击；\n·施放强化重击后短按普攻，将会施放重击鸣刃攻击目标，造成湮灭伤害；\n·施放重击鸣刃后短按普攻，将会施放第3段强化普攻，造成湮灭伤害；\n·共鸣技能行刃替换为共鸣技能破命，造成湮灭伤害。\n\n暗流获取规则\n【暗流】上限100点。\n【暗流】获取途径：常态攻击、共鸣技能、变奏技能。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001707_SkillDescribe",
+              "raw": "<size=40><color=Title>灭音</color></size>\n【暗流】充满时，长按<color=Highlight>普攻</color>将会施放<color=Highlight>灭音</color>攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为重击伤害。\n<size=10> </size>\n<size=40><color=Title>暗涌状态</color></size>\n施放<color=Highlight>灭音</color>后，进入<color=Highlight>暗涌</color>状态，在该状态下：\n·<color=Highlight>普攻</color>替换为<color=Highlight>强化普攻</color>，可进行最多5段的连续攻击，造成<color=Dark>湮灭伤害</color>； \n·<color=Highlight>重击</color>替换为<color=Highlight>强化重击</color>；\n·施放<color=Highlight>强化重击</color>后短按<color=Highlight>普攻</color>，将会施放重击<color=Highlight>鸣刃</color>攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为重击伤害；\n·施放重击<color=Highlight>鸣刃</color>后短按<color=Highlight>普攻</color>，将会施放<color=Highlight>第3段强化普攻</color>攻击目标，造成<color=Dark>湮灭伤害</color>；\n·共鸣技能<color=Highlight>行刃</color>替换为共鸣技能<color=Highlight>破命</color>，化音为刃攻击目标，造成<color=Dark>湮灭伤害</color>。\n<size=10> </size>\n<size=40><color=Title>暗流获取规则</color></size>\n【暗流】上限100点。\n常态攻击<color=Highlight>裁羽弑音</color>命中目标时，可积攒【暗流】。\n施放共鸣技能<color=Highlight>行刃</color>时，可积攒【暗流】。\n施放共鸣技能<color=Highlight>破命</color>时，可积攒【暗流】。\n施放变奏技能<color=Highlight>化刹</color>时，可积攒【暗流】。",
+              "text": "灭音\n【暗流】充满时，长按普攻将会施放灭音攻击目标，造成湮灭伤害，此次伤害为重击伤害。\n \n暗涌状态\n施放灭音后，进入暗涌状态，在该状态下：\n·普攻替换为强化普攻，可进行最多5段的连续攻击，造成湮灭伤害； \n·重击替换为强化重击；\n·施放强化重击后短按普攻，将会施放重击鸣刃攻击目标，造成湮灭伤害，此次伤害为重击伤害；\n·施放重击鸣刃后短按普攻，将会施放第3段强化普攻攻击目标，造成湮灭伤害；\n·共鸣技能行刃替换为共鸣技能破命，化音为刃攻击目标，造成湮灭伤害。\n \n暗流获取规则\n【暗流】上限100点。\n常态攻击裁羽弑音命中目标时，可积攒【暗流】。\n施放共鸣技能行刃时，可积攒【暗流】。\n施放共鸣技能破命时，可积攒【暗流】。\n施放变奏技能化刹时，可积攒【暗流】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

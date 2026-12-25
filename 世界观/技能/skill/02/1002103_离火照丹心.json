@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002103,
+      "title": "离火照丹心",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002103
+      },
+      "metadata": {
+        "SkillGroupId": 1205
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002103
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002103_SkillName",
+              "raw": "离火照丹心",
+              "text": "离火照丹心",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002103_SkillDescribe",
+              "raw": "对周围目标造成<color=Fire>热熔伤害</color>，获得4层【离火】，并进入<color=Highlight>焰羽</color>状态。\n可以在空中施放。\n<size=10> </size>\n<size=40><color=Title>焰羽</color></size>\n10秒内施放重击<color=Highlight>焚身以火</color>时攻击提升{0}，施放后效果提前结束。",
+              "text": "对周围目标造成热熔伤害，获得4层【离火】，并进入焰羽状态。\n可以在空中施放。\n \n焰羽\n10秒内施放重击焚身以火时攻击提升{0}，施放后效果提前结束。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002103_SkillResume",
+              "raw": "造成<color=Fire>热熔伤害</color>，获得4层【离火】，并进入<color=Highlight>焰羽</color>状态。\n可以在空中施放。\n\n<size=40><color=Title>焰羽</color></size>\n10秒内施放重击<color=Highlight>焚身以火</color>时攻击提升{0}，施放后效果提前结束。",
+              "text": "造成热熔伤害，获得4层【离火】，并进入焰羽状态。\n可以在空中施放。\n\n焰羽\n10秒内施放重击焚身以火时攻击提升{0}，施放后效果提前结束。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002103_SkillDescribe",
+              "raw": "对周围目标造成<color=Fire>热熔伤害</color>，获得4层【离火】，并进入<color=Highlight>焰羽</color>状态。\n可以在空中施放。\n<size=10> </size>\n<size=40><color=Title>焰羽</color></size>\n10秒内施放重击<color=Highlight>焚身以火</color>时攻击提升{0}，施放后效果提前结束。",
+              "text": "对周围目标造成热熔伤害，获得4层【离火】，并进入焰羽状态。\n可以在空中施放。\n \n焰羽\n10秒内施放重击焚身以火时攻击提升{0}，施放后效果提前结束。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

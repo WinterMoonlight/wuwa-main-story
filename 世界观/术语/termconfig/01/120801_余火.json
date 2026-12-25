@@ -1,0 +1,49 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 120801,
+      "title": "余火",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 120801
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 120801
+          },
+          "fields": {
+            "名称": {
+              "key": "Term120801_Title",
+              "raw": "余火",
+              "text": "余火",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term120801_Desc",
+              "raw": "<color=Highlight>【余火】</color>上限{0}点。\n<color=Highlight>阈限状态</color>期间，附近队伍中所有角色施放声骸技能时，嘉贝莉娜回复{1}点<color=Highlight>【余火】</color>，同名声骸只可触发1次，嘉贝莉娜退出<color=Highlight>恶魔位格</color>时重置。\n<color=Highlight>恶魔位格</color>期间，每点<color=Highlight>【余火】</color>会使目标受到嘉贝莉娜的<color=Highlight>普攻·炽天猎杀</color>、<color=Highlight>重击·炼羽裁决</color>、<color=Highlight>空中攻击·火狱暴雨</color>、<color=Highlight>共鸣技能·掠袭</color>、<color=Highlight>闪避反击·罪业当涤</color>伤害提升{2}，至多提升至{3}，退出<color=Highlight>恶魔位格</color>时移除。\n退出<color=Highlight>恶魔位格</color>时，清除所有<color=Highlight>【余火】</color>。",
+              "text": "【余火】上限{0}点。\n阈限状态期间，附近队伍中所有角色施放声骸技能时，嘉贝莉娜回复{1}点【余火】，同名声骸只可触发1次，嘉贝莉娜退出恶魔位格时重置。\n恶魔位格期间，每点【余火】会使目标受到嘉贝莉娜的普攻·炽天猎杀、重击·炼羽裁决、空中攻击·火狱暴雨、共鸣技能·掠袭、闪避反击·罪业当涤伤害提升{2}，至多提升至{3}，退出恶魔位格时移除。\n退出恶魔位格时，清除所有【余火】。",
+              "status": "ok"
+            }
+          },
+          "term": "余火",
+          "arguments": [
+            "40",
+            "8",
+            "1.5%",
+            "60%"
+          ],
+          "rendered": "【余火】上限40点。\n阈限状态期间，附近队伍中所有角色施放声骸技能时，嘉贝莉娜回复8点【余火】，同名声骸只可触发1次，嘉贝莉娜退出恶魔位格时重置。\n恶魔位格期间，每点【余火】会使目标受到嘉贝莉娜的普攻·炽天猎杀、重击·炼羽裁决、空中攻击·火狱暴雨、共鸣技能·掠袭、闪避反击·罪业当涤伤害提升1.5%，至多提升至60%，退出恶魔位格时移除。\n退出恶魔位格时，清除所有【余火】。"
+        }
+      ]
+    }
+  ]
+}

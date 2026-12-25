@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001047,
+      "title": "流浪骑士之作",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001047
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001047
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001047_Name",
+              "raw": "流浪骑士之作",
+              "text": "流浪骑士之作",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001047_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者34%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者34%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001047_BgDescription",
+              "raw": "卡提希娅亲自烹饪的青枝月桂沙拉，加入了更多青枝果，每一口都格外脆甜。\n现在，作为一位流浪骑士，她有很多东西想要学，有很多风景想要去看。\n——那就从做一份独属于流浪骑士的沙拉开始吧。这回，青枝果要多加多加、多多加！",
+              "text": "卡提希娅亲自烹饪的青枝月桂沙拉，加入了更多青枝果，每一口都格外脆甜。\n现在，作为一位流浪骑士，她有很多东西想要学，有很多风景想要去看。\n——那就从做一份独属于流浪骑士的沙拉开始吧。这回，青枝果要多加多加、多多加！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001047_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者34%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者34%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

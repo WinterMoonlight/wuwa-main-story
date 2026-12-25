@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005206,
+      "title": "霜锋",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005206
+      },
+      "metadata": {
+        "SkillGroupId": 1108
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005206
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005206_SkillName",
+              "raw": "霜锋",
+              "text": "霜锋",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005206_SkillDescribe",
+              "raw": "造成<color=Ice>冷凝伤害</color>，此次伤害为共鸣解放伤害，为命中的目标附加1次<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n如果处于<color=Highlight><te href=110806>常世身</te></color>，施放时回复200点<color=Highlight>【<te href=110801>心念</te>】</color>，且施放该技能后在一定时间内短按或按住<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·常世身第3段</color>。\n如果处于<color=Highlight><te href=110807>预求身</te></color>，施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·预求身第2段</color>。",
+              "text": "造成冷凝伤害，此次伤害为共鸣解放伤害，为命中的目标附加1次【霜渐效应】。\n如果处于常世身，施放时回复200点【心念】，且施放该技能后在一定时间内短按或按住普攻，将会施放普攻·常世身第3段。\n如果处于预求身，施放该技能后在一定时间内短按普攻，将会施放普攻·预求身第2段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005206_SkillResume",
+              "raw": "造成<color=Ice>冷凝伤害</color>。\n如果处于<color=Highlight>常世身</color>，施放时回复<color=Highlight>【心念】</color>。",
+              "text": "造成冷凝伤害。\n如果处于常世身，施放时回复【心念】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005206_SkillDescribe",
+              "raw": "造成<color=Ice>冷凝伤害</color>，此次伤害为共鸣解放伤害，为命中的目标附加1次<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n如果处于<color=Highlight><te href=110806>常世身</te></color>，施放时回复200点<color=Highlight>【<te href=110801>心念</te>】</color>，且施放该技能后在一定时间内短按或按住<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·常世身第3段</color>。\n如果处于<color=Highlight><te href=110807>预求身</te></color>，施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·预求身第2段</color>。",
+              "text": "造成冷凝伤害，此次伤害为共鸣解放伤害，为命中的目标附加1次【霜渐效应】。\n如果处于常世身，施放时回复200点【心念】，且施放该技能后在一定时间内短按或按住普攻，将会施放普攻·常世身第3段。\n如果处于预求身，施放该技能后在一定时间内短按普攻，将会施放普攻·预求身第2段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

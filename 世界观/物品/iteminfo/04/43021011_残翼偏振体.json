@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43021011,
+      "title": "残翼偏振体",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43021011
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43021011
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43021011_Name",
+              "raw": "残翼偏振体",
+              "text": "残翼偏振体",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020011_AttributesDescription",
+              "raw": "用于使用迅刀的角色的武器突破与技能升级的初级材料。",
+              "text": "用于使用迅刀的角色的武器突破与技能升级的初级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43021011_BgDescription",
+              "raw": "形似单片蝶翼的片状金属，表面光泽暗淡，覆盖着致密的钝化膜。但在合适的温度条件下，其中残存的频率能量依然可以被利用。",
+              "text": "形似单片蝶翼的片状金属，表面光泽暗淡，覆盖着致密的钝化膜。但在合适的温度条件下，其中残存的频率能量依然可以被利用。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020011_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

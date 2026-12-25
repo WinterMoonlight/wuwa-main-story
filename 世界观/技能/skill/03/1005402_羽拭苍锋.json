@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005402,
+      "title": "羽拭苍锋",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005402
+      },
+      "metadata": {
+        "SkillGroupId": 1610
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005402
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006002_SkillName",
+              "raw": "羽拭苍锋",
+              "text": "羽拭苍锋",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006002_SkillDescribe",
+              "raw": "<size=40><color=Title>剑式切换</color></size>\n处于<color=Highlight>苍剑式</color>时，短按<color=Highlight>共鸣技能</color>，会切换至<color=Highlight>羽剑式</color>，并施放<color=Highlight>普攻·羽剑式</color>第1段，造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n处于<color=Highlight>羽剑式</color>时，短按<color=Highlight>共鸣技能</color>，会切换至<color=Highlight>苍剑式</color>，并施放<color=Highlight>普攻·苍剑式</color>第1段，造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>剑式切换·苍</color></size>\n施放<color=Highlight>普攻·羽剑式</color>后的一定时间内短按<color=Highlight>共鸣技能</color>，会切换至<color=Highlight>苍剑式</color>，并施放<color=Highlight>剑式切换·苍</color>攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为<color=Highlight>重击伤害</color>。\n施放该技能一定时间内可以触发成功闪避，触发成功闪避时消耗{0}点<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后，一定时间内将不会重置普攻连段。\n<size=10></size>\n<size=40><color=Title>剑式切换·羽</color></size>\n施放<color=Highlight>普攻·苍剑式</color>后的一定时间内短按<color=Highlight>共鸣技能</color>，会切换至<color=Highlight>羽剑式</color>，并施放<color=Highlight>剑式切换·羽</color>攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为<color=Highlight>重击伤害</color>。\n施放该技能一定时间内可以触发成功闪避，触发成功闪避时消耗{1}点<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后，一定时间内将不会重置普攻连段。",
+              "text": "剑式切换\n处于苍剑式时，短按共鸣技能，会切换至羽剑式，并施放普攻·羽剑式第1段，造成湮灭伤害。\n\n处于羽剑式时，短按共鸣技能，会切换至苍剑式，并施放普攻·苍剑式第1段，造成湮灭伤害。\n\n剑式切换·苍\n施放普攻·羽剑式后的一定时间内短按共鸣技能，会切换至苍剑式，并施放剑式切换·苍攻击目标，造成湮灭伤害，此次伤害为重击伤害。\n施放该技能一定时间内可以触发成功闪避，触发成功闪避时消耗{0}点【流响】。\n施放该技能后，一定时间内将不会重置普攻连段。\n\n剑式切换·羽\n施放普攻·苍剑式后的一定时间内短按共鸣技能，会切换至羽剑式，并施放剑式切换·羽攻击目标，造成湮灭伤害，此次伤害为重击伤害。\n施放该技能一定时间内可以触发成功闪避，触发成功闪避时消耗{1}点【流响】。\n施放该技能后，一定时间内将不会重置普攻连段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006002_SkillResume",
+              "raw": "<size=40><color=Title>剑式切换·苍</color></size>\n切换至<color=Highlight>苍剑式</color>，造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>剑式切换·羽</color></size>\n切换至<color=Highlight>羽剑式</color>，造成<color=Dark>湮灭伤害</color>。",
+              "text": "剑式切换·苍\n切换至苍剑式，造成湮灭伤害。\n\n剑式切换·羽\n切换至羽剑式，造成湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006002_SkillDescribe",
+              "raw": "<size=40><color=Title>剑式切换</color></size>\n处于<color=Highlight>苍剑式</color>时，短按<color=Highlight>共鸣技能</color>，会切换至<color=Highlight>羽剑式</color>，并施放<color=Highlight>普攻·羽剑式</color>第1段，造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n处于<color=Highlight>羽剑式</color>时，短按<color=Highlight>共鸣技能</color>，会切换至<color=Highlight>苍剑式</color>，并施放<color=Highlight>普攻·苍剑式</color>第1段，造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>剑式切换·苍</color></size>\n施放<color=Highlight>普攻·羽剑式</color>后的一定时间内短按<color=Highlight>共鸣技能</color>，会切换至<color=Highlight>苍剑式</color>，并施放<color=Highlight>剑式切换·苍</color>攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为<color=Highlight>重击伤害</color>。\n施放该技能一定时间内可以触发成功闪避，触发成功闪避时消耗{0}点<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后，一定时间内将不会重置普攻连段。\n<size=10></size>\n<size=40><color=Title>剑式切换·羽</color></size>\n施放<color=Highlight>普攻·苍剑式</color>后的一定时间内短按<color=Highlight>共鸣技能</color>，会切换至<color=Highlight>羽剑式</color>，并施放<color=Highlight>剑式切换·羽</color>攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为<color=Highlight>重击伤害</color>。\n施放该技能一定时间内可以触发成功闪避，触发成功闪避时消耗{1}点<color=Highlight>【<te href=161001>流响</te>】</color>。\n施放该技能后，一定时间内将不会重置普攻连段。",
+              "text": "剑式切换\n处于苍剑式时，短按共鸣技能，会切换至羽剑式，并施放普攻·羽剑式第1段，造成湮灭伤害。\n\n处于羽剑式时，短按共鸣技能，会切换至苍剑式，并施放普攻·苍剑式第1段，造成湮灭伤害。\n\n剑式切换·苍\n施放普攻·羽剑式后的一定时间内短按共鸣技能，会切换至苍剑式，并施放剑式切换·苍攻击目标，造成湮灭伤害，此次伤害为重击伤害。\n施放该技能一定时间内可以触发成功闪避，触发成功闪避时消耗{0}点【流响】。\n施放该技能后，一定时间内将不会重置普攻连段。\n\n剑式切换·羽\n施放普攻·苍剑式后的一定时间内短按共鸣技能，会切换至羽剑式，并施放剑式切换·羽攻击目标，造成湮灭伤害，此次伤害为重击伤害。\n施放该技能一定时间内可以触发成功闪避，触发成功闪避时消耗{1}点【流响】。\n施放该技能后，一定时间内将不会重置普攻连段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

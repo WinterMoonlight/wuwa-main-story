@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 170,
+      "title": "「心月狐」",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 170
+      },
+      "metadata": {
+        "Type": 145
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 170
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_170_Name",
+              "raw": "「心月狐」",
+              "text": "「心月狐」",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_170_Descrtption",
+              "raw": "故音将息，自此山高水长，仍有前路共往。",
+              "text": "故音将息，自此山高水长，仍有前路共往。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 145
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_145_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 梦枢心相由心生",
+              "text": "梦州·玄方地界 第四章 梦枢心相由心生",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

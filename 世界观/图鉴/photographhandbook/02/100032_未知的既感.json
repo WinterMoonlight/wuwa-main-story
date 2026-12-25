@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100032,
+      "title": "未知的既感",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100032
+      },
+      "metadata": {
+        "Type": 10700
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100032
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100032_Name",
+              "raw": "未知的既感",
+              "text": "未知的既感",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100032_Descrtption",
+              "raw": "第三章序幕",
+              "text": "第三章序幕",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10700
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10017_TypeDescription",
+              "raw": "第三章 驶向尚未点亮之星",
+              "text": "第三章 驶向尚未点亮之星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

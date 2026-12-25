@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 58,
+      "title": "黑夜熄耀如炬烈阳",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 58
+      },
+      "metadata": {
+        "Type": 114
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 58
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_54_Name",
+              "raw": "黑夜熄耀如炬烈阳",
+              "text": "黑夜熄耀如炬烈阳",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_54_Descrtption",
+              "raw": "舞台已经升起，幕布业已拉开。演员们，都该入场了。",
+              "text": "舞台已经升起，幕布业已拉开。演员们，都该入场了。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 114
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_114_TypeDescription",
+              "raw": "黎那汐塔 第二章 昔我悲伤，今却歌唱",
+              "text": "黎那汐塔 第二章 昔我悲伤，今却歌唱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

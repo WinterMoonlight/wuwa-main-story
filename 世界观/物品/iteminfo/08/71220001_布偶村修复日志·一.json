@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71220001,
+      "title": "布偶村修复日志·一",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71220001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71220001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71220001_Name",
+              "raw": "布偶村修复日志·一",
+              "text": "布偶村修复日志·一",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71220001_AttributesDescription",
+              "raw": "修复布偶村期间的记录。",
+              "text": "修复布偶村期间的记录。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71220001_BgDescription",
+              "raw": "与布偶村的伙伴们一同修复家园的证明。继续收集声匣，恢复声骸布偶村的力量，接纳更多的伙伴吧。这个小村子一定会越来越温馨。",
+              "text": "与布偶村的伙伴们一同修复家园的证明。继续收集声匣，恢复声骸布偶村的力量，接纳更多的伙伴吧。这个小村子一定会越来越温馨。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71220001_ObtainedShowDescription",
+              "raw": "修复布偶村期间的记录。",
+              "text": "修复布偶村期间的记录。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

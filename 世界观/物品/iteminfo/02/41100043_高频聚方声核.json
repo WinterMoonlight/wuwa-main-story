@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41100043,
+      "title": "高频聚方声核",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41100043
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41100043
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41100043_Name",
+              "raw": "高频聚方声核",
+              "text": "高频聚方声核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41200043_AttributesDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41200043_BgDescription",
+              "raw": "强大的方形声核结构，形状复杂有序。声核的大小已趋于稳定，立方螺旋结构变得致密而规律。猜测其纹理密度与残象的行为框架的复杂程度相关。",
+              "text": "强大的方形声核结构，形状复杂有序。声核的大小已趋于稳定，立方螺旋结构变得致密而规律。猜测其纹理密度与残象的行为框架的复杂程度相关。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41200043_ObtainedShowDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 13
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_13_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

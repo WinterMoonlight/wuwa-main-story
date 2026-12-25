@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110525,
+      "title": "最初和最后的礼物",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110525
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110525
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110525_Name",
+              "raw": "最初和最后的礼物",
+              "text": "最初和最后的礼物",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110525_AttributesDescription",
+              "raw": "达妮娅离开时的背景音乐。",
+              "text": "达妮娅离开时的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110525_BgDescription",
+              "raw": "完成潮汐任务·幕间「在熔解的夜空下」后解锁。",
+              "text": "完成潮汐任务·幕间「在熔解的夜空下」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110525_ObtainedShowDescription",
+              "raw": "达妮娅离开时的背景音乐，完成潮汐任务·幕间「在熔解的夜空下」后解锁。",
+              "text": "达妮娅离开时的背景音乐，完成潮汐任务·幕间「在熔解的夜空下」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

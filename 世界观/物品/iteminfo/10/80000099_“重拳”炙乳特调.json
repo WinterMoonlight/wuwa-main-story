@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000099,
+      "title": "“重拳”炙乳特调",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000099
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000099
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000099_Name",
+              "raw": "“重拳”炙乳特调",
+              "text": "“重拳”炙乳特调",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000099_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者10点谐度破坏增幅，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者10点谐度破坏增幅，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000099_BgDescription",
+              "raw": "广泛出现在各种节日派对和聚会场合的美味调饮。\n柔和绵密如云朵，色彩缤纷的糖珠像星星，外表无害的它看似加入了少许调料的牛奶——但在入口的甜蜜芬芳之后，是刺激的一记重拳，足以把初次品尝的人打得昏头转向。",
+              "text": "广泛出现在各种节日派对和聚会场合的美味调饮。\n柔和绵密如云朵，色彩缤纷的糖珠像星星，外表无害的它看似加入了少许调料的牛奶——但在入口的甜蜜芬芳之后，是刺激的一记重拳，足以把初次品尝的人打得昏头转向。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000099_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者10点谐度破坏增幅，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者10点谐度破坏增幅，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

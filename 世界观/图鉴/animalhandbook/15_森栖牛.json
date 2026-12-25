@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "动物图鉴",
+      "id": 15,
+      "title": "森栖牛",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "animalhandbook",
+        "id": 15
+      },
+      "metadata": {
+        "MeshId": 390214
+      },
+      "sections": [
+        {
+          "label": "动物图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "animalhandbook",
+            "id": 15
+          },
+          "fields": {
+            "名称": {
+              "key": "AnimalHandBook_15_Name",
+              "raw": "森栖牛",
+              "text": "森栖牛",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "AnimalHandBook_15_TypeDescrtption",
+              "raw": "兽类",
+              "text": "兽类",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "AnimalHandBook_15_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "AnimalHandBook_15_Descrtption",
+              "raw": "森栖牛是一种大型草食性动物，隶属于牛科牛属。悲鸣前本已由人类驯化成家养动物，悲鸣后因人类逐渐放弃无光之森，而被遗留在森林之中。食性原以草本植物为主，为了适应鸣潮生态，也开始取食异变植物及其果实，久而久之森林牛的身体也产生了畸变。",
+              "text": "森栖牛是一种大型草食性动物，隶属于牛科牛属。悲鸣前本已由人类驯化成家养动物，悲鸣后因人类逐渐放弃无光之森，而被遗留在森林之中。食性原以草本植物为主，为了适应鸣潮生态，也开始取食异变植物及其果实，久而久之森林牛的身体也产生了畸变。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

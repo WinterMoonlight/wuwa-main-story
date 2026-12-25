@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200020,
+      "title": "情匣碎片·樾记粘糕",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200020
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200020
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200020_Name",
+              "raw": "情匣碎片·樾记粘糕",
+              "text": "情匣碎片·樾记粘糕",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200020_AttributesDescription",
+              "raw": "由情匣中的频率凝结而成的实体，呈现出粘糕的样子。",
+              "text": "由情匣中的频率凝结而成的实体，呈现出粘糕的样子。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200020_BgDescription",
+              "raw": "香软弹牙、令人垂涎三尺的大米粘糕，与「心狐粘糕」味道惊人的相似。难道是「心狐粘糕」的半成品……？",
+              "text": "香软弹牙、令人垂涎三尺的大米粘糕，与「心狐粘糕」味道惊人的相似。难道是「心狐粘糕」的半成品……？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200020_ObtainedShowDescription",
+              "raw": "一段与心月狐气息相似的频率，情匣的碎片之一。",
+              "text": "一段与心月狐气息相似的频率，情匣的碎片之一。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

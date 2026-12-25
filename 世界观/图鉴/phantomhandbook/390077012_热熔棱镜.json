@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390077012,
+      "title": "热熔棱镜",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390077012
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390077012
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390077012_Name",
+              "raw": "热熔棱镜",
+              "text": "热熔棱镜",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390077012_TypeDescrtption",
+              "raw": "残象-自然种",
+              "text": "残象-自然种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390077012_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390077012_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390077012_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390077012_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【共鸣效率】\n【治疗效果加成】\n【热熔伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【共鸣效率】\n【治疗效果加成】\n【热熔伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390077012_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390077012_Descrtption2",
+              "raw": "召唤持续存在的热熔棱镜，持续恢复范围内热熔属性角色的共鸣能量。",
+              "text": "召唤持续存在的热熔棱镜，持续恢复范围内热熔属性角色的共鸣能量。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000152
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000150_Name",
+              "raw": "热熔棱镜",
+              "text": "热熔棱镜",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200009
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 82
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200009_DescriptionEx",
+              "raw": "使用声骸技能，召唤热熔棱镜发射一枚晶片，造成{0}热熔伤害。\n技能冷却：{1}秒",
+              "text": "使用声骸技能，召唤热熔棱镜发射一枚晶片，造成{0}热熔伤害。\n技能冷却：{1}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200009_SimplyDescription",
+              "raw": "召唤持续存在的热熔棱镜，发射晶片攻击敌人，造成热熔伤害。",
+              "text": "召唤持续存在的热熔棱镜，发射晶片攻击敌人，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

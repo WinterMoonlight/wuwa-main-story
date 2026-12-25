@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131015,
+      "title": "穿越梦野之旅",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131015
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131015
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_RoverTower",
+              "raw": "穿越梦野之旅",
+              "text": "穿越梦野之旅",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetSourceDesc_RoverTower",
+              "raw": "在活动「梦野寻奇」中累计完成15个任务",
+              "text": "在活动「梦野寻奇」中累计完成15个任务",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_RoverTower",
+              "raw": "在幻梦边缘，你见到了小小的白色野花，但在你试图触碰它们之前，闹钟的铃声就已将你从迷失的边缘拽回现实。",
+              "text": "在幻梦边缘，你见到了小小的白色野花，但在你试图触碰它们之前，闹钟的铃声就已将你从迷失的边缘拽回现实。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_RoverTower",
+              "raw": "在活动「梦野寻奇」中累计完成15个任务",
+              "text": "在活动「梦野寻奇」中累计完成15个任务",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

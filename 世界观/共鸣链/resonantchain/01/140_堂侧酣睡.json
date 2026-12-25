@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 140,
+      "title": "堂侧酣睡",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 140
+      },
+      "metadata": {
+        "GroupId": 1106,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 140
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_140_NodeName",
+              "raw": "堂侧酣睡",
+              "text": "堂侧酣睡",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_140_AttributesDescription",
+              "raw": "<color=Highlight>对偶</color>、<color=Highlight>联珠</color>、<color=Highlight>合说</color>对共鸣回路<color=Highlight>诗中物</color>的伤害提升效果额外生效一次。",
+              "text": "对偶、联珠、合说对共鸣回路诗中物的伤害提升效果额外生效一次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000630,
+      "title": "噬影人·喜忧",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000630
+      },
+      "metadata": {
+        "MonsterId": 0,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000630
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000630
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000630_Name",
+              "raw": "噬影人·喜忧",
+              "text": "噬影人·喜忧",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000630_UndiscoveredDes",
+              "raw": "残星会的造物，留于影中之人，被抛弃的残次品。",
+              "text": "残星会的造物，留于影中之人，被抛弃的残次品。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000630_DiscoveredDes",
+              "raw": "该敌人<color=Dark>湮灭伤害</color><color=HighlightB>抗性提高</color>。\n残星会的造物，留于影中之人，被抛弃的残次品。\n狂喜与悲戚，大笑与哭泣……一切情感终有落点，终会在影子里留下痕迹。\n人要如何逃离阴影，如何面对自己？\n有人奔逃，有人呐喊，有人大笑。",
+              "text": "该敌人湮灭伤害抗性提高。\n残星会的造物，留于影中之人，被抛弃的残次品。\n狂喜与悲戚，大笑与哭泣……一切情感终有落点，终会在影子里留下痕迹。\n人要如何逃离阴影，如何面对自己？\n有人奔逃，有人呐喊，有人大笑。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

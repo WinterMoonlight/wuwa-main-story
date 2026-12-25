@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 85100001,
+      "title": "自拍动作·致敬",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 85100001
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 85100001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_85100001_Name",
+              "raw": "自拍动作·致敬",
+              "text": "自拍动作·致敬",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_85100001_AttributesDescription",
+              "raw": "自拍动作。可在自拍时，切换漂泊者的动作。",
+              "text": "自拍动作。可在自拍时，切换漂泊者的动作。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_85100001_BgDescription",
+              "raw": "抬手致敬，定格此刻。以最帅气的姿势，向镜头致以敬意。",
+              "text": "抬手致敬，定格此刻。以最帅气的姿势，向镜头致以敬意。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 66
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_66_Name",
+              "raw": "自拍动作",
+              "text": "自拍动作",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

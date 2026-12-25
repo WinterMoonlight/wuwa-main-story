@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 40040008,
+      "title": "无主的梁鸢",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 40040008
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 40040008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_40040008_Name",
+              "raw": "无主的梁鸢",
+              "text": "无主的梁鸢",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_40040008_AttributesDescription",
+              "raw": "通过触碰来收集无主的梁鸢，也可使用探索工具钩索来将其接近。",
+              "text": "通过触碰来收集无主的梁鸢，也可使用探索工具钩索来将其接近。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_40040008_BgDescription",
+              "raw": "梁鸢是一封封书信，而无主的梁鸢中留存的正是百年前的某封未曾传递出去的消息。\n将这些消息交予秋鸿或鸱吻，他们会依此了解玄方城的过去，并更好地规划应如何守护玄方城的将来。",
+              "text": "梁鸢是一封封书信，而无主的梁鸢中留存的正是百年前的某封未曾传递出去的消息。\n将这些消息交予秋鸿或鸱吻，他们会依此了解玄方城的过去，并更好地规划应如何守护玄方城的将来。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_40040008_ObtainedShowDescription",
+              "raw": "可交给秋鸿或鸱吻以兑换奖励。",
+              "text": "可交给秋鸿或鸱吻以兑换奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

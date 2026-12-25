@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 151002,
+      "title": "日髓能流",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 151002
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 151002
+          },
+          "fields": {
+            "名称": {
+              "key": "Term151002_Title",
+              "raw": "日髓能流",
+              "text": "日髓能流",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term151002_Desc",
+              "raw": "【日髓能流】上限为{0}点。\n常态攻击、共鸣技能<color=Highlight>流金回潮</color>、共鸣技能<color=Highlight>斩杀日冕</color>、<color=Highlight>普攻·流金贯行</color>、<color=Highlight>空中攻击·判决大地裂响</color>命中时，能回复【日髓能流】。\n施放变奏技能<color=Highlight>注入黎明以前</color>时，回复{1}点【日髓能流】。",
+              "text": "【日髓能流】上限为{0}点。\n常态攻击、共鸣技能流金回潮、共鸣技能斩杀日冕、普攻·流金贯行、空中攻击·判决大地裂响命中时，能回复【日髓能流】。\n施放变奏技能注入黎明以前时，回复{1}点【日髓能流】。",
+              "status": "ok"
+            }
+          },
+          "term": "日髓能流",
+          "arguments": [
+            "300",
+            "100"
+          ],
+          "rendered": "【日髓能流】上限为300点。\n常态攻击、共鸣技能流金回潮、共鸣技能斩杀日冕、普攻·流金贯行、空中攻击·判决大地裂响命中时，能回复【日髓能流】。\n施放变奏技能注入黎明以前时，回复100点【日髓能流】。"
+        }
+      ]
+    }
+  ]
+}

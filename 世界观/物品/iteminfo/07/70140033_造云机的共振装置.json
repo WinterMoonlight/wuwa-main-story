@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140033,
+      "title": "造云机的共振装置",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140033
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140033
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140033_Name",
+              "raw": "造云机的共振装置",
+              "text": "造云机的共振装置",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140033_AttributesDescription",
+              "raw": "造云机的共振装置，曾被剧团成员拿去用以校正音准与节奏。",
+              "text": "造云机的共振装置，曾被剧团成员拿去用以校正音准与节奏。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140033_BgDescription",
+              "raw": "造云机的共振装置，曾被剧团成员拿去用以校正音准与节奏。\n可与造云机的其他部件进行组装，收集完成后，去找洛可可吧。",
+              "text": "造云机的共振装置，曾被剧团成员拿去用以校正音准与节奏。\n可与造云机的其他部件进行组装，收集完成后，去找洛可可吧。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140033_ObtainedShowDescription",
+              "raw": "造云机的共振装置",
+              "text": "造云机的共振装置",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

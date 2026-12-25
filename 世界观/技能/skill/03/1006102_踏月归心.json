@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006102,
+      "title": "踏月归心",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006102
+      },
+      "metadata": {
+        "SkillGroupId": 1311
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006102
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006102_SkillName",
+              "raw": "踏月归心",
+              "text": "踏月归心",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006102_SkillDescribe",
+              "raw": "<size=40><color=Title>共鸣技能·应世相</color></size>\n处于<color=Highlight>应世相</color>时，短按<color=Highlight>共鸣技能</color>，造成<color=Thunder>导电伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·应世相第4段</color>。\n可在空中施放。\n\n施放该技能后一定时间内，若心处于地面状态进行移动，将化作<color=Highlight>心狐</color>。\n·化作<color=Highlight>心狐</color>时，若心处于非战斗状态下，获得<color=Highlight>不惊尘</color>。拥有<color=Highlight>不惊尘</color>时，心进入目标的警戒范围将不会进入战斗状态。心进入战斗、切换至其他角色时，或心进行场景、玩法、功能交互退出<color=Highlight>心狐</color>形态时，将强制移除<color=Highlight>不惊尘</color>。\n·化作<color=Highlight>心狐</color>期间，若心处于非战斗状态下，每{1}秒回复生命上限{0}的生命值。\n·化作<color=Highlight>心狐</color>期间，心受到伤害时、处于地面状态下若未按下方向键进行<color=Highlight>闪避</color>时、处于空中状态下进行<color=Highlight>闪避</color>时将退出<color=Highlight>心狐</color>形态。切换至其他角色或短按<color=Highlight>共鸣技能</color>也会退出<color=Highlight>心狐</color>形态。短按<color=Highlight>普攻</color>则会退出<color=Highlight>心狐</color>形态并施放<color=Highlight>普攻·应世相第4段</color>。\n·化作<color=Highlight>心狐</color>期间，心处于冲刺状态期间会持续消耗耐力。\n·化作<color=Highlight>心狐</color>期间，心无法施放<color=Highlight>共鸣解放</color>。\n\n<size=40><color=Title>共鸣技能·照世相</color></size>\n处于<color=Highlight>照世相</color>时，若心在地面状态，短按<color=Highlight>共鸣技能</color>，心将御使巨型玄方机巧，造成<color=Thunder>导电伤害</color>。",
+              "text": "共鸣技能·应世相\n处于应世相时，短按共鸣技能，造成导电伤害。\n施放该技能后在一定时间内短按普攻，将会施放普攻·应世相第4段。\n可在空中施放。\n\n施放该技能后一定时间内，若心处于地面状态进行移动，将化作心狐。\n·化作心狐时，若心处于非战斗状态下，获得不惊尘。拥有不惊尘时，心进入目标的警戒范围将不会进入战斗状态。心进入战斗、切换至其他角色时，或心进行场景、玩法、功能交互退出心狐形态时，将强制移除不惊尘。\n·化作心狐期间，若心处于非战斗状态下，每{1}秒回复生命上限{0}的生命值。\n·化作心狐期间，心受到伤害时、处于地面状态下若未按下方向键进行闪避时、处于空中状态下进行闪避时将退出心狐形态。切换至其他角色或短按共鸣技能也会退出心狐形态。短按普攻则会退出心狐形态并施放普攻·应世相第4段。\n·化作心狐期间，心处于冲刺状态期间会持续消耗耐力。\n·化作心狐期间，心无法施放共鸣解放。\n\n共鸣技能·照世相\n处于照世相时，若心在地面状态，短按共鸣技能，心将御使巨型玄方机巧，造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006102_SkillResume",
+              "raw": "<size=40><color=Title>共鸣技能·应世相</color></size>\n造成<color=Thunder>导电伤害</color>。\n施放该技能期间按下方向键，一段时间后将化作<color=Highlight>心狐</color>，若处于非战斗状态下，将每3秒回复一定生命值。\n\n<size=40><color=Title>共鸣技能·照世相</color></size>\n造成<color=Thunder>导电伤害</color>。",
+              "text": "共鸣技能·应世相\n造成导电伤害。\n施放该技能期间按下方向键，一段时间后将化作心狐，若处于非战斗状态下，将每3秒回复一定生命值。\n\n共鸣技能·照世相\n造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006102_SkillDescribe",
+              "raw": "<size=40><color=Title>共鸣技能·应世相</color></size>\n处于<color=Highlight>应世相</color>时，短按<color=Highlight>共鸣技能</color>，造成<color=Thunder>导电伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·应世相第4段</color>。\n可在空中施放。\n\n施放该技能后一定时间内，若心处于地面状态进行移动，将化作<color=Highlight>心狐</color>。\n·化作<color=Highlight>心狐</color>时，若心处于非战斗状态下，获得<color=Highlight>不惊尘</color>。拥有<color=Highlight>不惊尘</color>时，心进入目标的警戒范围将不会进入战斗状态。心进入战斗、切换至其他角色时，或心进行场景、玩法、功能交互退出<color=Highlight>心狐</color>形态时，将强制移除<color=Highlight>不惊尘</color>。\n·化作<color=Highlight>心狐</color>期间，若心处于非战斗状态下，每{1}秒回复生命上限{0}的生命值。\n·化作<color=Highlight>心狐</color>期间，心受到伤害时、处于地面状态下若未按下方向键进行<color=Highlight>闪避</color>时、处于空中状态下进行<color=Highlight>闪避</color>时将退出<color=Highlight>心狐</color>形态。切换至其他角色或短按<color=Highlight>共鸣技能</color>也会退出<color=Highlight>心狐</color>形态。短按<color=Highlight>普攻</color>则会退出<color=Highlight>心狐</color>形态并施放<color=Highlight>普攻·应世相第4段</color>。\n·化作<color=Highlight>心狐</color>期间，心处于冲刺状态期间会持续消耗耐力。\n·化作<color=Highlight>心狐</color>期间，心无法施放<color=Highlight>共鸣解放</color>。\n\n<size=40><color=Title>共鸣技能·照世相</color></size>\n处于<color=Highlight>照世相</color>时，若心在地面状态，短按<color=Highlight>共鸣技能</color>，心将御使巨型玄方机巧，造成<color=Thunder>导电伤害</color>。",
+              "text": "共鸣技能·应世相\n处于应世相时，短按共鸣技能，造成导电伤害。\n施放该技能后在一定时间内短按普攻，将会施放普攻·应世相第4段。\n可在空中施放。\n\n施放该技能后一定时间内，若心处于地面状态进行移动，将化作心狐。\n·化作心狐时，若心处于非战斗状态下，获得不惊尘。拥有不惊尘时，心进入目标的警戒范围将不会进入战斗状态。心进入战斗、切换至其他角色时，或心进行场景、玩法、功能交互退出心狐形态时，将强制移除不惊尘。\n·化作心狐期间，若心处于非战斗状态下，每{1}秒回复生命上限{0}的生命值。\n·化作心狐期间，心受到伤害时、处于地面状态下若未按下方向键进行闪避时、处于空中状态下进行闪避时将退出心狐形态。切换至其他角色或短按共鸣技能也会退出心狐形态。短按普攻则会退出心狐形态并施放普攻·应世相第4段。\n·化作心狐期间，心处于冲刺状态期间会持续消耗耐力。\n·化作心狐期间，心无法施放共鸣解放。\n\n共鸣技能·照世相\n处于照世相时，若心在地面状态，短按共鸣技能，心将御使巨型玄方机巧，造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

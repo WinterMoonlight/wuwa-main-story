@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 80000012,
+      "title": "小龙包",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 80000012
+      },
+      "metadata": {
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 80000012
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_80000012_Title",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000012
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000012_Name",
+              "raw": "小龙包",
+              "text": "小龙包",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000012_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者25%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000012_BgDescription",
+              "raw": "形状浑圆带有龙角的流沙包，有多种口味。瑝珑人对龙有着特殊的情感，逢年过节的桌上总要摆一盘，据说整个吃完的话来年会交好运。",
+              "text": "形状浑圆带有龙角的流沙包，有多种口味。瑝珑人对龙有着特殊的情感，逢年过节的桌上总要摆一盘，据说整个吃完的话来年会交好运。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000012_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者25%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 2
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_2_Descrtption",
+              "raw": "美食",
+              "text": "美食",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

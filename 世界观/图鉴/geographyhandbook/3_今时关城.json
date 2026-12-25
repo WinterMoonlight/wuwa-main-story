@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 3,
+      "title": "今时关城",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 3
+      },
+      "metadata": {
+        "GeographyTabType": 1,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 3
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyHandBook_3_Name",
+              "raw": "今时关城",
+              "text": "今时关城",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "GeographyHandBook3_TypeDescrtption",
+              "raw": "中曲台地",
+              "text": "中曲台地",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "GeographyHandBook3_Descrtption",
+              "raw": "远行之人自此启程，漂泊之人在此驻足。",
+              "text": "远行之人自此启程，漂泊之人在此驻足。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

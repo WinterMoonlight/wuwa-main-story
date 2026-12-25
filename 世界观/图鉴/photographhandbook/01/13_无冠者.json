@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 13,
+      "title": "无冠者",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 13
+      },
+      "metadata": {
+        "Type": 100
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 13
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_11_Name",
+              "raw": "无冠者",
+              "text": "无冠者",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_11_Descrtption",
+              "raw": "悄然出现的敌人，生死一瞬的首战。",
+              "text": "悄然出现的敌人，生死一瞬的首战。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 100
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_100_TypeDescription",
+              "raw": "序幕 万象新声",
+              "text": "序幕 万象新声",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

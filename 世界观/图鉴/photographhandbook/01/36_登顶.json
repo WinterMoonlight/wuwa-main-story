@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 36,
+      "title": "登顶",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 36
+      },
+      "metadata": {
+        "Type": 106
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 36
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_20_Name",
+              "raw": "登顶",
+              "text": "登顶",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_20_Descrtption",
+              "raw": "踏石疾上，刺向祸首的巢穴。",
+              "text": "踏石疾上，刺向祸首的巢穴。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 106
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_106_TypeDescription",
+              "raw": "瑝珑 第一章 千里卷戎旌",
+              "text": "瑝珑 第一章 千里卷戎旌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

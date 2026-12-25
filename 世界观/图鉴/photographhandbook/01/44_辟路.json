@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 44,
+      "title": "辟路",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 44
+      },
+      "metadata": {
+        "Type": 108
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 44
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_44_Name",
+              "raw": "辟路",
+              "text": "辟路",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_44_Descrtption",
+              "raw": "扫清前路，引路之人当为之。",
+              "text": "扫清前路，引路之人当为之。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 108
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_108_TypeDescription",
+              "raw": "瑝珑 第一章 往岁乘霄醒惊蛰",
+              "text": "瑝珑 第一章 往岁乘霄醒惊蛰",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

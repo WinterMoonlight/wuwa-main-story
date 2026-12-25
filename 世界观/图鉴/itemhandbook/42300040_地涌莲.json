@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42300040,
+      "title": "地涌莲",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42300040
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42300040
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42300040_Title",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42300040
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42300040_Name",
+              "raw": "地涌莲",
+              "text": "地涌莲",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42300040_AttributesDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42300040_BgDescription",
+              "raw": "黑色土壤孳生的蕈株。菌伞成熟、黑化后开始自溶，而沾染了墨色菌液的地表会接连涌现更多的蕈体。这种形似黑色莲华的蕈株，因而被称作地涌莲。",
+              "text": "黑色土壤孳生的蕈株。菌伞成熟、黑化后开始自溶，而沾染了墨色菌液的地表会接连涌现更多的蕈体。这种形似黑色莲华的蕈株，因而被称作地涌莲。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42300040_ObtainedShowDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

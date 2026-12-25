@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 224,
+      "title": "昼或夜，且以它为永恒",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 224
+      },
+      "metadata": {
+        "GroupId": 1410,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 224
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_224_NodeName",
+              "raw": "昼或夜，且以它为永恒",
+              "text": "昼或夜，且以它为永恒",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_224_AttributesDescription",
+              "raw": "队伍中的角色的<color=Highlight><te href=141002>苍白死光的祝颂</te></color>叠加至{0}层时，其额外获得{1}全伤害加深。",
+              "text": "队伍中的角色的苍白死光的祝颂叠加至{0}层时，其额外获得{1}全伤害加深。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

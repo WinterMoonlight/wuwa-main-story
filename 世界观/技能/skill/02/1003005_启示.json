@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003005,
+      "title": "启示",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003005
+      },
+      "metadata": {
+        "SkillGroupId": 1506
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003005
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003005_SkillName",
+              "raw": "启示",
+              "text": "启示",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003005_SkillDescribe",
+              "raw": "处于<color=Highlight>赦罪</color>状态、<color=Highlight>告解</color>状态时，衍射伤害加成提升{0}。",
+              "text": "处于赦罪状态、告解状态时，衍射伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003005_SkillResume",
+              "raw": "处于<color=Highlight>赦罪</color>状态、<color=Highlight>告解</color>状态时，衍射伤害加成提升{0}。",
+              "text": "处于赦罪状态、告解状态时，衍射伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003005_SkillDescribe",
+              "raw": "处于<color=Highlight>赦罪</color>状态、<color=Highlight>告解</color>状态时，衍射伤害加成提升{0}。",
+              "text": "处于赦罪状态、告解状态时，衍射伤害加成提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

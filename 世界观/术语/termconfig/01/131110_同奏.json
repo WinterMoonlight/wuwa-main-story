@@ -1,0 +1,42 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 131110,
+      "title": "同奏",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 131110
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 131110
+          },
+          "fields": {
+            "名称": {
+              "key": "Term131110_Title",
+              "raw": "同奏",
+              "text": "同奏",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term131110_Desc",
+              "raw": "当前角色拥有<color=Highlight>同奏</color>时，若切换其他角色，登场角色将施放自身变奏技能，当前角色则施放自身延奏技能，并移除其自身的<color=Highlight>同奏</color>效果。当前角色协奏能量达到最大值，并且拥有<color=Highlight>同奏</color>效果时，只消耗<color=Highlight>同奏</color>效果。",
+              "text": "当前角色拥有同奏时，若切换其他角色，登场角色将施放自身变奏技能，当前角色则施放自身延奏技能，并移除其自身的同奏效果。当前角色协奏能量达到最大值，并且拥有同奏效果时，只消耗同奏效果。",
+              "status": "ok"
+            }
+          },
+          "term": "同奏"
+        }
+      ]
+    }
+  ]
+}

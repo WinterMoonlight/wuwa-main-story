@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500053,
+      "title": "那久远彼岸的微风",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500053
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500053
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500037_Name",
+              "raw": "那久远彼岸的微风",
+              "text": "那久远彼岸的微风",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500037_AttributesDescription",
+              "raw": "角色为敌人添加【风蚀效应】时，使队伍中登场角色气动伤害加成提升40%，最多叠加3层，持续15秒\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "角色为敌人添加【风蚀效应】时，使队伍中登场角色气动伤害加成提升40%，最多叠加3层，持续15秒\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500037_BgDescription",
+              "raw": "他从祖母那里听说，鸟儿能将祈愿从尘世带往高天。他从此开始每日每夜地雕刻鸟儿，希望岁主能够让他再见一面过世的母亲。当他手中的凿子轰然坠地时，他明白，这就是岁主回应他祈愿的时刻。",
+              "text": "他从祖母那里听说，鸟儿能将祈愿从尘世带往高天。他从此开始每日每夜地雕刻鸟儿，希望岁主能够让他再见一面过世的母亲。当他手中的凿子轰然坠地时，他明白，这就是岁主回应他祈愿的时刻。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500037_ObtainedShowDescription",
+              "raw": "角色为敌人添加【风蚀效应】时，使队伍中登场角色气动伤害加成提升40%，最多叠加3层，持续15秒",
+              "text": "角色为敌人添加【风蚀效应】时，使队伍中登场角色气动伤害加成提升40%，最多叠加3层，持续15秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

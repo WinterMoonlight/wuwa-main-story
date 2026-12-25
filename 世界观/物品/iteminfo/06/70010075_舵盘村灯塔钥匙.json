@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010075,
+      "title": "舵盘村灯塔钥匙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010075
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010075
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010075_Name",
+              "raw": "舵盘村灯塔钥匙",
+              "text": "舵盘村灯塔钥匙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010075_AttributesDescription",
+              "raw": "舵盘村灯塔的钥匙，可用来启动舵盘村的灯塔。",
+              "text": "舵盘村灯塔的钥匙，可用来启动舵盘村的灯塔。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010075_BgDescription",
+              "raw": "“哦，你说这个？是亚哈让我帮他保存这玩意儿的。我也不知道他从哪儿得来的这东西，不过……这东西，应该和那鲸鱼有关系吧？”",
+              "text": "“哦，你说这个？是亚哈让我帮他保存这玩意儿的。我也不知道他从哪儿得来的这东西，不过……这东西，应该和那鲸鱼有关系吧？”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010075_ObtainedShowDescription",
+              "raw": "灯塔钥匙，可以用来启动舵盘村灯塔。",
+              "text": "灯塔钥匙，可以用来启动舵盘村灯塔。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050055,
+      "title": "沉寂的盒子",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050055
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050055
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050055_Name",
+              "raw": "沉寂的盒子",
+              "text": "沉寂的盒子",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050055_AttributesDescription",
+              "raw": "原本是修会用于陷害莫塔里人的炸弹，却因菲比治愈灵魂的力量而变为了“救人”的道具。",
+              "text": "原本是修会用于陷害莫塔里人的炸弹，却因菲比治愈灵魂的力量而变为了“救人”的道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050055_BgDescription",
+              "raw": "其中还存有些许圣洁的气韵，似是某人留下的一声小小的叹息。",
+              "text": "其中还存有些许圣洁的气韵，似是某人留下的一声小小的叹息。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050055_ObtainedShowDescription",
+              "raw": "原本是修会用于陷害莫塔里人的炸弹，却因菲比治愈灵魂的力量而变为了“救人”的道具。",
+              "text": "原本是修会用于陷害莫塔里人的炸弹，却因菲比治愈灵魂的力量而变为了“救人”的道具。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

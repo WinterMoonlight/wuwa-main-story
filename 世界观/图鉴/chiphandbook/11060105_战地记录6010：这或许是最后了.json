@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11060105,
+      "title": "战地记录6010：这或许是最后了",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11060105
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11060105
+          },
+          "fields": {
+            "附注": {
+              "key": "ChipHandBook_11060105_VoiceDescrtption",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11060105
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11060105_Title",
+              "raw": "战地记录6010：这或许是最后了",
+              "text": "战地记录6010：这或许是最后了",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11060105_Text",
+              "raw": "女声：“妈，这是这场战役的第四十七天，我满二十二岁了。”\n女声：“四十七天，我从一个大头兵变成了代理排长。”\n女声：“敌人像蟑螂一样不停地涌上来。”\n女声：“而我们也将毫不犹豫的踩扁他们，一如既往。”\n【停顿了一下，深吸了一口气】\n女声：“妈，我会回来的。他们会带我回来的，记得别锁上窗子。”",
+              "text": "女声：“妈，这是这场战役的第四十七天，我满二十二岁了。”\n女声：“四十七天，我从一个大头兵变成了代理排长。”\n女声：“敌人像蟑螂一样不停地涌上来。”\n女声：“而我们也将毫不犹豫的踩扁他们，一如既往。”\n【停顿了一下，深吸了一口气】\n女声：“妈，我会回来的。他们会带我回来的，记得别锁上窗子。”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ChipType_4_TypeDescription",
+              "raw": "战地记录",
+              "text": "战地记录",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

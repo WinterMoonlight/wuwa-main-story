@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006501,
+      "title": "绯宴",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006501
+      },
+      "metadata": {
+        "SkillGroupId": 1213
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006501
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006501_SkillName",
+              "raw": "绯宴",
+              "text": "绯宴",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006501_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·荆玫序曲</color></size>\n<color=Highlight>瑰染银棘</color>形态期间，连续短按或按住<color=Highlight>普攻</color>，使用荆玫进行最多3段的连续攻击，造成<color=Fire>热熔伤害</color>。施放<color=Highlight>普攻·荆玫序曲第3段</color>后：\n·进入<color=Highlight>欲蕾</color>状态。\n·<color=Highlight>普攻·荆玫序曲第3段</color>技能期间，将会持续攻击目标。\n<size=10></size>\n<size=40><color=Title>普攻·荆玫序曲·怒放</color></size>\n处于<color=Highlight>欲蕾</color>状态时，地面按下<color=Highlight>普攻</color>施放<color=Highlight>普攻·荆玫序曲·怒放</color>，造成<color=Fire>热熔伤害</color>，施放时退出<color=Highlight>欲蕾</color>状态。\n<size=10></size>\n<size=40><color=Title>普攻·黯月轮舞</color></size>\n<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>普攻·荆玫序曲</color>替换为<color=Highlight>普攻·黯月轮舞</color>，连续短按或按住普攻，使用黯月进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第2段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·开幕</color>，之后按下<color=Highlight>普攻</color>可施放<color=Highlight>普攻·黯月轮舞第3段</color>，造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第3段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·终幕</color>，造成<color=Fire>热熔伤害</color>，施放该技能时，一定时间内安娜免疫伤害和受击。\n<size=10></size>\n<size=40><color=Title>空中攻击·瑰染银棘</color></size>\n<color=Highlight>瑰染银棘</color>形态期间，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·瑰染银棘</color></size>\n<color=Highlight>瑰染银棘</color>形态期间，成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后在一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·荆玫序曲第3段</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·赤月魅影</color></size>\n<color=Highlight>赤月魅影</color>形态期间，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·赤月魅影</color></size>\n<color=Highlight>赤月魅影</color>形态期间，成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后：\n·按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·黯月轮舞第3段</color>；\n·若在恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·开幕</color>。",
+              "text": "普攻·荆玫序曲\n瑰染银棘形态期间，连续短按或按住普攻，使用荆玫进行最多3段的连续攻击，造成热熔伤害。施放普攻·荆玫序曲第3段后：\n·进入欲蕾状态。\n·普攻·荆玫序曲第3段技能期间，将会持续攻击目标。\n\n普攻·荆玫序曲·怒放\n处于欲蕾状态时，地面按下普攻施放普攻·荆玫序曲·怒放，造成热熔伤害，施放时退出欲蕾状态。\n\n普攻·黯月轮舞\n赤月魅影形态期间，普攻·荆玫序曲替换为普攻·黯月轮舞，连续短按或按住普攻，使用黯月进行最多4段的连续攻击，造成热熔伤害。\n普攻·黯月轮舞第2段后恰当时机按下普攻，将施放普攻·黯月轮舞·开幕，之后按下普攻可施放普攻·黯月轮舞第3段，造成热熔伤害。\n普攻·黯月轮舞第3段后恰当时机按下普攻，将施放普攻·黯月轮舞·终幕，造成热熔伤害，施放该技能时，一定时间内安娜免疫伤害和受击。\n\n空中攻击·瑰染银棘\n瑰染银棘形态期间，消耗耐力进行空中下落攻击，造成热熔伤害。\n\n闪避反击·瑰染银棘\n瑰染银棘形态期间，成功闪避后一定时间内按下普攻，将会攻击目标，造成热熔伤害。\n施放该技能后在一定时间内按下普攻，将会施放普攻·荆玫序曲第3段。\n\n空中攻击·赤月魅影\n赤月魅影形态期间，消耗耐力进行空中下落攻击，造成热熔伤害。\n\n闪避反击·赤月魅影\n赤月魅影形态期间，成功闪避后一定时间内按下普攻，将会攻击目标，造成热熔伤害。\n施放该技能后：\n·按下普攻，将会施放普攻·黯月轮舞第3段；\n·若在恰当时机按下普攻，将施放普攻·黯月轮舞·开幕。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006501_SkillResume",
+              "raw": "<size=40><color=Title>普攻·荆玫序曲</color></size>\n造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>普攻·荆玫序曲·怒放</color></size>\n造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>普攻·黯月轮舞</color></size>\n造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第2段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·开幕</color>，造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第3段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·终幕</color>，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·瑰染银棘</color></size>\n消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·瑰染银棘</color></size>\n成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·赤月魅影</color></size>\n消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·赤月魅影</color></size>\n成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "普攻·荆玫序曲\n造成热熔伤害。\n\n普攻·荆玫序曲·怒放\n造成热熔伤害。\n\n普攻·黯月轮舞\n造成热熔伤害。\n普攻·黯月轮舞第2段后恰当时机按下普攻，将施放普攻·黯月轮舞·开幕，造成热熔伤害。\n普攻·黯月轮舞第3段后恰当时机按下普攻，将施放普攻·黯月轮舞·终幕，造成热熔伤害。\n\n空中攻击·瑰染银棘\n消耗耐力进行空中下落攻击，造成热熔伤害。\n\n闪避反击·瑰染银棘\n成功闪避后一定时间内按下普攻，将会攻击目标，造成热熔伤害。\n\n空中攻击·赤月魅影\n消耗耐力进行空中下落攻击，造成热熔伤害。\n\n闪避反击·赤月魅影\n成功闪避后一定时间内按下普攻，将会攻击目标，造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006501_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·荆玫序曲</color></size>\n<color=Highlight>瑰染银棘</color>形态期间，连续短按或按住<color=Highlight>普攻</color>，使用荆玫进行最多3段的连续攻击，造成<color=Fire>热熔伤害</color>。施放<color=Highlight>普攻·荆玫序曲第3段</color>后：\n·进入<color=Highlight>欲蕾</color>状态。\n·<color=Highlight>普攻·荆玫序曲第3段</color>技能期间，将会持续攻击目标。\n<size=10></size>\n<size=40><color=Title>普攻·荆玫序曲·怒放</color></size>\n处于<color=Highlight>欲蕾</color>状态时，地面按下<color=Highlight>普攻</color>施放<color=Highlight>普攻·荆玫序曲·怒放</color>，造成<color=Fire>热熔伤害</color>，施放时退出<color=Highlight>欲蕾</color>状态。\n<size=10></size>\n<size=40><color=Title>普攻·黯月轮舞</color></size>\n<color=Highlight>赤月魅影</color>形态期间，<color=Highlight>普攻·荆玫序曲</color>替换为<color=Highlight>普攻·黯月轮舞</color>，连续短按或按住普攻，使用黯月进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第2段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·开幕</color>，之后按下<color=Highlight>普攻</color>可施放<color=Highlight>普攻·黯月轮舞第3段</color>，造成<color=Fire>热熔伤害</color>。\n<color=Highlight>普攻·黯月轮舞第3段</color>后恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·终幕</color>，造成<color=Fire>热熔伤害</color>，施放该技能时，一定时间内安娜免疫伤害和受击。\n<size=10></size>\n<size=40><color=Title>空中攻击·瑰染银棘</color></size>\n<color=Highlight>瑰染银棘</color>形态期间，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·瑰染银棘</color></size>\n<color=Highlight>瑰染银棘</color>形态期间，成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后在一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·荆玫序曲第3段</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·赤月魅影</color></size>\n<color=Highlight>赤月魅影</color>形态期间，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·赤月魅影</color></size>\n<color=Highlight>赤月魅影</color>形态期间，成功闪避后一定时间内按下<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后：\n·按下<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·黯月轮舞第3段</color>；\n·若在恰当时机按下<color=Highlight>普攻</color>，将施放<color=Highlight>普攻·黯月轮舞·开幕</color>。",
+              "text": "普攻·荆玫序曲\n瑰染银棘形态期间，连续短按或按住普攻，使用荆玫进行最多3段的连续攻击，造成热熔伤害。施放普攻·荆玫序曲第3段后：\n·进入欲蕾状态。\n·普攻·荆玫序曲第3段技能期间，将会持续攻击目标。\n\n普攻·荆玫序曲·怒放\n处于欲蕾状态时，地面按下普攻施放普攻·荆玫序曲·怒放，造成热熔伤害，施放时退出欲蕾状态。\n\n普攻·黯月轮舞\n赤月魅影形态期间，普攻·荆玫序曲替换为普攻·黯月轮舞，连续短按或按住普攻，使用黯月进行最多4段的连续攻击，造成热熔伤害。\n普攻·黯月轮舞第2段后恰当时机按下普攻，将施放普攻·黯月轮舞·开幕，之后按下普攻可施放普攻·黯月轮舞第3段，造成热熔伤害。\n普攻·黯月轮舞第3段后恰当时机按下普攻，将施放普攻·黯月轮舞·终幕，造成热熔伤害，施放该技能时，一定时间内安娜免疫伤害和受击。\n\n空中攻击·瑰染银棘\n瑰染银棘形态期间，消耗耐力进行空中下落攻击，造成热熔伤害。\n\n闪避反击·瑰染银棘\n瑰染银棘形态期间，成功闪避后一定时间内按下普攻，将会攻击目标，造成热熔伤害。\n施放该技能后在一定时间内按下普攻，将会施放普攻·荆玫序曲第3段。\n\n空中攻击·赤月魅影\n赤月魅影形态期间，消耗耐力进行空中下落攻击，造成热熔伤害。\n\n闪避反击·赤月魅影\n赤月魅影形态期间，成功闪避后一定时间内按下普攻，将会攻击目标，造成热熔伤害。\n施放该技能后：\n·按下普攻，将会施放普攻·黯月轮舞第3段；\n·若在恰当时机按下普攻，将施放普攻·黯月轮舞·开幕。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70290000,
+      "title": "全新的学生证",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70290000
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70290000
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70290000_Name",
+              "raw": "全新的学生证",
+              "text": "全新的学生证",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70290000_AttributesDescription",
+              "raw": "一张崭新的星炬学院学生证。",
+              "text": "一张崭新的星炬学院学生证。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70290000_BgDescription",
+              "raw": "正式入学后获得的全新学生证，代表着你已成为星炬学院的一员。\n证件的样式在时间的流逝下已有了变化，但或许仍有未曾改变的人与事，在静候你的归来。",
+              "text": "正式入学后获得的全新学生证，代表着你已成为星炬学院的一员。\n证件的样式在时间的流逝下已有了变化，但或许仍有未曾改变的人与事，在静候你的归来。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70290000_ObtainedShowDescription",
+              "raw": "一张崭新的星炬学院学生证。",
+              "text": "一张崭新的星炬学院学生证。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

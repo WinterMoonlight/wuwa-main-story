@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 719005006,
+      "title": "献给贵客的花朵",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 719005006
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 719005006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_719005006_Name",
+              "raw": "献给贵客的花朵",
+              "text": "献给贵客的花朵",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_719005006_AttributesDescription",
+              "raw": "华宴侍者为主人的贵客献上的花朵。",
+              "text": "华宴侍者为主人的贵客献上的花朵。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_719005006_BgDescription",
+              "raw": "不善表达的华宴侍者为主人的贵客献上的花朵。冷硬如常的他或许不知道如何去爱，但只要是主人所珍视的，他都愿意倾心相待。",
+              "text": "不善表达的华宴侍者为主人的贵客献上的花朵。冷硬如常的他或许不知道如何去爱，但只要是主人所珍视的，他都愿意倾心相待。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

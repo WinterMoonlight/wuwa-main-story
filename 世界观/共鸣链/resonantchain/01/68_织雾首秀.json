@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 68,
+      "title": "织雾首秀",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 68
+      },
+      "metadata": {
+        "GroupId": 1403,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 68
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_68_NodeName",
+              "raw": "织雾首秀",
+              "text": "织雾首秀",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_68_AttributesDescription",
+              "raw": "【雾化分身】继承的生命值提升{0}，秋水攻击被分身嘲讽的目标时，攻击提升{1}。",
+              "text": "【雾化分身】继承的生命值提升{0}，秋水攻击被分身嘲讽的目标时，攻击提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

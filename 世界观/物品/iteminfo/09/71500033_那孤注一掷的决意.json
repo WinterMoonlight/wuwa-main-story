@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500033,
+      "title": "那孤注一掷的决意",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500033
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500033
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500033_Name",
+              "raw": "那孤注一掷的决意",
+              "text": "那孤注一掷的决意",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500033_AttributesDescription",
+              "raw": "角色施放变奏技能后，使队伍中所有角色共鸣解放伤害加成提升150%，持续15秒\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "角色施放变奏技能后，使队伍中所有角色共鸣解放伤害加成提升150%，持续15秒\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500033_BgDescription",
+              "raw": "他不断投掷那枚骰子，暗自祈祷他不会投出那个意味着直面命运的结果——但他也明白，既然他还在投掷，就代表他的内心早就有了答案——他宁愿了结这一切。",
+              "text": "他不断投掷那枚骰子，暗自祈祷他不会投出那个意味着直面命运的结果——但他也明白，既然他还在投掷，就代表他的内心早就有了答案——他宁愿了结这一切。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500033_ObtainedShowDescription",
+              "raw": "角色施放变奏技能后，使队伍中所有角色共鸣解放伤害加成提升150%，持续15秒",
+              "text": "角色施放变奏技能后，使队伍中所有角色共鸣解放伤害加成提升150%，持续15秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

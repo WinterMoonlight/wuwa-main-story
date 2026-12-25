@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050016,
+      "title": "机器人发动机",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050016
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050016
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050016_Name",
+              "raw": "机器人发动机",
+              "text": "机器人发动机",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050016_AttributesDescription",
+              "raw": "瑝珑军用机器人的发动机，看起来平平无奇，却是机器人身上最重要的部分。",
+              "text": "瑝珑军用机器人的发动机，看起来平平无奇，却是机器人身上最重要的部分。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050016_BgDescription",
+              "raw": "总有人想要去拥有它，为了金钱，为了朋友。",
+              "text": "总有人想要去拥有它，为了金钱，为了朋友。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050016_ObtainedShowDescription",
+              "raw": "瑝珑军用机器人的发动机，看起来平平无奇，却是机器人身上最重要的部分。",
+              "text": "瑝珑军用机器人的发动机，看起来平平无奇，却是机器人身上最重要的部分。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

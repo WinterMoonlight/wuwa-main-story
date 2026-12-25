@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 89,
+      "title": "决意的回响",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 89
+      },
+      "metadata": {
+        "GroupId": 1302,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 89
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_89_NodeName",
+              "raw": "决意的回响",
+              "text": "决意的回响",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_89_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>破天雷灭击</color>命中带有共鸣回路<color=Highlight>缚罪标记</color>、<color=Highlight>惩罚印记</color>的目标时，伤害提升{0}。",
+              "text": "共鸣解放破天雷灭击命中带有共鸣回路缚罪标记、惩罚印记的目标时，伤害提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

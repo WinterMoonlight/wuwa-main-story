@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1014,
+      "title": "幽夜幻梦",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1014
+      },
+      "metadata": {
+        "Type": 1013
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1014
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1014_Name",
+              "raw": "幽夜幻梦",
+              "text": "幽夜幻梦",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1014_Descrtption",
+              "raw": "好像什么都没发生过，一切只是一场幽夜幻梦。\n但你知道这些确实发生了，因为坎特蕾拉就在你身边。",
+              "text": "好像什么都没发生过，一切只是一场幽夜幻梦。\n但你知道这些确实发生了，因为坎特蕾拉就在你身边。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1013
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1013_TypeDescription",
+              "raw": "伴星任务 幽夜幻梦",
+              "text": "伴星任务 幽夜幻梦",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000609,
+      "title": "瞬刻",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000609
+      },
+      "metadata": {
+        "SkillGroupId": 1501
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000609
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000609_SkillName",
+              "raw": "瞬刻",
+              "text": "瞬刻",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000609_SkillDescribe",
+              "raw": "以下一位登场角色为中心，生成停滞区域，持续{0}秒。",
+              "text": "以下一位登场角色为中心，生成停滞区域，持续{0}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000609_SkillResume",
+              "raw": "生成停滞区域。",
+              "text": "生成停滞区域。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000609_MultiSkillDescribe_1.1",
+              "raw": "以附近队伍中激活漂泊者延奏技能的角色为中心，生成停滞区域，持续{0}秒。",
+              "text": "以附近队伍中激活漂泊者延奏技能的角色为中心，生成停滞区域，持续{0}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

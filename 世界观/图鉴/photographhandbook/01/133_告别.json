@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 133,
+      "title": "告别",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 133
+      },
+      "metadata": {
+        "Type": 137
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 133
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_133_Name",
+              "raw": "告别",
+              "text": "告别",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_133_Descrtption",
+              "raw": "愿你有朝一日，也能如世间任一常人般，步入春日。",
+              "text": "愿你有朝一日，也能如世间任一常人般，步入春日。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 137
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_137_TypeDescription",
+              "raw": "拉海洛 第三章 昨夜群星",
+              "text": "拉海洛 第三章 昨夜群星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

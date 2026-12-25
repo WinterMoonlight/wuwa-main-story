@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000045,
+      "title": "哀声鸷",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000045
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000045
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_6000045_Name",
+              "raw": "哀声鸷",
+              "text": "哀声鸷",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_6000045_TypeDescrtption",
+              "raw": "残象-失序种",
+              "text": "残象-失序种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_6000045_Intensity",
+              "raw": "怒涛级",
+              "text": "怒涛级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_6000045_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_6000045_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_6000045_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【暴击】\n【衍射伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【暴击】\n【衍射伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_6000045_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_6000045_Descrtption2",
+              "raw": "变身哀声鸷，蓄力后发动射线攻击，造成衍射伤害。",
+              "text": "变身哀声鸷，蓄力后发动射线攻击，造成衍射伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000452
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_330000060_Name",
+              "raw": "哀声鸷",
+              "text": "哀声鸷",
+              "status": "ok"
+            }
+          },
+          "skill_id": 280008
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 882
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_280008_DescriptionEx",
+              "raw": "使用声骸技能，幻形为哀声鸷发动二连爪击，分别造成{0}、{1}衍射伤害。\n幻形后，自身衍射伤害加成提升{2}，共鸣解放伤害加成提升{3}，持续{4}秒。\n技能冷却：{5}秒",
+              "text": "使用声骸技能，幻形为哀声鸷发动二连爪击，分别造成{0}、{1}衍射伤害。\n幻形后，自身衍射伤害加成提升{2}，共鸣解放伤害加成提升{3}，持续{4}秒。\n技能冷却：{5}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_280008_SimplyDescription",
+              "raw": "幻形为哀声鸷，连续攻击敌人造成衍射伤害，提高自身的衍射和共鸣解放伤害。",
+              "text": "幻形为哀声鸷，连续攻击敌人造成衍射伤害，提高自身的衍射和共鸣解放伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 141,
+      "title": "所以，那就离开吧",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 141
+      },
+      "metadata": {
+        "Type": 139
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 141
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_141_Name",
+              "raw": "所以，那就离开吧",
+              "text": "所以，那就离开吧",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_141_Descrtption",
+              "raw": "为什么不惧怕黑夜？因为我们知道还有明天。",
+              "text": "为什么不惧怕黑夜？因为我们知道还有明天。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 139
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_139_TypeDescription",
+              "raw": "拉海洛 第三章外传 边缘幻梦",
+              "text": "拉海洛 第三章外传 边缘幻梦",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

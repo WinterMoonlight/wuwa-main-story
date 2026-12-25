@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000602,
+      "title": "浮声千斩",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000602
+      },
+      "metadata": {
+        "SkillGroupId": 1501
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000602
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000602_SkillName",
+              "raw": "浮声千斩",
+              "text": "浮声千斩",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000602_SkillDescribe",
+              "raw": "向前方发动攻击，造成<color=Light>衍射伤害</color>。",
+              "text": "向前方发动攻击，造成衍射伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000602_SkillResume",
+              "raw": "向前方发动攻击，造成<color=Light>衍射伤害</color>。",
+              "text": "向前方发动攻击，造成衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000602_SkillDescribe",
+              "raw": "向前方发动攻击，造成<color=Light>衍射伤害</color>。",
+              "text": "向前方发动攻击，造成衍射伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

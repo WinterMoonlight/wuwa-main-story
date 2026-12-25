@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72630009,
+      "title": "「明日」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72630009
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72630009
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72630009_Name",
+              "raw": "「明日」",
+              "text": "「明日」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72630009_AttributesDescription",
+              "raw": "沙多里斯赠送的枪。它经历过共鸣者战争，斑驳的枪身上刻着对和平的祈愿。",
+              "text": "沙多里斯赠送的枪。它经历过共鸣者战争，斑驳的枪身上刻着对和平的祈愿。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72630009_BgDescription",
+              "raw": "“从来没有一场好的战争，也没有一场坏的和平。”",
+              "text": "“从来没有一场好的战争，也没有一场坏的和平。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72630009_ObtainedShowDescription",
+              "raw": "沙多里斯赠送的枪，年代久远。",
+              "text": "沙多里斯赠送的枪，年代久远。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

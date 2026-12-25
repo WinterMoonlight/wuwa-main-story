@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 183,
+      "title": "属于你的起点",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 183
+      },
+      "metadata": {
+        "Type": 146
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 183
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_183_Name",
+              "raw": "属于你的起点",
+              "text": "属于你的起点",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_183_Descrtption",
+              "raw": "如果世界没有能容纳她的地方，那心之集域便是她最后的家。",
+              "text": "如果世界没有能容纳她的地方，那心之集域便是她最后的家。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 146
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_146_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 予以明日的花束",
+              "text": "梦州·玄方地界 第四章 予以明日的花束",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

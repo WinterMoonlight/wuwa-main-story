@@ -1,0 +1,189 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21010016,
+      "title": "苍鳞千嶂",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21010016
+      },
+      "metadata": {
+        "ItemId": 21010016,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21010016
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21010016_WeaponName",
+              "raw": "苍鳞千嶂",
+              "text": "苍鳞千嶂",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21010016_BgDescription",
+              "raw": "千年高山为脊，万载江水为刃，天地自化，凝成此器。利刃出鞘，龙吟破空，顷刻间白波若山，海水震荡，声侔鬼神，惮赫千里。",
+              "text": "千年高山为脊，万载江水为刃，天地自化，凝成此器。利刃出鞘，龙吟破空，顷刻间白波若山，海水震荡，声侔鬼神，惮赫千里。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21010016_AttributesDescription",
+              "raw": "千年高山为脊，万载江水为刃，天地自化，凝成此器。利刃出鞘，龙吟破空，顷刻间白波若山，海水震荡，声侔鬼神，惮赫千里。",
+              "text": "千年高山为脊，万载江水为刃，天地自化，凝成此器。利刃出鞘，龙吟破空，顷刻间白波若山，海水震荡，声侔鬼神，惮赫千里。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21010016_ObtainedShowDescription",
+              "raw": "千年高山为脊，万载江水为刃，天地自化，凝成此器。利刃出鞘，龙吟破空，顷刻间白波若山，海水震荡，声侔鬼神，惮赫千里。",
+              "text": "千年高山为脊，万载江水为刃，天地自化，凝成此器。利刃出鞘，龙吟破空，顷刻间白波若山，海水震荡，声侔鬼神，惮赫千里。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21010016_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21010016_Desc",
+              "raw": "全属性伤害加成提升{0}。每次施放变奏技能或共鸣解放时，自身重击伤害加成提升{1}，可叠加{2}层，效果持续{3}秒。",
+              "text": "全属性伤害加成提升{0}。每次施放变奏技能或共鸣解放时，自身重击伤害加成提升{1}，可叠加{2}层，效果持续{3}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 359
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010016_Name",
+              "raw": "金戈铁马",
+              "text": "金戈铁马",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "24%",
+            "2",
+            "14"
+          ],
+          "rendered": "全属性伤害加成提升12%。每次施放变奏技能或共鸣解放时，自身重击伤害加成提升24%，可叠加2层，效果持续14秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 360
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010016_Name",
+              "raw": "金戈铁马",
+              "text": "金戈铁马",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "30%",
+            "2",
+            "14"
+          ],
+          "rendered": "全属性伤害加成提升15%。每次施放变奏技能或共鸣解放时，自身重击伤害加成提升30%，可叠加2层，效果持续14秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 361
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010016_Name",
+              "raw": "金戈铁马",
+              "text": "金戈铁马",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "36%",
+            "2",
+            "14"
+          ],
+          "rendered": "全属性伤害加成提升18%。每次施放变奏技能或共鸣解放时，自身重击伤害加成提升36%，可叠加2层，效果持续14秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 362
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010016_Name",
+              "raw": "金戈铁马",
+              "text": "金戈铁马",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "42%",
+            "2",
+            "14"
+          ],
+          "rendered": "全属性伤害加成提升21%。每次施放变奏技能或共鸣解放时，自身重击伤害加成提升42%，可叠加2层，效果持续14秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 363
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010016_Name",
+              "raw": "金戈铁马",
+              "text": "金戈铁马",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "48%",
+            "2",
+            "14"
+          ],
+          "rendered": "全属性伤害加成提升24%。每次施放变奏技能或共鸣解放时，自身重击伤害加成提升48%，可叠加2层，效果持续14秒。"
+        }
+      ]
+    }
+  ]
+}

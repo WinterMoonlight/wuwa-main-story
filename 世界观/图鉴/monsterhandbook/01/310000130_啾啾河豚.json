@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000130,
+      "title": "啾啾河豚",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000130
+      },
+      "metadata": {
+        "MonsterId": 6000047,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000130
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_310000130_Name",
+              "raw": "啾啾河豚",
+              "text": "啾啾河豚",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_310000130_Descrtption",
+              "raw": "<color=#46c3d4>【气动】</color>\n该敌人<color=#46c3d4>气动伤害</color><color=#b49f50>抗性较高</color>。\n\n学名“气鲀”，小型水生异变动物。据推测与咕咕河豚有一定亲缘关系，但两者的生态区位略有差别。啾啾河豚主要悬浮于半空，捕食各种昆虫。",
+              "text": "【气动】\n该敌人气动伤害抗性较高。\n\n学名“气鲀”，小型水生异变动物。据推测与咕咕河豚有一定亲缘关系，但两者的生态区位略有差别。啾啾河豚主要悬浮于半空，捕食各种昆虫。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000130
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000130_Name",
+              "raw": "啾啾河豚",
+              "text": "啾啾河豚",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000130_UndiscoveredDes",
+              "raw": "广泛分布于水域的啸叫种残象，体型较小，隶属于轻波级。",
+              "text": "广泛分布于水域的啸叫种残象，体型较小，隶属于轻波级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000130_DiscoveredDes",
+              "raw": "该敌人<color=Wind>气动伤害</color><color=HighlightB>抗性提高</color>。\n河岸广泛分布的拟态鱼类，颅顶生有特殊的藻花，能在风中飘游。\n遇到威胁时，啾啾河豚会迅速鼓气，并发出警告般的啾啾声。",
+              "text": "该敌人气动伤害抗性提高。\n河岸广泛分布的拟态鱼类，颅顶生有特殊的藻花，能在风中飘游。\n遇到威胁时，啾啾河豚会迅速鼓气，并发出警告般的啾啾声。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

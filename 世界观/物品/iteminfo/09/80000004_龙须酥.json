@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000004,
+      "title": "龙须酥",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000004
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000004_Name",
+              "raw": "龙须酥",
+              "text": "龙须酥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000004_AttributesDescription",
+              "raw": "恢复80点耐力。",
+              "text": "恢复80点耐力。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000004_BgDescription",
+              "raw": "瑝珑盛行的甜点，因为与龙有关，被认为有吉祥祈福的寓意。",
+              "text": "瑝珑盛行的甜点，因为与龙有关，被认为有吉祥祈福的寓意。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000004_ObtainedShowDescription",
+              "raw": "恢复80点耐力。",
+              "text": "恢复80点耐力。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

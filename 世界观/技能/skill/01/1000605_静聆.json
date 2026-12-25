@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000605,
+      "title": "静聆",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000605
+      },
+      "metadata": {
+        "SkillGroupId": 1501
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000605
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000605_SkillName",
+              "raw": "静聆",
+              "text": "静聆",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000605_SkillDescribe",
+              "raw": "施放重击<color=Highlight>鸣奏</color>后，漂泊者的攻击提升{0}，持续{1}秒。",
+              "text": "施放重击鸣奏后，漂泊者的攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000605_SkillResume",
+              "raw": "施放重击<color=Highlight>鸣奏</color>后，漂泊者的攻击提升{0}，持续{1}秒。",
+              "text": "施放重击鸣奏后，漂泊者的攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000605_SkillDescribe",
+              "raw": "施放重击<color=Highlight>鸣奏</color>后，漂泊者的攻击提升{0}，持续{1}秒。",
+              "text": "施放重击鸣奏后，漂泊者的攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

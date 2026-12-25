@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80500003,
+      "title": "神秘开业立牌",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80500003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80500003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80500003_Name",
+              "raw": "神秘开业立牌",
+              "text": "神秘开业立牌",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80500003_AttributesDescription",
+              "raw": "根据你的建议，波仔所制作的开业纪念立牌，上面描绘了一位神秘、帅气、可爱的少女。",
+              "text": "根据你的建议，波仔所制作的开业纪念立牌，上面描绘了一位神秘、帅气、可爱的少女。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80500003_BgDescription",
+              "raw": "据说她是近期在穗波都市怪谈中活跃的残象杀手，你能坚持和她对视多久？",
+              "text": "据说她是近期在穗波都市怪谈中活跃的残象杀手，你能坚持和她对视多久？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80500003_ObtainedShowDescription",
+              "raw": "波仔准备的神秘开业装饰",
+              "text": "波仔准备的神秘开业装饰",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

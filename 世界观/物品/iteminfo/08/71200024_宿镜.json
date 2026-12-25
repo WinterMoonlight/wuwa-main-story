@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200024,
+      "title": "宿镜",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200024
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200024
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200024_Name",
+              "raw": "宿镜",
+              "text": "宿镜",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200024_AttributesDescription",
+              "raw": "心以自身频率制作，封存了部分岁主权能的信物。",
+              "text": "心以自身频率制作，封存了部分岁主权能的信物。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200024_BgDescription",
+              "raw": "它曾经封存着岁主心月狐的权能，亦寄托着心想要弥补的遗憾。而如今往事已矣，前路犹长，此镜被作为信物赠予御者，镜中所宿，也似乎不再只有往昔。",
+              "text": "它曾经封存着岁主心月狐的权能，亦寄托着心想要弥补的遗憾。而如今往事已矣，前路犹长，此镜被作为信物赠予御者，镜中所宿，也似乎不再只有往昔。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200024_ObtainedShowDescription",
+              "raw": "心以自身频率制作，封存了部分岁主权能的信物。",
+              "text": "心以自身频率制作，封存了部分岁主权能的信物。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

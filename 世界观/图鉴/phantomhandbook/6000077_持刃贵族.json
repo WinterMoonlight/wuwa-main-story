@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000077,
+      "title": "持刃贵族",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000077
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000077
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000772
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000260_Name",
+              "raw": "持刃贵族",
+              "text": "持刃贵族",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200059
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 200059
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200059_DescriptionEx",
+              "raw": "使用声骸技能，幻形为持刃贵族，挥剑攻击前方敌人，造成{0}的冷凝伤害。\n长按声骸技能，持续幻形，一定时间后挥剑并向前施放一道远程斩击，对前方敌人分别造成{1}和{2}的冷凝伤害。\n技能冷却：{3}秒",
+              "text": "使用声骸技能，幻形为持刃贵族，挥剑攻击前方敌人，造成{0}的冷凝伤害。\n长按声骸技能，持续幻形，一定时间后挥剑并向前施放一道远程斩击，对前方敌人分别造成{1}和{2}的冷凝伤害。\n技能冷却：{3}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200059_SimplyDescription",
+              "raw": "幻形为持刃贵族挥剑攻击前方敌人，造成冷凝伤害。长按声骸技能可在蓄力后施放远程斩击，对前方敌人造成冷凝伤害。",
+              "text": "幻形为持刃贵族挥剑攻击前方敌人，造成冷凝伤害。长按声骸技能可在蓄力后施放远程斩击，对前方敌人造成冷凝伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

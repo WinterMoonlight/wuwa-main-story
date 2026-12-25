@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70320000,
+      "title": "洛瑟菈的通讯器",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70320000
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70320000
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70320000_Name",
+              "raw": "洛瑟菈的通讯器",
+              "text": "洛瑟菈的通讯器",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70320000_AttributesDescription",
+              "raw": "洛瑟菈交予你的通讯器，外观与化妆镜相似。",
+              "text": "洛瑟菈交予你的通讯器，外观与化妆镜相似。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70320000_BgDescription",
+              "raw": "洛瑟菈交予你的通讯器，该装置按照她个人的风格设计，具有较好的隐蔽性。",
+              "text": "洛瑟菈交予你的通讯器，该装置按照她个人的风格设计，具有较好的隐蔽性。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000350,
+      "title": "融火虫",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000350
+      },
+      "metadata": {
+        "MonsterId": 6000054,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000350
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000350
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000350_Name",
+              "raw": "融火虫",
+              "text": "融火虫",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000350_UndiscoveredDes",
+              "raw": "蛰伏于冻土之下的啸叫种残象，擅长构筑构筑四通八达的潜穴，危险度隶属于轻波级。",
+              "text": "蛰伏于冻土之下的啸叫种残象，擅长构筑构筑四通八达的潜穴，危险度隶属于轻波级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000350_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n拟态虫孑残象，多栖居于靠近地下热源的冻土之下。\n融火虫能汲取热能，依靠特殊的器官制造熔浆，以融贯冻土、构筑四通八达的潜穴。\n虫迹的走向往往指明了地热的富集地。",
+              "text": "该敌人热熔伤害抗性提高。\n拟态虫孑残象，多栖居于靠近地下热源的冻土之下。\n融火虫能汲取热能，依靠特殊的器官制造熔浆，以融贯冻土、构筑四通八达的潜穴。\n虫迹的走向往往指明了地热的富集地。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

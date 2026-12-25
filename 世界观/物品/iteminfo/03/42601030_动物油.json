@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601030,
+      "title": "动物油",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601030
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601030
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601030_Name",
+              "raw": "动物油",
+              "text": "动物油",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601030_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601030_BgDescription",
+              "raw": "精炼自动物的油脂，散发着醇厚的脂肪香气。\n只要烹调得当，动物油就能赋予食物酥松的脆皮、腴润不腻的口感——\n而只消一口，味蕾就会得到极大的满足。",
+              "text": "精炼自动物的油脂，散发着醇厚的脂肪香气。\n只要烹调得当，动物油就能赋予食物酥松的脆皮、腴润不腻的口感——\n而只消一口，味蕾就会得到极大的满足。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601030_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

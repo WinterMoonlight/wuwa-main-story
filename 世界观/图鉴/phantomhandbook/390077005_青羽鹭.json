@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390077005,
+      "title": "青羽鹭",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390077005
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390077005
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390077005_Name",
+              "raw": "青羽鹭",
+              "text": "青羽鹭",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390077005_TypeDescrtption",
+              "raw": "异变动物",
+              "text": "异变动物",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390077005_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390077005_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390077005_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390077005_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【气动伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【气动伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390077005_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390077005_Descrtption2",
+              "raw": "变身青羽鹭发动旋转冲锋，每次造成气动伤害，最多3次。",
+              "text": "变身青羽鹭发动旋转冲锋，每次造成气动伤害，最多3次。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000132
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000030_Name",
+              "raw": "青羽鹭",
+              "text": "青羽鹭",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200018
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 42
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200018_DescriptionEx",
+              "raw": "使用声骸技能，幻形为青羽鹭，携卷旋风进行冲锋，造成{0}气动伤害；对施放<color=Highlight>特殊技</color>的敌人造成伤害时能够击破对方的<color=Highlight>特殊技</color>。\n技能冷却：{1}秒",
+              "text": "使用声骸技能，幻形为青羽鹭，携卷旋风进行冲锋，造成{0}气动伤害；对施放特殊技的敌人造成伤害时能够击破对方的特殊技。\n技能冷却：{1}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200018_SimplyDescription",
+              "raw": "幻形为青羽鹭发动旋转冲锋，造成气动伤害，击破敌人的<color=Highlight>特殊技</color>。",
+              "text": "幻形为青羽鹭发动旋转冲锋，造成气动伤害，击破敌人的特殊技。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

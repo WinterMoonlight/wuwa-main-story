@@ -1,0 +1,184 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21030016,
+      "title": "死与舞",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21030016
+      },
+      "metadata": {
+        "ItemId": 21030016,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21030016
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21030016_WeaponName",
+              "raw": "死与舞",
+              "text": "死与舞",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21030016_BgDescription",
+              "raw": "溢彩的晶质，暗藏解构与重塑的诡计，它邀你同舞，共赴以生命为筹码的宴请。切步、再切步……无礼的迫近唤起最原始的渴求，直至距离归零，只余战栗颤音……用璀璨的殷红来殉葬吧，请勿忘记，我们终有一死。",
+              "text": "溢彩的晶质，暗藏解构与重塑的诡计，它邀你同舞，共赴以生命为筹码的宴请。切步、再切步……无礼的迫近唤起最原始的渴求，直至距离归零，只余战栗颤音……用璀璨的殷红来殉葬吧，请勿忘记，我们终有一死。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21030016_AttributesDescription",
+              "raw": "溢彩的晶质，暗藏解构与重塑的诡计，它邀你同舞，共赴以生命为筹码的宴请。切步、再切步……无礼的迫近唤起最原始的渴求，直至距离归零，只余战栗颤音……用璀璨的殷红来殉葬吧，请勿忘记，我们终有一死。",
+              "text": "溢彩的晶质，暗藏解构与重塑的诡计，它邀你同舞，共赴以生命为筹码的宴请。切步、再切步……无礼的迫近唤起最原始的渴求，直至距离归零，只余战栗颤音……用璀璨的殷红来殉葬吧，请勿忘记，我们终有一死。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21030016_ObtainedShowDescription",
+              "raw": "溢彩的晶质，暗藏解构与重塑的诡计，它邀你同舞，共赴以生命为筹码的宴请。切步、再切步……无礼的迫近唤起最原始的渴求，直至距离归零，只余战栗颤音……用璀璨的殷红来殉葬吧，请勿忘记，我们终有一死。",
+              "text": "溢彩的晶质，暗藏解构与重塑的诡计，它邀你同舞，共赴以生命为筹码的宴请。切步、再切步……无礼的迫近唤起最原始的渴求，直至距离归零，只余战栗颤音……用璀璨的殷红来殉葬吧，请勿忘记，我们终有一死。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21030016_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21030016_Desc",
+              "raw": "攻击提升{0}。施放变奏技能或共鸣解放时，自身共鸣技能伤害加成提升{1}，持续{2}秒。",
+              "text": "攻击提升{0}。施放变奏技能或共鸣解放时，自身共鸣技能伤害加成提升{1}，持续{2}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 461
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030016_Name",
+              "raw": "缄默悼词",
+              "text": "缄默悼词",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "48%",
+            "5"
+          ],
+          "rendered": "攻击提升12%。施放变奏技能或共鸣解放时，自身共鸣技能伤害加成提升48%，持续5秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 462
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030016_Name",
+              "raw": "缄默悼词",
+              "text": "缄默悼词",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "60%",
+            "5"
+          ],
+          "rendered": "攻击提升15%。施放变奏技能或共鸣解放时，自身共鸣技能伤害加成提升60%，持续5秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 463
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030016_Name",
+              "raw": "缄默悼词",
+              "text": "缄默悼词",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "72%",
+            "5"
+          ],
+          "rendered": "攻击提升18%。施放变奏技能或共鸣解放时，自身共鸣技能伤害加成提升72%，持续5秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 464
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030016_Name",
+              "raw": "缄默悼词",
+              "text": "缄默悼词",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "84%",
+            "5"
+          ],
+          "rendered": "攻击提升21%。施放变奏技能或共鸣解放时，自身共鸣技能伤害加成提升84%，持续5秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 465
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030016_Name",
+              "raw": "缄默悼词",
+              "text": "缄默悼词",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "96%",
+            "5"
+          ],
+          "rendered": "攻击提升24%。施放变奏技能或共鸣解放时，自身共鸣技能伤害加成提升96%，持续5秒。"
+        }
+      ]
+    }
+  ]
+}

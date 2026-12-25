@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001302,
+      "title": "盛放与凋零的轮舞",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001302
+      },
+      "metadata": {
+        "SkillGroupId": 1603
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001302
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001302_SkillName",
+              "raw": "盛放与凋零的轮舞",
+              "text": "盛放与凋零的轮舞",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001302_SkillDescribe",
+              "raw": "<size=40><color=Title>红椿盛绽</color></size>\n攻击目标，造成<color=Dark>湮灭伤害</color>，并进入<color=Highlight>盛绽状态</color>，此次伤害为普攻伤害。\n可在空中施放。\n<size=10> </size>\n<size=40><color=Title>盛绽状态</color></size>\n·椿缠绕藤蔓期间无法移动；\n·<color=Highlight>普攻</color>和重击<color=Highlight>修枝</color>替换为普攻<color=Highlight>蔓舞</color>，进行最多4段的连续攻击，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害;\n·施放普攻<color=Highlight>第3段蔓舞</color>时，长按<color=Highlight>普攻</color>，将会施放普攻<color=Highlight>烬华蔓舞</color>，造成<color=Dark>湮灭伤害</color>，并自动施放普攻<color=Highlight>第4段蔓舞</color>;\n·<color=Highlight>闪避反击</color>替换为闪避反击<color=Highlight>偿赎</color>，成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害；\n·共鸣技能替换为共鸣技能<color=Highlight>黯蕊猎心</color>，施放<color=Highlight>黯蕊猎心</color>时，将会攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害；\n·可在空中施放共鸣技能<color=Highlight>黯蕊猎心</color>；\n·施放共鸣技能<color=Highlight>黯蕊猎心</color>后，将会退出<color=Highlight>盛绽状态</color>;\n·施放<color=Highlight>控物</color>时，将会退出<color=Highlight>盛绽状态</color>；\n·跳跃替换为普攻<color=Highlight>旋舞</color>，短按跳跃，将会消耗耐力攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害，并退出<color=Highlight>盛绽状态</color>；\n·在空中施放普攻<color=Highlight>蔓舞</color>、普攻<color=Highlight>烬华蔓舞</color>，将会消耗耐力；\n·施放共鸣技能<color=Highlight>黯蕊猎心</color>时，无法回复耐力；\n·在空中缠绕藤蔓期间，持续消耗耐力。",
+              "text": "红椿盛绽\n攻击目标，造成湮灭伤害，并进入盛绽状态，此次伤害为普攻伤害。\n可在空中施放。\n \n盛绽状态\n·椿缠绕藤蔓期间无法移动；\n·普攻和重击修枝替换为普攻蔓舞，进行最多4段的连续攻击，造成湮灭伤害，此次伤害为普攻伤害;\n·施放普攻第3段蔓舞时，长按普攻，将会施放普攻烬华蔓舞，造成湮灭伤害，并自动施放普攻第4段蔓舞;\n·闪避反击替换为闪避反击偿赎，成功闪避后一定时间内短按普攻，将会攻击目标，造成湮灭伤害，此次伤害为普攻伤害；\n·共鸣技能替换为共鸣技能黯蕊猎心，施放黯蕊猎心时，将会攻击目标，造成湮灭伤害，此次伤害为普攻伤害；\n·可在空中施放共鸣技能黯蕊猎心；\n·施放共鸣技能黯蕊猎心后，将会退出盛绽状态;\n·施放控物时，将会退出盛绽状态；\n·跳跃替换为普攻旋舞，短按跳跃，将会消耗耐力攻击目标，造成湮灭伤害，此次伤害为普攻伤害，并退出盛绽状态；\n·在空中施放普攻蔓舞、普攻烬华蔓舞，将会消耗耐力；\n·施放共鸣技能黯蕊猎心时，无法回复耐力；\n·在空中缠绕藤蔓期间，持续消耗耐力。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001302_SkillResume",
+              "raw": "<size=40><color=Title>红椿盛绽</color></size>\n造成<color=Dark>湮灭伤害</color>，并进入<color=Highlight>盛绽状态</color>。\n<size=10></size>\n<size=40><color=Title>盛绽状态</color></size>\n·椿缠绕藤蔓期间无法移动；\n·<color=Highlight>普攻</color>和重击<color=Highlight>修枝</color>替换为普攻<color=Highlight>蔓舞</color>，造成<color=Dark>湮灭伤害</color>;\n·施放普攻<color=Highlight>第3段蔓舞</color>时，长按<color=Highlight>普攻</color>，将会施放普攻<color=Highlight>烬华蔓舞</color>，造成<color=Dark>湮灭伤害</color>;\n·<color=Highlight>闪避反击</color>替换为闪避反击<color=Highlight>偿赎</color>，造成<color=Dark>湮灭伤害</color>；\n·共鸣技能替换为共鸣技能<color=Highlight>黯蕊猎心</color>，施放<color=Highlight>黯蕊猎心</color>时，造成<color=Dark>湮灭伤害</color>;\n·施放共鸣技能<color=Highlight>黯蕊猎心</color>后，将会退出<color=Highlight>盛绽状态</color>;\n·施放<color=Highlight>控物</color>时，将会退出<color=Highlight>盛绽状态</color>；\n·跳跃替换为普攻<color=Highlight>旋舞</color>，短按跳跃，消耗耐力造成<color=Dark>湮灭伤害</color>，并退出<color=Highlight>盛绽状态</color>；\n·在空中施放普攻<color=Highlight>蔓舞</color>、普攻<color=Highlight>烬华蔓舞</color>，将会消耗耐力；\n·施放共鸣技能<color=Highlight>黯蕊猎心</color>时，无法回复耐力；\n·在空中缠绕藤蔓期间，持续消耗耐力。",
+              "text": "红椿盛绽\n造成湮灭伤害，并进入盛绽状态。\n\n盛绽状态\n·椿缠绕藤蔓期间无法移动；\n·普攻和重击修枝替换为普攻蔓舞，造成湮灭伤害;\n·施放普攻第3段蔓舞时，长按普攻，将会施放普攻烬华蔓舞，造成湮灭伤害;\n·闪避反击替换为闪避反击偿赎，造成湮灭伤害；\n·共鸣技能替换为共鸣技能黯蕊猎心，施放黯蕊猎心时，造成湮灭伤害;\n·施放共鸣技能黯蕊猎心后，将会退出盛绽状态;\n·施放控物时，将会退出盛绽状态；\n·跳跃替换为普攻旋舞，短按跳跃，消耗耐力造成湮灭伤害，并退出盛绽状态；\n·在空中施放普攻蔓舞、普攻烬华蔓舞，将会消耗耐力；\n·施放共鸣技能黯蕊猎心时，无法回复耐力；\n·在空中缠绕藤蔓期间，持续消耗耐力。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001302_SkillDescribe",
+              "raw": "<size=40><color=Title>红椿盛绽</color></size>\n攻击目标，造成<color=Dark>湮灭伤害</color>，并进入<color=Highlight>盛绽状态</color>，此次伤害为普攻伤害。\n可在空中施放。\n<size=10> </size>\n<size=40><color=Title>盛绽状态</color></size>\n·椿缠绕藤蔓期间无法移动；\n·<color=Highlight>普攻</color>和重击<color=Highlight>修枝</color>替换为普攻<color=Highlight>蔓舞</color>，进行最多4段的连续攻击，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害;\n·施放普攻<color=Highlight>第3段蔓舞</color>时，长按<color=Highlight>普攻</color>，将会施放普攻<color=Highlight>烬华蔓舞</color>，造成<color=Dark>湮灭伤害</color>，并自动施放普攻<color=Highlight>第4段蔓舞</color>;\n·<color=Highlight>闪避反击</color>替换为闪避反击<color=Highlight>偿赎</color>，成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害；\n·共鸣技能替换为共鸣技能<color=Highlight>黯蕊猎心</color>，施放<color=Highlight>黯蕊猎心</color>时，将会攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害；\n·可在空中施放共鸣技能<color=Highlight>黯蕊猎心</color>；\n·施放共鸣技能<color=Highlight>黯蕊猎心</color>后，将会退出<color=Highlight>盛绽状态</color>;\n·施放<color=Highlight>控物</color>时，将会退出<color=Highlight>盛绽状态</color>；\n·跳跃替换为普攻<color=Highlight>旋舞</color>，短按跳跃，将会消耗耐力攻击目标，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害，并退出<color=Highlight>盛绽状态</color>；\n·在空中施放普攻<color=Highlight>蔓舞</color>、普攻<color=Highlight>烬华蔓舞</color>，将会消耗耐力；\n·施放共鸣技能<color=Highlight>黯蕊猎心</color>时，无法回复耐力；\n·在空中缠绕藤蔓期间，持续消耗耐力。",
+              "text": "红椿盛绽\n攻击目标，造成湮灭伤害，并进入盛绽状态，此次伤害为普攻伤害。\n可在空中施放。\n \n盛绽状态\n·椿缠绕藤蔓期间无法移动；\n·普攻和重击修枝替换为普攻蔓舞，进行最多4段的连续攻击，造成湮灭伤害，此次伤害为普攻伤害;\n·施放普攻第3段蔓舞时，长按普攻，将会施放普攻烬华蔓舞，造成湮灭伤害，并自动施放普攻第4段蔓舞;\n·闪避反击替换为闪避反击偿赎，成功闪避后一定时间内短按普攻，将会攻击目标，造成湮灭伤害，此次伤害为普攻伤害；\n·共鸣技能替换为共鸣技能黯蕊猎心，施放黯蕊猎心时，将会攻击目标，造成湮灭伤害，此次伤害为普攻伤害；\n·可在空中施放共鸣技能黯蕊猎心；\n·施放共鸣技能黯蕊猎心后，将会退出盛绽状态;\n·施放控物时，将会退出盛绽状态；\n·跳跃替换为普攻旋舞，短按跳跃，将会消耗耐力攻击目标，造成湮灭伤害，此次伤害为普攻伤害，并退出盛绽状态；\n·在空中施放普攻蔓舞、普攻烬华蔓舞，将会消耗耐力；\n·施放共鸣技能黯蕊猎心时，无法回复耐力；\n·在空中缠绕藤蔓期间，持续消耗耐力。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

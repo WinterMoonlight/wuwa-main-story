@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000206,
+      "title": "堂堂登场",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000206
+      },
+      "metadata": {
+        "SkillGroupId": 1202
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000206
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000206_SkillName",
+              "raw": "堂堂登场",
+              "text": "堂堂登场",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000206_SkillDescribe",
+              "raw": "飒爽登场，对目标进行快速射击，造成<color=Fire>热熔伤害</color>。",
+              "text": "飒爽登场，对目标进行快速射击，造成热熔伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000206_SkillResume",
+              "raw": "造成<color=Fire>热熔伤害</color>。",
+              "text": "造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000206_SkillDescribe",
+              "raw": "飒爽登场，对目标进行快速射击，造成<color=Fire>热熔伤害</color>。",
+              "text": "飒爽登场，对目标进行快速射击，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80021007,
+      "title": "金装特级香油",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80021007
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80021007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80021007_Name",
+              "raw": "金装特级香油",
+              "text": "金装特级香油",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80021007_AttributesDescription",
+              "raw": "用于烹饪特殊料理的高级材料。",
+              "text": "用于烹饪特殊料理的高级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80021007_BgDescription",
+              "raw": "极其稀有的调料，打开瓶口后能闻到无与伦比的美妙香气。\n据说，将其加入菜肴后不仅可以为菜品增香，根据菜肴的不同，还能提高食用者的某项感知能力。\n“这到底是什么味道？太好闻了……”\n“我知道了……这是机油的味道！这是我闻过最好闻的机油！”\n“什么？”",
+              "text": "极其稀有的调料，打开瓶口后能闻到无与伦比的美妙香气。\n据说，将其加入菜肴后不仅可以为菜品增香，根据菜肴的不同，还能提高食用者的某项感知能力。\n“这到底是什么味道？太好闻了……”\n“我知道了……这是机油的味道！这是我闻过最好闻的机油！”\n“什么？”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80021007_ObtainedShowDescription",
+              "raw": "用于烹饪特殊料理的高级材料。",
+              "text": "用于烹饪特殊料理的高级材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 25
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_25_Name",
+              "raw": "加工品",
+              "text": "加工品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

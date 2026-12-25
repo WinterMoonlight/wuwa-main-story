@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005303,
+      "title": "帷幕终景",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005303
+      },
+      "metadata": {
+        "SkillGroupId": 1211
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005303
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005303_SkillName",
+              "raw": "帷幕终景",
+              "text": "帷幕终景",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005303_SkillDescribe",
+              "raw": "<size=40><color=Title>帷幕终景·布景之形</color></size>\n造成<color=Fire>热熔伤害</color>。\n施放该技能时，获得<color=Highlight><te href=121103>熵变强化·幻灭之形</te></color>，持续{0}秒。随后切换至<color=Highlight>幻灭之形</color>。\n<size=10></size>\n<size=40><color=Title>帷幕终景·幻灭之形</color></size>\n<color=Highlight>【<te href=121105>共形能量</te>】</color>满时，可消耗所有<color=Highlight>【<te href=121105>共形能量</te>】</color>与<color=Highlight>【<te href=121102>虚质粒子</te>】</color>施放该技能。\n造成<color=Fire>热熔伤害</color>。\n施放该技能后，获得<color=Highlight><te href=121104>熵变强化·布景之形</te></color>，持续{1}秒。随后切换至<color=Highlight>布景之形</color>。\n可在空中施放。\n<size=10></size>\n<size=40><color=Title>熵变强化·幻灭之形</color></size>\n攻击提升{2}。\n获得该效果时，移除<color=Highlight><te href=121104>熵变强化·布景之形</te></color>。\n<size=10></size>\n<size=40><color=Title>熵变强化·布景之形</color></size>\n每秒获得{3}点<color=Highlight>【<te href=121102>虚质粒子</te>】</color>。\n获得该效果时，移除<color=Highlight><te href=121103>熵变强化·幻灭之形</te></color>。",
+              "text": "帷幕终景·布景之形\n造成热熔伤害。\n施放该技能时，获得熵变强化·幻灭之形，持续{0}秒。随后切换至幻灭之形。\n\n帷幕终景·幻灭之形\n【共形能量】满时，可消耗所有【共形能量】与【虚质粒子】施放该技能。\n造成热熔伤害。\n施放该技能后，获得熵变强化·布景之形，持续{1}秒。随后切换至布景之形。\n可在空中施放。\n\n熵变强化·幻灭之形\n攻击提升{2}。\n获得该效果时，移除熵变强化·布景之形。\n\n熵变强化·布景之形\n每秒获得{3}点【虚质粒子】。\n获得该效果时，移除熵变强化·幻灭之形。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005303_SkillResume",
+              "raw": "<size=40><color=Title>共鸣解放·粉</color></size>\n造成<color=Fire>热熔伤害</color>。获得<color=Highlight>强化状态·紫</color>，并切换至<color=Highlight>紫形态</color>。\n<size=10></size>\n<size=40><color=Title>共鸣解放·紫</color></size>\n<color=Highlight>【特殊共鸣能量】</color>满时，可施放该技能。\n造成<color=Fire>热熔伤害</color>。获得<color=Highlight>强化状态·粉</color>，并切换至<color=Highlight>粉形态</color>。\n<size=10></size>\n<size=40><color=Title>强化状态·紫</color></size>\n攻击提升，随时间获得<color=Highlight>【能量点】</color>。\n获得该效果时，移除<color=Highlight>强化状态·粉</color>。\n<size=10></size>\n<size=40><color=Title>强化状态·粉</color></size>\n随时间获得<color=Highlight>【特殊能量】</color>与<color=Highlight>【能量点】</color>。\n获得该效果时，移除<color=Highlight>强化状态·紫</color>。",
+              "text": "共鸣解放·粉\n造成热熔伤害。获得强化状态·紫，并切换至紫形态。\n\n共鸣解放·紫\n【特殊共鸣能量】满时，可施放该技能。\n造成热熔伤害。获得强化状态·粉，并切换至粉形态。\n\n强化状态·紫\n攻击提升，随时间获得【能量点】。\n获得该效果时，移除强化状态·粉。\n\n强化状态·粉\n随时间获得【特殊能量】与【能量点】。\n获得该效果时，移除强化状态·紫。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005303_SkillDescribe",
+              "raw": "<size=40><color=Title>帷幕终景·布景之形</color></size>\n造成<color=Fire>热熔伤害</color>。\n施放该技能时，获得<color=Highlight><te href=121103>熵变强化·幻灭之形</te></color>，持续{0}秒。随后切换至<color=Highlight>幻灭之形</color>。\n<size=10></size>\n<size=40><color=Title>帷幕终景·幻灭之形</color></size>\n<color=Highlight>【<te href=121105>共形能量</te>】</color>满时，可消耗所有<color=Highlight>【<te href=121105>共形能量</te>】</color>与<color=Highlight>【<te href=121102>虚质粒子</te>】</color>施放该技能。\n造成<color=Fire>热熔伤害</color>。\n施放该技能后，获得<color=Highlight><te href=121104>熵变强化·布景之形</te></color>，持续{1}秒。随后切换至<color=Highlight>布景之形</color>。\n可在空中施放。\n<size=10></size>\n<size=40><color=Title>熵变强化·幻灭之形</color></size>\n攻击提升{2}。\n获得该效果时，移除<color=Highlight><te href=121104>熵变强化·布景之形</te></color>。\n<size=10></size>\n<size=40><color=Title>熵变强化·布景之形</color></size>\n每秒获得{3}点<color=Highlight>【<te href=121102>虚质粒子</te>】</color>。\n获得该效果时，移除<color=Highlight><te href=121103>熵变强化·幻灭之形</te></color>。",
+              "text": "帷幕终景·布景之形\n造成热熔伤害。\n施放该技能时，获得熵变强化·幻灭之形，持续{0}秒。随后切换至幻灭之形。\n\n帷幕终景·幻灭之形\n【共形能量】满时，可消耗所有【共形能量】与【虚质粒子】施放该技能。\n造成热熔伤害。\n施放该技能后，获得熵变强化·布景之形，持续{1}秒。随后切换至布景之形。\n可在空中施放。\n\n熵变强化·幻灭之形\n攻击提升{2}。\n获得该效果时，移除熵变强化·布景之形。\n\n熵变强化·布景之形\n每秒获得{3}点【虚质粒子】。\n获得该效果时，移除熵变强化·幻灭之形。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

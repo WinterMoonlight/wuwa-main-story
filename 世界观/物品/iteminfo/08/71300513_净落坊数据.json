@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71300513,
+      "title": "净落坊数据",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71300513
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71300513
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71300513_Name",
+              "raw": "净落坊数据",
+              "text": "净落坊数据",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71300513_AttributesDescription",
+              "raw": "雾隐阁各区域收集而得的数据,可用于开启前往雾隐枢的道路。",
+              "text": "雾隐阁各区域收集而得的数据,可用于开启前往雾隐枢的道路。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71300513_BgDescription",
+              "raw": "存储了净落坊数据的活字。这种活字共有三枚,分别存储了囿间、幽锁层与净落坊的数据,获得全部三枚活字后方可开启前往雾隐枢的道路。",
+              "text": "存储了净落坊数据的活字。这种活字共有三枚,分别存储了囿间、幽锁层与净落坊的数据,获得全部三枚活字后方可开启前往雾隐枢的道路。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71300513_ObtainedShowDescription",
+              "raw": "雾隐阁各区域收集而得的数据,可用于开启前往雾隐枢的道路。",
+              "text": "雾隐阁各区域收集而得的数据,可用于开启前往雾隐枢的道路。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

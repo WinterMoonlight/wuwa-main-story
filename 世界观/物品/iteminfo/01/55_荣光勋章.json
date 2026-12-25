@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 55,
+      "title": "荣光勋章",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 55
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 55
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_55_Name",
+              "raw": "荣光勋章",
+              "text": "荣光勋章",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_55_AttributesDescription",
+              "raw": "勋章形制的七丘旅行纪念徽章，可凭此在荣光赠礼中积攒进度。",
+              "text": "勋章形制的七丘旅行纪念徽章，可凭此在荣光赠礼中积攒进度。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_55_BgDescription",
+              "raw": "角斗赛勋章彰显着七丘人的荣耀，也逐渐成为了七丘代表性的物品之一，以它为原型制作出的旅行纪念徽章让各国旅者有机会亲手掌握这份炙热，即便身处异地，依旧能感受到那片土地上战斗的呼啸。",
+              "text": "角斗赛勋章彰显着七丘人的荣耀，也逐渐成为了七丘代表性的物品之一，以它为原型制作出的旅行纪念徽章让各国旅者有机会亲手掌握这份炙热，即便身处异地，依旧能感受到那片土地上战斗的呼啸。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_55_ObtainedShowDescription",
+              "raw": "勋章形制的七丘旅行纪念徽章，可凭此在荣光赠礼中积攒进度。",
+              "text": "勋章形制的七丘旅行纪念徽章，可凭此在荣光赠礼中积攒进度。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

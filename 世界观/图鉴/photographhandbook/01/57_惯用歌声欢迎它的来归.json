@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 57,
+      "title": "惯用歌声欢迎它的来归",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 57
+      },
+      "metadata": {
+        "Type": 114
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 57
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_53_Name",
+              "raw": "惯用歌声欢迎它的来归",
+              "text": "惯用歌声欢迎它的来归",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_53_Descrtption",
+              "raw": "伴随着声势浩大的演出与欢呼，游行剧团如约而至。",
+              "text": "伴随着声势浩大的演出与欢呼，游行剧团如约而至。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 114
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_114_TypeDescription",
+              "raw": "黎那汐塔 第二章 昔我悲伤，今却歌唱",
+              "text": "黎那汐塔 第二章 昔我悲伤，今却歌唱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

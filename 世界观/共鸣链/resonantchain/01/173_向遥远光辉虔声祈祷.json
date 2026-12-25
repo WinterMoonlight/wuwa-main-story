@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 173,
+      "title": "向遥远光辉虔声祈祷",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 173
+      },
+      "metadata": {
+        "GroupId": 1506,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 173
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_173_NodeName",
+              "raw": "向遥远光辉虔声祈祷",
+              "text": "向遥远光辉虔声祈祷",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_173_AttributesDescription",
+              "raw": "施放变奏技能<color=Highlight>金色恩典</color>时，菲比的衍射伤害加成提升{0}，持续{1}秒。",
+              "text": "施放变奏技能金色恩典时，菲比的衍射伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

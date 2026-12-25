@@ -1,0 +1,57 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 130805,
+      "title": "狂热",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 130805
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 130805
+          },
+          "fields": {
+            "名称": {
+              "key": "Term130805_Title",
+              "raw": "狂热",
+              "text": "狂热",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term130805_Desc",
+              "raw": "<color=Highlight>【狂热】</color>上限{5}点。\n<color=Highlight>常态攻击</color>造成伤害时，回复<color=Highlight>【狂热】</color>。\n<color=Highlight>共鸣技能</color>造成伤害时，回复<color=Highlight>【狂热】</color>。\n施放<color=Highlight>变奏技能·呜呼，来发大的！</color>、<color=Highlight>变奏技能·蠢货，有本事来抓我！</color>并获得<color=Highlight>小孩子才做选择！</color>时，回复{6}点。",
+              "text": "【狂热】上限{5}点。\n常态攻击造成伤害时，回复【狂热】。\n共鸣技能造成伤害时，回复【狂热】。\n施放变奏技能·呜呼，来发大的！、变奏技能·蠢货，有本事来抓我！并获得小孩子才做选择！时，回复{6}点。",
+              "status": "ok"
+            }
+          },
+          "term": "狂热",
+          "arguments": [
+            "30%",
+            "15%",
+            "120",
+            "120",
+            "120",
+            "120",
+            "50",
+            "120",
+            "5",
+            "50",
+            "120",
+            "12"
+          ],
+          "rendered": "【狂热】上限120点。\n常态攻击造成伤害时，回复【狂热】。\n共鸣技能造成伤害时，回复【狂热】。\n施放变奏技能·呜呼，来发大的！、变奏技能·蠢货，有本事来抓我！并获得小孩子才做选择！时，回复50点。"
+        }
+      ]
+    }
+  ]
+}

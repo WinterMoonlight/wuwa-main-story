@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003805,
+      "title": "新衍",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003805
+      },
+      "metadata": {
+        "SkillGroupId": 1410
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003805
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003805_SkillName",
+              "raw": "新衍",
+              "text": "新衍",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003805_SkillDescribe",
+              "raw": "尤诺施放变奏技能或共鸣解放时，自身可直接获得{0}层<color=Highlight><te href=141002>苍白死光的祝颂</te></color>。",
+              "text": "尤诺施放变奏技能或共鸣解放时，自身可直接获得{0}层苍白死光的祝颂。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003805_SkillResume",
+              "raw": "尤诺施放变奏技能或共鸣解放时，自身可直接获得{0}层<color=Highlight><te href=141002>苍白死光的祝颂</te></color>。",
+              "text": "尤诺施放变奏技能或共鸣解放时，自身可直接获得{0}层苍白死光的祝颂。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003805_SkillDescribe",
+              "raw": "尤诺施放变奏技能或共鸣解放时，自身可直接获得{0}层<color=Highlight><te href=141002>苍白死光的祝颂</te></color>。",
+              "text": "尤诺施放变奏技能或共鸣解放时，自身可直接获得{0}层苍白死光的祝颂。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

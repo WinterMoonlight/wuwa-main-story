@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11060103,
+      "title": "战地记录6010：重整",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11060103
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11060103
+          },
+          "fields": {
+            "附注": {
+              "key": "ChipHandBook_11060103_VoiceDescrtption",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11060103
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11060103_Title",
+              "raw": "战地记录6010：重整",
+              "text": "战地记录6010：重整",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11060103_Text",
+              "raw": "今天是11月8日，我们奉命撤回了后方进行重整。在91.7的隆隆炮声不断地传来，毫无疑问，那座高地将成为整个战场的钥匙。谁掌握了那里，谁就获得了主动权。\n在那个没有几平方的高地上，血肉之躯成了最坚强的防线，所有的钢铁都要在其面前屈膝。\n我很庆幸没有借排副的新衣，起码我们可以体面地带他回家。\n他跟我说过一个传说，说是他爷爷告诉他的。据说人走后，在夜深人静时他的归魂会被微风带回去，找到他自己的家。现在夜深了，不知道大家是否已经踏上了归途？",
+              "text": "今天是11月8日，我们奉命撤回了后方进行重整。在91.7的隆隆炮声不断地传来，毫无疑问，那座高地将成为整个战场的钥匙。谁掌握了那里，谁就获得了主动权。\n在那个没有几平方的高地上，血肉之躯成了最坚强的防线，所有的钢铁都要在其面前屈膝。\n我很庆幸没有借排副的新衣，起码我们可以体面地带他回家。\n他跟我说过一个传说，说是他爷爷告诉他的。据说人走后，在夜深人静时他的归魂会被微风带回去，找到他自己的家。现在夜深了，不知道大家是否已经踏上了归途？",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ChipType_4_TypeDescription",
+              "raw": "战地记录",
+              "text": "战地记录",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

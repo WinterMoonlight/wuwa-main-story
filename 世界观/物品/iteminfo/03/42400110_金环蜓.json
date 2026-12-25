@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42400110,
+      "title": "金环蜓",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42400110
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400110
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400110_Name",
+              "raw": "金环蜓",
+              "text": "金环蜓",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400110_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400110_BgDescription",
+              "raw": "金环蜓是湿地与水域的掠食者，其食谱涵盖了飞虫与小型鱼虾，以迅猛的飞猎速度著称。",
+              "text": "金环蜓是湿地与水域的掠食者，其食谱涵盖了飞虫与小型鱼虾，以迅猛的飞猎速度著称。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400110_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

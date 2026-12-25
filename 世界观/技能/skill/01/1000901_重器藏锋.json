@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000901,
+      "title": "重器藏锋",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000901
+      },
+      "metadata": {
+        "SkillGroupId": 1601
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000901
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000901_SkillName",
+              "raw": "重器藏锋",
+              "text": "重器藏锋",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000901_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Dark>湮灭伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n消耗耐力，造成<color=Dark>湮灭伤害</color>。\n若长按普攻，则进入<color=Highlight>磐岩守势</color>状态。\n<size=10> </size>\n<size=40><color=Title>磐岩守势</color></size>\n·桃祈受到的伤害降低{0}；\n·若<color=Highlight>磐岩守势</color>期间桃祈受到攻击，将会自动施放<color=Highlight>后发制人</color>；\n·<color=Highlight>磐岩守势</color>持续{1}秒后，将会自动施放<color=Highlight>后发制人</color>；\n在施放共鸣技能<color=Highlight>固若金汤</color>时若受到攻击，将会自动施放<color=Highlight>后发制人</color>。\n<size=10> </size>\n<size=40><color=Title>后发制人</color></size>\n攻击目标，造成<color=Dark>湮灭伤害</color>。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Dark>湮灭伤害</color>。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Dark>湮灭伤害</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成湮灭伤害。\n \n重击\n消耗耐力，造成湮灭伤害。\n若长按普攻，则进入磐岩守势状态。\n \n磐岩守势\n·桃祈受到的伤害降低{0}；\n·若磐岩守势期间桃祈受到攻击，将会自动施放后发制人；\n·磐岩守势持续{1}秒后，将会自动施放后发制人；\n在施放共鸣技能固若金汤时若受到攻击，将会自动施放后发制人。\n \n后发制人\n攻击目标，造成湮灭伤害。\n \n空中攻击\n消耗耐力进行空中下落攻击，造成湮灭伤害。\n \n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成湮灭伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000901_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力，造成<color=Dark>湮灭伤害</color>。\n若长按普攻，则进入<color=Highlight>磐岩守势</color>状态。\n<size=10></size>\n<size=40><color=Title>磐岩守势</color></size>\n·受到的伤害降低{0}；\n·若<color=Highlight>磐岩守势</color>期间受到攻击，将会自动施放<color=Highlight>后发制人</color>；\n·<color=Highlight>磐岩守势</color>持续{1}秒后，将会自动施放<color=Highlight>后发制人</color>；\n<size=10></size>\n<size=40><color=Title>后发制人</color></size>\n造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力，造成<color=Dark>湮灭伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n造成<color=Dark>湮灭伤害</color>。",
+              "text": "普攻\n造成湮灭伤害。\n\n重击\n消耗耐力，造成湮灭伤害。\n若长按普攻，则进入磐岩守势状态。\n\n磐岩守势\n·受到的伤害降低{0}；\n·若磐岩守势期间受到攻击，将会自动施放后发制人；\n·磐岩守势持续{1}秒后，将会自动施放后发制人；\n\n后发制人\n造成湮灭伤害。\n\n空中攻击\n消耗耐力，造成湮灭伤害。\n\n闪避反击\n造成湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000901_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Dark>湮灭伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n消耗耐力，造成<color=Dark>湮灭伤害</color>。\n若长按普攻，则进入<color=Highlight>磐岩守势</color>状态。\n<size=10> </size>\n<size=40><color=Title>磐岩守势</color></size>\n·桃祈受到的伤害降低{0}；\n·若<color=Highlight>磐岩守势</color>期间桃祈受到攻击，将会自动施放<color=Highlight>后发制人</color>；\n·<color=Highlight>磐岩守势</color>持续{1}秒后，将会自动施放<color=Highlight>后发制人</color>；\n在施放共鸣技能<color=Highlight>固若金汤</color>时若受到攻击，将会自动施放<color=Highlight>后发制人</color>。\n<size=10> </size>\n<size=40><color=Title>后发制人</color></size>\n攻击目标，造成<color=Dark>湮灭伤害</color>。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Dark>湮灭伤害</color>。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Dark>湮灭伤害</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成湮灭伤害。\n \n重击\n消耗耐力，造成湮灭伤害。\n若长按普攻，则进入磐岩守势状态。\n \n磐岩守势\n·桃祈受到的伤害降低{0}；\n·若磐岩守势期间桃祈受到攻击，将会自动施放后发制人；\n·磐岩守势持续{1}秒后，将会自动施放后发制人；\n在施放共鸣技能固若金汤时若受到攻击，将会自动施放后发制人。\n \n后发制人\n攻击目标，造成湮灭伤害。\n \n空中攻击\n消耗耐力进行空中下落攻击，造成湮灭伤害。\n \n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 218,
+      "title": "绳索，重生更新的纽带",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 218
+      },
+      "metadata": {
+        "GroupId": 1608,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 218
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_218_NodeName",
+              "raw": "绳索，重生更新的纽带",
+              "text": "绳索，重生更新的纽带",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_218_AttributesDescription",
+              "raw": "<color=Highlight>谱曲终末</color>伤害倍率提升{0}，<color=Highlight><te href=160803>余响</te></color>对<color=Highlight>谱曲终末</color>的倍率增加效果提升{1}。\n施放<color=Highlight>谱曲终末</color>时可获得{2}层<color=Highlight>余响</color>。",
+              "text": "谱曲终末伤害倍率提升{0}，余响对谱曲终末的倍率增加效果提升{1}。\n施放谱曲终末时可获得{2}层余响。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 143,
+      "title": "万里浅眠",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 143
+      },
+      "metadata": {
+        "GroupId": 1106,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 143
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_143_NodeName",
+              "raw": "万里浅眠",
+              "text": "万里浅眠",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_143_AttributesDescription",
+              "raw": "施放变奏技能<color=Highlight>遂心匣</color>时，釉瑚的暴击提升{0}，持续{1}秒。",
+              "text": "施放变奏技能遂心匣时，釉瑚的暴击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500092,
+      "title": "那凝望深渊的眼眸",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500092
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500092
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500088_Name",
+              "raw": "那凝望深渊的眼眸",
+              "text": "那凝望深渊的眼眸",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500088_AttributesDescription",
+              "raw": "敌方受到霜渐效应最终伤害提升50%。\n角色附加霜渐效应时，使敌人受到的冷凝最终伤害提升50%，持续5秒。\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次。",
+              "text": "敌方受到霜渐效应最终伤害提升50%。\n角色附加霜渐效应时，使敌人受到的冷凝最终伤害提升50%，持续5秒。\n\n该信物在冥歌海墟中最多使用2次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500088_BgDescription",
+              "raw": "瞳孔深处，有一座反向的灯塔。当你凝视时，那漆黑的潮汐……是否也在描摹你的轮廓呢？",
+              "text": "瞳孔深处，有一座反向的灯塔。当你凝视时，那漆黑的潮汐……是否也在描摹你的轮廓呢？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500088_ObtainedShowDescription",
+              "raw": "敌方受到霜渐效应最终伤害提升50%。\n角色附加霜渐效应时，使敌人受到的冷凝最终伤害提升50%，持续5秒。",
+              "text": "敌方受到霜渐效应最终伤害提升50%。\n角色附加霜渐效应时，使敌人受到的冷凝最终伤害提升50%，持续5秒。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

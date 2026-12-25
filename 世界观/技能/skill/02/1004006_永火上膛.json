@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004006,
+      "title": "永火上膛",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004006
+      },
+      "metadata": {
+        "SkillGroupId": 1208
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004006
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004006_SkillName",
+              "raw": "永火上膛",
+              "text": "永火上膛",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004006_SkillDescribe",
+              "raw": "攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后长按普攻，可施放<color=Highlight>重击·燧发杀戮第2段</color>，<color=Highlight><te href=120805>恶魔位格</te></color>期间替换为施放<color=Highlight>重击·炼羽裁决第2段</color>。\n施放该技能后短按普攻，可施放<color=Highlight>普攻第2段</color>，<color=Highlight><te href=120805>恶魔位格</te></color>期间替换为施放<color=Highlight>普攻·炽天猎杀第2段</color>。",
+              "text": "攻击目标，造成热熔伤害。\n施放该技能后长按普攻，可施放重击·燧发杀戮第2段，恶魔位格期间替换为施放重击·炼羽裁决第2段。\n施放该技能后短按普攻，可施放普攻第2段，恶魔位格期间替换为施放普攻·炽天猎杀第2段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004006_SkillResume",
+              "raw": "攻击目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "攻击目标，造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004006_SkillDescribe",
+              "raw": "攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后长按普攻，可施放<color=Highlight>重击·燧发杀戮第2段</color>，<color=Highlight><te href=120805>恶魔位格</te></color>期间替换为施放<color=Highlight>重击·炼羽裁决第2段</color>。\n施放该技能后短按普攻，可施放<color=Highlight>普攻第2段</color>，<color=Highlight><te href=120805>恶魔位格</te></color>期间替换为施放<color=Highlight>普攻·炽天猎杀第2段</color>。",
+              "text": "攻击目标，造成热熔伤害。\n施放该技能后长按普攻，可施放重击·燧发杀戮第2段，恶魔位格期间替换为施放重击·炼羽裁决第2段。\n施放该技能后短按普攻，可施放普攻第2段，恶魔位格期间替换为施放普攻·炽天猎杀第2段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

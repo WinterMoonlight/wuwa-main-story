@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200026,
+      "title": "锦妙锁",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200026
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200026
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200026_Name",
+              "raw": "锦妙锁",
+              "text": "锦妙锁",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200026_AttributesDescription",
+              "raw": "锁暝给你的信物，据说能够在情况对你不利时产生预警。",
+              "text": "锁暝给你的信物，据说能够在情况对你不利时产生预警。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200026_BgDescription",
+              "raw": "将它交给你的锁暝，似乎别有用意。",
+              "text": "将它交给你的锁暝，似乎别有用意。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200026_ObtainedShowDescription",
+              "raw": "锁暝给你的信物，据说能够在情况对你不利时产生预警。",
+              "text": "锁暝给你的信物，据说能够在情况对你不利时产生预警。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

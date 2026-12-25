@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42310100,
+      "title": "月藻",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42310100
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310100
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310100_Name",
+              "raw": "月藻",
+              "text": "月藻",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310100_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310100_BgDescription",
+              "raw": "河川石缝间生长的的常见狸藻，是一种无害的食虫植物，其花蕊可以分泌特殊的芳香黏质诱捕飞虫。",
+              "text": "河川石缝间生长的的常见狸藻，是一种无害的食虫植物，其花蕊可以分泌特殊的芳香黏质诱捕飞虫。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310100_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

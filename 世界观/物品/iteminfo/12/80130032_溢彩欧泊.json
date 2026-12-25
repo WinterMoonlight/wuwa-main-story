@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130032,
+      "title": "溢彩欧泊",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130032
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130032
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_26",
+              "raw": "溢彩欧泊",
+              "text": "溢彩欧泊",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_26",
+              "raw": "在璀璨的一瞬之前，「宝石」亦曾经历过无数雨与夜。\n从憎恶那幕雨，到享受这场雨……她亲手打磨着名为自我的原石，直至万千色彩凝聚于自己手中……以莫塔里的名义，更以珂莱塔的名义。",
+              "text": "在璀璨的一瞬之前，「宝石」亦曾经历过无数雨与夜。\n从憎恶那幕雨，到享受这场雨……她亲手打磨着名为自我的原石，直至万千色彩凝聚于自己手中……以莫塔里的名义，更以珂莱塔的名义。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_26",
+              "raw": "激活珂莱塔的全部共鸣链",
+              "text": "激活珂莱塔的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_26",
+              "raw": "激活珂莱塔的全部共鸣链",
+              "text": "激活珂莱塔的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

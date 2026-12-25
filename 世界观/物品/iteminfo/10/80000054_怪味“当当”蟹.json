@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000054,
+      "title": "怪味“当当”蟹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000054
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000054
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000054_Name",
+              "raw": "怪味“当当”蟹",
+              "text": "怪味“当当”蟹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000054_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者22%攻击和24%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者22%攻击和24%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000054_BgDescription",
+              "raw": "铛铛蟹每年的特定时期都会丢弃自己背上的铃铛。在这期间，失去铃铛保护的铛铛蟹又被称为“当当蟹”，据说有着与“铛铛蟹”完全不同的风味。",
+              "text": "铛铛蟹每年的特定时期都会丢弃自己背上的铃铛。在这期间，失去铃铛保护的铛铛蟹又被称为“当当蟹”，据说有着与“铛铛蟹”完全不同的风味。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000054_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者22%攻击和24%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者22%攻击和24%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

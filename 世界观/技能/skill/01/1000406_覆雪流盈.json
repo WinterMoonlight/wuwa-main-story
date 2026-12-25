@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000406,
+      "title": "覆雪流盈",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000406
+      },
+      "metadata": {
+        "SkillGroupId": 1103
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000406
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000406_SkillName",
+              "raw": "覆雪流盈",
+              "text": "覆雪流盈",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000406_SkillDescribe",
+              "raw": "白芷召唤忧昙，进行1次俯冲攻击，造成<color=Ice>冷凝伤害</color>，并为附近队伍中所有角色回复生命值。",
+              "text": "白芷召唤忧昙，进行1次俯冲攻击，造成冷凝伤害，并为附近队伍中所有角色回复生命值。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000406_SkillResume",
+              "raw": "造成<color=Ice>冷凝伤害</color>，并为附近队伍中所有角色回复生命值。",
+              "text": "造成冷凝伤害，并为附近队伍中所有角色回复生命值。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000406_SkillDescribe",
+              "raw": "白芷召唤忧昙，进行1次俯冲攻击，造成<color=Ice>冷凝伤害</color>，并为附近队伍中所有角色回复生命值。",
+              "text": "白芷召唤忧昙，进行1次俯冲攻击，造成冷凝伤害，并为附近队伍中所有角色回复生命值。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

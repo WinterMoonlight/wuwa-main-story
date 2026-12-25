@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 340000120,
+      "title": "芙露德莉斯",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 340000120
+      },
+      "metadata": {
+        "MonsterId": 0,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 340000120
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 340000120
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000120_Name",
+              "raw": "芙露德莉斯",
+              "text": "芙露德莉斯",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_340000120_UndiscoveredDes",
+              "raw": "长眠于阿维纽林高塔顶端的存在，是神明对人间降下的一道预言。",
+              "text": "长眠于阿维纽林高塔顶端的存在，是神明对人间降下的一道预言。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_340000120_DiscoveredDes",
+              "raw": "该敌人<color=Wind>气动伤害</color><color=HighlightB>抗性提高</color>。\n被捏造的圣女，神明指定的容器。\n她的诞生是一场被精心设计的阴谋，她的人生是一场被提线操弄的木偶戏。\n但当她直面自己被编织的过去，寻找真正想要的未来时，手中的剑便能斩断命运的枷锁。\n而现在，她需要一场<ano=新生>死亡</ano>。",
+              "text": "该敌人气动伤害抗性提高。\n被捏造的圣女，神明指定的容器。\n她的诞生是一场被精心设计的阴谋，她的人生是一场被提线操弄的木偶戏。\n但当她直面自己被编织的过去，寻找真正想要的未来时，手中的剑便能斩断命运的枷锁。\n而现在，她需要一场死亡〔新生〕。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

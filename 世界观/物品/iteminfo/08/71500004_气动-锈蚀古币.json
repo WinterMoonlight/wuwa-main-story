@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500004,
+      "title": "气动-锈蚀古币",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500004
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500004_Name",
+              "raw": "气动-锈蚀古币",
+              "text": "气动-锈蚀古币",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500004_AttributesDescription",
+              "raw": "气动伤害提升20%\n\n该信物在冥歌海墟中不限制使用次数",
+              "text": "气动伤害提升20%\n\n该信物在冥歌海墟中不限制使用次数",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500004_BgDescription",
+              "raw": "来自沉船上的商旅、朝圣者甚至是海盗的遗物，斑驳锈蚀的古币成为他们最后的见证者。",
+              "text": "来自沉船上的商旅、朝圣者甚至是海盗的遗物，斑驳锈蚀的古币成为他们最后的见证者。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500004_ObtainedShowDescription",
+              "raw": "气动伤害提升20%",
+              "text": "气动伤害提升20%",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004206,
+      "title": "鸣响·再临",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004206
+      },
+      "metadata": {
+        "SkillGroupId": 1508
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004206
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004206_SkillName",
+              "raw": "鸣响·再临",
+              "text": "鸣响·再临",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004206_SkillDescribe",
+              "raw": "攻击目标，造成<color=Dark>湮灭伤害</color>。\n不处于<color=Highlight>电锯模式</color>时，施放该技能后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻第2段</color>。\n处于<color=Highlight>电锯模式</color>时，施放该技能后一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>锯环·疾攻第2段</color>。",
+              "text": "攻击目标，造成湮灭伤害。\n不处于电锯模式时，施放该技能后一定时间内短按普攻，将会施放普攻第2段。\n处于电锯模式时，施放该技能后一定时间内按下普攻，将会施放锯环·疾攻第2段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004206_SkillResume",
+              "raw": "造成<color=Dark>湮灭伤害</color>。",
+              "text": "造成湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004206_SkillDescribe",
+              "raw": "攻击目标，造成<color=Dark>湮灭伤害</color>。\n不处于<color=Highlight>电锯模式</color>时，施放该技能后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻第2段</color>。\n处于<color=Highlight>电锯模式</color>时，施放该技能后一定时间内按下<color=Highlight>普攻</color>，将会施放<color=Highlight>锯环·疾攻第2段</color>。",
+              "text": "攻击目标，造成湮灭伤害。\n不处于电锯模式时，施放该技能后一定时间内短按普攻，将会施放普攻第2段。\n处于电锯模式时，施放该技能后一定时间内按下普攻，将会施放锯环·疾攻第2段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

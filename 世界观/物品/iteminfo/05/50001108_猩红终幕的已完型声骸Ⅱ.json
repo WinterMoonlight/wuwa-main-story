@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50001108,
+      "title": "猩红终幕的已完型声骸Ⅱ",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50001108
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50001108
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50001108_Name",
+              "raw": "猩红终幕的已完型声骸Ⅱ",
+              "text": "猩红终幕的已完型声骸Ⅱ",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50001108_AttributesDescription",
+              "raw": "开启后可自选获得1枚<color=Rare5>5星海啸级声骸</color>。\n\n可选声骸列表：\n凝夜白霜·赫卡忒·暴击伤害\n熔山裂谷·赫卡忒·暴击伤害\n彻空冥雷·赫卡忒·暴击伤害\n啸谷长风·赫卡忒·暴击伤害\n浮星祛暗·赫卡忒·暴击伤害\n沉日劫明·赫卡忒·暴击伤害",
+              "text": "开启后可自选获得1枚5星海啸级声骸。\n\n可选声骸列表：\n凝夜白霜·赫卡忒·暴击伤害\n熔山裂谷·赫卡忒·暴击伤害\n彻空冥雷·赫卡忒·暴击伤害\n啸谷长风·赫卡忒·暴击伤害\n浮星祛暗·赫卡忒·暴击伤害\n沉日劫明·赫卡忒·暴击伤害",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50001108_BgDescription",
+              "raw": "从裂隙中，你看见猩红的帷幕落下，故事迎来了终局。",
+              "text": "从裂隙中，你看见猩红的帷幕落下，故事迎来了终局。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50001108_ObtainedShowDescription",
+              "raw": "开启后可自选获得1枚<color=Rare5>5星怒涛级声骸</color>。",
+              "text": "开启后可自选获得1枚5星怒涛级声骸。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 41
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_41_Name",
+              "raw": "随机声骸道具",
+              "text": "随机声骸道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

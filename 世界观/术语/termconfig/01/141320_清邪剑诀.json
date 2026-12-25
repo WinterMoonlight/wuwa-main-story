@@ -1,0 +1,49 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 141320,
+      "title": "清邪剑诀",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 141320
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 141320
+          },
+          "fields": {
+            "名称": {
+              "key": "Term141320_Title",
+              "raw": "清邪剑诀",
+              "text": "清邪剑诀",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term141320_Desc",
+              "raw": "<color=Highlight>普攻·弦剑</color>、<color=Highlight>空中攻击·弦剑</color>、<color=Highlight>普攻·昙体仙身</color>造成伤害后，若拥有<color=Highlight>清邪剑诀</color>，将移除<color=Highlight>清邪剑诀</color>，触发<color=Highlight>巨阙灭迹</color>，造成清宵攻击{0}的<color=Wind>气动伤害</color>，本次伤害为普攻伤害，该效果每秒最多触发1次。每移除一层<color=Highlight>清邪剑诀</color>，使目标受到<color=Highlight>巨阙灭迹</color>伤害提升{1}，该效果持续{2}秒。\n<color=Highlight>清邪剑诀</color>层数上限为{3}。",
+              "text": "普攻·弦剑、空中攻击·弦剑、普攻·昙体仙身造成伤害后，若拥有清邪剑诀，将移除清邪剑诀，触发巨阙灭迹，造成清宵攻击{0}的气动伤害，本次伤害为普攻伤害，该效果每秒最多触发1次。每移除一层清邪剑诀，使目标受到巨阙灭迹伤害提升{1}，该效果持续{2}秒。\n清邪剑诀层数上限为{3}。",
+              "status": "ok"
+            }
+          },
+          "term": "清邪剑诀",
+          "arguments": [
+            "400%",
+            "4%",
+            "2",
+            "25"
+          ],
+          "rendered": "普攻·弦剑、空中攻击·弦剑、普攻·昙体仙身造成伤害后，若拥有清邪剑诀，将移除清邪剑诀，触发巨阙灭迹，造成清宵攻击400%的气动伤害，本次伤害为普攻伤害，该效果每秒最多触发1次。每移除一层清邪剑诀，使目标受到巨阙灭迹伤害提升4%，该效果持续2秒。\n清邪剑诀层数上限为25。"
+        }
+      ]
+    }
+  ]
+}

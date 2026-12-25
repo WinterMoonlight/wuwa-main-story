@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601370,
+      "title": "玉化木",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601370
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601370
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601370_Name",
+              "raw": "玉化木",
+              "text": "玉化木",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601370_AttributesDescription",
+              "raw": "武器和材料锻造。",
+              "text": "武器和材料锻造。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601370_BgDescription",
+              "raw": "罗伊冰原的地质变动发生后，一部分树木被迅速冰封；另一部分则在地壳位移中连同根系坠入地下，在长期挤压下逐渐矿化。它们的年轮因此得以完好保存，为后人提供了研究索拉里斯在悲鸣后气候巨变的重要线索。\n在罗伊族的神话中，玉化木象征着时间、阅历与智慧，被视为自然记忆的沉积。",
+              "text": "罗伊冰原的地质变动发生后，一部分树木被迅速冰封；另一部分则在地壳位移中连同根系坠入地下，在长期挤压下逐渐矿化。它们的年轮因此得以完好保存，为后人提供了研究索拉里斯在悲鸣后气候巨变的重要线索。\n在罗伊族的神话中，玉化木象征着时间、阅历与智慧，被视为自然记忆的沉积。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601370_ObtainedShowDescription",
+              "raw": "武器和材料锻造。",
+              "text": "武器和材料锻造。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 46
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_46_Name",
+              "raw": "印造材料",
+              "text": "印造材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

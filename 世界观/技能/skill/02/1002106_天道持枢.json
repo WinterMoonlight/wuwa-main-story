@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002106,
+      "title": "天道持枢",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002106
+      },
+      "metadata": {
+        "SkillGroupId": 1205
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002106
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002106_SkillName",
+              "raw": "天道持枢",
+              "text": "天道持枢",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002106_SkillDescribe",
+              "raw": "长离出现在空中，攻击目标并进入<color=Highlight><te href=850003>心眼</te></color>状态，持续12秒。",
+              "text": "长离出现在空中，攻击目标并进入心眼状态，持续12秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002106_SkillResume",
+              "raw": "攻击目标并进入<color=Highlight>心眼</color>状态。",
+              "text": "攻击目标并进入心眼状态。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002106_SkillDescribe",
+              "raw": "长离出现在空中，攻击目标并进入<color=Highlight><te href=850003>心眼</te></color>状态，持续12秒。",
+              "text": "长离出现在空中，攻击目标并进入心眼状态，持续12秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 313,
+      "title": "请多指教咯~",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 313
+      },
+      "metadata": {
+        "GroupId": 1308,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 313
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_313_NodeName",
+              "raw": "请多指教咯~",
+              "text": "请多指教咯~",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_313_AttributesDescription",
+              "raw": "丽贝卡以下技能伤害倍率提升{0}：\n·<color=Highlight>普攻·猎手</color>、<color=Highlight>重击·猎手</color>、<color=Highlight>战术闪避·猎手</color>、<color=Highlight>闪避反击·猎手</color>。\n·<color=Highlight>普攻·铁胆</color>、<color=Highlight>战术闪避·铁胆</color>、<color=Highlight>闪避反击·铁胆</color>。\n丽贝卡获得<color=Highlight><te href=130804>小孩子才做选择！</te></color>效果时，额外获得{1}层街头直觉，持续{2}秒。施放<color=Highlight>战术闪避·猎手</color>、<color=Highlight>战术闪避·铁胆</color>时，若拥有街头直觉则消耗{3}层街头直觉，回复{4}点耐力。\n共鸣解放<color=Highlight>大烟花！</color>免疫打断。",
+              "text": "丽贝卡以下技能伤害倍率提升{0}：\n·普攻·猎手、重击·猎手、战术闪避·猎手、闪避反击·猎手。\n·普攻·铁胆、战术闪避·铁胆、闪避反击·铁胆。\n丽贝卡获得小孩子才做选择！效果时，额外获得{1}层街头直觉，持续{2}秒。施放战术闪避·猎手、战术闪避·铁胆时，若拥有街头直觉则消耗{3}层街头直觉，回复{4}点耐力。\n共鸣解放大烟花！免疫打断。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

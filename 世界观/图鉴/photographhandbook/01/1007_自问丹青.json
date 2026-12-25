@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1007,
+      "title": "自问丹青",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1007
+      },
+      "metadata": {
+        "Type": 1007
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1007
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1007_Name",
+              "raw": "自问丹青",
+              "text": "自问丹青",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1007_Descrtption",
+              "raw": "画的真意，向内探寻。",
+              "text": "画的真意，向内探寻。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1007
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1007_TypeDescription",
+              "raw": "伴星任务 自问丹青",
+              "text": "伴星任务 自问丹青",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 264,
+      "title": "直到群星的尽头",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 264
+      },
+      "metadata": {
+        "GroupId": 1209,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 264
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_264_NodeName",
+              "raw": "直到群星的尽头",
+              "text": "直到群星的尽头",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_264_AttributesDescription",
+              "raw": "<color=Highlight>共鸣解放·临界协议</color>造成的伤害提升{0}。\n莫宁处于非战斗状态大于{1}秒后，每{4}秒回复共鸣能量上限{2}的共鸣能量。",
+              "text": "共鸣解放·临界协议造成的伤害提升{0}。\n莫宁处于非战斗状态大于{1}秒后，每{4}秒回复共鸣能量上限{2}的共鸣能量。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

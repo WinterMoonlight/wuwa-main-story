@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 58,
+      "title": "宣泄的华尔兹",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 58
+      },
+      "metadata": {
+        "GroupId": 1204,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 58
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_58_NodeName",
+              "raw": "宣泄的华尔兹",
+              "text": "宣泄的华尔兹",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_58_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight><te href=850038>浮翼狂想</te></color>的持续时间延长{0}秒。",
+              "text": "共鸣解放浮翼狂想的持续时间延长{0}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

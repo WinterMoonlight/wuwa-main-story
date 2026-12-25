@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80500006,
+      "title": "昔日的学生证",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80500006
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80500006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80500005_Name",
+              "raw": "昔日的学生证",
+              "text": "昔日的学生证",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80500005_AttributesDescription",
+              "raw": "似乎是你在星炬学院时的学生证。",
+              "text": "似乎是你在星炬学院时的学生证。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80500005_BgDescription",
+              "raw": "千咲被卷入虚质磁暴时无意中拿到的学生证。学生证表面遍布着侵蚀痕迹，头像处隐约显露出了你的脸庞。\n二十多年前，你曾在星炬学院留下足迹。",
+              "text": "千咲被卷入虚质磁暴时无意中拿到的学生证。学生证表面遍布着侵蚀痕迹，头像处隐约显露出了你的脸庞。\n二十多年前，你曾在星炬学院留下足迹。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80500005_ObtainedShowDescription",
+              "raw": "似乎是你曾经在星炬学院时的学生证，表面遍布着侵蚀痕迹。",
+              "text": "似乎是你曾经在星炬学院时的学生证，表面遍布着侵蚀痕迹。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

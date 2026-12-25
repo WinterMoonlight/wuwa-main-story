@@ -1,0 +1,104 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42310010,
+      "title": "珍珠草",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42310010
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310010_Name",
+              "raw": "珍珠草",
+              "text": "珍珠草",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310010_AttributesDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310010_BgDescription",
+              "raw": "常见的郊野植物。\n将珍珠草捣碎后敷于患处，不消片刻便能止血。\n今州的药典中，记载了青杂兔啃食珍珠草以促进伤口愈合的事例。",
+              "text": "常见的郊野植物。\n将珍珠草捣碎后敷于患处，不消片刻便能止血。\n今州的药典中，记载了青杂兔啃食珍珠草以促进伤口愈合的事例。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310010_ObtainedShowDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

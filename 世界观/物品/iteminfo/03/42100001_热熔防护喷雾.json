@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42100001,
+      "title": "热熔防护喷雾",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42100001
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42100001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42100001_Name",
+              "raw": "热熔防护喷雾",
+              "text": "热熔防护喷雾",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42100001_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者15%热熔伤害抗性，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者15%热熔伤害抗性，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42100001_BgDescription",
+              "raw": "使用先进工艺装填的加压罐装喷雾，能够在使用者体表形成特殊的保护层，提高对指定类型伤害的抵抗能力。",
+              "text": "使用先进工艺装填的加压罐装喷雾，能够在使用者体表形成特殊的保护层，提高对指定类型伤害的抵抗能力。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42100001_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者15%热熔伤害抗性，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者15%热熔伤害抗性，持续时间180秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 20
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_20_Name",
+              "raw": "药品",
+              "text": "药品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

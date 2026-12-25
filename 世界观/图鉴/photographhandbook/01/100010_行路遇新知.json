@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100010,
+      "title": "行路遇新知",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100010
+      },
+      "metadata": {
+        "Type": 10100
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100010
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100010_Name",
+              "raw": "行路遇新知",
+              "text": "行路遇新知",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100010_Descrtption",
+              "raw": "间章",
+              "text": "间章",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10100
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10001_TypeDescription",
+              "raw": "第一章 但觉今州胜旧州",
+              "text": "第一章 但觉今州胜旧州",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

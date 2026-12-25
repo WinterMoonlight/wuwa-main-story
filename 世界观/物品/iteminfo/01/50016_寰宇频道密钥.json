@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50016,
+      "title": "寰宇频道密钥",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50016
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50016
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50016_Name",
+              "raw": "寰宇频道密钥",
+              "text": "寰宇频道密钥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50016_AttributesDescription",
+              "raw": "可用于解锁先约电台的寰宇频道。\n通过完成电台任务，可以获得丰厚奖励。",
+              "text": "可用于解锁先约电台的寰宇频道。\n通过完成电台任务，可以获得丰厚奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50016_BgDescription",
+              "raw": "先行公约发行的寰宇频道标准实体密钥。\n“欢迎收听寰宇频道！接下来是晨间资讯速递……”",
+              "text": "先行公约发行的寰宇频道标准实体密钥。\n“欢迎收听寰宇频道！接下来是晨间资讯速递……”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50016_ObtainedShowDescription",
+              "raw": "寰宇频道的解锁凭证。",
+              "text": "寰宇频道的解锁凭证。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 32
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_32_Name",
+              "raw": "先约电台",
+              "text": "先约电台",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

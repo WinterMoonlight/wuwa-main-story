@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 151105,
+      "title": "根权限",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 151105
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 151105
+          },
+          "fields": {
+            "名称": {
+              "key": "Term151105_Title",
+              "raw": "根权限",
+              "text": "根权限",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term151105_Desc",
+              "raw": "<color=Highlight>【根权限】</color>获取规则\n<color=Highlight>【根权限】</color>上限{0}点。\n<color=Highlight>普攻·线程撕裂</color>、<color=Highlight>重击·单线程</color>、<color=Highlight>空中攻击·算法压缩</color>、<color=Highlight>闪避反击·算法压缩</color>造成伤害时，获得<color=Highlight>【根权限】</color>。\n当<color=Highlight>【根权限】</color>达到{1}点时，<color=Highlight>重击·单线程</color>替换为<color=Highlight>重击·双线程</color>。施放<color=Highlight>重击·双线程</color>后短时间内点按<color=Highlight>普攻</color>或长按<color=Highlight>普攻</color>将会施放<color=Highlight>重击·多线程</color>。",
+              "text": "【根权限】获取规则\n【根权限】上限{0}点。\n普攻·线程撕裂、重击·单线程、空中攻击·算法压缩、闪避反击·算法压缩造成伤害时，获得【根权限】。\n当【根权限】达到{1}点时，重击·单线程替换为重击·双线程。施放重击·双线程后短时间内点按普攻或长按普攻将会施放重击·多线程。",
+              "status": "ok"
+            }
+          },
+          "term": "根权限",
+          "arguments": [
+            "100",
+            "100"
+          ],
+          "rendered": "【根权限】获取规则\n【根权限】上限100点。\n普攻·线程撕裂、重击·单线程、空中攻击·算法压缩、闪避反击·算法压缩造成伤害时，获得【根权限】。\n当【根权限】达到100点时，重击·单线程替换为重击·双线程。施放重击·双线程后短时间内点按普攻或长按普攻将会施放重击·多线程。"
+        }
+      ]
+    }
+  ]
+}

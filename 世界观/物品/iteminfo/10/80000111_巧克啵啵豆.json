@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000111,
+      "title": "巧克啵啵豆",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000111
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000111
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000111_Name",
+              "raw": "巧克啵啵豆",
+              "text": "巧克啵啵豆",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000111_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者20%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者20%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000111_BgDescription",
+              "raw": "一袋巧克啵啵豆！水牛岩烈日晒不化的甜蜜弹药，随时随地补充能量，还有更多口味，等你来挑选！",
+              "text": "一袋巧克啵啵豆！水牛岩烈日晒不化的甜蜜弹药，随时随地补充能量，还有更多口味，等你来挑选！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000111_ObtainedShowDescription",
+              "raw": "新联邦袋装巧克啵啵豆，便于携带，尝尝看。",
+              "text": "新联邦袋装巧克啵啵豆，便于携带，尝尝看。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

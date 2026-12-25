@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003803,
+      "title": "溺失月海",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003803
+      },
+      "metadata": {
+        "SkillGroupId": 1410
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003803
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003803_SkillName",
+              "raw": "溺失月海",
+              "text": "溺失月海",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003803_SkillDescribe",
+              "raw": "造成<color=Wind>气动伤害</color>，并进入<color=Highlight><te href=141001>月相流转</te></color>状态。\n可在空中施放。",
+              "text": "造成气动伤害，并进入月相流转状态。\n可在空中施放。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003803_SkillResume",
+              "raw": "造成<color=Wind>气动伤害</color>，并进入<color=Highlight>月相流转</color>状态。",
+              "text": "造成气动伤害，并进入月相流转状态。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003803_SkillDescribe",
+              "raw": "造成<color=Wind>气动伤害</color>，并进入<color=Highlight><te href=141001>月相流转</te></color>状态。\n可在空中施放。",
+              "text": "造成气动伤害，并进入月相流转状态。\n可在空中施放。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

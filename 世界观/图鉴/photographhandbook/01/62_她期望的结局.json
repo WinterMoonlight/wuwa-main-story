@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 62,
+      "title": "她期望的结局",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 62
+      },
+      "metadata": {
+        "Type": 115
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 62
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_62_Name",
+              "raw": "她期望的结局",
+              "text": "她期望的结局",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_62_Descrtption",
+              "raw": "\"做得好\"，她最后的细语不是败者的怨恨，而是欣慰的感激。",
+              "text": "\"做得好\"，她最后的细语不是败者的怨恨，而是欣慰的感激。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 115
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_115_TypeDescription",
+              "raw": "黎那汐塔 第二章 圣者，忤逆者，告死者",
+              "text": "黎那汐塔 第二章 圣者，忤逆者，告死者",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

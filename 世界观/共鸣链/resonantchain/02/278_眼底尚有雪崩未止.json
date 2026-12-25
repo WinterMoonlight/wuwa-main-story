@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 278,
+      "title": "眼底尚有雪崩未止",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 278
+      },
+      "metadata": {
+        "GroupId": 1510,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 278
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_278_NodeName",
+              "raw": "眼底尚有雪崩未止",
+              "text": "眼底尚有雪崩未止",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_278_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>于永冻中释义</color>伤害倍率提升{0}，该倍率提升效果与【<te href=151001>终局之释义</te>】的倍率提升效果相互叠加。\n固有技能<color=Highlight>无因的医谕</color>效果中：对有<color=Highlight><te href=100005>【集谐·干涉】</te></color>的目标造成伤害时，陆·赫斯每拥有{1}点谐度破坏增幅，伤害加深效果提升至{2}，此效果最高加深由{3}提升至{4}",
+              "text": "共鸣解放于永冻中释义伤害倍率提升{0}，该倍率提升效果与【终局之释义】的倍率提升效果相互叠加。\n固有技能无因的医谕效果中：对有【集谐·干涉】的目标造成伤害时，陆·赫斯每拥有{1}点谐度破坏增幅，伤害加深效果提升至{2}，此效果最高加深由{3}提升至{4}",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

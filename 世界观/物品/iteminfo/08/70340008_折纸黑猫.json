@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70340008,
+      "title": "折纸黑猫",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70340008
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70340008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70340008_Name",
+              "raw": "折纸黑猫",
+              "text": "折纸黑猫",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70340008_AttributesDescription",
+              "raw": "西格莉卡赠送给你的折纸黑猫，看上去有些歪扭，但却藏着少女真挚的谢意。",
+              "text": "西格莉卡赠送给你的折纸黑猫，看上去有些歪扭，但却藏着少女真挚的谢意。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70340008_BgDescription",
+              "raw": "她将自己的心情折进纸中，每一个折痕都藏着她的谢意。",
+              "text": "她将自己的心情折进纸中，每一个折痕都藏着她的谢意。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70340008_ObtainedShowDescription",
+              "raw": "西格莉卡赠送给你的折纸黑猫。",
+              "text": "西格莉卡赠送给你的折纸黑猫。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

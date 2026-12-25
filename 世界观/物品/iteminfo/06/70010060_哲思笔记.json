@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010060,
+      "title": "哲思笔记",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010060
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010060
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010060_Name",
+              "raw": "哲思笔记",
+              "text": "哲思笔记",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010060_AttributesDescription",
+              "raw": "属于思哲的信息触板，归还也许有奖励。",
+              "text": "属于思哲的信息触板，归还也许有奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010060_BgDescription",
+              "raw": "思哲的哲思笔记，记载了一些调查任务中想到的天马行空的想法。",
+              "text": "思哲的哲思笔记，记载了一些调查任务中想到的天马行空的想法。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010060_ObtainedShowDescription",
+              "raw": "属于思哲的信息触板，归还也许有奖励。",
+              "text": "属于思哲的信息触板，归还也许有奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

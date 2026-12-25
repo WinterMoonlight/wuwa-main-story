@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601220,
+      "title": "扁竹花",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601220
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601220
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601220_Name",
+              "raw": "扁竹花",
+              "text": "扁竹花",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601220_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601220_BgDescription",
+              "raw": "于七丘平原生长的紫色花种。这种紫色的花随处可见，七丘人常用其制作香料，也常将其插放到家中的花瓶中。",
+              "text": "于七丘平原生长的紫色花种。这种紫色的花随处可见，七丘人常用其制作香料，也常将其插放到家中的花瓶中。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601220_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

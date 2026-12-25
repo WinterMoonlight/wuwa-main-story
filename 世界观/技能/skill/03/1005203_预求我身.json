@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005203,
+      "title": "预求我身",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005203
+      },
+      "metadata": {
+        "SkillGroupId": 1108
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005203
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005203_SkillName",
+              "raw": "预求我身",
+              "text": "预求我身",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005203_SkillDescribe",
+              "raw": "<size=40><color=Title>预求我身·见心</color></size>\n施放<color=Highlight>重击·寒簇·常世身</color>后，解锁<color=Highlight>预求我身·见心</color>。\n<color=Highlight><te href=110806>常世身</te></color>期间，短按<color=Highlight>共鸣解放</color>施放。造成<color=Ice>冷凝伤害</color>。施放时获得3点<color=Highlight>【<te href=110803>武霜·居合</te>】</color>，清除300点<color=Highlight>【<te href=110801>心念</te>】</color>和<color=Highlight>【<te href=110802>寒意</te>】</color>，随后进入<color=Highlight><te href=110807>预求身</te></color>并回复50点<color=Highlight>【<te href=110802>寒意</te>】</color>。\n<color=Highlight>预求我身·见心</color>会为命中的目标附加4次<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n施放<color=Highlight>预求我身·见心</color>不消耗共鸣能量。\n<size=10></size>\n<size=40><color=Title>预求我身·归刃</color></size>\n<color=Highlight><te href=110807>预求身</te></color>期间，可通过以下两种方式施放<color=Highlight>预求我身·归刃</color>：\n·短按<color=Highlight>共鸣解放</color>松开时施放<color=Highlight>预求我身·归刃</color>。若当前拥有3点<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>，则消耗所有<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>，否则不消耗。\n·按住<color=Highlight>共鸣解放</color>，绯雪进入蓄力状态，每隔一定时间消耗1点<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>，松开<color=Highlight>共鸣解放</color>时，施放<color=Highlight>预求我身·归刃</color>。若松开<color=Highlight>共鸣解放</color>时未消耗<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>，则将会继续蓄力一定时间后自动施放。<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>归零后，会自动施放<color=Highlight>预求我身·归刃</color>。\n绯雪造成<color=Ice>冷凝伤害</color>，每消耗1点<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>会使该次攻击的伤害倍率增加。\n施放时清除300点<color=Highlight>【<te href=110801>心念</te>】</color>和<color=Highlight>【<te href=110802>寒意</te>】</color>，并退出<color=Highlight><te href=110807>预求身</te></color>。",
+              "text": "预求我身·见心\n施放重击·寒簇·常世身后，解锁预求我身·见心。\n常世身期间，短按共鸣解放施放。造成冷凝伤害。施放时获得3点【武霜·居合】，清除300点【心念】和【寒意】，随后进入预求身并回复50点【寒意】。\n预求我身·见心会为命中的目标附加4次【霜渐效应】。\n施放预求我身·见心不消耗共鸣能量。\n\n预求我身·归刃\n预求身期间，可通过以下两种方式施放预求我身·归刃：\n·短按共鸣解放松开时施放预求我身·归刃。若当前拥有3点【锻雪·归刃】，则消耗所有【锻雪·归刃】，否则不消耗。\n·按住共鸣解放，绯雪进入蓄力状态，每隔一定时间消耗1点【锻雪·归刃】，松开共鸣解放时，施放预求我身·归刃。若松开共鸣解放时未消耗【锻雪·归刃】，则将会继续蓄力一定时间后自动施放。【锻雪·归刃】归零后，会自动施放预求我身·归刃。\n绯雪造成冷凝伤害，每消耗1点【锻雪·归刃】会使该次攻击的伤害倍率增加。\n施放时清除300点【心念】和【寒意】，并退出预求身。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005203_SkillResume",
+              "raw": "<size=40><color=Title>预求我身·见心</color></size>\n施放<color=Highlight>重击·寒簇·常世身</color>后，解锁<color=Highlight>预求我身·见心</color>。\n造成<color=Ice>冷凝伤害</color>。施放时进入<color=Highlight>预求身</color>。\n<size=10></size>\n<size=40><color=Title>预求我身·归刃</color></size>\n按住<color=Highlight>共鸣解放</color>，进入蓄力状态，期间持续消耗<color=Highlight>【锻雪·归刃】</color>，松开<color=Highlight>共鸣解放</color>时造成<color=Ice>冷凝伤害</color>，蓄力期间消耗的<color=Highlight>【锻雪·归刃】</color>越多此次伤害越高。\n施放后退出<color=Highlight>预求身</color>。",
+              "text": "预求我身·见心\n施放重击·寒簇·常世身后，解锁预求我身·见心。\n造成冷凝伤害。施放时进入预求身。\n\n预求我身·归刃\n按住共鸣解放，进入蓄力状态，期间持续消耗【锻雪·归刃】，松开共鸣解放时造成冷凝伤害，蓄力期间消耗的【锻雪·归刃】越多此次伤害越高。\n施放后退出预求身。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005203_SkillDescribe",
+              "raw": "<size=40><color=Title>预求我身·见心</color></size>\n施放<color=Highlight>重击·寒簇·常世身</color>后，解锁<color=Highlight>预求我身·见心</color>。\n<color=Highlight><te href=110806>常世身</te></color>期间，短按<color=Highlight>共鸣解放</color>施放。造成<color=Ice>冷凝伤害</color>。施放时获得3点<color=Highlight>【<te href=110803>武霜·居合</te>】</color>，清除300点<color=Highlight>【<te href=110801>心念</te>】</color>和<color=Highlight>【<te href=110802>寒意</te>】</color>，随后进入<color=Highlight><te href=110807>预求身</te></color>并回复50点<color=Highlight>【<te href=110802>寒意</te>】</color>。\n<color=Highlight>预求我身·见心</color>会为命中的目标附加4次<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n施放<color=Highlight>预求我身·见心</color>不消耗共鸣能量。\n<size=10></size>\n<size=40><color=Title>预求我身·归刃</color></size>\n<color=Highlight><te href=110807>预求身</te></color>期间，可通过以下两种方式施放<color=Highlight>预求我身·归刃</color>：\n·短按<color=Highlight>共鸣解放</color>松开时施放<color=Highlight>预求我身·归刃</color>。若当前拥有3点<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>，则消耗所有<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>，否则不消耗。\n·按住<color=Highlight>共鸣解放</color>，绯雪进入蓄力状态，每隔一定时间消耗1点<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>，松开<color=Highlight>共鸣解放</color>时，施放<color=Highlight>预求我身·归刃</color>。若松开<color=Highlight>共鸣解放</color>时未消耗<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>，则将会继续蓄力一定时间后自动施放。<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>归零后，会自动施放<color=Highlight>预求我身·归刃</color>。\n绯雪造成<color=Ice>冷凝伤害</color>，每消耗1点<color=Highlight>【<te href=110805>锻雪·归刃</te>】</color>会使该次攻击的伤害倍率增加。\n施放时清除300点<color=Highlight>【<te href=110801>心念</te>】</color>和<color=Highlight>【<te href=110802>寒意</te>】</color>，并退出<color=Highlight><te href=110807>预求身</te></color>。",
+              "text": "预求我身·见心\n施放重击·寒簇·常世身后，解锁预求我身·见心。\n常世身期间，短按共鸣解放施放。造成冷凝伤害。施放时获得3点【武霜·居合】，清除300点【心念】和【寒意】，随后进入预求身并回复50点【寒意】。\n预求我身·见心会为命中的目标附加4次【霜渐效应】。\n施放预求我身·见心不消耗共鸣能量。\n\n预求我身·归刃\n预求身期间，可通过以下两种方式施放预求我身·归刃：\n·短按共鸣解放松开时施放预求我身·归刃。若当前拥有3点【锻雪·归刃】，则消耗所有【锻雪·归刃】，否则不消耗。\n·按住共鸣解放，绯雪进入蓄力状态，每隔一定时间消耗1点【锻雪·归刃】，松开共鸣解放时，施放预求我身·归刃。若松开共鸣解放时未消耗【锻雪·归刃】，则将会继续蓄力一定时间后自动施放。【锻雪·归刃】归零后，会自动施放预求我身·归刃。\n绯雪造成冷凝伤害，每消耗1点【锻雪·归刃】会使该次攻击的伤害倍率增加。\n施放时清除300点【心念】和【寒意】，并退出预求身。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

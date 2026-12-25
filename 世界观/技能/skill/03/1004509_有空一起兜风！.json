@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004509,
+      "title": "有空一起兜风！",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004509
+      },
+      "metadata": {
+        "SkillGroupId": 1509
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004509
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004509_SkillName",
+              "raw": "有空一起兜风！",
+              "text": "有空一起兜风！",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004509_SkillDescribe",
+              "raw": "造成{0}的<color=Light>衍射伤害</color>。下一个登场的角色全伤害加深{1}，共鸣解放伤害加深{2}，持续14秒，若切换至其他角色则该效果提前结束。 \n施放延奏技能时，退出<color=Highlight><te href=150902>绮彩巡游</te></color>状态。",
+              "text": "造成{0}的衍射伤害。下一个登场的角色全伤害加深{1}，共鸣解放伤害加深{2}，持续14秒，若切换至其他角色则该效果提前结束。 \n施放延奏技能时，退出绮彩巡游状态。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004509_SkillResume",
+              "raw": "攻击目标造成<color=Light>衍射伤害</color>。下一个登场的角色全伤害加深，共鸣解放伤害加深，若切换至其他角色则该效果提前结束。\n施放延奏技能时，退出<color=Highlight>轮滑形态</color>。",
+              "text": "攻击目标造成衍射伤害。下一个登场的角色全伤害加深，共鸣解放伤害加深，若切换至其他角色则该效果提前结束。\n施放延奏技能时，退出轮滑形态。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004509_MultiSkillDescribe",
+              "raw": "附近队伍中激活延奏技能的角色全伤害加深{0}，共鸣解放伤害加深{1}，持续14秒，若切换至其他角色则该效果提前结束。",
+              "text": "附近队伍中激活延奏技能的角色全伤害加深{0}，共鸣解放伤害加深{1}，持续14秒，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

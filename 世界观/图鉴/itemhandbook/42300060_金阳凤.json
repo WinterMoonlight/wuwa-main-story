@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42300060,
+      "title": "金阳凤",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42300060
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42300060
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42300060_Title",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42300060
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42300060_Name",
+              "raw": "金阳凤",
+              "text": "金阳凤",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42300060_AttributesDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42300060_BgDescription",
+              "raw": "容姿艳丽的花朵，其汁液多用作染料。\n民间多以金阳凤的花泥制备印色，这种印色不仅香气馥郁，且遇水不褪，常用于盖印文书的提款与名章。",
+              "text": "容姿艳丽的花朵，其汁液多用作染料。\n民间多以金阳凤的花泥制备印色，这种印色不仅香气馥郁，且遇水不褪，常用于盖印文书的提款与名章。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42300060_ObtainedShowDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

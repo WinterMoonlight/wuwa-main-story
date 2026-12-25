@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050075,
+      "title": "歌友会留念合影",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050075
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050075
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050075_Name",
+              "raw": "歌友会留念合影",
+              "text": "歌友会留念合影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050075_AttributesDescription",
+              "raw": "歌友会留念合影，满载歌声与欢笑。",
+              "text": "歌友会留念合影，满载歌声与欢笑。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050075_BgDescription",
+              "raw": "爱弥斯在台上唱着歌，轻快温暖的调子流泻而出，而你在台下为她鼓掌。一曲终了，她挤到你身边，对着镜头露出大大的笑容。\n咔嚓。\n这首十多年前未完的歌，在此刻终于变得完整。你想：爱弥斯果然还是笑着的时候最让人高兴。\n于是你也露出了微笑。",
+              "text": "爱弥斯在台上唱着歌，轻快温暖的调子流泻而出，而你在台下为她鼓掌。一曲终了，她挤到你身边，对着镜头露出大大的笑容。\n咔嚓。\n这首十多年前未完的歌，在此刻终于变得完整。你想：爱弥斯果然还是笑着的时候最让人高兴。\n于是你也露出了微笑。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050075_ObtainedShowDescription",
+              "raw": "歌友会留念合影",
+              "text": "歌友会留念合影",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

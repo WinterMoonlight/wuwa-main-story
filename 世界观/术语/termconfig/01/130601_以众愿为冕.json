@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 130601,
+      "title": "以众愿为冕",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 130601
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 130601
+          },
+          "fields": {
+            "名称": {
+              "key": "Term130601_Title",
+              "raw": "以众愿为冕",
+              "text": "以众愿为冕",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term130601_Desc",
+              "raw": "每层使导电伤害加成提升{0}，上限为{1}层。<color=Highlight>共鸣解放·赫日威临·不朽者之肃</color>结束时，清除自身全部的【以众愿为冕】。",
+              "text": "每层使导电伤害加成提升{0}，上限为{1}层。共鸣解放·赫日威临·不朽者之肃结束时，清除自身全部的【以众愿为冕】。",
+              "status": "ok"
+            }
+          },
+          "term": "以众愿为冕",
+          "arguments": [
+            "15%",
+            "1"
+          ],
+          "rendered": "每层使导电伤害加成提升15%，上限为1层。共鸣解放·赫日威临·不朽者之肃结束时，清除自身全部的【以众愿为冕】。"
+        }
+      ]
+    }
+  ]
+}

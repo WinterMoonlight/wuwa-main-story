@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 40050021,
+      "title": "含苞衍世千瓣（怡心）",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 40050021
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 40050021
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_40050021_Name",
+              "raw": "含苞衍世千瓣（怡心）",
+              "text": "含苞衍世千瓣（怡心）",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_40050021_AttributesDescription",
+              "raw": "交予天罗狐影使怡心域的心域稳定值<color=#a49336>+200</color>",
+              "text": "交予天罗狐影使怡心域的心域稳定值+200",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_40050021_BgDescription",
+              "raw": "怡心域的含苞衍世千瓣",
+              "text": "怡心域的含苞衍世千瓣",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_40050021_ObtainedShowDescription",
+              "raw": "在梦枢天罗收集的含苞衍世千瓣（怡心）",
+              "text": "在梦枢天罗收集的含苞衍世千瓣（怡心）",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

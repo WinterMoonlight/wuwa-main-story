@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110456,
+      "title": "星辉抵达之日",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110456
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110456
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110456_Name",
+              "raw": "星辉抵达之日",
+              "text": "星辉抵达之日",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110456_AttributesDescription",
+              "raw": "莫宁回想起某片星空时的背景音乐。",
+              "text": "莫宁回想起某片星空时的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110456_BgDescription",
+              "raw": "完成潮汐任务「致第二次日出」后解锁。",
+              "text": "完成潮汐任务「致第二次日出」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110456_ObtainedShowDescription",
+              "raw": "与莫宁观看同一片星空时的背景音乐，完成潮汐任务「致第二次日出」后解锁。",
+              "text": "与莫宁观看同一片星空时的背景音乐，完成潮汐任务「致第二次日出」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

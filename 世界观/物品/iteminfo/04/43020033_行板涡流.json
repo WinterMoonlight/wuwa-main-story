@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43020033,
+      "title": "行板涡流",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43020033
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43020033
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43020033_Name",
+              "raw": "行板涡流",
+              "text": "行板涡流",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020033_AttributesDescription",
+              "raw": "用于使用音感仪的角色的武器突破与技能升级的高级材料。",
+              "text": "用于使用音感仪的角色的武器突破与技能升级的高级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43020033_BgDescription",
+              "raw": "具有优美波形的螺旋体，无人谱写的歌。比起科学，或许它更应该被归属于美学研究的对象。",
+              "text": "具有优美波形的螺旋体，无人谱写的歌。比起科学，或许它更应该被归属于美学研究的对象。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020033_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

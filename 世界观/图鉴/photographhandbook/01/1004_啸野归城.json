@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1004,
+      "title": "啸野归城",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1004
+      },
+      "metadata": {
+        "Type": 1002
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1004
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1002_Name",
+              "raw": "啸野归城",
+              "text": "啸野归城",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1002_Descrtption",
+              "raw": "铜铃清脆，驱邪除祟。",
+              "text": "铜铃清脆，驱邪除祟。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1002
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1002_TypeDescription",
+              "raw": "伴星任务 啸野归城",
+              "text": "伴星任务 啸野归城",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

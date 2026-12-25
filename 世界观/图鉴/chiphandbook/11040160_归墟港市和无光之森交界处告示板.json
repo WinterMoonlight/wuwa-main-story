@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040160,
+      "title": "归墟港市和无光之森交界处告示板",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040160
+      },
+      "metadata": {
+        "Type": 5071
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040160
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040160
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040160_Title",
+              "raw": "归墟港市和无光之森交界处告示板",
+              "text": "归墟港市和无光之森交界处告示板",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040160_Text",
+              "raw": "褪色的告示板：通往港市请由此出。\n\n流放者的涂鸦：谁知道老大怎么想的，竟然挑了这么个鬼地方扎营……\n流放者的涂鸦：看起来物资多，实际上全是那帮猩猩的！\n流放者的涂鸦：它们一个比一个精，连个云芝都甭想从它们手里抢走！\n流放者的涂鸦：今天又要挨饿了，哎……",
+              "text": "褪色的告示板：通往港市请由此出。\n\n流放者的涂鸦：谁知道老大怎么想的，竟然挑了这么个鬼地方扎营……\n流放者的涂鸦：看起来物资多，实际上全是那帮猩猩的！\n流放者的涂鸦：它们一个比一个精，连个云芝都甭想从它们手里抢走！\n流放者的涂鸦：今天又要挨饿了，哎……",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5071
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040160_Title",
+              "raw": "归墟港市和无光之森交界处告示板",
+              "text": "归墟港市和无光之森交界处告示板",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

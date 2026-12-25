@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001057,
+      "title": "红醋栗果饼",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001057
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001057
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001057_Name",
+              "raw": "红醋栗果饼",
+              "text": "红醋栗果饼",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001057_AttributesDescription",
+              "raw": "减少队伍中所有共鸣者12%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者12%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001057_BgDescription",
+              "raw": "极致的酸涩与殷红浓稠的果酱一同淌下，缓缓浸入蜜饼间的每一处缝隙，直至完全覆盖它原本香甜可口的味道。除了弗洛洛，没人能接受这种古怪的味蕾刺激，也没人知道这种小巧酸硬的果子到底从何而来。",
+              "text": "极致的酸涩与殷红浓稠的果酱一同淌下，缓缓浸入蜜饼间的每一处缝隙，直至完全覆盖它原本香甜可口的味道。除了弗洛洛，没人能接受这种古怪的味蕾刺激，也没人知道这种小巧酸硬的果子到底从何而来。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001057_ObtainedShowDescription",
+              "raw": "减少队伍中所有共鸣者12%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者12%翱翔耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

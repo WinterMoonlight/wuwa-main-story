@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71110006,
+      "title": "残破希望",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71110006
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71110006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71110006_Name",
+              "raw": "残破希望",
+              "text": "残破希望",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71110006_AttributesDescription",
+              "raw": "<color=#c19f51>【快速移动】</color>大幅提升角色的移动速度，持续8秒。\n被动：行动不会消耗耐力。\n可使用次数：4",
+              "text": "【快速移动】大幅提升角色的移动速度，持续8秒。\n被动：行动不会消耗耐力。\n可使用次数：4",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71110006_BgDescription",
+              "raw": "羽翼无法成为逃脱的希望，但至少它能予人以温暖的印象。",
+              "text": "羽翼无法成为逃脱的希望，但至少它能予人以温暖的印象。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 74
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_74_Name",
+              "raw": "沉淀物",
+              "text": "沉淀物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

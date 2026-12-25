@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000069,
+      "title": "岩绒沙拉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000069
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000069
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000069_Name",
+              "raw": "岩绒沙拉",
+              "text": "岩绒沙拉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000069_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者25%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000069_BgDescription",
+              "raw": "在拉海洛，一切可食用之物都弥足珍贵。罗伊人选取新生的襁褓岩绒，简单加以调味，和匍炬松的松子混合，即成这道富含膳食纤维的美味菜品。",
+              "text": "在拉海洛，一切可食用之物都弥足珍贵。罗伊人选取新生的襁褓岩绒，简单加以调味，和匍炬松的松子混合，即成这道富含膳食纤维的美味菜品。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000069_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者25%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

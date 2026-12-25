@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80700012,
+      "title": "折光果",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80700012
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80700012
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80700012_Name",
+              "raw": "折光果",
+              "text": "折光果",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80700012_AttributesDescription",
+              "raw": "培育虚蚀古代乔木后获得的自然馈赠，交付至勘探基地的I.R.I.S.可提升基地等级。",
+              "text": "培育虚蚀古代乔木后获得的自然馈赠，交付至勘探基地的I.R.I.S.可提升基地等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80700012_BgDescription",
+              "raw": "培育虚蚀古代乔木后采集到的果实，外果皮呈天然光栅结构，光照下虹彩迁流，有较高的光学、植物学、仿生学研究价值。",
+              "text": "培育虚蚀古代乔木后采集到的果实，外果皮呈天然光栅结构，光照下虹彩迁流，有较高的光学、植物学、仿生学研究价值。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80700012_ObtainedShowDescription",
+              "raw": "虚蚀古代乔木产出的奇异果实，可带回基站进行研究。",
+              "text": "虚蚀古代乔木产出的奇异果实，可带回基站进行研究。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

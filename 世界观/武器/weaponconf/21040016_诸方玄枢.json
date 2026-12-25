@@ -1,0 +1,194 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21040016,
+      "title": "诸方玄枢",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21040016
+      },
+      "metadata": {
+        "ItemId": 21040016,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21040016
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21040016_WeaponName",
+              "raw": "诸方玄枢",
+              "text": "诸方玄枢",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21040016_BgDescription",
+              "raw": "以稷廷孤学为锻制要理，虽是轻械相衔，却密无罅缝，坚如金石。铸成之器，不为耀武、侵伐，但为破坼万难、钩深索隐。",
+              "text": "以稷廷孤学为锻制要理，虽是轻械相衔，却密无罅缝，坚如金石。铸成之器，不为耀武、侵伐，但为破坼万难、钩深索隐。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21040016_AttributesDescription",
+              "raw": "以稷廷孤学为锻制要理，虽是轻械相衔，却密无罅缝，坚如金石。铸成之器，不为耀武、侵伐，但为破坼万难、钩深索隐。",
+              "text": "以稷廷孤学为锻制要理，虽是轻械相衔，却密无罅缝，坚如金石。铸成之器，不为耀武、侵伐，但为破坼万难、钩深索隐。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21040016_ObtainedShowDescription",
+              "raw": "以稷廷孤学为锻制要理，虽是轻械相衔，却密无罅缝，坚如金石。铸成之器，不为耀武、侵伐，但为破坼万难、钩深索隐。",
+              "text": "以稷廷孤学为锻制要理，虽是轻械相衔，却密无罅缝，坚如金石。铸成之器，不为耀武、侵伐，但为破坼万难、钩深索隐。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21040016_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21040016_Desc",
+              "raw": "全属性伤害加成提升{0}。施放共鸣解放时，自身共鸣解放伤害加成提升{1}，持续{2}秒；施放共鸣技能时，该效果延长{3}秒，最多可延长{4}次。",
+              "text": "全属性伤害加成提升{0}。施放共鸣解放时，自身共鸣解放伤害加成提升{1}，持续{2}秒；施放共鸣技能时，该效果延长{3}秒，最多可延长{4}次。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 405
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040016_Name",
+              "raw": "探源逐本",
+              "text": "探源逐本",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "48%",
+            "8",
+            "5",
+            "3"
+          ],
+          "rendered": "全属性伤害加成提升12%。施放共鸣解放时，自身共鸣解放伤害加成提升48%，持续8秒；施放共鸣技能时，该效果延长5秒，最多可延长3次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 406
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040016_Name",
+              "raw": "探源逐本",
+              "text": "探源逐本",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "60%",
+            "8",
+            "5",
+            "3"
+          ],
+          "rendered": "全属性伤害加成提升15%。施放共鸣解放时，自身共鸣解放伤害加成提升60%，持续8秒；施放共鸣技能时，该效果延长5秒，最多可延长3次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 407
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040016_Name",
+              "raw": "探源逐本",
+              "text": "探源逐本",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "72%",
+            "8",
+            "5",
+            "3"
+          ],
+          "rendered": "全属性伤害加成提升18%。施放共鸣解放时，自身共鸣解放伤害加成提升72%，持续8秒；施放共鸣技能时，该效果延长5秒，最多可延长3次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 408
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040016_Name",
+              "raw": "探源逐本",
+              "text": "探源逐本",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "84%",
+            "8",
+            "5",
+            "3"
+          ],
+          "rendered": "全属性伤害加成提升21%。施放共鸣解放时，自身共鸣解放伤害加成提升84%，持续8秒；施放共鸣技能时，该效果延长5秒，最多可延长3次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 409
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040016_Name",
+              "raw": "探源逐本",
+              "text": "探源逐本",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "96%",
+            "8",
+            "5",
+            "3"
+          ],
+          "rendered": "全属性伤害加成提升24%。施放共鸣解放时，自身共鸣解放伤害加成提升96%，持续8秒；施放共鸣技能时，该效果延长5秒，最多可延长3次。"
+        }
+      ]
+    }
+  ]
+}

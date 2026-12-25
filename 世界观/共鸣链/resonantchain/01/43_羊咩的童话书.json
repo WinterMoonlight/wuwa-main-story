@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 43,
+      "title": "羊咩的童话书",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 43
+      },
+      "metadata": {
+        "GroupId": 1203,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 43
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_43_NodeName",
+              "raw": "羊咩的童话书",
+              "text": "羊咩的童话书",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_43_AttributesDescription",
+              "raw": "<color=Highlight>普攻</color>命中目标时，热熔伤害加成额外提升{0}，可叠加{1}层，持续{2}秒。",
+              "text": "普攻命中目标时，热熔伤害加成额外提升{0}，可叠加{1}层，持续{2}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

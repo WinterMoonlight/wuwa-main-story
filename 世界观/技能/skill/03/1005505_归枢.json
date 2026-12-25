@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005505,
+      "title": "归枢",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005505
+      },
+      "metadata": {
+        "SkillGroupId": 1309
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005505
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005505_SkillName",
+              "raw": "归枢",
+              "text": "归枢",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005505_SkillDescribe",
+              "raw": "长按施放共鸣技能<color=Highlight>超负荷</color>后，自身共鸣技能伤害加成提升{0}，持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "text": "长按施放共鸣技能超负荷后，自身共鸣技能伤害加成提升{0}，持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005505_SkillResume",
+              "raw": "长按施放共鸣技能<color=Highlight>超负荷</color>后，自身共鸣技能伤害加成提升。",
+              "text": "长按施放共鸣技能超负荷后，自身共鸣技能伤害加成提升。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005505_SkillDescribe",
+              "raw": "长按施放共鸣技能<color=Highlight>超负荷</color>后，自身共鸣技能伤害加成提升{0}，持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "text": "长按施放共鸣技能超负荷后，自身共鸣技能伤害加成提升{0}，持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

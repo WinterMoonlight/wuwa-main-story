@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140002,
+      "title": "超声脉冲芯片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140002
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140002_Name",
+              "raw": "超声脉冲芯片",
+              "text": "超声脉冲芯片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140002_AttributesDescription",
+              "raw": "装载并激活该芯片后，能释放漩涡涡流，借由超声脉冲的振谐，击散沼泽漩涡中的浑浊淤泥、击破残象的淤泥护盾。",
+              "text": "装载并激活该芯片后，能释放漩涡涡流，借由超声脉冲的振谐，击散沼泽漩涡中的浑浊淤泥、击破残象的淤泥护盾。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140002_BgDescription",
+              "raw": "该芯片由华胥研究院研发，装载后可协助使用者处理龙卷形的沼泽漩涡，在怨鸟泽沼泽水域附近探索。",
+              "text": "该芯片由华胥研究院研发，装载后可协助使用者处理龙卷形的沼泽漩涡，在怨鸟泽沼泽水域附近探索。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140002_ObtainedShowDescription",
+              "raw": "装载后能释放脉冲涡流的芯片。",
+              "text": "装载后能释放脉冲涡流的芯片。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000078,
+      "title": "拉海洛特产纯植物奶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000078
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000078
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000078_Name",
+              "raw": "拉海洛特产纯植物奶",
+              "text": "拉海洛特产纯植物奶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000078_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者1000点生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者1000点生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000078_BgDescription",
+              "raw": "富含能激活大脑反应的神经酸，口感醇香浓郁，回味中又有一丝松叶的清苦香气。为节约运输成本，并探索饮食的新方向，学院餐厅致力于用拉海洛本地食材进行研发，此是成果之一。",
+              "text": "富含能激活大脑反应的神经酸，口感醇香浓郁，回味中又有一丝松叶的清苦香气。为节约运输成本，并探索饮食的新方向，学院餐厅致力于用拉海洛本地食材进行研发，此是成果之一。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000078_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者1000点生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者1000点生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

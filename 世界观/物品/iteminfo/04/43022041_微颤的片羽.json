@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43022041,
+      "title": "微颤的片羽",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43022041
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43022041
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43022041_Name",
+              "raw": "微颤的片羽",
+              "text": "微颤的片羽",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020041_AttributesDescription",
+              "raw": "用于使用长刃的角色的武器突破与技能升级的初级材料。",
+              "text": "用于使用长刃的角色的武器突破与技能升级的初级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43022041_BgDescription",
+              "raw": "祂的声音曾不容置疑地引领人们盘旋向前，如今却在颤抖。",
+              "text": "祂的声音曾不容置疑地引领人们盘旋向前，如今却在颤抖。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020041_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200023,
+      "title": "情匣",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200023
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200023
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200023_Name",
+              "raw": "情匣",
+              "text": "情匣",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200023_AttributesDescription",
+              "raw": "由碎片拼合完成的情匣，放入心钥井后可以进入其中。",
+              "text": "由碎片拼合完成的情匣，放入心钥井后可以进入其中。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200023_BgDescription",
+              "raw": "被璇情称为「情匣」的物件，似乎与心月狐有关。频率与梦枢天罗中的某处相互连通，放入心钥井后，可以查看储存其中的记忆。",
+              "text": "被璇情称为「情匣」的物件，似乎与心月狐有关。频率与梦枢天罗中的某处相互连通，放入心钥井后，可以查看储存其中的记忆。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200023_ObtainedShowDescription",
+              "raw": "拼合完毕的情匣。",
+              "text": "拼合完毕的情匣。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 187,
+      "title": "欢迎来到水牛岩",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 187
+      },
+      "metadata": {
+        "Type": 147
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 187
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_187_Name",
+              "raw": "欢迎来到水牛岩",
+              "text": "欢迎来到水牛岩",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_187_Descrtption",
+              "raw": "全新的冒险，于风沙的尽头启程。",
+              "text": "全新的冒险，于风沙的尽头启程。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 147
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_147_TypeDescription",
+              "raw": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "text": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

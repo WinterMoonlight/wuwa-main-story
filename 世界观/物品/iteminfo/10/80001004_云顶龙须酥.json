@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001004,
+      "title": "云顶龙须酥",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001004
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001004_Name",
+              "raw": "云顶龙须酥",
+              "text": "云顶龙须酥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001004_AttributesDescription",
+              "raw": "恢复100点耐力。",
+              "text": "恢复100点耐力。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001004_BgDescription",
+              "raw": "铺着云顶棉花糖的龙须酥，口感丰富，唇齿留香。\n丹瑾爱吃龙须酥，但这么小小一个，怎么吃也吃不够。\n相熟的摊主姐姐告诉她，往龙须酥里加些心仪的小料，可以使甜蜜加倍。",
+              "text": "铺着云顶棉花糖的龙须酥，口感丰富，唇齿留香。\n丹瑾爱吃龙须酥，但这么小小一个，怎么吃也吃不够。\n相熟的摊主姐姐告诉她，往龙须酥里加些心仪的小料，可以使甜蜜加倍。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001004_ObtainedShowDescription",
+              "raw": "恢复100点耐力。",
+              "text": "恢复100点耐力。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

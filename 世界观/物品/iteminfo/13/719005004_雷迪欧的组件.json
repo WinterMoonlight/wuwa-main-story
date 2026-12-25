@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 719005004,
+      "title": "雷迪欧的组件",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 719005004
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 719005004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_719005004_Name",
+              "raw": "雷迪欧的组件",
+              "text": "雷迪欧的组件",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_719005004_AttributesDescription",
+              "raw": "雷迪欧LDR600身上的组件，用于储存和传递频率。",
+              "text": "雷迪欧LDR600身上的组件，用于储存和传递频率。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_719005004_BgDescription",
+              "raw": "从雷迪欧LDR600身上获得的组件，可以用来制作特殊的捕梦网。",
+              "text": "从雷迪欧LDR600身上获得的组件，可以用来制作特殊的捕梦网。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

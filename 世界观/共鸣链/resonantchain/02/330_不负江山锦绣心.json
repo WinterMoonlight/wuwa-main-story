@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 330,
+      "title": "不负江山锦绣心",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 330
+      },
+      "metadata": {
+        "GroupId": 1110,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 330
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_330_NodeName",
+              "raw": "不负江山锦绣心",
+              "text": "不负江山锦绣心",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_330_AttributesDescription",
+              "raw": "<color=Highlight>变奏技能·泠泠漱玉声</color>和<color=Highlight>共鸣技能·醒春潮</color>的暴击伤害提升{0}。",
+              "text": "变奏技能·泠泠漱玉声和共鸣技能·醒春潮的暴击伤害提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

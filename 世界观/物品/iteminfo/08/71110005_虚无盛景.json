@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71110005,
+      "title": "虚无盛景",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71110005
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71110005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71110005_Name",
+              "raw": "虚无盛景",
+              "text": "虚无盛景",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71110005_AttributesDescription",
+              "raw": "<color=#c19f51>【时间停滞】</color>使周围目标停滞且受到的最终伤害提升50%，并且时间停止流逝，持续15秒，冷却20秒。\n可使用次数：2",
+              "text": "【时间停滞】使周围目标停滞且受到的最终伤害提升50%，并且时间停止流逝，持续15秒，冷却20秒。\n可使用次数：2",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71110005_BgDescription",
+              "raw": "于球体中洞见虚无，总好过看到早已衰亡的未来。",
+              "text": "于球体中洞见虚无，总好过看到早已衰亡的未来。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 74
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_74_Name",
+              "raw": "沉淀物",
+              "text": "沉淀物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

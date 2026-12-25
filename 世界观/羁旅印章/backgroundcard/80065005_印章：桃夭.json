@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "cards",
+      "kind": "羁旅印章",
+      "id": 80065005,
+      "title": "印章：桃夭",
+      "source": {
+        "file": "db_personal_card.db",
+        "table": "backgroundcard",
+        "id": 80065005
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "羁旅印章",
+          "source": {
+            "file": "db_personal_card.db",
+            "table": "backgroundcard",
+            "id": 80065005
+          },
+          "fields": {
+            "名称": {
+              "key": "BackgroundCard_80065005_Title",
+              "raw": "印章：桃夭",
+              "text": "印章：桃夭",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "BackgroundCard_80065005_AttributesDescription",
+              "raw": "桃之夭夭，灼灼其华。",
+              "text": "桃之夭夭，灼灼其华。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "BackgroundCard_80060000_TypeDescription",
+              "raw": "羁旅印章",
+              "text": "羁旅印章",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "BackgroundCard_80070001_BgDescription",
+              "raw": "见证漂泊者旅途的印章，可展示给其他旅者。\n在漂泊者信息中可更换羁旅印章。",
+              "text": "见证漂泊者旅途的印章，可展示给其他旅者。\n在漂泊者信息中可更换羁旅印章。",
+              "status": "ok"
+            },
+            "获取提示": {
+              "key": "BackgroundCard_80065005_Tips",
+              "raw": "购买服饰「桃夭灼灼」获得。",
+              "text": "购买服饰「桃夭灼灼」获得。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

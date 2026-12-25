@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 68,
+      "title": "深空数芯",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 68
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 68
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_68_Name",
+              "raw": "深空数芯",
+              "text": "深空数芯",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_68_AttributesDescription",
+              "raw": "由深空联合为冰原科考人员配备的道具，可凭此在探索寻迹中积攒进度。",
+              "text": "由深空联合为冰原科考人员配备的道具，可凭此在探索寻迹中积攒进度。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_68_BgDescription",
+              "raw": "由深空联合为冰原科考人员配备的道具，可帮助科考人员随时记录文字日志与研究数据，其芯片由特殊材质制成，能够应对冰原上多变的极端气候与恶劣环境。科考人员不仅将其作为记录的工具，更视其为知识的信标。他们探索所得的宝贵的经验存入其中，埋于冰原的各处，用于指引后来的探索者。",
+              "text": "由深空联合为冰原科考人员配备的道具，可帮助科考人员随时记录文字日志与研究数据，其芯片由特殊材质制成，能够应对冰原上多变的极端气候与恶劣环境。科考人员不仅将其作为记录的工具，更视其为知识的信标。他们探索所得的宝贵的经验存入其中，埋于冰原的各处，用于指引后来的探索者。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

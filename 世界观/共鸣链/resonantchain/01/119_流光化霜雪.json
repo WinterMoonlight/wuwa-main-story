@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 119,
+      "title": "流光化霜雪",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 119
+      },
+      "metadata": {
+        "GroupId": 1304,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 119
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_119_NodeName",
+              "raw": "流光化霜雪",
+              "text": "流光化霜雪",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_119_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>移岁诛邪</color>伤害倍率提升{0}。",
+              "text": "共鸣解放移岁诛邪伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

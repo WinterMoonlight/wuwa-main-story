@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42300020,
+      "title": "木莲",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42300020
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42300020
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42300020_Name",
+              "raw": "木莲",
+              "text": "木莲",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42300020_AttributesDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42300020_BgDescription",
+              "raw": "能够攀援建筑外墙，向上生长的灌木，木莲果实可制作糖水。\n乔迁之际，今州人会折下旧居一段木莲藤，带往新居栽种。",
+              "text": "能够攀援建筑外墙，向上生长的灌木，木莲果实可制作糖水。\n乔迁之际，今州人会折下旧居一段木莲藤，带往新居栽种。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42300020_ObtainedShowDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

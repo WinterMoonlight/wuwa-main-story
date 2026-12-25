@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1017,
+      "title": "石鳍与鼠",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1017
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1017
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1017_Name",
+              "raw": "石鳍与鼠",
+              "text": "石鳍与鼠",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1017_Descrtption",
+              "raw": "「阿布，我们并不需要替自然做任何决定。」",
+              "text": "「阿布，我们并不需要替自然做任何决定。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

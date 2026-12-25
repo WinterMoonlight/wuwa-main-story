@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002904,
+      "title": "领航之焰",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002904
+      },
+      "metadata": {
+        "SkillGroupId": 1206
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002904
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002904_SkillName",
+              "raw": "领航之焰",
+              "text": "领航之焰",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002904_SkillDescribe",
+              "raw": "<color=Highlight><te href=850053>涛声喝彩</te></color>的治疗量提升{0}。",
+              "text": "涛声喝彩的治疗量提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002904_SkillResume",
+              "raw": "<color=Highlight>涛声喝彩</color>的治疗量提升{0}。",
+              "text": "涛声喝彩的治疗量提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002904_SkillDescribe",
+              "raw": "<color=Highlight><te href=850053>涛声喝彩</te></color>的治疗量提升{0}。",
+              "text": "涛声喝彩的治疗量提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

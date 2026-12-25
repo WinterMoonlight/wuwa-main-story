@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 40040001,
+      "title": "声匣",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 40040001
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 40040001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_40040001_Name",
+              "raw": "声匣",
+              "text": "声匣",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_40040001_AttributesDescription",
+              "raw": "上交给寻遗商人后可以换取资源。",
+              "text": "上交给寻遗商人后可以换取资源。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_40040001_BgDescription",
+              "raw": "声匣是索诺拉自然崩解、坍缩形成的产物，蕴藏着未失实的过去。由于索诺拉是人类了解悲鸣历史与文明变迁的重要信息源，作为索诺拉的“碎片”与“凝缩”，声匣被认为有着极高的稽古价值，亦被人们视作“古物”。",
+              "text": "声匣是索诺拉自然崩解、坍缩形成的产物，蕴藏着未失实的过去。由于索诺拉是人类了解悲鸣历史与文明变迁的重要信息源，作为索诺拉的“碎片”与“凝缩”，声匣被认为有着极高的稽古价值，亦被人们视作“古物”。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_40040001_ObtainedShowDescription",
+              "raw": "上交给寻遗商人后可以换取资源。",
+              "text": "上交给寻遗商人后可以换取资源。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

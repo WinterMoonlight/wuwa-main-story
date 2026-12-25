@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 10801,
+      "title": "刻言器",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 10801
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 10801
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_10801_Name",
+              "raw": "刻言器",
+              "text": "刻言器",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_10801_AttributesDescription",
+              "raw": "使用溯言系统留下溯言。",
+              "text": "使用溯言系统留下溯言。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_10801_BgDescription",
+              "raw": "新联邦生产的便携式刻言器。\n内含高浓度噬潮隐球菌（改良2型）溶液，剂量经过精确计算，只需注入少量鸣潮子即可记录溯言信息。",
+              "text": "新联邦生产的便携式刻言器。\n内含高浓度噬潮隐球菌（改良2型）溶液，剂量经过精确计算，只需注入少量鸣潮子即可记录溯言信息。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_10801_ObtainedShowDescription",
+              "raw": "使用溯言系统留下溯言。",
+              "text": "使用溯言系统留下溯言。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 39
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_39_Name",
+              "raw": "探索工具",
+              "text": "探索工具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

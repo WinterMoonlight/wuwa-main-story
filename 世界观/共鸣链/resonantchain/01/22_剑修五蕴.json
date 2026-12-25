@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 22,
+      "title": "剑修五蕴",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 22
+      },
+      "metadata": {
+        "GroupId": 1102,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 22
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_22_NodeName",
+              "raw": "剑修五蕴",
+              "text": "剑修五蕴",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_22_AttributesDescription",
+              "raw": "施放共鸣解放<color=Highlight>焦瞑冻土</color>时，回复{0}点共鸣能量。\n并且{1}秒内的下次重击<color=Highlight>爆裂</color>伤害提升{2}。",
+              "text": "施放共鸣解放焦瞑冻土时，回复{0}点共鸣能量。\n并且{1}秒内的下次重击爆裂伤害提升{2}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

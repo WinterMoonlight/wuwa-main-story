@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42300100,
+      "title": "紫珊瑚",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42300100
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42300100
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42300100_Name",
+              "raw": "紫珊瑚",
+              "text": "紫珊瑚",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42300100_AttributesDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42300100_BgDescription",
+              "raw": "囿于浅滩的紫色珊瑚，总是伴随着潮起而复苏，又因潮落而凋零。",
+              "text": "囿于浅滩的紫色珊瑚，总是伴随着潮起而复苏，又因潮落而凋零。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42300100_ObtainedShowDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

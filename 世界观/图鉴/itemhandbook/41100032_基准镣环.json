@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 41100032,
+      "title": "基准镣环",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 41100032
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 41100032
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_41100032_Title",
+              "raw": "共鸣者养成材料",
+              "text": "共鸣者养成材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41100032
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41100032_Name",
+              "raw": "基准镣环",
+              "text": "基准镣环",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41100032_AttributesDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41100032_BgDescription",
+              "raw": "质量勉强过关的镣环，除了用于同伙之间互相识别身份之外，还能够实现简单的通讯、定位和感知等功能，便于他们在远离城市的野外环境中生存。",
+              "text": "质量勉强过关的镣环，除了用于同伙之间互相识别身份之外，还能够实现简单的通讯、定位和感知等功能，便于他们在远离城市的野外环境中生存。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41100032_ObtainedShowDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

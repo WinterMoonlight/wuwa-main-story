@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601310,
+      "title": "长夏花",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601310
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601310
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601310_Name",
+              "raw": "长夏花",
+              "text": "长夏花",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601310_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601310_BgDescription",
+              "raw": "在悲鸣降临后连同城市一起封存于索诺拉中的花种，始终维持着昔日盛开的模样。正如此间永恒的夏日一般，它永不枯萎，永不凋零。在过去，每逢花期，穗波市都会举办以观赏长夏花为主题的传统活动。",
+              "text": "在悲鸣降临后连同城市一起封存于索诺拉中的花种，始终维持着昔日盛开的模样。正如此间永恒的夏日一般，它永不枯萎，永不凋零。在过去，每逢花期，穗波市都会举办以观赏长夏花为主题的传统活动。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601310_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010012,
+      "title": "上锁的盒子",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010012
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010012
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010012_Name",
+              "raw": "上锁的盒子",
+              "text": "上锁的盒子",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010012_AttributesDescription",
+              "raw": "嘉平遗落的盒子，上面有着电子锁。",
+              "text": "嘉平遗落的盒子，上面有着电子锁。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010012_BgDescription",
+              "raw": "在流放者营地的日子里，她一直小心保存着这里面的东西，现在却被随意地丢在角落。",
+              "text": "在流放者营地的日子里，她一直小心保存着这里面的东西，现在却被随意地丢在角落。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010012_ObtainedShowDescription",
+              "raw": "嘉平遗落的盒子，上面有着电子锁。",
+              "text": "嘉平遗落的盒子，上面有着电子锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

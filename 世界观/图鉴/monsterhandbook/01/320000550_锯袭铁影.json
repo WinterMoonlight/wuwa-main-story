@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000550,
+      "title": "锯袭铁影",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000550
+      },
+      "metadata": {
+        "MonsterId": 6000185,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000550
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000550
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000550_Name",
+              "raw": "锯袭铁影",
+              "text": "锯袭铁影",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000550_UndiscoveredDes",
+              "raw": "凶残的机械体，将一切移动的物体视作挑战者，具有极强的攻击性。",
+              "text": "凶残的机械体，将一切移动的物体视作挑战者，具有极强的攻击性。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000550_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n锯袭铁影处于震谐·偏移状态下，被谐度破坏命中时，会额外受到其25%最大生命值的伤害，该效果仅触发一次。\n凶残的机械体，撕裂一切成了它行动的唯一驱动力。它游荡在拉海洛的野外，将一切移动的物体视作挑战者，以尾部轰鸣的链锯对目标物进行残忍的处刑。",
+              "text": "该敌人热熔伤害抗性提高。\n锯袭铁影处于震谐·偏移状态下，被谐度破坏命中时，会额外受到其25%最大生命值的伤害，该效果仅触发一次。\n凶残的机械体，撕裂一切成了它行动的唯一驱动力。它游荡在拉海洛的野外，将一切移动的物体视作挑战者，以尾部轰鸣的链锯对目标物进行残忍的处刑。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 60,
+      "title": "盛怒的无言歌",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 60
+      },
+      "metadata": {
+        "GroupId": 1204,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 60
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_60_NodeName",
+              "raw": "盛怒的无言歌",
+              "text": "盛怒的无言歌",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_60_AttributesDescription",
+              "raw": "施放共鸣解放<color=Highlight>暴烈终曲</color>时，队伍中的角色攻击提升{0}，持续{1}秒。",
+              "text": "施放共鸣解放暴烈终曲时，队伍中的角色攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

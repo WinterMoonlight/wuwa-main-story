@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130000,
+      "title": "虚域的境界线",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130000
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130000
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80130000_Name",
+              "raw": "虚域的境界线",
+              "text": "虚域的境界线",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80130000_AttributesDescription",
+              "raw": "在「虚域危局·原型解算」中所获得的特殊奖励，记录着曾在挑战中达成的最高总负荷等级。",
+              "text": "在「虚域危局·原型解算」中所获得的特殊奖励，记录着曾在挑战中达成的最高总负荷等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80130000_BgDescription",
+              "raw": "此处是解算的边界，而并非你的极限。危机不曾断绝，但炬火从未熄灭。",
+              "text": "此处是解算的边界，而并非你的极限。危机不曾断绝，但炬火从未熄灭。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80130000_AttributesDescription",
+              "raw": "在「虚域危局·原型解算」中所获得的特殊奖励，记录着曾在挑战中达成的最高总负荷等级。",
+              "text": "在「虚域危局·原型解算」中所获得的特殊奖励，记录着曾在挑战中达成的最高总负荷等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

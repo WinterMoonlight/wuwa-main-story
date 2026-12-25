@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000018,
+      "title": "香柠炖肉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000018
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000018
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000018_Name",
+              "raw": "香柠炖肉",
+              "text": "香柠炖肉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000018_AttributesDescription",
+              "raw": "声骸吸收概率提升20%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "声骸吸收概率提升20%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000018_BgDescription",
+              "raw": "夜归著名野战菜谱之一，精选香柠草与兽肉组合烧烤烹饪，后经人改良，变烧烤为炖肉，香柠草的香气能更好的遮蔽兽肉的腥味，使得该菜得以广泛流传。",
+              "text": "夜归著名野战菜谱之一，精选香柠草与兽肉组合烧烤烹饪，后经人改良，变烧烤为炖肉，香柠草的香气能更好的遮蔽兽肉的腥味，使得该菜得以广泛流传。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000018_ObtainedShowDescription",
+              "raw": "声骸吸收概率提升20%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "声骸吸收概率提升20%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

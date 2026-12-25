@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 131203,
+      "title": "协契",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 131203
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 131203
+          },
+          "fields": {
+            "名称": {
+              "key": "Term131203_Title",
+              "raw": "协契",
+              "text": "协契",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term131203_Desc",
+              "raw": "锁暝拥有<color=Highlight>同奏</color>并施放延奏技能时，锁暝获得<color=Highlight>协契</color>效果，持续{0}秒。\n锁暝施放<color=Highlight>共鸣解放</color>或<color=Highlight>普攻·暝伞形·刻心念</color>后{1}秒内，施放<color=Highlight>延奏技能</color>时，如果获得<color=Highlight>协契</color>效果或处于<color=Highlight>协契</color>效果期间，下一个登场的角色导电伤害加成提升{2}，每拥有一层<color=Highlight>【同奏增益】</color>，导电伤害加成额外提升{3}，最多额外提升{4}，持续{5}秒，若切换至其他角色则该效果提前结束。",
+              "text": "锁暝拥有同奏并施放延奏技能时，锁暝获得协契效果，持续{0}秒。\n锁暝施放共鸣解放或普攻·暝伞形·刻心念后{1}秒内，施放延奏技能时，如果获得协契效果或处于协契效果期间，下一个登场的角色导电伤害加成提升{2}，每拥有一层【同奏增益】，导电伤害加成额外提升{3}，最多额外提升{4}，持续{5}秒，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            }
+          },
+          "term": "协契",
+          "arguments": [
+            "30",
+            "8",
+            "30%",
+            "20%",
+            "40%",
+            "8"
+          ],
+          "rendered": "锁暝拥有同奏并施放延奏技能时，锁暝获得协契效果，持续30秒。\n锁暝施放共鸣解放或普攻·暝伞形·刻心念后8秒内，施放延奏技能时，如果获得协契效果或处于协契效果期间，下一个登场的角色导电伤害加成提升30%，每拥有一层【同奏增益】，导电伤害加成额外提升20%，最多额外提升40%，持续8秒，若切换至其他角色则该效果提前结束。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 242,
+      "title": "行过烈狱与幽暗冥途",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 242
+      },
+      "metadata": {
+        "GroupId": 1208,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 242
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_242_NodeName",
+              "raw": "行过烈狱与幽暗冥途",
+              "text": "行过烈狱与幽暗冥途",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_242_AttributesDescription",
+              "raw": "<color=Highlight><te href=120807>内燃烧</te></color>提供的攻击加成提升{0}。",
+              "text": "内燃烧提供的攻击加成提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

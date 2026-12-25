@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040136,
+      "title": "塬上废墟考察手记",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040136
+      },
+      "metadata": {
+        "Type": 5047
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040136
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040136
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040136_Title",
+              "raw": "塬上废墟考察手记",
+              "text": "塬上废墟考察手记",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040136_Text",
+              "raw": "《稷廷遗址实地考察手记·七》\n曾以军用设施构筑起的简易居住区，居住条件不佳。\n如今周边的环境依然恶劣，浓雾频发，青苔、锈蚀随处可见。\n废墟早已被附近行动的流放者搜刮得一干二净，什么都没留下。",
+              "text": "《稷廷遗址实地考察手记·七》\n曾以军用设施构筑起的简易居住区，居住条件不佳。\n如今周边的环境依然恶劣，浓雾频发，青苔、锈蚀随处可见。\n废墟早已被附近行动的流放者搜刮得一干二净，什么都没留下。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5047
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040136_Title",
+              "raw": "塬上废墟考察手记",
+              "text": "塬上废墟考察手记",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110550,
+      "title": "一宵同尘，灯月长圆",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110550
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110550
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110550_Name",
+              "raw": "一宵同尘，灯月长圆",
+              "text": "一宵同尘，灯月长圆",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110550_AttributesDescription",
+              "raw": "共赴朝月喜事时的背景音乐。",
+              "text": "共赴朝月喜事时的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110550_BgDescription",
+              "raw": "完成潮汐任务「梦枢心相由心生」后解锁。",
+              "text": "完成潮汐任务「梦枢心相由心生」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110550_ObtainedShowDescription",
+              "raw": "共赴朝月喜事时的背景音乐，完成潮汐任务「梦枢心相由心生」后解锁。",
+              "text": "共赴朝月喜事时的背景音乐，完成潮汐任务「梦枢心相由心生」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

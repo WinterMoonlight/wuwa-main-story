@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 80000023,
+      "title": "冬云菱果粥",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 80000023
+      },
+      "metadata": {
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 80000023
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_80000023_Title",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000023
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000023_Name",
+              "raw": "冬云菱果粥",
+              "text": "冬云菱果粥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000023_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者30%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000023_BgDescription",
+              "raw": "别名“冬云羹” ，菱果搭配禽类高汤慢火煮成的高端粥品。烹饪重点是火候的掌握和用料的配比，文火慢炖还原菱果原本的鲜甜。配合凌冬花，即便是孤独的夜晚也会感到幸福。",
+              "text": "别名“冬云羹” ，菱果搭配禽类高汤慢火煮成的高端粥品。烹饪重点是火候的掌握和用料的配比，文火慢炖还原菱果原本的鲜甜。配合凌冬花，即便是孤独的夜晚也会感到幸福。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000023_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者30%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 2
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_2_Descrtption",
+              "raw": "美食",
+              "text": "美食",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000110,
+      "title": "胡闹博士Dr. Pudder",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000110
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000110
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000110_Name",
+              "raw": "胡闹博士Dr. Pudder",
+              "text": "胡闹博士Dr. Pudder",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000110_AttributesDescription",
+              "raw": "使用后当前共鸣者施放共鸣解放时，回复30%共鸣能量并减少30%共鸣解放冷却时间，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "使用后当前共鸣者施放共鸣解放时，回复30%共鸣能量并减少30%共鸣解放冷却时间，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000110_BgDescription",
+              "raw": "新联邦最受欢迎的饮料，由哈默韦集团出品。在部分地区，它的售价甚至比水还要便宜。",
+              "text": "新联邦最受欢迎的饮料，由哈默韦集团出品。在部分地区，它的售价甚至比水还要便宜。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000110_ObtainedShowDescription",
+              "raw": "使用后当前共鸣者施放共鸣解放时，回复30%共鸣能量并减少30%共鸣解放冷却时间，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "使用后当前共鸣者施放共鸣解放时，回复30%共鸣能量并减少30%共鸣解放冷却时间，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000220,
+      "title": "巡游骑士",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000220
+      },
+      "metadata": {
+        "MonsterId": 6000073,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000220
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000220
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000220_Name",
+              "raw": "巡游骑士",
+              "text": "巡游骑士",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000220_UndiscoveredDes",
+              "raw": "装束华贵，手执利刃的人形拟态残象，拥有与传说相匹的强大战力。",
+              "text": "装束华贵，手执利刃的人形拟态残象，拥有与传说相匹的强大战力。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000220_DiscoveredDes",
+              "raw": "该敌人<color=Thunder>导电伤害</color><color=HighlightB>抗性提高</color>。\n装束华贵，手执利刃的人形拟态残象，拥有与传说相匹的强大战力。\n据说是昔日英雄们的影子，曾被目击到为守护村民而斩杀其他残象，实质上只是本能地向往决斗。\n虽然失去了心，但依然不愿放下荣耀，孤独地在世界各处徘徊。",
+              "text": "该敌人导电伤害抗性提高。\n装束华贵，手执利刃的人形拟态残象，拥有与传说相匹的强大战力。\n据说是昔日英雄们的影子，曾被目击到为守护村民而斩杀其他残象，实质上只是本能地向往决斗。\n虽然失去了心，但依然不愿放下荣耀，孤独地在世界各处徘徊。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

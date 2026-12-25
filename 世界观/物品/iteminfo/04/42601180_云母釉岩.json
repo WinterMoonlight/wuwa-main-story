@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601180,
+      "title": "云母釉岩",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601180
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601180
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601180_Name",
+              "raw": "云母釉岩",
+              "text": "云母釉岩",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601180_AttributesDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601180_BgDescription",
+              "raw": "长期浸淬于氤柔水境中的矿物，矿体呈现为变幻莫测的珠光釉质，是传导回音能量的天然介质。\n关于云母釉岩的形成原因，学界尚未达成共识：一说云海能量经年累月的冲刷，改变了矿物内质的排列结构，使其发生了质地变化；另一说为云海渗入地质的裂隙后，经板块的挤压后形成。",
+              "text": "长期浸淬于氤柔水境中的矿物，矿体呈现为变幻莫测的珠光釉质，是传导回音能量的天然介质。\n关于云母釉岩的形成原因，学界尚未达成共识：一说云海能量经年累月的冲刷，改变了矿物内质的排列结构，使其发生了质地变化；另一说为云海渗入地质的裂隙后，经板块的挤压后形成。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601180_ObtainedShowDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 46
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_46_Name",
+              "raw": "印造材料",
+              "text": "印造材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

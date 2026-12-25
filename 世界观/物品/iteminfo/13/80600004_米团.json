@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80600004,
+      "title": "米团",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80600004
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80600004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80600001_Name",
+              "raw": "米团",
+              "text": "米团",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80600001_AttributesDescription",
+              "raw": "用于升级列车长咖啡厅装潢，解锁贴纸槽位，升级波仔徽章，补给站购买道具等穗波市内消耗。",
+              "text": "用于升级列车长咖啡厅装潢，解锁贴纸槽位，升级波仔徽章，补给站购买道具等穗波市内消耗。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80600001_BgDescription",
+              "raw": "穗波市的特产点心，因软糯口感和内藏的香甜馅料而广受好评。波仔最喜欢的食物，交给波仔可以用来兑换道具，或是升级列车长咖啡厅的装潢。",
+              "text": "穗波市的特产点心，因软糯口感和内藏的香甜馅料而广受好评。波仔最喜欢的食物，交给波仔可以用来兑换道具，或是升级列车长咖啡厅的装潢。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80600001_ObtainedShowDescription",
+              "raw": "穗波的特产点心，可以用来兑换道具或升级列车长咖啡厅装潢。",
+              "text": "穗波的特产点心，可以用来兑换道具或升级列车长咖啡厅装潢。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000027,
+      "title": "糖醋里脊",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000027
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000027
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000027_Name",
+              "raw": "糖醋里脊",
+              "text": "糖醋里脊",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000027_AttributesDescription",
+              "raw": "声骸吸收概率提升50%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "声骸吸收概率提升50%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000027_BgDescription",
+              "raw": "瑝珑年节宴席上必备的菜肴之一。因口感酸甜酥脆备受孩子们的欢迎，又被民间称为“孩儿笑”。或许孩子们吃到甜时露出的最本真的笑容，是比菜肴本身更让人幸福的滋味吧。",
+              "text": "瑝珑年节宴席上必备的菜肴之一。因口感酸甜酥脆备受孩子们的欢迎，又被民间称为“孩儿笑”。或许孩子们吃到甜时露出的最本真的笑容，是比菜肴本身更让人幸福的滋味吧。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000027_ObtainedShowDescription",
+              "raw": "声骸吸收概率提升50%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "声骸吸收概率提升50%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

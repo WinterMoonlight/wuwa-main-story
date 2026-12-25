@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005903,
+      "title": "万鬼同葬",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005903
+      },
+      "metadata": {
+        "SkillGroupId": 1212
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005903
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005903_SkillName",
+              "raw": "万鬼同葬",
+              "text": "万鬼同葬",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005903_SkillDescribe",
+              "raw": "<color=Highlight>共鸣解放·万鬼同葬</color>可在低空施放。\n攻击目标，造成<color=Fire>热熔伤害</color>，本次伤害为重击伤害，施放时获得{0}点【<color=Highlight><te href=121206>命火</te></color>】。\n施放后获得下述效果。\n·若景燃的当前生命值大于生命上限的{1}，将当前生命值降至生命上限的{2}。\n·获得{3}点【<color=Highlight><te href=121202>炁</te></color>】。\n·获得{4}层<color=Highlight>行途</color>。\n·进入<color=Highlight><te href=121203>荧惑</te></color>状态，持续{5}秒。\n<size=10></size>\n<size=40><color=Title>行途</color></size>\n<color=Highlight>行途</color>上限为{6}层，施放<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>时，获得{7}点【<color=Highlight><te href=121202>炁</te></color>】，并减少{8}层<color=Highlight>行途</color>，持续{9}秒。\n<size=10></size>\n<size=40><color=Title>荧惑</color></size>\n·<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>造成伤害时景燃召唤<color=Highlight>魑魅魍魉</color>进行攻击，造成<color=Fire>热熔伤害</color>，本次伤害为重击伤害。每次<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>仅可触发一次。\n·<color=Highlight><te href=121203>荧惑</te></color>状态结束时清空【<color=Highlight><te href=121206>命火</te></color>】。\n<size=10></size>",
+              "text": "共鸣解放·万鬼同葬可在低空施放。\n攻击目标，造成热熔伤害，本次伤害为重击伤害，施放时获得{0}点【命火】。\n施放后获得下述效果。\n·若景燃的当前生命值大于生命上限的{1}，将当前生命值降至生命上限的{2}。\n·获得{3}点【炁】。\n·获得{4}层行途。\n·进入荧惑状态，持续{5}秒。\n\n行途\n行途上限为{6}层，施放重击·劫魄或重击·踏罡时，获得{7}点【炁】，并减少{8}层行途，持续{9}秒。\n\n荧惑\n·重击·劫魄或重击·踏罡造成伤害时景燃召唤魑魅魍魉进行攻击，造成热熔伤害，本次伤害为重击伤害。每次重击·劫魄或重击·踏罡仅可触发一次。\n·荧惑状态结束时清空【命火】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005903_SkillResume",
+              "raw": "造成<color=Fire>热熔伤害</color>，扣除自身生命并进入强化状态。\n<size=10></size>\n强化状态下，<color=Highlight>强化重击</color>伤害倍率增加，施放<color=Highlight>强化重击</color>可以额外恢复【<color=Highlight>炁</color>】。",
+              "text": "造成热熔伤害，扣除自身生命并进入强化状态。\n\n强化状态下，强化重击伤害倍率增加，施放强化重击可以额外恢复【炁】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005903_SkillDescribe",
+              "raw": "<color=Highlight>共鸣解放·万鬼同葬</color>可在低空施放。\n攻击目标，造成<color=Fire>热熔伤害</color>，本次伤害为重击伤害，施放时获得{0}点【<color=Highlight><te href=121206>命火</te></color>】。\n施放后获得下述效果。\n·若景燃的当前生命值大于生命上限的{1}，将当前生命值降至生命上限的{2}。\n·获得{3}点【<color=Highlight><te href=121202>炁</te></color>】。\n·获得{4}层<color=Highlight>行途</color>。\n·进入<color=Highlight><te href=121203>荧惑</te></color>状态，持续{5}秒。\n<size=10></size>\n<size=40><color=Title>行途</color></size>\n<color=Highlight>行途</color>上限为{6}层，施放<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>时，获得{7}点【<color=Highlight><te href=121202>炁</te></color>】，并减少{8}层<color=Highlight>行途</color>，持续{9}秒。\n<size=10></size>\n<size=40><color=Title>荧惑</color></size>\n·<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>造成伤害时景燃召唤<color=Highlight>魑魅魍魉</color>进行攻击，造成<color=Fire>热熔伤害</color>，本次伤害为重击伤害。每次<color=Highlight>重击·劫魄</color>或<color=Highlight>重击·踏罡</color>仅可触发一次。\n·<color=Highlight><te href=121203>荧惑</te></color>状态结束时清空【<color=Highlight><te href=121206>命火</te></color>】。\n<size=10></size>",
+              "text": "共鸣解放·万鬼同葬可在低空施放。\n攻击目标，造成热熔伤害，本次伤害为重击伤害，施放时获得{0}点【命火】。\n施放后获得下述效果。\n·若景燃的当前生命值大于生命上限的{1}，将当前生命值降至生命上限的{2}。\n·获得{3}点【炁】。\n·获得{4}层行途。\n·进入荧惑状态，持续{5}秒。\n\n行途\n行途上限为{6}层，施放重击·劫魄或重击·踏罡时，获得{7}点【炁】，并减少{8}层行途，持续{9}秒。\n\n荧惑\n·重击·劫魄或重击·踏罡造成伤害时景燃召唤魑魅魍魉进行攻击，造成热熔伤害，本次伤害为重击伤害。每次重击·劫魄或重击·踏罡仅可触发一次。\n·荧惑状态结束时清空【命火】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100,
+      "title": "频率的流向",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100
+      },
+      "metadata": {
+        "Type": 128
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_100_Name",
+              "raw": "频率的流向",
+              "text": "频率的流向",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_100_Descrtption",
+              "raw": "你们望向通往未来的十字路口。",
+              "text": "你们望向通往未来的十字路口。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 128
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_128_TypeDescription",
+              "raw": "时隙废都 第二章 星光流转于眼眸之间",
+              "text": "时隙废都 第二章 星光流转于眼眸之间",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000101,
+      "title": "水牛岩香柠派",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000101
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000101
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000101_Name",
+              "raw": "水牛岩香柠派",
+              "text": "水牛岩香柠派",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000101_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者25%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000101_BgDescription",
+              "raw": "可以治愈一切的酸甜柠檬派，由原产新联邦的香柠草提供风味。\n据说在战争时期，原本到处生长的香柠草一度在这片大地上绝迹，因而诞生了不加香柠的“特殊版本”。而现在，由于暴雨季的影响，人们也开始仰赖进口香柠草制作这款甜品。",
+              "text": "可以治愈一切的酸甜柠檬派，由原产新联邦的香柠草提供风味。\n据说在战争时期，原本到处生长的香柠草一度在这片大地上绝迹，因而诞生了不加香柠的“特殊版本”。而现在，由于暴雨季的影响，人们也开始仰赖进口香柠草制作这款甜品。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000101_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者25%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

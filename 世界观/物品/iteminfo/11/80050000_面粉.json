@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80050000,
+      "title": "面粉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80050000
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80050000
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80050000_Name",
+              "raw": "面粉",
+              "text": "面粉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80050000_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80050000_BgDescription",
+              "raw": "由小麦研磨制成的食物，富含淀粉，常被用于制作主食。",
+              "text": "由小麦研磨制成的食物，富含淀粉，常被用于制作主食。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80050000_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 31
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_31_Name",
+              "raw": "存在异常，如有疑问请联系官方客服",
+              "text": "存在异常，如有疑问请联系官方客服",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

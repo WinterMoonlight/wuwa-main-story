@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310001030,
+      "title": "玉冥蛇",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310001030
+      },
+      "metadata": {
+        "MonsterId": 6000219,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310001030
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310001030
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310001030_Name",
+              "raw": "玉冥蛇",
+              "text": "玉冥蛇",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310001030_UndiscoveredDes",
+              "raw": "负责收容咎庭中残响的机傀，平日以古物姿态现身，靠近便会探出蛇首，近来已鲜少出现。",
+              "text": "负责收容咎庭中残响的机傀，平日以古物姿态现身，靠近便会探出蛇首，近来已鲜少出现。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310001030_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n每当咎庭换防完成，玉冥蛇就会将咎庭中遗留的声骸吸收后运至神宫储存。每过一段时间，它们则会清理并搬运咎庭中淤积的残响，在神宫中做无害化处理后投入玄方城下方的深渊。\n近年来，或许是因为残象清剿的频率越来越低，玉冥蛇在玄方地界也越来越少出现了……",
+              "text": "该敌人热熔伤害抗性提高。\n每当咎庭换防完成，玉冥蛇就会将咎庭中遗留的声骸吸收后运至神宫储存。每过一段时间，它们则会清理并搬运咎庭中淤积的残响，在神宫中做无害化处理后投入玄方城下方的深渊。\n近年来，或许是因为残象清剿的频率越来越低，玉冥蛇在玄方地界也越来越少出现了……",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001032,
+      "title": "雾茗",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001032
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001032
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001032_Name",
+              "raw": "雾茗",
+              "text": "雾茗",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001032_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者14%防御力和12%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者14%防御力和12%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001032_BgDescription",
+              "raw": "雾雾屋的待客茶饮，秋水本人也相当喜欢。\n壶中以水化雾，杯中以雾生水，茶香伴着雾气袅袅扑鼻，使人安心。\n“好了，来谈谈我们的交易吧。”\n对于秋水来说，这似乎也是做生意的技巧之一。",
+              "text": "雾雾屋的待客茶饮，秋水本人也相当喜欢。\n壶中以水化雾，杯中以雾生水，茶香伴着雾气袅袅扑鼻，使人安心。\n“好了，来谈谈我们的交易吧。”\n对于秋水来说，这似乎也是做生意的技巧之一。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001032_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者14%防御力和12%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者14%防御力和12%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 109,
+      "title": "幸存者",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 109
+      },
+      "metadata": {
+        "Type": 131
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 109
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_109_Name",
+              "raw": "幸存者",
+              "text": "幸存者",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_109_Descrtption",
+              "raw": "自隧者陨落的那一日，日灵就出现在了拉海洛的大地上。",
+              "text": "自隧者陨落的那一日，日灵就出现在了拉海洛的大地上。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 131
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_131_TypeDescription",
+              "raw": "拉海洛 第三章 致第二次日出",
+              "text": "拉海洛 第三章 致第二次日出",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

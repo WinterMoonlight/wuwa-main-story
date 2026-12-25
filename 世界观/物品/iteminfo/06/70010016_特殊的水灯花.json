@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010016,
+      "title": "特殊的水灯花",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010016
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010016
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010016_Name",
+              "raw": "特殊的水灯花",
+              "text": "特殊的水灯花",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010016_AttributesDescription",
+              "raw": "开在白天的水灯花。",
+              "text": "开在白天的水灯花。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010016_BgDescription",
+              "raw": "一色拜托漂泊者收集的礼物之一，藏身黑暗中就可以在白天开放的特殊水灯花。",
+              "text": "一色拜托漂泊者收集的礼物之一，藏身黑暗中就可以在白天开放的特殊水灯花。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010016_ObtainedShowDescription",
+              "raw": "开在白天的水灯花。",
+              "text": "开在白天的水灯花。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

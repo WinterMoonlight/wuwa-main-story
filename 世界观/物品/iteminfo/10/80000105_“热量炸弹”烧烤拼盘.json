@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000105,
+      "title": "“热量炸弹”烧烤拼盘",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000105
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000105
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000105_Name",
+              "raw": "“热量炸弹”烧烤拼盘",
+              "text": "“热量炸弹”烧烤拼盘",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000105_AttributesDescription",
+              "raw": "冲刺、游泳的速度提高20%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "冲刺、游泳的速度提高20%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000105_BgDescription",
+              "raw": "肉饼、肋排、香肠和大量海产，各种散发着热力与香味，象征着人类对食物最原始渴望的东西叠加在一起。这简直是美食的暴力，纯粹的数值，没有人可以抵抗它的诱惑……呃，至少生理意义上的“人类”还不可以。\n\n“人类迟早有一天能研发出一口十万大卡的食物……”",
+              "text": "肉饼、肋排、香肠和大量海产，各种散发着热力与香味，象征着人类对食物最原始渴望的东西叠加在一起。这简直是美食的暴力，纯粹的数值，没有人可以抵抗它的诱惑……呃，至少生理意义上的“人类”还不可以。\n\n“人类迟早有一天能研发出一口十万大卡的食物……”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000105_ObtainedShowDescription",
+              "raw": "冲刺、游泳的速度提高20%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "冲刺、游泳的速度提高20%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71210007,
+      "title": "纸役",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71210007
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71210007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71210007_Name",
+              "raw": "纸役",
+              "text": "纸役",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71210007_AttributesDescription",
+              "raw": "绯雪准备的纸役，蕴含着些许她自己的频率，可以达成冰冻的效果，来为深空联合在黯原的行动提供帮助。\n似乎是紧急赶制出来的成品，严格来说，作为纸役有些粗糙，但绝对可靠。",
+              "text": "绯雪准备的纸役，蕴含着些许她自己的频率，可以达成冰冻的效果，来为深空联合在黯原的行动提供帮助。\n似乎是紧急赶制出来的成品，严格来说，作为纸役有些粗糙，但绝对可靠。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71210007_BgDescription",
+              "raw": "深空联合提供的纸役。",
+              "text": "深空联合提供的纸役。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71210007_ObtainedShowDescription",
+              "raw": "绯雪准备的纸役，蕴含着些许她自己的频率，可以达成冰冻的效果，来为深空联合在黯原的行动提供帮助。\n似乎是紧急赶制出来的成品，严格来说，作为纸役有些粗糙，但绝对可靠。",
+              "text": "绯雪准备的纸役，蕴含着些许她自己的频率，可以达成冰冻的效果，来为深空联合在黯原的行动提供帮助。\n似乎是紧急赶制出来的成品，严格来说，作为纸役有些粗糙，但绝对可靠。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

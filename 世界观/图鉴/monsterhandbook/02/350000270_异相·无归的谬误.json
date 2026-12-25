@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 350000270,
+      "title": "异相·无归的谬误",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 350000270
+      },
+      "metadata": {
+        "MonsterId": 6010060,
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 350000270
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 350000270
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000270_Name",
+              "raw": "异相·无归的谬误",
+              "text": "异相·无归的谬误",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_330000070_UndiscoveredDes",
+              "raw": "泰缇斯系统构筑的最终防卫程序，巡弋于现实与数据空间的交界地。",
+              "text": "泰缇斯系统构筑的最终防卫程序，巡弋于现实与数据空间的交界地。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_330000070_DiscoveredDes",
+              "raw": "该敌人<color=Light>衍射伤害</color><color=HighlightB>抗性提高</color>。\n泰缇斯系统构筑的最终防卫程序，巡弋于现实与数据空间的交界地。\n即使倾尽群星的算力，甚至篡夺调律的权柄，也要不计代价地维系本机的绝对安全与稳定——\n这是系统赋存的核心逻辑，是观测得以存续的保证，也是泰缇斯终始弗渝的协议。",
+              "text": "该敌人衍射伤害抗性提高。\n泰缇斯系统构筑的最终防卫程序，巡弋于现实与数据空间的交界地。\n即使倾尽群星的算力，甚至篡夺调律的权柄，也要不计代价地维系本机的绝对安全与稳定——\n这是系统赋存的核心逻辑，是观测得以存续的保证，也是泰缇斯终始弗渝的协议。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

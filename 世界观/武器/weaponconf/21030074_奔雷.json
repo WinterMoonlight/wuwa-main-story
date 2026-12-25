@@ -1,0 +1,194 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21030074,
+      "title": "奔雷",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21030074
+      },
+      "metadata": {
+        "ItemId": 21030074,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21030074
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21030074_WeaponName",
+              "raw": "奔雷",
+              "text": "奔雷",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21030074_BgDescription",
+              "raw": "此佩枪是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "text": "此佩枪是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21030074_AttributesDescription",
+              "raw": "此佩枪是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "text": "此佩枪是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21030074_ObtainedShowDescription",
+              "raw": "此佩枪是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "text": "此佩枪是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21030074_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21030074_Desc",
+              "raw": "造成普攻或重击伤害时，自身共鸣技能伤害加成提升{0}，可叠加{1}层，持续{2}秒。每{3}秒可触发{4}次。",
+              "text": "造成普攻或重击伤害时，自身共鸣技能伤害加成提升{0}，可叠加{1}层，持续{2}秒。每{3}秒可触发{4}次。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 317
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030074_Name",
+              "raw": "锐不可当",
+              "text": "锐不可当",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "7%",
+            "3",
+            "10",
+            "1",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，自身共鸣技能伤害加成提升7%，可叠加3层，持续10秒。每1秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 318
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030074_Name",
+              "raw": "锐不可当",
+              "text": "锐不可当",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "11%",
+            "3",
+            "10",
+            "1",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，自身共鸣技能伤害加成提升11%，可叠加3层，持续10秒。每1秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 319
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030074_Name",
+              "raw": "锐不可当",
+              "text": "锐不可当",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "15%",
+            "3",
+            "10",
+            "1",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，自身共鸣技能伤害加成提升15%，可叠加3层，持续10秒。每1秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 320
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030074_Name",
+              "raw": "锐不可当",
+              "text": "锐不可当",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "19%",
+            "3",
+            "10",
+            "1",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，自身共鸣技能伤害加成提升19%，可叠加3层，持续10秒。每1秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 321
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030074_Name",
+              "raw": "锐不可当",
+              "text": "锐不可当",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "23%",
+            "3",
+            "10",
+            "1",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，自身共鸣技能伤害加成提升23%，可叠加3层，持续10秒。每1秒可触发1次。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70320001,
+      "title": "《星炬学院暗面调查报告编号AN25360》",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70320001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70320001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70320001_Name",
+              "raw": "《星炬学院暗面调查报告编号AN25360》",
+              "text": "《星炬学院暗面调查报告编号AN25360》",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70320001_AttributesDescription",
+              "raw": "塞维教授的个人电子档案。",
+              "text": "塞维教授的个人电子档案。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70320001_BgDescription",
+              "raw": "星炬学院塞维教授的个人电子档案，其中记录着教授个人的基本信息和一些显著的成就。",
+              "text": "星炬学院塞维教授的个人电子档案，其中记录着教授个人的基本信息和一些显著的成就。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

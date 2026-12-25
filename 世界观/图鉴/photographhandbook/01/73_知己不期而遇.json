@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 73,
+      "title": "知己不期而遇",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 73
+      },
+      "metadata": {
+        "Type": 120
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 73
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_73_Name",
+              "raw": "知己不期而遇",
+              "text": "知己不期而遇",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_73_Descrtption",
+              "raw": "不经意流下的水滴滋养了即将枯萎的花，却不曾料想这朵花会长成什么模样。",
+              "text": "不经意流下的水滴滋养了即将枯萎的花，却不曾料想这朵花会长成什么模样。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 120
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_120_TypeDescription",
+              "raw": "黎那汐塔 第二章 捕梦于神秘园中",
+              "text": "黎那汐塔 第二章 捕梦于神秘园中",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 197,
+      "title": "传承之火",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 197
+      },
+      "metadata": {
+        "Type": 147
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 197
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_197_Name",
+              "raw": "传承之火",
+              "text": "传承之火",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_197_Descrtption",
+              "raw": "旧时代的心脏在新时代的身躯里跳动。不是很浪漫吗？",
+              "text": "旧时代的心脏在新时代的身躯里跳动。不是很浪漫吗？",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 147
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_147_TypeDescription",
+              "raw": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "text": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

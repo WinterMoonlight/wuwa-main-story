@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71800005,
+      "title": "通行手环",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71800005
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71800005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71800003_Name",
+              "raw": "通行手环",
+              "text": "通行手环",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71800003_AttributesDescription",
+              "raw": "锈骨哨卡用来鉴别“自己人”的道具。",
+              "text": "锈骨哨卡用来鉴别“自己人”的道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71800003_BgDescription",
+              "raw": "锈骨哨卡用来鉴别“自己人”的道具，携带了能辨识通行权限的简单芯片，根据通行权限的不同，由低到高区分为黄色、绿色、紫色三种颜色。\n只有佩戴刻录了对应通行权限的通行手环，才能安全通过有警戒涂鸦的区域，在哨卡内部通行。",
+              "text": "锈骨哨卡用来鉴别“自己人”的道具，携带了能辨识通行权限的简单芯片，根据通行权限的不同，由低到高区分为黄色、绿色、紫色三种颜色。\n只有佩戴刻录了对应通行权限的通行手环，才能安全通过有警戒涂鸦的区域，在哨卡内部通行。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71800003_ObtainedShowDescription",
+              "raw": "锈骨哨卡用来鉴别“自己人”的道具，携带了能辨识通行权限的简单芯片，持有它才能在哨卡内部通行。",
+              "text": "锈骨哨卡用来鉴别“自己人”的道具，携带了能辨识通行权限的简单芯片，持有它才能在哨卡内部通行。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

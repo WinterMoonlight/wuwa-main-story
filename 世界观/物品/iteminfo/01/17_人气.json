@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 17,
+      "title": "人气",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 17
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 17
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_17_Name",
+              "raw": "人气",
+              "text": "人气",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_17_AttributesDescription",
+              "raw": "依靠完成委托所获得的人气值，人气越高，就意味着宵月会越受追捧。",
+              "text": "依靠完成委托所获得的人气值，人气越高，就意味着宵月会越受追捧。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_17_BgDescription",
+              "raw": "宵月会游客数量和评论的客观体现。通过一系列大数据分析、匿名问卷调查、社区评论和街头随机采访所收集。",
+              "text": "宵月会游客数量和评论的客观体现。通过一系列大数据分析、匿名问卷调查、社区评论和街头随机采访所收集。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000120,
+      "title": "箭簇熊",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000120
+      },
+      "metadata": {
+        "MonsterId": 390077038,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000120
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_320000120_Name",
+              "raw": "箭簇熊",
+              "text": "箭簇熊",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_320000120_Descrtption",
+              "raw": "学名“箭脊洞熊”，主要栖息于瑝珑森林区域。该异变生物视力不佳，狩猎主要依靠听觉。其头部被坚硬的黑石结构遮挡，甚至共鸣者武器都很难造成伤害，正面遭遇时最好的办法是放轻脚步，小心行动，直到离开它的听力范围。",
+              "text": "学名“箭脊洞熊”，主要栖息于瑝珑森林区域。该异变生物视力不佳，狩猎主要依靠听觉。其头部被坚硬的黑石结构遮挡，甚至共鸣者武器都很难造成伤害，正面遭遇时最好的办法是放轻脚步，小心行动，直到离开它的听力范围。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000120
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000120_Name",
+              "raw": "箭簇熊",
+              "text": "箭簇熊",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000120_UndiscoveredDes",
+              "raw": "栖息于森林中的啸叫种残象，拥有较高的警觉，危险度隶属于巨浪级。",
+              "text": "栖息于森林中的啸叫种残象，拥有较高的警觉，危险度隶属于巨浪级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000120_DiscoveredDes",
+              "raw": "凶残的拟态黑熊，头颈和肩臂覆盖着箭簇状的尖利黑石，如同坚不可摧的棘胄。",
+              "text": "凶残的拟态黑熊，头颈和肩臂覆盖着箭簇状的尖利黑石，如同坚不可摧的棘胄。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

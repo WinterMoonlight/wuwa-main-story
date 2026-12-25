@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71270001,
+      "title": "筹花人的花瓣",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71270001
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71270001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71270001_Name",
+              "raw": "筹花人的花瓣",
+              "text": "筹花人的花瓣",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71270001_AttributesDescription",
+              "raw": "象征着荣耀与凯旋的花瓣。",
+              "text": "象征着荣耀与凯旋的花瓣。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71270001_BgDescription",
+              "raw": "若庆典推至高潮，欢欣尽兴的人群，会需要一场共沐的花雨。唯在那花雨中，同生共死过的伙伴们痛饮为彼此斟上的蜜与酒，才算真正的酣畅淋漓。从筹花人手中接过分发的花瓣，是一种鼓舞，而对被大家推选出的筹花人来说，能分发这些花瓣，也是一种殊荣。",
+              "text": "若庆典推至高潮，欢欣尽兴的人群，会需要一场共沐的花雨。唯在那花雨中，同生共死过的伙伴们痛饮为彼此斟上的蜜与酒，才算真正的酣畅淋漓。从筹花人手中接过分发的花瓣，是一种鼓舞，而对被大家推选出的筹花人来说，能分发这些花瓣，也是一种殊荣。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71270001_ObtainedShowDescription",
+              "raw": "象征着荣耀与凯旋的花瓣，将经你之手分发给庆典现场的各位。",
+              "text": "象征着荣耀与凯旋的花瓣，将经你之手分发给庆典现场的各位。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

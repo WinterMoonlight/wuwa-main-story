@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000109,
+      "title": "电台特约特级物资箱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000109
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000109
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000109_Name",
+              "raw": "电台特约特级物资箱",
+              "text": "电台特约特级物资箱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000109_AttributesDescription",
+              "raw": "开启后可自选一种类型的特级资源奖励：\n<color=Rare5>特级共鸣促剂*5</color>\n<color=Rare5>特级能源核心*5</color>\n<color=Rare5>特级密音筒*4</color>\n<color=Rare5>贝币*100000</color>",
+              "text": "开启后可自选一种类型的特级资源奖励：\n特级共鸣促剂*5\n特级能源核心*5\n特级密音筒*4\n贝币*100000",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000109_BgDescription",
+              "raw": "由先约电台为长期听众定制的物资补给箱，包含了探索旅途上所需的各类物资。愿您对这个广阔的世界永远留有好奇心。",
+              "text": "由先约电台为长期听众定制的物资补给箱，包含了探索旅途上所需的各类物资。愿您对这个广阔的世界永远留有好奇心。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000109_ObtainedShowDescription",
+              "raw": "开启后可自选一种类型的特级资源奖励",
+              "text": "开启后可自选一种类型的特级资源奖励",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

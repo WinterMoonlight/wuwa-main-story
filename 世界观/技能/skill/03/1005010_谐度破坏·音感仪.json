@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005010,
+      "title": "谐度破坏·音感仪",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005010
+      },
+      "metadata": {
+        "SkillGroupId": 1109
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005010
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000005_SkillName",
+              "raw": "谐度破坏·音感仪",
+              "text": "谐度破坏·音感仪",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000001_SkillDescribe",
+              "raw": "目标<color=Highlight>【偏谐值】</color>满时，可对其施放<color=Highlight><te href=100001>【谐度破坏】</te></color>。",
+              "text": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000001_SkillResume",
+              "raw": "目标<color=Highlight>【偏谐值】</color>满时，可对其施放<color=Highlight>【谐度破坏】</color>。",
+              "text": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000001_SkillDescribe",
+              "raw": "目标<color=Highlight>【偏谐值】</color>满时，可对其施放<color=Highlight><te href=100001>【谐度破坏】</te></color>。",
+              "text": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

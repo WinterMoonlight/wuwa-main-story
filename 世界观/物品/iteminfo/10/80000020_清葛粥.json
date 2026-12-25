@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000020,
+      "title": "清葛粥",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000020
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000020
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000020_Name",
+              "raw": "清葛粥",
+              "text": "清葛粥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000020_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者22%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者22%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000020_BgDescription",
+              "raw": "加入了葛根粉的粥，有很强的饱腹感。早年今州大街小巷总有挑担子的小贩，他们敲出叮叮铛的声音，就知道是来卖清葛粥了。因此老人们也会用叮叮铛来指代清葛粥。",
+              "text": "加入了葛根粉的粥，有很强的饱腹感。早年今州大街小巷总有挑担子的小贩，他们敲出叮叮铛的声音，就知道是来卖清葛粥了。因此老人们也会用叮叮铛来指代清葛粥。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000020_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者22%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者22%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 129,
+      "title": "邃古的遗墟",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 129
+      },
+      "metadata": {
+        "GroupId": 1305,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 129
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_129_NodeName",
+              "raw": "邃古的遗墟",
+              "text": "邃古的遗墟",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_129_AttributesDescription",
+              "raw": "施放共鸣解放<color=Highlight>思维矩阵</color>后，获得效果：共鸣技能<color=Highlight>应刃</color>、共鸣技能<color=Highlight>基本推衍</color>、共鸣技能<color=Highlight>一相万殊</color>或共鸣技能<color=Highlight>万方法则</color>伤害提升{1}，持续{2}秒，该效果最多可触发{0}次。",
+              "text": "施放共鸣解放思维矩阵后，获得效果：共鸣技能应刃、共鸣技能基本推衍、共鸣技能一相万殊或共鸣技能万方法则伤害提升{1}，持续{2}秒，该效果最多可触发{0}次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

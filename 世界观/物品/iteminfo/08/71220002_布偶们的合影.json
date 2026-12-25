@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71220002,
+      "title": "布偶们的合影",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71220002
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71220002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71220002_Name",
+              "raw": "布偶们的合影",
+              "text": "布偶们的合影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71220002_AttributesDescription",
+              "raw": "从声骸画中意外获得的布偶小队合影。",
+              "text": "从声骸画中意外获得的布偶小队合影。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71220002_BgDescription",
+              "raw": "来自过去的合影，记录着不会褪色的心情。",
+              "text": "来自过去的合影，记录着不会褪色的心情。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71220002_ObtainedShowDescription",
+              "raw": "从声骸画中意外获得的布偶小队合影。",
+              "text": "从声骸画中意外获得的布偶小队合影。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

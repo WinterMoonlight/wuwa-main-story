@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 52,
+      "title": "承负重之担",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 52
+      },
+      "metadata": {
+        "GroupId": 1601,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 52
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_52_NodeName",
+              "raw": "承负重之担",
+              "text": "承负重之担",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_52_AttributesDescription",
+              "raw": "成功触发重击<color=Highlight>后发制人</color>时，回复桃祈{0}生命值，同时防御提升{1}，持续{2}秒，每{3}秒可触发1次。",
+              "text": "成功触发重击后发制人时，回复桃祈{0}生命值，同时防御提升{1}，持续{2}秒，每{3}秒可触发1次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

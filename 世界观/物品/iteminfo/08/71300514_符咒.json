@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71300514,
+      "title": "符咒",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71300514
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71300514
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71300514_Name",
+              "raw": "符咒",
+              "text": "符咒",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71300514_AttributesDescription",
+              "raw": "军策府人员在调查“灵魂召唤仪式”时发现的“符咒”，可以用来定位仪式的位置。",
+              "text": "军策府人员在调查“灵魂召唤仪式”时发现的“符咒”，可以用来定位仪式的位置。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71300514_BgDescription",
+              "raw": "“说来说去，这些都是骗人的啦。只是用一些花言巧语，拿着人家的日思念想，去做一些损人的事罢了。”",
+              "text": "“说来说去，这些都是骗人的啦。只是用一些花言巧语，拿着人家的日思念想，去做一些损人的事罢了。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71300514_ObtainedShowDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

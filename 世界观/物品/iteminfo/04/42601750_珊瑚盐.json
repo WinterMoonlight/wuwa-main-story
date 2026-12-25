@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601750,
+      "title": "珊瑚盐",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601750
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601750
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601750_Name",
+              "raw": "珊瑚盐",
+              "text": "珊瑚盐",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601750_AttributesDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601750_BgDescription",
+              "raw": "晶盐经由珊瑚过滤，剔除了暴雨季海水中的苦涩，形成了独特的风味。在普罗维亚的霓绡飞旋，带有“珊瑚盐”字样的菜肴，往往都有一个不菲的价格作为注脚。",
+              "text": "晶盐经由珊瑚过滤，剔除了暴雨季海水中的苦涩，形成了独特的风味。在普罗维亚的霓绡飞旋，带有“珊瑚盐”字样的菜肴，往往都有一个不菲的价格作为注脚。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601750_ObtainedShowDescription",
+              "raw": "珊瑚表面附着的结晶盐，滋味独到，是餐饮界的宠儿。",
+              "text": "珊瑚表面附着的结晶盐，滋味独到，是餐饮界的宠儿。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

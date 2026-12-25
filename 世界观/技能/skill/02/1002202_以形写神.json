@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002202,
+      "title": "以形写神",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002202
+      },
+      "metadata": {
+        "SkillGroupId": 1105
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002202
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002202_SkillName",
+              "raw": "以形写神",
+              "text": "以形写神",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002202_SkillDescribe",
+              "raw": "造成<color=Ice>冷凝伤害</color>。若折枝至少拥有60点【<te href=850028>灵韵</te>】，则会消耗60点【<te href=850028>灵韵</te>】，召唤<color=Highlight><te href=850026>鹤影</te>·左</color>以及<color=Highlight><te href=850026>鹤影</te>·右</color>。\n·在地面短按时，<te href=850026>鹤影</te>会召唤在地面。\n·在地面长按或空中短按时，<te href=850026>鹤影</te>会召唤在空中。",
+              "text": "造成冷凝伤害。若折枝至少拥有60点【灵韵】，则会消耗60点【灵韵】，召唤鹤影·左以及鹤影·右。\n·在地面短按时，鹤影会召唤在地面。\n·在地面长按或空中短按时，鹤影会召唤在空中。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002202_SkillResume",
+              "raw": "造成<color=Ice>冷凝伤害</color>。若折枝至少拥有60点【灵韵】，则会消耗60点【灵韵】，召唤2个<color=Highlight>鹤影</color>",
+              "text": "造成冷凝伤害。若折枝至少拥有60点【灵韵】，则会消耗60点【灵韵】，召唤2个鹤影",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002202_SkillDescribe",
+              "raw": "造成<color=Ice>冷凝伤害</color>。若折枝至少拥有60点【<te href=850028>灵韵</te>】，则会消耗60点【<te href=850028>灵韵</te>】，召唤<color=Highlight><te href=850026>鹤影</te>·左</color>以及<color=Highlight><te href=850026>鹤影</te>·右</color>。\n·在地面短按时，<te href=850026>鹤影</te>会召唤在地面。\n·在地面长按或空中短按时，<te href=850026>鹤影</te>会召唤在空中。",
+              "text": "造成冷凝伤害。若折枝至少拥有60点【灵韵】，则会消耗60点【灵韵】，召唤鹤影·左以及鹤影·右。\n·在地面短按时，鹤影会召唤在地面。\n·在地面长按或空中短按时，鹤影会召唤在空中。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

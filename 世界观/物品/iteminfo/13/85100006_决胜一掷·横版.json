@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 85100006,
+      "title": "决胜一掷·横版",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 85100006
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 85100006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_85100006_Name",
+              "raw": "决胜一掷·横版",
+              "text": "决胜一掷·横版",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_85100005_AttributesDescription",
+              "raw": "可在拍照时，切换相框的样式。",
+              "text": "可在拍照时，切换相框的样式。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_85100006_BgDescription",
+              "raw": "手握方块，摆出象征胜利的姿势吧——此时此刻，命运尽在你的掌中。",
+              "text": "手握方块，摆出象征胜利的姿势吧——此时此刻，命运尽在你的掌中。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 68
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_68_Name",
+              "raw": "相框",
+              "text": "相框",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000505,
+      "title": "瀑雪",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000505
+      },
+      "metadata": {
+        "SkillGroupId": 1102
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000505
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000505_SkillName",
+              "raw": "瀑雪",
+              "text": "瀑雪",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000505_SkillDescribe",
+              "raw": "施放<color=Highlight>第5段普攻</color>后，散华共鸣回路<color=Highlight>冰绽</color>造成的伤害提升{0}，持续{1}秒。",
+              "text": "施放第5段普攻后，散华共鸣回路冰绽造成的伤害提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000505_SkillResume",
+              "raw": "施放<color=Highlight>第5段普攻</color>后，散华共鸣回路<color=Highlight>冰绽</color>造成的伤害提升{0}，持续{1}秒。",
+              "text": "施放第5段普攻后，散华共鸣回路冰绽造成的伤害提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000505_SkillDescribe",
+              "raw": "施放<color=Highlight>第5段普攻</color>后，散华共鸣回路<color=Highlight>冰绽</color>造成的伤害提升{0}，持续{1}秒。",
+              "text": "施放第5段普攻后，散华共鸣回路冰绽造成的伤害提升{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

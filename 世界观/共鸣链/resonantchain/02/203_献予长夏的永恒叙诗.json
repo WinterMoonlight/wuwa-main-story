@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 203,
+      "title": "献予长夏的永恒叙诗",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 203
+      },
+      "metadata": {
+        "GroupId": 1407,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 203
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_203_NodeName",
+              "raw": "献予长夏的永恒叙诗",
+              "text": "献予长夏的永恒叙诗",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_203_AttributesDescription",
+              "raw": "夏空共鸣解放伤害加成提升{0}；\n夏空共鸣解放<color=Highlight>歌者的三重华彩</color>附近范围内的角色受到的伤害降低{1}。",
+              "text": "夏空共鸣解放伤害加成提升{0}；\n夏空共鸣解放歌者的三重华彩附近范围内的角色受到的伤害降低{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 211,
+      "title": "因命运戴上冠冕",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 211
+      },
+      "metadata": {
+        "GroupId": 1409,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 211
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_211_NodeName",
+              "raw": "因命运戴上冠冕",
+              "text": "因命运戴上冠冕",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_211_AttributesDescription",
+              "raw": "<color=Highlight>【卡提希娅】</color>、<color=Highlight>【芙露德莉斯】</color>自身技能直接造成的伤害击败被附加<color=Wind>【<te href=850009>风蚀效应</te>】</color>状态的目标后，获得<color=Highlight>【集意】</color>状态，持续{0}秒。\n <color=Highlight>【集意】</color>状态下保留击败目标被附加<color=Wind>【<te href=850009>风蚀效应</te>】</color>的最高层数，自身下一次技能直接造成的伤害立即为命中目标附加该层数，最高可叠加至当前目标的<color=Wind>【<te href=850009>风蚀效应</te>】</color>层数上限，同时清除<color=Highlight>【集意】</color>状态，清除<color=Highlight>【集意】</color>状态后进入冷却时间{1}秒。\n <color=Highlight>【芙露德莉斯】</color>每积攒<color=Highlight>【<te href=850179>决意</te>】</color>达到30、60、90、120时，<color=Highlight>【芙露德莉斯】</color>的暴击伤害提升{2}，持续{3}秒，最多可叠加4层，每次叠加时不刷新持续时间，施放<color=Highlight>共鸣解放·看潮怒风哮之刃</color>后会清除该暴击伤害提升效果。",
+              "text": "【卡提希娅】、【芙露德莉斯】自身技能直接造成的伤害击败被附加【风蚀效应】状态的目标后，获得【集意】状态，持续{0}秒。\n 【集意】状态下保留击败目标被附加【风蚀效应】的最高层数，自身下一次技能直接造成的伤害立即为命中目标附加该层数，最高可叠加至当前目标的【风蚀效应】层数上限，同时清除【集意】状态，清除【集意】状态后进入冷却时间{1}秒。\n 【芙露德莉斯】每积攒【决意】达到30、60、90、120时，【芙露德莉斯】的暴击伤害提升{2}，持续{3}秒，最多可叠加4层，每次叠加时不刷新持续时间，施放共鸣解放·看潮怒风哮之刃后会清除该暴击伤害提升效果。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

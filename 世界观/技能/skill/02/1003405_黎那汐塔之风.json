@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003405,
+      "title": "黎那汐塔之风",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003405
+      },
+      "metadata": {
+        "SkillGroupId": 1407
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003405
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003405_SkillName",
+              "raw": "黎那汐塔之风",
+              "text": "黎那汐塔之风",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003405_SkillDescribe",
+              "raw": "<color=Highlight>重击·四拍重奏</color>造成的伤害提升{0}。",
+              "text": "重击·四拍重奏造成的伤害提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003405_SkillResume",
+              "raw": "<color=Highlight>强化重击</color>造成的伤害提升。",
+              "text": "强化重击造成的伤害提升。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003405_SkillDescribe",
+              "raw": "<color=Highlight>重击·四拍重奏</color>造成的伤害提升{0}。",
+              "text": "重击·四拍重奏造成的伤害提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

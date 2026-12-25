@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 285,
+      "title": "逃避着，寻找着",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 285
+      },
+      "metadata": {
+        "GroupId": 1412,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 285
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_285_NodeName",
+              "raw": "逃避着，寻找着",
+              "text": "逃避着，寻找着",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_285_AttributesDescription",
+              "raw": "<color=Highlight><te href=141203>「天赋？」</te></color>层数上限改为{0}层且西格莉卡施放<color=Highlight>共鸣回路·我即语义</color>后或切换至其他角色时不再结束该效果。\n西格莉卡处于非战斗状态时，每{1}秒会清除全部<color=Highlight><te href=141203>「天赋？」</te></color>层数。",
+              "text": "「天赋？」层数上限改为{0}层且西格莉卡施放共鸣回路·我即语义后或切换至其他角色时不再结束该效果。\n西格莉卡处于非战斗状态时，每{1}秒会清除全部「天赋？」层数。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 719005007,
+      "title": "“纪念荣誉奖章”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 719005007
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 719005007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_719005007_Name",
+              "raw": "“纪念荣誉奖章”",
+              "text": "“纪念荣誉奖章”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_719005007_AttributesDescription",
+              "raw": "在获得“瓶安”杯射击比赛第一名后获赠的奖章。",
+              "text": "在获得“瓶安”杯射击比赛第一名后获赠的奖章。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_719005007_BgDescription",
+              "raw": "它长得像自治警官的身份徽章，功能也像自治警官的身份徽章。从今往后，维护水牛岩的治安也有你的一份了。",
+              "text": "它长得像自治警官的身份徽章，功能也像自治警官的身份徽章。从今往后，维护水牛岩的治安也有你的一份了。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

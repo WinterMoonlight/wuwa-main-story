@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80200003,
+      "title": "被遗忘的钥匙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80200003
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80200003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80200003_Name",
+              "raw": "被遗忘的钥匙",
+              "text": "被遗忘的钥匙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80200003_AttributesDescription",
+              "raw": "一把莫名其妙出现的钥匙，能够解锁深渊的下层区域。",
+              "text": "一把莫名其妙出现的钥匙，能够解锁深渊的下层区域。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80200003_BgDescription",
+              "raw": "“……你们……你们还没有准备好！”\n——布霸王",
+              "text": "“……你们……你们还没有准备好！”\n——布霸王",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80200003_ObtainedShowDescription",
+              "raw": "一把钥匙状态的东西",
+              "text": "一把钥匙状态的东西",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

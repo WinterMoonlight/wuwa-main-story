@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050002,
+      "title": "活跃黑石样本",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050002
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050002_Name",
+              "raw": "活跃黑石样本",
+              "text": "活跃黑石样本",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050002_AttributesDescription",
+              "raw": "从无音区采集的活性黑石样本。",
+              "text": "从无音区采集的活性黑石样本。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050002_BgDescription",
+              "raw": "黑石既是新的能源，也是危险矿物。从无音区采集的活性黑石样本请妥善保管，避免造成次生灾害或影响其他人的身体健康。",
+              "text": "黑石既是新的能源，也是危险矿物。从无音区采集的活性黑石样本请妥善保管，避免造成次生灾害或影响其他人的身体健康。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050002_ObtainedShowDescription",
+              "raw": "从无音区采集的活性黑石样本。",
+              "text": "从无音区采集的活性黑石样本。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

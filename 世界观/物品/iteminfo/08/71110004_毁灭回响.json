@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71110004,
+      "title": "毁灭回响",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71110004
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71110004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71110004_Name",
+              "raw": "毁灭回响",
+              "text": "毁灭回响",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71110004_AttributesDescription",
+              "raw": "<color=#c19f51>【时间增加】</color>对范围内的目标造成伤害，每命中1个目标，剩余时间增加2秒，冷却2秒。\n可使用次数：3",
+              "text": "【时间增加】对范围内的目标造成伤害，每命中1个目标，剩余时间增加2秒，冷却2秒。\n可使用次数：3",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71110004_BgDescription",
+              "raw": "在发明枪械后，战争与毁灭的印象就已被重塑。",
+              "text": "在发明枪械后，战争与毁灭的印象就已被重塑。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 74
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_74_Name",
+              "raw": "沉淀物",
+              "text": "沉淀物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

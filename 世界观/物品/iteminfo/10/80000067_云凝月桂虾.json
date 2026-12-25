@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000067,
+      "title": "云凝月桂虾",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000067
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000067
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000067_Name",
+              "raw": "云凝月桂虾",
+              "text": "云凝月桂虾",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000067_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者25%攻击，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%攻击，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000067_BgDescription",
+              "raw": "过去黎那汐塔常见的家庭菜肴，随着人们对美味虾肉的追捧，原材料快速减少导致这道菜渐渐退出世人视野。如今，只有少数人会去与修会关系密切的商人手中购买高价虾肉，复刻这道复古美食。",
+              "text": "过去黎那汐塔常见的家庭菜肴，随着人们对美味虾肉的追捧，原材料快速减少导致这道菜渐渐退出世人视野。如今，只有少数人会去与修会关系密切的商人手中购买高价虾肉，复刻这道复古美食。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000067_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者25%攻击，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%攻击，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

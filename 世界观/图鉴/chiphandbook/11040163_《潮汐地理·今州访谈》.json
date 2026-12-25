@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040163,
+      "title": "《潮汐地理·今州访谈》",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040163
+      },
+      "metadata": {
+        "Type": 5074
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040163
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040163
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040163_Title",
+              "raw": "《潮汐地理·今州访谈》",
+              "text": "《潮汐地理·今州访谈》",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040163_Text",
+              "raw": "特派员：你好，我们是先行公约的特派员，可以采访你吗？\n特派员：你觉得这里为什么叫虎口呢？\n矿工大叔：嗐，虎口虎口，养家糊口嘛，顾名思义。\n小朋友：明明是这里的大坑像老虎的尖牙利嘴！\n外邦游客：可能和今州的太平乐有点关系吧？啊？太平乐是舞狮啊？（周围人的笑声）",
+              "text": "特派员：你好，我们是先行公约的特派员，可以采访你吗？\n特派员：你觉得这里为什么叫虎口呢？\n矿工大叔：嗐，虎口虎口，养家糊口嘛，顾名思义。\n小朋友：明明是这里的大坑像老虎的尖牙利嘴！\n外邦游客：可能和今州的太平乐有点关系吧？啊？太平乐是舞狮啊？（周围人的笑声）",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5074
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040163_Title",
+              "raw": "《潮汐地理·今州访谈》",
+              "text": "《潮汐地理·今州访谈》",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

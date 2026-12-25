@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130053,
+      "title": "向着多彩明天",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130053
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130053
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_45",
+              "raw": "向着多彩明天",
+              "text": "向着多彩明天",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_45",
+              "raw": "手中的色彩，吹拂于耳边的风，以及眼中的未来——她的摩托掠过明亮的尾迹，驶向崭新的地平线。",
+              "text": "手中的色彩，吹拂于耳边的风，以及眼中的未来——她的摩托掠过明亮的尾迹，驶向崭新的地平线。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_45",
+              "raw": "激活琳奈的全部共鸣链",
+              "text": "激活琳奈的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_45",
+              "raw": "激活琳奈的全部共鸣链",
+              "text": "激活琳奈的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

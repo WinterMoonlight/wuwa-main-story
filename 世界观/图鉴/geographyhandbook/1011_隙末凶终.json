@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1011,
+      "title": "隙末凶终",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1011
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1011
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1011_Name",
+              "raw": "隙末凶终",
+              "text": "隙末凶终",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1011_Descrtption",
+              "raw": "「同伴化敌，哪怕梦中也生出利齿相向。」",
+              "text": "「同伴化敌，哪怕梦中也生出利齿相向。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

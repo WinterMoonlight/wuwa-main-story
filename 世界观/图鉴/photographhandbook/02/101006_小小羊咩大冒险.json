@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 101006,
+      "title": "小小羊咩大冒险",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 101006
+      },
+      "metadata": {
+        "Type": 10300
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 101006
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_101006_Name",
+              "raw": "小小羊咩大冒险",
+              "text": "小小羊咩大冒险",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_101006_Descrtption",
+              "raw": "安可",
+              "text": "安可",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10300
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10013_TypeDescription",
+              "raw": "黑海岸",
+              "text": "黑海岸",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21040074,
+      "title": "金掌",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21040074
+      },
+      "metadata": {
+        "ItemId": 21040074,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21040074
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21040074_WeaponName",
+              "raw": "金掌",
+              "text": "金掌",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21040074_BgDescription",
+              "raw": "此臂铠是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "text": "此臂铠是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21040074_AttributesDescription",
+              "raw": "此臂铠是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "text": "此臂铠是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21040074_ObtainedShowDescription",
+              "raw": "此臂铠是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "text": "此臂铠是瑝珑一州令尹就任仪式上使用的典礼武器，黄金银杏叶花纹代表了瑝珑应如银杏一般，虽孑遗世上，却依旧繁荣长存。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21040074_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21040074_Desc",
+              "raw": "施放共鸣技能时，自身共鸣解放伤害加成提升{0}，效果持续{1}秒。",
+              "text": "施放共鸣技能时，自身共鸣解放伤害加成提升{0}，效果持续{1}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 322
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040074_Name",
+              "raw": "破壁攻坚",
+              "text": "破壁攻坚",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "18%",
+            "15"
+          ],
+          "rendered": "施放共鸣技能时，自身共鸣解放伤害加成提升18%，效果持续15秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 323
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040074_Name",
+              "raw": "破壁攻坚",
+              "text": "破壁攻坚",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "27%",
+            "15"
+          ],
+          "rendered": "施放共鸣技能时，自身共鸣解放伤害加成提升27%，效果持续15秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 324
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040074_Name",
+              "raw": "破壁攻坚",
+              "text": "破壁攻坚",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "36%",
+            "15"
+          ],
+          "rendered": "施放共鸣技能时，自身共鸣解放伤害加成提升36%，效果持续15秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 325
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040074_Name",
+              "raw": "破壁攻坚",
+              "text": "破壁攻坚",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "45%",
+            "15"
+          ],
+          "rendered": "施放共鸣技能时，自身共鸣解放伤害加成提升45%，效果持续15秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 326
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040074_Name",
+              "raw": "破壁攻坚",
+              "text": "破壁攻坚",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "54%",
+            "15"
+          ],
+          "rendered": "施放共鸣技能时，自身共鸣解放伤害加成提升54%，效果持续15秒。"
+        }
+      ]
+    }
+  ]
+}

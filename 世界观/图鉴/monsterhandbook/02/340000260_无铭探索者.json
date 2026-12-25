@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 340000260,
+      "title": "无铭探索者",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 340000260
+      },
+      "metadata": {
+        "MonsterId": 6000192,
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 340000260
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 340000260
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000260_Name",
+              "raw": "无铭探索者",
+              "text": "无铭探索者",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_340000260_UndiscoveredDes",
+              "raw": "封存于冻土之下的旧日残骸，自我封闭的囚徒。",
+              "text": "封存于冻土之下的旧日残骸，自我封闭的囚徒。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_340000260_DiscoveredDes",
+              "raw": "该敌人<color=Wind>气动伤害</color><color=HighlightB>抗性提高</color>。\n无铭探索者的受到【集谐·干涉】效果的层数上限增加2层。\n当无铭探索者处于集谐·偏移的状态时被谐度破坏命中，将被额外附加1层【集谐·干涉】。\n每层【集谐·干涉】将使无铭探索者受到的最终伤害额外提升4%。\n空间站如流星般坠落，连同那个时代的梦想一同深埋大地。\n探索者也是怀抱着那梦想中的一员，曾将脚步踏至天外，于星海漫步。如今却已被虚质浸染，栖身黑暗。\n在最后的力量与理智流逝前，他颤抖着手，将舱体永远封锁。",
+              "text": "该敌人气动伤害抗性提高。\n无铭探索者的受到【集谐·干涉】效果的层数上限增加2层。\n当无铭探索者处于集谐·偏移的状态时被谐度破坏命中，将被额外附加1层【集谐·干涉】。\n每层【集谐·干涉】将使无铭探索者受到的最终伤害额外提升4%。\n空间站如流星般坠落，连同那个时代的梦想一同深埋大地。\n探索者也是怀抱着那梦想中的一员，曾将脚步踏至天外，于星海漫步。如今却已被虚质浸染，栖身黑暗。\n在最后的力量与理智流逝前，他颤抖着手，将舱体永远封锁。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

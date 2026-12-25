@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005006,
+      "title": "剪辑",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005006
+      },
+      "metadata": {
+        "SkillGroupId": 1109
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005006
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005006_SkillName",
+              "raw": "剪辑",
+              "text": "剪辑",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005006_SkillDescribe",
+              "raw": "<size=40><color=Title>剪辑</color></size>\n攻击目标，造成<color=Ice>冷凝伤害</color>，为目标附加{0}层<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n\n<size=40><color=Title>剪辑·硬切</color></size>\n<color=Highlight><te href=110905>追忆状态</te></color>持续期间，<color=Highlight>变奏技能</color>替换为<color=Highlight>剪辑·硬切</color>。\n攻击目标，造成<color=Ice>冷凝伤害</color>，为目标附加{0}层<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻·溯念留形第3段</color>。",
+              "text": "剪辑\n攻击目标，造成冷凝伤害，为目标附加{0}层【霜渐效应】。\n\n剪辑·硬切\n追忆状态持续期间，变奏技能替换为剪辑·硬切。\n攻击目标，造成冷凝伤害，为目标附加{0}层【霜渐效应】。\n施放该技能后在一定时间内短按普攻将会施放普攻·溯念留形第3段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005006_SkillResume",
+              "raw": "攻击目标，造成<color=Ice>冷凝伤害</color>，为目标附加<color=Highlight>【霜渐效应】</color>。",
+              "text": "攻击目标，造成冷凝伤害，为目标附加【霜渐效应】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005006_SkillDescribe",
+              "raw": "<size=40><color=Title>剪辑</color></size>\n攻击目标，造成<color=Ice>冷凝伤害</color>，为目标附加{0}层<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n\n<size=40><color=Title>剪辑·硬切</color></size>\n<color=Highlight><te href=110905>追忆状态</te></color>持续期间，<color=Highlight>变奏技能</color>替换为<color=Highlight>剪辑·硬切</color>。\n攻击目标，造成<color=Ice>冷凝伤害</color>，为目标附加{0}层<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻·溯念留形第3段</color>。",
+              "text": "剪辑\n攻击目标，造成冷凝伤害，为目标附加{0}层【霜渐效应】。\n\n剪辑·硬切\n追忆状态持续期间，变奏技能替换为剪辑·硬切。\n攻击目标，造成冷凝伤害，为目标附加{0}层【霜渐效应】。\n施放该技能后在一定时间内短按普攻将会施放普攻·溯念留形第3段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

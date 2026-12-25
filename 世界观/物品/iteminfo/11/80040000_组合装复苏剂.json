@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80040000,
+      "title": "组合装复苏剂",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80040000
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80040000
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80040000_Name",
+              "raw": "组合装复苏剂",
+              "text": "组合装复苏剂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80040000_AttributesDescription",
+              "raw": "使用该物品后可使编队内的所有共鸣者即时恢复意识，且每60分钟只能使用一次（多人游戏中只对自己的角色生效）。",
+              "text": "使用该物品后可使编队内的所有共鸣者即时恢复意识，且每60分钟只能使用一次（多人游戏中只对自己的角色生效）。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80040000_BgDescription",
+              "raw": "组合装复苏剂\n【制剂效果】一定程度上稳定共鸣者状态，辅助恢复意识。\n【注意事项】该类制剂服用间隔期较长，短期内不建议过量使用。\n【禁忌】禁止与同类制剂或频率稳定类制剂混合使用。",
+              "text": "组合装复苏剂\n【制剂效果】一定程度上稳定共鸣者状态，辅助恢复意识。\n【注意事项】该类制剂服用间隔期较长，短期内不建议过量使用。\n【禁忌】禁止与同类制剂或频率稳定类制剂混合使用。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80040000_ObtainedShowDescription",
+              "raw": "使用该物品后可使编队内的所有共鸣者即时恢复意识，且每60分钟只能使用一次（多人游戏中只对自己的角色生效）。",
+              "text": "使用该物品后可使编队内的所有共鸣者即时恢复意识，且每60分钟只能使用一次（多人游戏中只对自己的角色生效）。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050072,
+      "title": "骅风的载具钥匙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050072
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050072
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050072_Name",
+              "raw": "骅风的载具钥匙",
+              "text": "骅风的载具钥匙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050072_AttributesDescription",
+              "raw": "在坠剑湖的封装箱里发现的载具钥匙。",
+              "text": "在坠剑湖的封装箱里发现的载具钥匙。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050072_BgDescription",
+              "raw": "在坠剑湖的封装箱里发现的载具钥匙。\n\n骅风第一辆载具的钥匙，刻着车手一号的字样，既是他当年的梦想，也是他如今的成就。虽然那辆载具已经不在，但他希望这把钥匙上的文字能激励你在赛道上飞驰。",
+              "text": "在坠剑湖的封装箱里发现的载具钥匙。\n\n骅风第一辆载具的钥匙，刻着车手一号的字样，既是他当年的梦想，也是他如今的成就。虽然那辆载具已经不在，但他希望这把钥匙上的文字能激励你在赛道上飞驰。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050072_ObtainedShowDescription",
+              "raw": "在坠剑湖的封装箱里发现的载具钥匙。",
+              "text": "在坠剑湖的封装箱里发现的载具钥匙。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

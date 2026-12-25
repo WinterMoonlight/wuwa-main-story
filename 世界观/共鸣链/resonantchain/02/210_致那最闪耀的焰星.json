@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 210,
+      "title": "致那最闪耀的焰星",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 210
+      },
+      "metadata": {
+        "GroupId": 1207,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 210
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_210_NodeName",
+              "raw": "致那最闪耀的焰星",
+              "text": "致那最闪耀的焰星",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_210_AttributesDescription",
+              "raw": "·共鸣回路<color=Highlight>狼舞的决意·极</color>、共鸣解放<color=Highlight>荣光欢酣于火</color>、变奏技能<color=Highlight>你无法逃离！</color>攻击造成伤害时忽视目标{0}防御。\n·施放共鸣技能<color=Highlight>凶噬</color>命中目标时，回复{1}点【<te href=850174>狼焰</te>】，每{2}秒可触发一次。\n·共鸣回路<color=Highlight>狼舞的决意</color>替换为<color=Highlight>狼舞的决意·极</color>，施放<color=Highlight>狼舞的决意·极</color>不需要处于<color=Highlight><te href=850177>赛点沸腾</te></color>状态。\n·施放变奏技能<color=Highlight>你无法逃离！</color>不再结束<color=Highlight><te href=850176>追猎</te></color>和<color=Highlight><te href=850178>荣光</te></color>效果。",
+              "text": "·共鸣回路狼舞的决意·极、共鸣解放荣光欢酣于火、变奏技能你无法逃离！攻击造成伤害时忽视目标{0}防御。\n·施放共鸣技能凶噬命中目标时，回复{1}点【狼焰】，每{2}秒可触发一次。\n·共鸣回路狼舞的决意替换为狼舞的决意·极，施放狼舞的决意·极不需要处于赛点沸腾状态。\n·施放变奏技能你无法逃离！不再结束追猎和荣光效果。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

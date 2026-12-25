@@ -1,0 +1,184 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21050044,
+      "title": "今州守望",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21050044
+      },
+      "metadata": {
+        "ItemId": 21050044,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21050044
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21050044_WeaponName",
+              "raw": "今州守望",
+              "text": "今州守望",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21050044_BgDescription",
+              "raw": "为纪念夜归战士对今州的守护而打造的音感仪。有诗赞曰：“湖城北望荒石岭，氤氲暗雨遮朔关。”",
+              "text": "为纪念夜归战士对今州的守护而打造的音感仪。有诗赞曰：“湖城北望荒石岭，氤氲暗雨遮朔关。”",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21050044_AttributesDescription",
+              "raw": "为纪念夜归战士对今州的守护而打造的音感仪。有诗赞曰：“湖城北望荒石岭，氤氲暗雨遮朔关。”",
+              "text": "为纪念夜归战士对今州的守护而打造的音感仪。有诗赞曰：“湖城北望荒石岭，氤氲暗雨遮朔关。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21050044_ObtainedShowDescription",
+              "raw": "为纪念夜归战士对今州的守护而打造的音感仪。有诗赞曰：“湖城北望荒石岭，氤氲暗雨遮朔关。”",
+              "text": "为纪念夜归战士对今州的守护而打造的音感仪。有诗赞曰：“湖城北望荒石岭，氤氲暗雨遮朔关。”",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21050044_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21050044_Desc",
+              "raw": "施放变奏技能时，自身攻击提升{0}，生命提升{1}，持续{2}秒。",
+              "text": "施放变奏技能时，自身攻击提升{0}，生命提升{1}，持续{2}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 189
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_173_Name",
+              "raw": "忠诚卫士",
+              "text": "忠诚卫士",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "8%",
+            "10%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升8%，生命提升10%，持续15秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 190
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_174_Name",
+              "raw": "忠诚卫士",
+              "text": "忠诚卫士",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "10%",
+            "12.5%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升10%，生命提升12.5%，持续15秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 191
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_175_Name",
+              "raw": "忠诚卫士",
+              "text": "忠诚卫士",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "12%",
+            "15%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升12%，生命提升15%，持续15秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 192
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_176_Name",
+              "raw": "忠诚卫士",
+              "text": "忠诚卫士",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "14%",
+            "17.5%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升14%，生命提升17.5%，持续15秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 193
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_177_Name",
+              "raw": "忠诚卫士",
+              "text": "忠诚卫士",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "16%",
+            "20%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升16%，生命提升20%，持续15秒。"
+        }
+      ]
+    }
+  ]
+}

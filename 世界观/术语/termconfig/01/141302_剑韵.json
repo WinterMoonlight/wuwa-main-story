@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 141302,
+      "title": "剑韵",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 141302
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 141302
+          },
+          "fields": {
+            "名称": {
+              "key": "Term141302_Title",
+              "raw": "剑韵",
+              "text": "剑韵",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term141302_Desc",
+              "raw": "上限{0}点。\n<color=Highlight>执剑式</color>造成伤害时，获得<color=Highlight>【剑韵】</color>。\n处于<color=Highlight>昙体仙身</color>状态时，无法获得<color=Highlight>【剑韵】</color>。",
+              "text": "上限{0}点。\n执剑式造成伤害时，获得【剑韵】。\n处于昙体仙身状态时，无法获得【剑韵】。",
+              "status": "ok"
+            }
+          },
+          "term": "剑韵",
+          "arguments": [
+            "100"
+          ],
+          "rendered": "上限100点。\n执剑式造成伤害时，获得【剑韵】。\n处于昙体仙身状态时，无法获得【剑韵】。"
+        }
+      ]
+    }
+  ]
+}

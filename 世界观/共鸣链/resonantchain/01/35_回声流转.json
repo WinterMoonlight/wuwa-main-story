@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 35,
+      "title": "回声流转",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 35
+      },
+      "metadata": {
+        "GroupId": 1,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 35
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_35_NodeName",
+              "raw": "回声流转",
+              "text": "回声流转",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_35_AttributesDescription",
+              "raw": "共鸣解放伤害加成提升{0}。",
+              "text": "共鸣解放伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

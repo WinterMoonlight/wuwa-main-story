@@ -1,0 +1,1430 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "roles",
+      "kind": "角色档案",
+      "id": 1604,
+      "title": "漂泊者·湮灭",
+      "source": {
+        "file": "db_favor.db",
+        "table": "favorroleinfo",
+        "id": 1604
+      },
+      "metadata": {
+        "RoleId": 1604
+      },
+      "sections": [
+        {
+          "label": "角色",
+          "source": {
+            "file": "db_role.db",
+            "table": "roleinfo",
+            "id": 1604
+          },
+          "fields": {
+            "名称": {
+              "key": "RoleInfo_1604_Name",
+              "raw": "漂泊者·湮灭",
+              "text": "漂泊者·湮灭",
+              "status": "ok"
+            },
+            "角色简介": {
+              "key": "FavorRoleInfo_1502_Info",
+              "raw": "身世不明的共鸣者，拥有吸收一切声音的力量。\n为了寻回记忆而踏上旅途。",
+              "text": "身世不明的共鸣者，拥有吸收一切声音的力量。\n为了寻回记忆而踏上旅途。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "共鸣者档案",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorroleinfo",
+            "id": 1604
+          },
+          "fields": {
+            "生日": {
+              "key": "FavorRoleInfo_1502_Birthday",
+              "raw": "未知",
+              "text": "未知",
+              "status": "ok"
+            },
+            "性别": {
+              "key": "FavorRoleInfo_1502_Sex",
+              "raw": "女",
+              "text": "女",
+              "status": "ok"
+            },
+            "国家或地区": {
+              "key": "FavorRoleInfo_1502_Country",
+              "raw": "未知",
+              "text": "未知",
+              "status": "ok"
+            },
+            "所属": {
+              "key": "FavorRoleInfo_1502_Influence",
+              "raw": "未知",
+              "text": "未知",
+              "status": "ok"
+            },
+            "简介": {
+              "key": "FavorRoleInfo_1502_Info",
+              "raw": "身世不明的共鸣者，拥有吸收一切声音的力量。\n为了寻回记忆而踏上旅途。",
+              "text": "身世不明的共鸣者，拥有吸收一切声音的力量。\n为了寻回记忆而踏上旅途。",
+              "status": "ok"
+            },
+            "共鸣能力": {
+              "key": "FavorRoleInfo_1502_TalentName",
+              "raw": "未知",
+              "text": "未知",
+              "status": "ok"
+            },
+            "共鸣能力鉴定报告": {
+              "key": "FavorRoleInfo_1502_TalentDoc",
+              "raw": "未知",
+              "text": "未知",
+              "status": "ok"
+            },
+            "超频诊断报告": {
+              "key": "FavorRoleInfo_1502_TalentCertification",
+              "raw": "未知",
+              "text": "未知",
+              "status": "ok"
+            },
+            "中文配音": {
+              "key": "FavorRoleInfo_1502_CN",
+              "raw": "张若瑜",
+              "text": "张若瑜",
+              "status": "ok"
+            },
+            "日文配音": {
+              "key": "FavorRoleInfo_1502_JP",
+              "raw": "田中美海",
+              "text": "田中美海",
+              "status": "ok"
+            },
+            "韩文配音": {
+              "key": "FavorRoleInfo_1502_KO",
+              "raw": "Song Ha Rim",
+              "text": "Song Ha Rim",
+              "status": "ok"
+            },
+            "英文配音": {
+              "key": "FavorRoleInfo_1502_EN",
+              "raw": "Jane Jackson",
+              "text": "Jane Jackson",
+              "status": "ok"
+            }
+          },
+          "role_id": 1604
+        },
+        {
+          "label": "个性语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160401
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150201_Title",
+              "raw": "闲趣·一",
+              "text": "闲趣·一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150201_Content",
+              "raw": "（语气词）",
+              "text": "（语气词）",
+              "status": "ok"
+            }
+          },
+          "type": 1,
+          "sort": 1
+        },
+        {
+          "label": "个性语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160402
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150202_Title",
+              "raw": "闲趣·二",
+              "text": "闲趣·二",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150202_Content",
+              "raw": "它是我与这世界的连结，见证我所经历的一切。",
+              "text": "它是我与这世界的连结，见证我所经历的一切。",
+              "status": "ok"
+            }
+          },
+          "type": 1,
+          "sort": 2
+        },
+        {
+          "label": "个性语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160403
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150203_Title",
+              "raw": "闲趣·三",
+              "text": "闲趣·三",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150203_Content",
+              "raw": "（语气词）",
+              "text": "（语气词）",
+              "status": "ok"
+            }
+          },
+          "type": 1,
+          "sort": 3
+        },
+        {
+          "label": "个性语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160404
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150204_Title",
+              "raw": "入队·一",
+              "text": "入队·一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150204_Content",
+              "raw": "路途还很遥远，继续前进吧。",
+              "text": "路途还很遥远，继续前进吧。",
+              "status": "ok"
+            }
+          },
+          "type": 1,
+          "sort": 4
+        },
+        {
+          "label": "个性语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160405
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150205_Title",
+              "raw": "入队·二",
+              "text": "入队·二",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150205_Content",
+              "raw": "新的发现吗？",
+              "text": "新的发现吗？",
+              "status": "ok"
+            }
+          },
+          "type": 1,
+          "sort": 5
+        },
+        {
+          "label": "个性语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160406
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150206_Title",
+              "raw": "入队·三",
+              "text": "入队·三",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150206_Content",
+              "raw": "我想留在大家身边……从过去，一同迈向明天。",
+              "text": "我想留在大家身边……从过去，一同迈向明天。",
+              "status": "ok"
+            }
+          },
+          "type": 1,
+          "sort": 6
+        },
+        {
+          "label": "个性语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160407
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150207_Title",
+              "raw": "突破·一",
+              "text": "突破·一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150207_Content",
+              "raw": "世界……似乎变得更加清晰。",
+              "text": "世界……似乎变得更加清晰。",
+              "status": "ok"
+            }
+          },
+          "type": 1,
+          "sort": 7
+        },
+        {
+          "label": "个性语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160408
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150208_Title",
+              "raw": "突破·二",
+              "text": "突破·二",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150208_Content",
+              "raw": "这股力量虽有些不可思议，却让我感到十分的安心。",
+              "text": "这股力量虽有些不可思议，却让我感到十分的安心。",
+              "status": "ok"
+            }
+          },
+          "type": 1,
+          "sort": 8
+        },
+        {
+          "label": "个性语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160409
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150209_Title",
+              "raw": "突破·三",
+              "text": "突破·三",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150209_Content",
+              "raw": "我还需要更多的时间去了解、熟悉这陌生的世界。",
+              "text": "我还需要更多的时间去了解、熟悉这陌生的世界。",
+              "status": "ok"
+            }
+          },
+          "type": 1,
+          "sort": 9
+        },
+        {
+          "label": "个性语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160410
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150210_Title",
+              "raw": "突破·四",
+              "text": "突破·四",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150210_Content",
+              "raw": "又是新的旅途吗？新的声音，新的故事，还有……碎片般的记忆。",
+              "text": "又是新的旅途吗？新的声音，新的故事，还有……碎片般的记忆。",
+              "status": "ok"
+            }
+          },
+          "type": 1,
+          "sort": 10
+        },
+        {
+          "label": "个性语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160411
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150211_Title",
+              "raw": "突破·五",
+              "text": "突破·五",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150211_Content",
+              "raw": "陆止于此，海始于斯，我们的旅途还远未结束。",
+              "text": "陆止于此，海始于斯，我们的旅途还远未结束。",
+              "status": "ok"
+            }
+          },
+          "type": 1,
+          "sort": 11
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160412
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150212_Title",
+              "raw": "重击·一",
+              "text": "重击·一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150212_Content",
+              "raw": "揭开帷幕。",
+              "text": "揭开帷幕。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 12
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160413
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150213_Title",
+              "raw": "重击·二",
+              "text": "重击·二",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150213_Content",
+              "raw": "就此消失！",
+              "text": "就此消失！",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 13
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160414
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150214_Title",
+              "raw": "共鸣技能·一",
+              "text": "共鸣技能·一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150214_Content",
+              "raw": "破！",
+              "text": "破！",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 14
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160415
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150215_Title",
+              "raw": "共鸣技能·二",
+              "text": "共鸣技能·二",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150215_Content",
+              "raw": "消散吧。",
+              "text": "消散吧。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 15
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160416
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150216_Title",
+              "raw": "共鸣技能·三",
+              "text": "共鸣技能·三",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150216_Content",
+              "raw": "声形回束。",
+              "text": "声形回束。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 16
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160417
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150217_Title",
+              "raw": "共鸣技能·四",
+              "text": "共鸣技能·四",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150217_Content",
+              "raw": "破绽百出。",
+              "text": "破绽百出。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 17
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160418
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150218_Title",
+              "raw": "共鸣技能·五",
+              "text": "共鸣技能·五",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150218_Content",
+              "raw": "不要犹豫。",
+              "text": "不要犹豫。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 18
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160419
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150219_Title",
+              "raw": "共鸣技能·六",
+              "text": "共鸣技能·六",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150219_Content",
+              "raw": "和光尘影。",
+              "text": "和光尘影。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 19
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160420
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150220_Title",
+              "raw": "共鸣技能·七",
+              "text": "共鸣技能·七",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150220_Content",
+              "raw": "随影而来。",
+              "text": "随影而来。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 20
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160421
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150221_Title",
+              "raw": "共鸣技能·八",
+              "text": "共鸣技能·八",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150221_Content",
+              "raw": "胜负已定。",
+              "text": "胜负已定。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 21
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160422
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150222_Title",
+              "raw": "共鸣技能·九",
+              "text": "共鸣技能·九",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150222_Content",
+              "raw": "不再犹豫！",
+              "text": "不再犹豫！",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 22
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160423
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150223_Title",
+              "raw": "共鸣技能·十",
+              "text": "共鸣技能·十",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150223_Content",
+              "raw": "无所遁形。",
+              "text": "无所遁形。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 23
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160424
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150224_Title",
+              "raw": "共鸣技能·十一",
+              "text": "共鸣技能·十一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150224_Content",
+              "raw": "从未破灭。",
+              "text": "从未破灭。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 24
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160425
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150225_Title",
+              "raw": "共鸣技能·十二",
+              "text": "共鸣技能·十二",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150225_Content",
+              "raw": "随影而去。",
+              "text": "随影而去。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 25
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160426
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150226_Title",
+              "raw": "共鸣解放·一",
+              "text": "共鸣解放·一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150226_Content",
+              "raw": "回声，于此共鸣。",
+              "text": "回声，于此共鸣。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 26
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160427
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150227_Title",
+              "raw": "共鸣解放·二",
+              "text": "共鸣解放·二",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150227_Content",
+              "raw": "弥光之际。",
+              "text": "弥光之际。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 27
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160428
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150228_Title",
+              "raw": "共鸣解放·三",
+              "text": "共鸣解放·三",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150228_Content",
+              "raw": "已至终时。",
+              "text": "已至终时。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 28
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160429
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150229_Title",
+              "raw": "共鸣解放·四",
+              "text": "共鸣解放·四",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150229_Content",
+              "raw": "化羽，湮灭万律。",
+              "text": "化羽，湮灭万律。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 29
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160430
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150230_Title",
+              "raw": "共鸣解放·五",
+              "text": "共鸣解放·五",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150230_Content",
+              "raw": "为我所用。",
+              "text": "为我所用。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 30
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160431
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150231_Title",
+              "raw": "共鸣解放·六",
+              "text": "共鸣解放·六",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150231_Content",
+              "raw": "熄灭，残响之音。",
+              "text": "熄灭，残响之音。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 31
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160432
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150232_Title",
+              "raw": "受击·一",
+              "text": "受击·一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150232_Content",
+              "raw": "（语气词）",
+              "text": "（语气词）",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 32
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160433
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150233_Title",
+              "raw": "受击·二",
+              "text": "受击·二",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150233_Content",
+              "raw": "唔……找准时机。",
+              "text": "唔……找准时机。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 33
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160434
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150234_Title",
+              "raw": "受击·三",
+              "text": "受击·三",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150234_Content",
+              "raw": "再来一次。",
+              "text": "再来一次。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 34
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160435
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150235_Title",
+              "raw": "重伤·一",
+              "text": "重伤·一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150235_Content",
+              "raw": "呼……",
+              "text": "呼……",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 35
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160436
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150236_Title",
+              "raw": "重伤·二",
+              "text": "重伤·二",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150236_Content",
+              "raw": "保持冷静。",
+              "text": "保持冷静。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 36
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160437
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150237_Title",
+              "raw": "重伤·三",
+              "text": "重伤·三",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150237_Content",
+              "raw": "最后的机会……",
+              "text": "最后的机会……",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 37
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160438
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150238_Title",
+              "raw": "力竭·一",
+              "text": "力竭·一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150238_Content",
+              "raw": "还不能……结束",
+              "text": "还不能……结束",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 38
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160439
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150239_Title",
+              "raw": "力竭·二",
+              "text": "力竭·二",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150239_Content",
+              "raw": "到极限了吗……",
+              "text": "到极限了吗……",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 39
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160440
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150240_Title",
+              "raw": "力竭·三",
+              "text": "力竭·三",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150240_Content",
+              "raw": "声音在消逝……",
+              "text": "声音在消逝……",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 40
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160441
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150241_Title",
+              "raw": "声骸异能·召唤",
+              "text": "声骸异能·召唤",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150241_Content",
+              "raw": "希望这个有用。",
+              "text": "希望这个有用。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 41
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160442
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150242_Title",
+              "raw": "声骸异能·变身",
+              "text": "声骸异能·变身",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150242_Content",
+              "raw": "声形合一。",
+              "text": "声形合一。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 42
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160443
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150243_Title",
+              "raw": "变奏技能",
+              "text": "变奏技能",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150243_Content",
+              "raw": "速战速决。",
+              "text": "速战速决。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 43
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160444
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150244_Title",
+              "raw": "进战提醒",
+              "text": "进战提醒",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150244_Content",
+              "raw": "交给我吧。",
+              "text": "交给我吧。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 44
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160445
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150245_Title",
+              "raw": "滑翔",
+              "text": "滑翔",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150245_Content",
+              "raw": "跟随风的方向。",
+              "text": "跟随风的方向。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 45
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160446
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150246_Title",
+              "raw": "钩索",
+              "text": "钩索",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150246_Content",
+              "raw": "（语气词）",
+              "text": "（语气词）",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 46
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160447
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150247_Title",
+              "raw": "感知",
+              "text": "感知",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150247_Content",
+              "raw": "旅途中总是充满惊喜。",
+              "text": "旅途中总是充满惊喜。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 47
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160448
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150248_Title",
+              "raw": "冲刺",
+              "text": "冲刺",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150248_Content",
+              "raw": "（语气词）",
+              "text": "（语气词）",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 48
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160449
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150249_Title",
+              "raw": "纵跑",
+              "text": "纵跑",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150249_Content",
+              "raw": "（语气词）",
+              "text": "（语气词）",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 49
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160450
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150250_Title",
+              "raw": "获得补给·一",
+              "text": "获得补给·一",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150250_Content",
+              "raw": "意外的发现。",
+              "text": "意外的发现。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 50
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160451
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150251_Title",
+              "raw": "获得补给·二",
+              "text": "获得补给·二",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150251_Content",
+              "raw": "过去留存的证明。",
+              "text": "过去留存的证明。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 51
+        },
+        {
+          "label": "战斗语音",
+          "source": {
+            "file": "db_favor.db",
+            "table": "favorword",
+            "id": 160452
+          },
+          "fields": {
+            "标题": {
+              "key": "FavorWord_150252_Title",
+              "raw": "获得补给·三",
+              "text": "获得补给·三",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FavorWord_150252_Content",
+              "raw": "珍惜好旅途中每一份收获。",
+              "text": "珍惜好旅途中每一份收获。",
+              "status": "ok"
+            }
+          },
+          "type": 2,
+          "sort": 52
+        },
+        {
+          "label": "服饰背景",
+          "source": {
+            "file": "db_role.db",
+            "table": "roleskin",
+            "id": 81001604
+          },
+          "fields": {
+            "标题": {
+              "key": "RoleSkin_81001604_TitleName",
+              "raw": "远方旅人",
+              "text": "远方旅人",
+              "status": "ok"
+            },
+            "副标题": {
+              "key": "RoleSkin_81001604_SubDecName",
+              "raw": "漂泊者-初始服饰",
+              "text": "漂泊者-初始服饰",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "RoleSkin_81001604_BgDescription",
+              "raw": "漂泊者常见的装束。这是她的起点，也将陪伴她至终点。",
+              "text": "漂泊者常见的装束。这是她的起点，也将陪伴她至终点。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "服饰背景",
+          "source": {
+            "file": "db_role.db",
+            "table": "roleskin",
+            "id": 81011604
+          },
+          "fields": {
+            "标题": {
+              "key": "RoleSkin_81011604_TitleName",
+              "raw": "星火永明",
+              "text": "星火永明",
+              "status": "ok"
+            },
+            "副标题": {
+              "key": "RoleSkin_81011604_SubDecName",
+              "raw": "漂泊者-高级定制",
+              "text": "漂泊者-高级定制",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "RoleSkin_81011604_BgDescription",
+              "raw": "漂泊者过去在星炬学院的着装。黑白色的主题加以金色线条来点缀，将模糊的过去点缀成珍贵的回忆，将即赴的未来点缀得触手可及。",
+              "text": "漂泊者过去在星炬学院的着装。黑白色的主题加以金色线条来点缀，将模糊的过去点缀成珍贵的回忆，将即赴的未来点缀得触手可及。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

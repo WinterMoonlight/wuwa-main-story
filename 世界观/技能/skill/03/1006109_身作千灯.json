@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006109,
+      "title": "身作千灯",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006109
+      },
+      "metadata": {
+        "SkillGroupId": 1311
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006109
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006109_SkillName",
+              "raw": "身作千灯",
+              "text": "身作千灯",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006109_SkillDescribe",
+              "raw": "攻击目标，造成{0}的<color=Thunder>导电伤害</color>。\n心进入战斗状态或施放<color=Highlight>共鸣解放·万阙垂天</color>时，将获得<color=Highlight>照夜明</color>。心施放<color=Highlight>延奏技能</color>时，将消耗<color=Highlight>照夜明</color>并根据所处的<color=Highlight>共鸣模态</color>触发不同的效果：\n·处于<color=Highlight>共鸣模态·同奏</color>时，队伍中除心之外的角色获得<color=Highlight><te href=131110>同奏</te></color>时将获得<color=Highlight>灯同辉</color>。心施放<color=Highlight>延奏技能</color>后，拥有<color=Highlight>灯同辉</color>的角色全伤害加深{1}，持续{2}秒。\n·处于<color=Highlight>共鸣模态·电磁</color>时，队伍中除心之外的角色导电伤害加深{3}，持续{4}秒。\n心切换模态时，上述效果提前结束。",
+              "text": "攻击目标，造成{0}的导电伤害。\n心进入战斗状态或施放共鸣解放·万阙垂天时，将获得照夜明。心施放延奏技能时，将消耗照夜明并根据所处的共鸣模态触发不同的效果：\n·处于共鸣模态·同奏时，队伍中除心之外的角色获得同奏时将获得灯同辉。心施放延奏技能后，拥有灯同辉的角色全伤害加深{1}，持续{2}秒。\n·处于共鸣模态·电磁时，队伍中除心之外的角色导电伤害加深{3}，持续{4}秒。\n心切换模态时，上述效果提前结束。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006109_SkillResume",
+              "raw": "造成<color=Thunder>导电伤害</color>。\n施放<color=Highlight>终结共鸣解放</color>后，施放该技能将根据<color=Highlight>共鸣模态</color>触发不同效果：\n·处于<color=Highlight>共鸣模态·同奏</color>时，队伍中除心之外的获得<color=Highlight>同奏</color>的角色全伤害加深。\n·处于<color=Highlight>共鸣模态·电磁</color>时，队伍中除心之外的角色导电伤害加深。",
+              "text": "造成导电伤害。\n施放终结共鸣解放后，施放该技能将根据共鸣模态触发不同效果：\n·处于共鸣模态·同奏时，队伍中除心之外的获得同奏的角色全伤害加深。\n·处于共鸣模态·电磁时，队伍中除心之外的角色导电伤害加深。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006109_MultiSkillDescribe",
+              "raw": "攻击目标，造成{0}的<color=Thunder>导电伤害</color>。\n心进入战斗状态或施放<color=Highlight>共鸣解放·万阙垂天</color>时，将获得<color=Highlight>照夜明</color>。\n处于<color=Highlight>共鸣模态·电磁</color>时，心施放<color=Highlight>延奏技能</color>时，将消耗<color=Highlight>照夜明</color>并使附近队伍中除心之外的角色导电伤害加深{3}，持续{4}秒。\n心切换模态时，上述效果提前结束。",
+              "text": "攻击目标，造成{0}的导电伤害。\n心进入战斗状态或施放共鸣解放·万阙垂天时，将获得照夜明。\n处于共鸣模态·电磁时，心施放延奏技能时，将消耗照夜明并使附近队伍中除心之外的角色导电伤害加深{3}，持续{4}秒。\n心切换模态时，上述效果提前结束。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

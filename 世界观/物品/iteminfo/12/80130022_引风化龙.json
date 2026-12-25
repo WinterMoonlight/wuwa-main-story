@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130022,
+      "title": "引风化龙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130022
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130022
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_16",
+              "raw": "引风化龙",
+              "text": "引风化龙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_16",
+              "raw": "“那潮涌而来的敌人中突现一道青色天光，苍龙随风席卷而来，风平之后，夜归军的旗帜巍然屹立于高地之上……”",
+              "text": "“那潮涌而来的敌人中突现一道青色天光，苍龙随风席卷而来，风平之后，夜归军的旗帜巍然屹立于高地之上……”",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_16",
+              "raw": "激活忌炎的全部共鸣链",
+              "text": "激活忌炎的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_16",
+              "raw": "激活忌炎的全部共鸣链",
+              "text": "激活忌炎的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

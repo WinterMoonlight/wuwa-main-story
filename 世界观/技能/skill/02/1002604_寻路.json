@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002604,
+      "title": "寻路",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002604
+      },
+      "metadata": {
+        "SkillGroupId": 1504
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002604
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002604_SkillName",
+              "raw": "寻路",
+              "text": "寻路",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002604_SkillDescribe",
+              "raw": "<te href=850044>红灯模式</te>期间，灯灯导电伤害加成提升{0}。",
+              "text": "红灯模式期间，灯灯导电伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002604_SkillResume",
+              "raw": "红灯模式期间，灯灯导电伤害加成提升{0}。",
+              "text": "红灯模式期间，灯灯导电伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002604_SkillDescribe",
+              "raw": "<te href=850044>红灯模式</te>期间，灯灯导电伤害加成提升{0}。",
+              "text": "红灯模式期间，灯灯导电伤害加成提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

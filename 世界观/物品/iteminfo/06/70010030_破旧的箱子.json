@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010030,
+      "title": "破旧的箱子",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010030
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010030
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010030_Name",
+              "raw": "破旧的箱子",
+              "text": "破旧的箱子",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010030_AttributesDescription",
+              "raw": "猪婆帮老大穆枝交给漂泊者的箱子。",
+              "text": "猪婆帮老大穆枝交给漂泊者的箱子。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010030_BgDescription",
+              "raw": "穆枝神神秘秘地委托漂泊者运输的箱子，里面好像装着一些黑石武器，交付人不明……",
+              "text": "穆枝神神秘秘地委托漂泊者运输的箱子，里面好像装着一些黑石武器，交付人不明……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010030_ObtainedShowDescription",
+              "raw": "猪婆帮老大穆枝交给漂泊者的箱子。",
+              "text": "猪婆帮老大穆枝交给漂泊者的箱子。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

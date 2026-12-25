@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 37,
+      "title": "绝灭的兵刃",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 37
+      },
+      "metadata": {
+        "Type": 106
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 37
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_21_Name",
+              "raw": "绝灭的兵刃",
+              "text": "绝灭的兵刃",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_21_Descrtption",
+              "raw": "盘亘在今州之上的古老阴影，已磨砺好它的兵刃。",
+              "text": "盘亘在今州之上的古老阴影，已磨砺好它的兵刃。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 106
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_106_TypeDescription",
+              "raw": "瑝珑 第一章 千里卷戎旌",
+              "text": "瑝珑 第一章 千里卷戎旌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

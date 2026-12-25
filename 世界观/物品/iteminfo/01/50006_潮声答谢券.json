@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50006,
+      "title": "潮声答谢券",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50006
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50006_Name",
+              "raw": "潮声答谢券",
+              "text": "潮声答谢券",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50006_AttributesDescription",
+              "raw": "使用后可进行一次感恩定向唤取",
+              "text": "使用后可进行一次感恩定向唤取",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50006_BgDescription",
+              "raw": "通过运营邮件获取，可于「感恩定向唤取」中自选一位共鸣者，感谢您愿意继续与我们相伴前行。",
+              "text": "通过运营邮件获取，可于「感恩定向唤取」中自选一位共鸣者，感谢您愿意继续与我们相伴前行。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50006_ObtainedShowDescription",
+              "raw": "通过运营邮件获取，可于「感恩定向唤取」中自选一位共鸣者，感谢您愿意继续与我们相伴前行。",
+              "text": "通过运营邮件获取，可于「感恩定向唤取」中自选一位共鸣者，感谢您愿意继续与我们相伴前行。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 17
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_17_Name",
+              "raw": "唤取凭证",
+              "text": "唤取凭证",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

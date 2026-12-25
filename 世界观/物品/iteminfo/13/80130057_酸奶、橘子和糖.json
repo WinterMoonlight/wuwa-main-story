@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130057,
+      "title": "酸奶、橘子和糖",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130057
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130057
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_49",
+              "raw": "酸奶、橘子和糖",
+              "text": "酸奶、橘子和糖",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_49",
+              "raw": "在答案里倒一些酸奶，在符文中画上一些橘子，在未来撒一些糖霜。\n不关乎正确，不关乎错误，酸甜正好。",
+              "text": "在答案里倒一些酸奶，在符文中画上一些橘子，在未来撒一些糖霜。\n不关乎正确，不关乎错误，酸甜正好。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_49",
+              "raw": "激活西格莉卡的全部共鸣链",
+              "text": "激活西格莉卡的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_49",
+              "raw": "激活西格莉卡的全部共鸣链",
+              "text": "激活西格莉卡的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

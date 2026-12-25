@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 141308,
+      "title": "护体剑光",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 141308
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 141308
+          },
+          "fields": {
+            "名称": {
+              "key": "Term141308_Title",
+              "raw": "护体剑光",
+              "text": "护体剑光",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term141308_Desc",
+              "raw": "施放<color=Highlight>变奏技能·改韵易调</color>或<color=Highlight>重击·弦剑</color>时，获得{0}层<color=Highlight>护体剑光</color>。\n<color=Highlight>护体剑光</color>上限为{1}层，受到敌方怪物攻击造成的伤害时，可消耗{2}层<color=Highlight>护体剑光</color>，使自身免疫打断且受到伤害降低{3}，持续{4}秒。该效果每秒可触发1次。",
+              "text": "施放变奏技能·改韵易调或重击·弦剑时，获得{0}层护体剑光。\n护体剑光上限为{1}层，受到敌方怪物攻击造成的伤害时，可消耗{2}层护体剑光，使自身免疫打断且受到伤害降低{3}，持续{4}秒。该效果每秒可触发1次。",
+              "status": "ok"
+            }
+          },
+          "term": "护体剑光",
+          "arguments": [
+            "1",
+            "1",
+            "1",
+            "60%",
+            "1"
+          ],
+          "rendered": "施放变奏技能·改韵易调或重击·弦剑时，获得1层护体剑光。\n护体剑光上限为1层，受到敌方怪物攻击造成的伤害时，可消耗1层护体剑光，使自身免疫打断且受到伤害降低60%，持续1秒。该效果每秒可触发1次。"
+        }
+      ]
+    }
+  ]
+}

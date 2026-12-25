@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000502,
+      "title": "朔雪永冻",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000502
+      },
+      "metadata": {
+        "SkillGroupId": 1102
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000502
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000502_SkillName",
+              "raw": "朔雪永冻",
+              "text": "朔雪永冻",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000502_SkillDescribe",
+              "raw": "造成<color=Ice>冷凝伤害</color>，剑气会留下{0}道【<te href=850035>冰棱</te>】。",
+              "text": "造成冷凝伤害，剑气会留下{0}道【冰棱】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000502_SkillResume",
+              "raw": "造成<color=Ice>冷凝伤害</color>，剑气会留下{0}道【冰棱】。",
+              "text": "造成冷凝伤害，剑气会留下{0}道【冰棱】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000502_SkillDescribe",
+              "raw": "造成<color=Ice>冷凝伤害</color>，剑气会留下{0}道【<te href=850035>冰棱</te>】。",
+              "text": "造成冷凝伤害，剑气会留下{0}道【冰棱】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

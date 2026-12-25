@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1020,
+      "title": "悠远的绿意",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1020
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1020
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1020_Name",
+              "raw": "悠远的绿意",
+              "text": "悠远的绿意",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1020_Descrtption",
+              "raw": "「逾千百年后的第一次抽芽。」",
+              "text": "「逾千百年后的第一次抽芽。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

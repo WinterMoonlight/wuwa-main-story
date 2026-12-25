@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71250003,
+      "title": "她的誓言",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71250003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71250003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71250003_Name",
+              "raw": "她的誓言",
+              "text": "她的誓言",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71250003_AttributesDescription",
+              "raw": "记忆中的一瞬，属于七丘城中的露帕。",
+              "text": "记忆中的一瞬，属于七丘城中的露帕。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71250003_BgDescription",
+              "raw": "故事中的旅途尘埃落定，她的誓言坚定真诚。",
+              "text": "故事中的旅途尘埃落定，她的誓言坚定真诚。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 125000115
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_125000115_Title",
+              "raw": "她的誓言",
+              "text": "她的誓言",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_125000115_Text",
+              "raw": "露帕的脸孔双眼闪闪发亮，正热切地注视着你。\n“以长照不灭的太阳起誓。”是她对你的承诺，也是孤狼的赤诚和真心。这或许只是你漫长旅途中的又一次拯救，但对露帕而言，她终于得到了一些过去不曾得到的东西，也终于对一些焦躁的痛苦释然。这些你不得而知，她也不准备告诉你。这样就好，对你对她，这样就足够了。",
+              "text": "露帕的脸孔双眼闪闪发亮，正热切地注视着你。\n“以长照不灭的太阳起誓。”是她对你的承诺，也是孤狼的赤诚和真心。这或许只是你漫长旅途中的又一次拯救，但对露帕而言，她终于得到了一些过去不曾得到的东西，也终于对一些焦躁的痛苦释然。这些你不得而知，她也不准备告诉你。这样就好，对你对她，这样就足够了。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

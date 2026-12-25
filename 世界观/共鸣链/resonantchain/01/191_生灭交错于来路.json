@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 191,
+      "title": "生灭交错于来路",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 191
+      },
+      "metadata": {
+        "GroupId": 1406,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 191
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_191_NodeName",
+              "raw": "生灭交错于来路",
+              "text": "生灭交错于来路",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_191_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>万象归墟</color>伤害倍率提升{0}。",
+              "text": "共鸣解放万象归墟伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

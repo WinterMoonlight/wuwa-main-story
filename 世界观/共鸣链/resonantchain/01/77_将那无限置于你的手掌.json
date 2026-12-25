@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 77,
+      "title": "将那无限置于你的手掌",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 77
+      },
+      "metadata": {
+        "GroupId": 1603,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 77
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_77_NodeName",
+              "raw": "将那无限置于你的手掌",
+              "text": "将那无限置于你的手掌",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_77_AttributesDescription",
+              "raw": "变奏技能<color=Highlight>八千春秋</color>伤害倍率提升{0}。\n延奏技能<color=Highlight>缠绕</color>伤害倍率提升{1}。",
+              "text": "变奏技能八千春秋伤害倍率提升{0}。\n延奏技能缠绕伤害倍率提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 59,
+      "title": "「海中月」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 59
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 59
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_59_Name",
+              "raw": "「海中月」",
+              "text": "「海中月」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_59_AttributesDescription",
+              "raw": "贮藏了一束流光的矿石，可凭此在活动「月华解明」中进行月相解读。",
+              "text": "贮藏了一束流光的矿石，可凭此在活动「月华解明」中进行月相解读。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_59_BgDescription",
+              "raw": "一种蓝色的天然矿石，能够吸收一定程度的流光。由于这种矿石会在夜色中如海水般闪烁，故此得名“海中月”。也因此，作为一种与月亮相关的意象载体，这种矿石在七丘常被用来作为月相解读的媒介。",
+              "text": "一种蓝色的天然矿石，能够吸收一定程度的流光。由于这种矿石会在夜色中如海水般闪烁，故此得名“海中月”。也因此，作为一种与月亮相关的意象载体，这种矿石在七丘常被用来作为月相解读的媒介。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_59_AttributesDescription",
+              "raw": "贮藏了一束流光的矿石，可凭此在活动「月华解明」中进行月相解读。",
+              "text": "贮藏了一束流光的矿石，可凭此在活动「月华解明」中进行月相解读。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80700003,
+      "title": "悬仪芯源",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80700003
+      },
+      "metadata": {
+        "ItemType": 60016
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80700003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80700003_Name",
+              "raw": "悬仪芯源",
+              "text": "悬仪芯源",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80700003_AttributesDescription",
+              "raw": "通过探索偶然获取的珍贵材料，用于深空测界台的建造和道路建造。",
+              "text": "通过探索偶然获取的珍贵材料，用于深空测界台的建造和道路建造。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80700003_BgDescription",
+              "raw": "深空联合为应对在拉海洛中长期野外科考而开发的便携、可充能的能源装置。\n引日透镜将炉光转化为能源后充入其中，每一个悬仪芯源能提供一支五人科考小队约12小时的基本能源需求。",
+              "text": "深空联合为应对在拉海洛中长期野外科考而开发的便携、可充能的能源装置。\n引日透镜将炉光转化为能源后充入其中，每一个悬仪芯源能提供一支五人科考小队约12小时的基本能源需求。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80700003_ObtainedShowDescription",
+              "raw": "通过探索偶然获取的珍贵材料，用于深空测界台的建造和道路建造。",
+              "text": "通过探索偶然获取的珍贵材料，用于深空测界台的建造和道路建造。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60016
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

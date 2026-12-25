@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 69,
+      "title": "并肩",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 69
+      },
+      "metadata": {
+        "Type": 118
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 69
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_69_Name",
+              "raw": "并肩",
+              "text": "并肩",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_69_Descrtption",
+              "raw": "在这看不见彼此的都城中，你与她并肩而战。",
+              "text": "在这看不见彼此的都城中，你与她并肩而战。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 118
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_118_TypeDescription",
+              "raw": "黎那汐塔 第二章 荣耀暗面",
+              "text": "黎那汐塔 第二章 荣耀暗面",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 43020031,
+      "title": "慢板涡流",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 43020031
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 43020031
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_43020031_Title",
+              "raw": "武器突破材料",
+              "text": "武器突破材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43020031
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43020031_Name",
+              "raw": "慢板涡流",
+              "text": "慢板涡流",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020031_AttributesDescription",
+              "raw": "用于使用音感仪的角色的武器突破与技能升级的初级材料。",
+              "text": "用于使用音感仪的角色的武器突破与技能升级的初级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43020031_BgDescription",
+              "raw": "具有舒缓波形的螺旋体，在这种奇妙物质面前，人类终于认识到了何谓静止的振动。",
+              "text": "具有舒缓波形的螺旋体，在这种奇妙物质面前，人类终于认识到了何谓静止的振动。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020031_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

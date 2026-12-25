@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 19,
+      "title": "呜呜邮币",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 19
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 19
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_19_Name",
+              "raw": "呜呜邮币",
+              "text": "呜呜邮币",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_19_AttributesDescription",
+              "raw": "兑换「助呜为乐」特别邮递的核销凭证。",
+              "text": "兑换「助呜为乐」特别邮递的核销凭证。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_19_BgDescription",
+              "raw": "感谢您的「助呜为乐」。\n承蒙您的相助，谨赠呜呜邮币聊表谢意。请于呜呜企划系列活动中核销邮币，可兑换「助呜为乐」特别邮递。",
+              "text": "感谢您的「助呜为乐」。\n承蒙您的相助，谨赠呜呜邮币聊表谢意。请于呜呜企划系列活动中核销邮币，可兑换「助呜为乐」特别邮递。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_19_ObtainedShowDescription",
+              "raw": "感谢您的「助呜为乐」。\n承蒙您的相助，谨赠呜呜邮币聊表谢意。请于呜呜企划系列活动中核销邮币，可兑换「助呜为乐」特别邮递。",
+              "text": "感谢您的「助呜为乐」。\n承蒙您的相助，谨赠呜呜邮币聊表谢意。请于呜呜企划系列活动中核销邮币，可兑换「助呜为乐」特别邮递。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

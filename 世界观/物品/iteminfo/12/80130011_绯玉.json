@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130011,
+      "title": "绯玉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130011
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130011
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_5",
+              "raw": "绯玉",
+              "text": "绯玉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_5",
+              "raw": "是非善恶，游走在黑白两界的少女不断完善自己的是非观。正因如此，那胸前挂坠的玉石才会这般澄明。",
+              "text": "是非善恶，游走在黑白两界的少女不断完善自己的是非观。正因如此，那胸前挂坠的玉石才会这般澄明。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_5",
+              "raw": "激活丹瑾的全部共鸣链",
+              "text": "激活丹瑾的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_5",
+              "raw": "激活丹瑾的全部共鸣链",
+              "text": "激活丹瑾的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

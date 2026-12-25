@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 48,
+      "title": "羊咩，拯救世界！",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 48
+      },
+      "metadata": {
+        "GroupId": 1203,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 48
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_48_NodeName",
+              "raw": "羊咩，拯救世界！",
+              "text": "羊咩，拯救世界！",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_48_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>黑咩大暴走</color>期间，每次造成伤害为自身叠加{0}层【迷失羔羊】，每层使攻击提升{1}，效果持续{2}秒，最多可以叠加{3}层。",
+              "text": "共鸣解放黑咩大暴走期间，每次造成伤害为自身叠加{0}层【迷失羔羊】，每层使攻击提升{1}，效果持续{2}秒，最多可以叠加{3}层。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

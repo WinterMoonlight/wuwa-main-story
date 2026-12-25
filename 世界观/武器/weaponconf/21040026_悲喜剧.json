@@ -1,0 +1,184 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21040026,
+      "title": "悲喜剧",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21040026
+      },
+      "metadata": {
+        "ItemId": 21040026,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21040026
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21040026_WeaponName",
+              "raw": "悲喜剧",
+              "text": "悲喜剧",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21040026_BgDescription",
+              "raw": "人世间的哀乐变幻无端， 痛苦转瞬就变成了狂欢。",
+              "text": "人世间的哀乐变幻无端， 痛苦转瞬就变成了狂欢。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21040026_AttributesDescription",
+              "raw": "人世间的哀乐变幻无端， 痛苦转瞬就变成了狂欢。",
+              "text": "人世间的哀乐变幻无端， 痛苦转瞬就变成了狂欢。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21040026_ObtainedShowDescription",
+              "raw": "人世间的哀乐变幻无端， 痛苦转瞬就变成了狂欢。",
+              "text": "人世间的哀乐变幻无端， 痛苦转瞬就变成了狂欢。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21040026_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21040026_Desc",
+              "raw": "攻击提升{0}。施放普攻或变奏技能时，自身重击伤害加成提升{1}，持续{2}秒。",
+              "text": "攻击提升{0}。施放普攻或变奏技能时，自身重击伤害加成提升{1}，持续{2}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 451
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040026_Name",
+              "raw": "愚人欢歌",
+              "text": "愚人欢歌",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "48%",
+            "3"
+          ],
+          "rendered": "攻击提升12%。施放普攻或变奏技能时，自身重击伤害加成提升48%，持续3秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 452
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040026_Name",
+              "raw": "愚人欢歌",
+              "text": "愚人欢歌",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "60%",
+            "3"
+          ],
+          "rendered": "攻击提升15%。施放普攻或变奏技能时，自身重击伤害加成提升60%，持续3秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 453
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040026_Name",
+              "raw": "愚人欢歌",
+              "text": "愚人欢歌",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "72%",
+            "3"
+          ],
+          "rendered": "攻击提升18%。施放普攻或变奏技能时，自身重击伤害加成提升72%，持续3秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 454
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040026_Name",
+              "raw": "愚人欢歌",
+              "text": "愚人欢歌",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "84%",
+            "3"
+          ],
+          "rendered": "攻击提升21%。施放普攻或变奏技能时，自身重击伤害加成提升84%，持续3秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 455
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040026_Name",
+              "raw": "愚人欢歌",
+              "text": "愚人欢歌",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "96%",
+            "3"
+          ],
+          "rendered": "攻击提升24%。施放普攻或变奏技能时，自身重击伤害加成提升96%，持续3秒。"
+        }
+      ]
+    }
+  ]
+}

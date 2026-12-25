@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42400110,
+      "title": "金环蜓",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42400110
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42400110
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42400110_Title",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400110
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400110_Name",
+              "raw": "金环蜓",
+              "text": "金环蜓",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400110_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400110_BgDescription",
+              "raw": "金环蜓是湿地与水域的掠食者，其食谱涵盖了飞虫与小型鱼虾，以迅猛的飞猎速度著称。",
+              "text": "金环蜓是湿地与水域的掠食者，其食谱涵盖了飞虫与小型鱼虾，以迅猛的飞猎速度著称。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400110_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

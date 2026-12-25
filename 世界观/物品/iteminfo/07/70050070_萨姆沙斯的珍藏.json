@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050070,
+      "title": "萨姆沙斯的珍藏",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050070
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050070
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050070_Name",
+              "raw": "萨姆沙斯的珍藏",
+              "text": "萨姆沙斯的珍藏",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050070_AttributesDescription",
+              "raw": "一个沉甸甸的箱子，萨姆沙斯将其藏在了这里。",
+              "text": "一个沉甸甸的箱子，萨姆沙斯将其藏在了这里。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050070_BgDescription",
+              "raw": "晃动时会发出沉闷的金属声，看来里面塞满了钱和小时候的梦想。",
+              "text": "晃动时会发出沉闷的金属声，看来里面塞满了钱和小时候的梦想。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050070_ObtainedShowDescription",
+              "raw": "一个沉甸甸的箱子，萨姆沙斯将其藏在了这里。",
+              "text": "一个沉甸甸的箱子，萨姆沙斯将其藏在了这里。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

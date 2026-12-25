@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003507,
+      "title": "暴风雨",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003507
+      },
+      "metadata": {
+        "SkillGroupId": 1409
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003507
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003507_SkillName",
+              "raw": "暴风雨",
+              "text": "暴风雨",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003507_SkillDescribe",
+              "raw": "<color=Highlight>【卡提希娅】</color>化身<color=Highlight>【芙露德莉斯】</color>后，会获得全新的战斗形态：\n \n <size=40><color=Title>普攻·芙露德莉斯</color></size>\n <color=Highlight>普攻·卡提希娅</color>替换为<color=Highlight>普攻·芙露德莉斯</color>\n 进行最多5段的连续攻击，造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。\n \n <size=40><color=Title>空中攻击·芙露德莉斯</color></size>\n <color=Highlight>空中攻击·卡提希娅</color>替换为<color=Highlight>空中攻击·芙露德莉斯</color>。\n 消耗耐力，在空中进行至多3段的连续攻击，造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。\n 处于空中时，长按<color=Highlight>普攻</color>，可施放<color=Highlight>空中攻击·芙露德莉斯第3段</color>。\n 施放<color=Highlight>空中攻击·芙露德莉斯第3段</color>后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·芙露德莉斯第3段</color>。\n 处于空中时，施放<color=Highlight>共鸣技能·此剑为潮浪之意</color>、<color=Highlight>共鸣技能·凭风斩浪破敌</color>后，会重置<color=Highlight>空中攻击·芙露德莉斯</color>连击段数。\n \n  <size=40><color=Title>重击·芙露德莉斯</color></size>\n <color=Highlight>重击·卡提希娅</color>替换为<color=Highlight>重击·芙露德莉斯</color>\n 汇聚剑意，向前突刺造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>，此次伤害为普攻伤害。\n \n <size=40><color=Title>强化重击·芙露德莉斯</color></size>\n 在<color=Highlight>重击·芙露德莉斯</color>施放期间，按下<color=Highlight>普攻</color>键可施放<color=Highlight>强化重击·芙露德莉斯</color>，向后退并在直线范围内造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>，此次伤害为普攻伤害。\n 施放<color=Highlight>强化重击·芙露德莉斯</color>后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>上挑攻击·芙露德莉斯</color>。\n \n <size=40><color=Title>上挑攻击·芙露德莉斯</color></size>\n <color=Highlight>【芙露德莉斯】</color>处于地面状态时短按<color=Highlight>跳跃</color>可施放该技能，造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。\n \n <size=40><color=Title>闪避反击·芙露德莉斯</color></size>\n <color=Highlight>闪避反击·卡提希娅</color>替换为<color=Highlight>闪避反击·芙露德莉斯</color>\n 成功闪避后一定时间内短按<color=Highlight>普攻</color>，造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。\n 施放该技能后短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·芙露德莉斯第4段</color>。\n \n <size=40><color=Title>共鸣技能·此剑为潮浪之意</color></size>\n <color=Highlight>共鸣技能·卡提希娅</color>替换为<color=Highlight>共鸣技能·此剑为潮浪之意</color>。\n 在目标位置处召唤重力场，并将周围的目标牵引至重力场中心，造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。\n 可以在空中施放。\n \n <size=40><color=Title>共鸣技能·凭风斩浪破敌</color></size>\n 在施放<color=Highlight>共鸣技能·此剑为潮浪之意</color>后一定时间内，可再次点按<color=Highlight>共鸣技能</color>,召唤巨大的剑之影从空中坠落，在目标位置处召唤重力场，并将周围的目标牵引至重力场中心，对地面的目标造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。施放该技能后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·芙露德莉斯第3段</color>。\n 若切换至其他角色或者一定时间内没有施放<color=Highlight>共鸣技能·凭风斩浪破敌</color>，则技能进入冷却状态。\n 可以在空中施放。",
+              "text": "【卡提希娅】化身【芙露德莉斯】后，会获得全新的战斗形态：\n \n 普攻·芙露德莉斯\n 普攻·卡提希娅替换为普攻·芙露德莉斯\n 进行最多5段的连续攻击，造成气动伤害，命中目标时获得【决意】。\n \n 空中攻击·芙露德莉斯\n 空中攻击·卡提希娅替换为空中攻击·芙露德莉斯。\n 消耗耐力，在空中进行至多3段的连续攻击，造成气动伤害，命中目标时获得【决意】。\n 处于空中时，长按普攻，可施放空中攻击·芙露德莉斯第3段。\n 施放空中攻击·芙露德莉斯第3段后一定时间内短按普攻，将会施放普攻·芙露德莉斯第3段。\n 处于空中时，施放共鸣技能·此剑为潮浪之意、共鸣技能·凭风斩浪破敌后，会重置空中攻击·芙露德莉斯连击段数。\n \n  重击·芙露德莉斯\n 重击·卡提希娅替换为重击·芙露德莉斯\n 汇聚剑意，向前突刺造成气动伤害，命中目标时获得【决意】，此次伤害为普攻伤害。\n \n 强化重击·芙露德莉斯\n 在重击·芙露德莉斯施放期间，按下普攻键可施放强化重击·芙露德莉斯，向后退并在直线范围内造成气动伤害，命中目标时获得【决意】，此次伤害为普攻伤害。\n 施放强化重击·芙露德莉斯后一定时间内短按普攻，将会施放上挑攻击·芙露德莉斯。\n \n 上挑攻击·芙露德莉斯\n 【芙露德莉斯】处于地面状态时短按跳跃可施放该技能，造成气动伤害，命中目标时获得【决意】。\n \n 闪避反击·芙露德莉斯\n 闪避反击·卡提希娅替换为闪避反击·芙露德莉斯\n 成功闪避后一定时间内短按普攻，造成气动伤害，命中目标时获得【决意】。\n 施放该技能后短按普攻，将会施放普攻·芙露德莉斯第4段。\n \n 共鸣技能·此剑为潮浪之意\n 共鸣技能·卡提希娅替换为共鸣技能·此剑为潮浪之意。\n 在目标位置处召唤重力场，并将周围的目标牵引至重力场中心，造成气动伤害，命中目标时获得【决意】。\n 可以在空中施放。\n \n 共鸣技能·凭风斩浪破敌\n 在施放共鸣技能·此剑为潮浪之意后一定时间内，可再次点按共鸣技能,召唤巨大的剑之影从空中坠落，在目标位置处召唤重力场，并将周围的目标牵引至重力场中心，对地面的目标造成气动伤害，命中目标时获得【决意】。施放该技能后一定时间内短按普攻，将会施放普攻·芙露德莉斯第3段。\n 若切换至其他角色或者一定时间内没有施放共鸣技能·凭风斩浪破敌，则技能进入冷却状态。\n 可以在空中施放。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003507_SkillResume",
+              "raw": "<size=40><color=Title>芙露德莉斯</color></size>\n化身为<color=Highlight>【芙露德莉斯】</color>后，获得全新的战斗形态。\n<color=Highlight>显化状态</color>下，可自由切换<color=Highlight>【卡提希娅】</color>与<color=Highlight>【芙露德莉斯】</color>。\n<size=10></size>\n<size=40><color=Title>特殊能量机制</color></size>\n<color=Highlight>【芙露德莉斯】</color>形态下，攻击可获得<color=Highlight>特殊能量</color>。\n<color=Highlight>特殊能量</color>满时，可施放<color=Highlight>终结共鸣解放</color>。",
+              "text": "芙露德莉斯\n化身为【芙露德莉斯】后，获得全新的战斗形态。\n显化状态下，可自由切换【卡提希娅】与【芙露德莉斯】。\n\n特殊能量机制\n【芙露德莉斯】形态下，攻击可获得特殊能量。\n特殊能量满时，可施放终结共鸣解放。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003507_SkillDescribe",
+              "raw": "<color=Highlight>【卡提希娅】</color>化身<color=Highlight>【芙露德莉斯】</color>后，会获得全新的战斗形态：\n \n <size=40><color=Title>普攻·芙露德莉斯</color></size>\n <color=Highlight>普攻·卡提希娅</color>替换为<color=Highlight>普攻·芙露德莉斯</color>\n 进行最多5段的连续攻击，造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。\n \n <size=40><color=Title>空中攻击·芙露德莉斯</color></size>\n <color=Highlight>空中攻击·卡提希娅</color>替换为<color=Highlight>空中攻击·芙露德莉斯</color>。\n 消耗耐力，在空中进行至多3段的连续攻击，造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。\n 处于空中时，长按<color=Highlight>普攻</color>，可施放<color=Highlight>空中攻击·芙露德莉斯第3段</color>。\n 施放<color=Highlight>空中攻击·芙露德莉斯第3段</color>后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·芙露德莉斯第3段</color>。\n 处于空中时，施放<color=Highlight>共鸣技能·此剑为潮浪之意</color>、<color=Highlight>共鸣技能·凭风斩浪破敌</color>后，会重置<color=Highlight>空中攻击·芙露德莉斯</color>连击段数。\n \n  <size=40><color=Title>重击·芙露德莉斯</color></size>\n <color=Highlight>重击·卡提希娅</color>替换为<color=Highlight>重击·芙露德莉斯</color>\n 汇聚剑意，向前突刺造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>，此次伤害为普攻伤害。\n \n <size=40><color=Title>强化重击·芙露德莉斯</color></size>\n 在<color=Highlight>重击·芙露德莉斯</color>施放期间，按下<color=Highlight>普攻</color>键可施放<color=Highlight>强化重击·芙露德莉斯</color>，向后退并在直线范围内造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>，此次伤害为普攻伤害。\n 施放<color=Highlight>强化重击·芙露德莉斯</color>后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>上挑攻击·芙露德莉斯</color>。\n \n <size=40><color=Title>上挑攻击·芙露德莉斯</color></size>\n <color=Highlight>【芙露德莉斯】</color>处于地面状态时短按<color=Highlight>跳跃</color>可施放该技能，造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。\n \n <size=40><color=Title>闪避反击·芙露德莉斯</color></size>\n <color=Highlight>闪避反击·卡提希娅</color>替换为<color=Highlight>闪避反击·芙露德莉斯</color>\n 成功闪避后一定时间内短按<color=Highlight>普攻</color>，造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。\n 施放该技能后短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·芙露德莉斯第4段</color>。\n \n <size=40><color=Title>共鸣技能·此剑为潮浪之意</color></size>\n <color=Highlight>共鸣技能·卡提希娅</color>替换为<color=Highlight>共鸣技能·此剑为潮浪之意</color>。\n 在目标位置处召唤重力场，并将周围的目标牵引至重力场中心，造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。\n 可以在空中施放。\n \n <size=40><color=Title>共鸣技能·凭风斩浪破敌</color></size>\n 在施放<color=Highlight>共鸣技能·此剑为潮浪之意</color>后一定时间内，可再次点按<color=Highlight>共鸣技能</color>,召唤巨大的剑之影从空中坠落，在目标位置处召唤重力场，并将周围的目标牵引至重力场中心，对地面的目标造成<color=Wind>气动伤害</color>，命中目标时获得<color=Highlight>【<te href=850179>决意</te>】</color>。施放该技能后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·芙露德莉斯第3段</color>。\n 若切换至其他角色或者一定时间内没有施放<color=Highlight>共鸣技能·凭风斩浪破敌</color>，则技能进入冷却状态。\n 可以在空中施放。",
+              "text": "【卡提希娅】化身【芙露德莉斯】后，会获得全新的战斗形态：\n \n 普攻·芙露德莉斯\n 普攻·卡提希娅替换为普攻·芙露德莉斯\n 进行最多5段的连续攻击，造成气动伤害，命中目标时获得【决意】。\n \n 空中攻击·芙露德莉斯\n 空中攻击·卡提希娅替换为空中攻击·芙露德莉斯。\n 消耗耐力，在空中进行至多3段的连续攻击，造成气动伤害，命中目标时获得【决意】。\n 处于空中时，长按普攻，可施放空中攻击·芙露德莉斯第3段。\n 施放空中攻击·芙露德莉斯第3段后一定时间内短按普攻，将会施放普攻·芙露德莉斯第3段。\n 处于空中时，施放共鸣技能·此剑为潮浪之意、共鸣技能·凭风斩浪破敌后，会重置空中攻击·芙露德莉斯连击段数。\n \n  重击·芙露德莉斯\n 重击·卡提希娅替换为重击·芙露德莉斯\n 汇聚剑意，向前突刺造成气动伤害，命中目标时获得【决意】，此次伤害为普攻伤害。\n \n 强化重击·芙露德莉斯\n 在重击·芙露德莉斯施放期间，按下普攻键可施放强化重击·芙露德莉斯，向后退并在直线范围内造成气动伤害，命中目标时获得【决意】，此次伤害为普攻伤害。\n 施放强化重击·芙露德莉斯后一定时间内短按普攻，将会施放上挑攻击·芙露德莉斯。\n \n 上挑攻击·芙露德莉斯\n 【芙露德莉斯】处于地面状态时短按跳跃可施放该技能，造成气动伤害，命中目标时获得【决意】。\n \n 闪避反击·芙露德莉斯\n 闪避反击·卡提希娅替换为闪避反击·芙露德莉斯\n 成功闪避后一定时间内短按普攻，造成气动伤害，命中目标时获得【决意】。\n 施放该技能后短按普攻，将会施放普攻·芙露德莉斯第4段。\n \n 共鸣技能·此剑为潮浪之意\n 共鸣技能·卡提希娅替换为共鸣技能·此剑为潮浪之意。\n 在目标位置处召唤重力场，并将周围的目标牵引至重力场中心，造成气动伤害，命中目标时获得【决意】。\n 可以在空中施放。\n \n 共鸣技能·凭风斩浪破敌\n 在施放共鸣技能·此剑为潮浪之意后一定时间内，可再次点按共鸣技能,召唤巨大的剑之影从空中坠落，在目标位置处召唤重力场，并将周围的目标牵引至重力场中心，对地面的目标造成气动伤害，命中目标时获得【决意】。施放该技能后一定时间内短按普攻，将会施放普攻·芙露德莉斯第3段。\n 若切换至其他角色或者一定时间内没有施放共鸣技能·凭风斩浪破敌，则技能进入冷却状态。\n 可以在空中施放。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

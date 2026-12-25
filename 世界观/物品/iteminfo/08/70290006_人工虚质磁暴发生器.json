@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70290006,
+      "title": "人工虚质磁暴发生器",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70290006
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70290006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70290006_Name",
+              "raw": "人工虚质磁暴发生器",
+              "text": "人工虚质磁暴发生器",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70290006_AttributesDescription",
+              "raw": "储存着虚质的装置，可以人工引发虚质磁暴。",
+              "text": "储存着虚质的装置，可以人工引发虚质磁暴。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70290006_BgDescription",
+              "raw": "装置提取了虚诞虫的频率，通过以其为中心向外部释放虚质，可以人工引发虚质磁暴。",
+              "text": "装置提取了虚诞虫的频率，通过以其为中心向外部释放虚质，可以人工引发虚质磁暴。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70290006_ObtainedShowDescription",
+              "raw": "储存着虚质的装置，可以人工引发虚质磁暴。",
+              "text": "储存着虚质的装置，可以人工引发虚质磁暴。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

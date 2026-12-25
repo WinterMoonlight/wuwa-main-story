@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71300003,
+      "title": "栖灵璧",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71300003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71300003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71300003_Name",
+              "raw": "栖灵璧",
+              "text": "栖灵璧",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71300003_AttributesDescription",
+              "raw": "穗穗赠予你的玉佩。",
+              "text": "穗穗赠予你的玉佩。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71300003_BgDescription",
+              "raw": "穗穗赠予你的玉佩，一式两份，暗藏定位功能，能互相确认持有者的状态。",
+              "text": "穗穗赠予你的玉佩，一式两份，暗藏定位功能，能互相确认持有者的状态。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71300003_ObtainedShowDescription",
+              "raw": "一只玉佩。",
+              "text": "一只玉佩。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601260,
+      "title": "虾肉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601260
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601260
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601260_Name",
+              "raw": "虾肉",
+              "text": "虾肉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601260_AttributesDescription",
+              "raw": "于虾类身上取得的肉。",
+              "text": "于虾类身上取得的肉。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601260_BgDescription",
+              "raw": "从虾类身上取得的肉。肉质弹滑，在擅长烹饪者的手中能变成理想的佳肴。",
+              "text": "从虾类身上取得的肉。肉质弹滑，在擅长烹饪者的手中能变成理想的佳肴。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601260_ObtainedShowDescription",
+              "raw": "于虾类身上取得的肉。",
+              "text": "于虾类身上取得的肉。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

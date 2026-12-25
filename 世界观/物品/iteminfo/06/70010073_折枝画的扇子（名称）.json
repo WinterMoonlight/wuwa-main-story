@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010073,
+      "title": "折枝画的扇子（名称）",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010073
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010073
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010073_Name",
+              "raw": "折枝画的扇子（名称）",
+              "text": "折枝画的扇子（名称）",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010073_AttributesDescription",
+              "raw": "折枝画的扇子（数值描述）",
+              "text": "折枝画的扇子（数值描述）",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010073_BgDescription",
+              "raw": "折枝画的扇子（背详细景描述）",
+              "text": "折枝画的扇子（背详细景描述）",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010073_ObtainedShowDescription",
+              "raw": "折枝画的扇子（初次进包描述）",
+              "text": "折枝画的扇子（初次进包描述）",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

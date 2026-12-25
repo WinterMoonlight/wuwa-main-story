@@ -1,0 +1,74 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "武器图鉴",
+      "id": 21050011,
+      "title": "教学音感仪",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "weaponhandbook",
+        "id": 21050011
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "武器图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "weaponhandbook",
+            "id": 21050011
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21050011
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21050011_WeaponName",
+              "raw": "教学音感仪",
+              "text": "教学音感仪",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21050011_BgDescription",
+              "raw": "用于训练与教学的音感仪，只具备基础的功能。",
+              "text": "用于训练与教学的音感仪，只具备基础的功能。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21050011_AttributesDescription",
+              "raw": "用于训练与教学的音感仪，只具备基础的功能。",
+              "text": "用于训练与教学的音感仪，只具备基础的功能。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21050011_ObtainedShowDescription",
+              "raw": "用于训练与教学的音感仪，只具备基础的功能。",
+              "text": "用于训练与教学的音感仪，只具备基础的功能。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21050011_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21050011_Desc",
+              "raw": "攻击提升{0}。",
+              "text": "攻击提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

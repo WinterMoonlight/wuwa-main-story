@@ -1,0 +1,48 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 160803,
+      "title": "余响",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 160803
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 160803
+          },
+          "fields": {
+            "名称": {
+              "key": "Term160803_Title",
+              "raw": "余响",
+              "text": "余响",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term160803_Desc",
+              "raw": "余响上限为{0}层。\n弗洛洛不为队伍中登场角色，施放<color=Highlight>强化攻击·弦乐·赫卡忒</color>、<color=Highlight>强化攻击·管乐·赫卡忒</color>、<color=Highlight>强化攻击·彩乐·赫卡忒</color>时，可获得{1}层余响。\n弗洛洛处于非战斗状态时，每{2}秒会清除全部余响层数。",
+              "text": "余响上限为{0}层。\n弗洛洛不为队伍中登场角色，施放强化攻击·弦乐·赫卡忒、强化攻击·管乐·赫卡忒、强化攻击·彩乐·赫卡忒时，可获得{1}层余响。\n弗洛洛处于非战斗状态时，每{2}秒会清除全部余响层数。",
+              "status": "ok"
+            }
+          },
+          "term": "余响",
+          "arguments": [
+            "24",
+            "1",
+            "30"
+          ],
+          "rendered": "余响上限为24层。\n弗洛洛不为队伍中登场角色，施放强化攻击·弦乐·赫卡忒、强化攻击·管乐·赫卡忒、强化攻击·彩乐·赫卡忒时，可获得1层余响。\n弗洛洛处于非战斗状态时，每30秒会清除全部余响层数。"
+        }
+      ]
+    }
+  ]
+}

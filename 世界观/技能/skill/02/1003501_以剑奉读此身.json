@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003501,
+      "title": "以剑奉读此身",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003501
+      },
+      "metadata": {
+        "SkillGroupId": 1409
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003501
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003501_SkillName",
+              "raw": "以剑奉读此身",
+              "text": "以剑奉读此身",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003501_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·卡提希娅</color></size>\n 进行最多4段的连续攻击，造成<color=Wind>气动伤害</color>。\n 施放第4段<color=Highlight>普攻·卡提希娅</color>后，会为命中的目标附加1层<color=Wind>【<te href=850009>风蚀效应</te>】</color>，同时会召唤<color=Highlight>【<te href=850186>神权剑之影</te>】</color>。\n <color=Highlight>【<te href=850186>神权剑之影</te>】</color>持续20秒，至多仅存在1把。\n \n <size=40><color=Title>重击·卡提希娅</color></size>\n 消耗耐力攻击目标，造成<color=Wind>气动伤害</color>，同时会召唤<color=Highlight>【<te href=850185>异权剑之影</te>】</color>，可在空中施放。\n <color=Highlight>【<te href=850185>异权剑之影</te>】</color>持续20秒，至多仅存在1把。\n 此次伤害视为<color=Highlight>普攻</color>伤害。\n \n <size=40><color=Title>空中攻击·卡提希娅</color></size>\n 空中松开<color=Highlight>普攻</color>时，消耗耐力进行空中下落攻击，造成<color=Wind>气动伤害</color>，同时视为<color=Wind>【<te href=850009>风蚀效应</te>】</color>伤害。\n 施放<color=Highlight>下落攻击</color>后一定时间短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻·卡提希娅第2段</color>。\n 施放<color=Highlight>空中攻击·卡提希娅</color>后，卡提希娅回收附近场上所有<color=Highlight>【剑之影】</color>，根据<color=Highlight>【剑之影】</color>的种类之和，改变此次下落攻击的形态，并分别对应获得<color=Highlight>【<te href=850181>人权之心</te>】</color>、<color=Highlight>【<te href=850182>神权之意</te>】</color>、<color=Highlight>【<te href=850183>异权之力</te>】</color>。\n \n <size=40><color=Title>闪避反击·卡提希娅</color></size>\n 成功<color=Highlight>闪避</color>后一定时间内短按普攻，将会攻击目标，造成<color=Wind>气动伤害</color>。",
+              "text": "普攻·卡提希娅\n 进行最多4段的连续攻击，造成气动伤害。\n 施放第4段普攻·卡提希娅后，会为命中的目标附加1层【风蚀效应】，同时会召唤【神权剑之影】。\n 【神权剑之影】持续20秒，至多仅存在1把。\n \n 重击·卡提希娅\n 消耗耐力攻击目标，造成气动伤害，同时会召唤【异权剑之影】，可在空中施放。\n 【异权剑之影】持续20秒，至多仅存在1把。\n 此次伤害视为普攻伤害。\n \n 空中攻击·卡提希娅\n 空中松开普攻时，消耗耐力进行空中下落攻击，造成气动伤害，同时视为【风蚀效应】伤害。\n 施放下落攻击后一定时间短按普攻将会施放普攻·卡提希娅第2段。\n 施放空中攻击·卡提希娅后，卡提希娅回收附近场上所有【剑之影】，根据【剑之影】的种类之和，改变此次下落攻击的形态，并分别对应获得【人权之心】、【神权之意】、【异权之力】。\n \n 闪避反击·卡提希娅\n 成功闪避后一定时间内短按普攻，将会攻击目标，造成气动伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003501_SkillResume",
+              "raw": "<size=40><color=Title>普攻·卡提希娅</color></size>\n造成<color=Wind>气动伤害</color>，对目标附加<color=Wind>风蚀效应</color>。召唤<color=Highlight>剑之影Ⅱ</color>。\n<size=10></size>\n<size=40><color=Title>重击·卡提希娅</color></size>\n造成<color=Wind>气动伤害</color>。召唤<color=Highlight>剑之影Ⅰ</color>。\n此次伤害为<color=Highlight>普攻伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·卡提希娅</color></size>\n造成<color=Wind>气动伤害</color>，回收所有<color=Highlight>剑之影</color>。\n此次伤害同时视为<color=Wind>风蚀效应</color>伤害。\n<size=10></size>\n<size=40><color=Title>闪避反击·卡提希娅</color></size>\n造成<color=Wind>气动伤害</color>。",
+              "text": "普攻·卡提希娅\n造成气动伤害，对目标附加风蚀效应。召唤剑之影Ⅱ。\n\n重击·卡提希娅\n造成气动伤害。召唤剑之影Ⅰ。\n此次伤害为普攻伤害。\n\n空中攻击·卡提希娅\n造成气动伤害，回收所有剑之影。\n此次伤害同时视为风蚀效应伤害。\n\n闪避反击·卡提希娅\n造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003501_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·卡提希娅</color></size>\n 进行最多4段的连续攻击，造成<color=Wind>气动伤害</color>。\n 施放第4段<color=Highlight>普攻·卡提希娅</color>后，会为命中的目标附加1层<color=Wind>【<te href=850009>风蚀效应</te>】</color>，同时会召唤<color=Highlight>【<te href=850186>神权剑之影</te>】</color>。\n <color=Highlight>【<te href=850186>神权剑之影</te>】</color>持续20秒，至多仅存在1把。\n \n <size=40><color=Title>重击·卡提希娅</color></size>\n 消耗耐力攻击目标，造成<color=Wind>气动伤害</color>，同时会召唤<color=Highlight>【<te href=850185>异权剑之影</te>】</color>，可在空中施放。\n <color=Highlight>【<te href=850185>异权剑之影</te>】</color>持续20秒，至多仅存在1把。\n 此次伤害视为<color=Highlight>普攻</color>伤害。\n \n <size=40><color=Title>空中攻击·卡提希娅</color></size>\n 空中松开<color=Highlight>普攻</color>时，消耗耐力进行空中下落攻击，造成<color=Wind>气动伤害</color>，同时视为<color=Wind>【<te href=850009>风蚀效应</te>】</color>伤害。\n 施放<color=Highlight>下落攻击</color>后一定时间短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻·卡提希娅第2段</color>。\n 施放<color=Highlight>空中攻击·卡提希娅</color>后，卡提希娅回收附近场上所有<color=Highlight>【剑之影】</color>，根据<color=Highlight>【剑之影】</color>的种类之和，改变此次下落攻击的形态，并分别对应获得<color=Highlight>【<te href=850181>人权之心</te>】</color>、<color=Highlight>【<te href=850182>神权之意</te>】</color>、<color=Highlight>【<te href=850183>异权之力</te>】</color>。\n \n <size=40><color=Title>闪避反击·卡提希娅</color></size>\n 成功<color=Highlight>闪避</color>后一定时间内短按普攻，将会攻击目标，造成<color=Wind>气动伤害</color>。",
+              "text": "普攻·卡提希娅\n 进行最多4段的连续攻击，造成气动伤害。\n 施放第4段普攻·卡提希娅后，会为命中的目标附加1层【风蚀效应】，同时会召唤【神权剑之影】。\n 【神权剑之影】持续20秒，至多仅存在1把。\n \n 重击·卡提希娅\n 消耗耐力攻击目标，造成气动伤害，同时会召唤【异权剑之影】，可在空中施放。\n 【异权剑之影】持续20秒，至多仅存在1把。\n 此次伤害视为普攻伤害。\n \n 空中攻击·卡提希娅\n 空中松开普攻时，消耗耐力进行空中下落攻击，造成气动伤害，同时视为【风蚀效应】伤害。\n 施放下落攻击后一定时间短按普攻将会施放普攻·卡提希娅第2段。\n 施放空中攻击·卡提希娅后，卡提希娅回收附近场上所有【剑之影】，根据【剑之影】的种类之和，改变此次下落攻击的形态，并分别对应获得【人权之心】、【神权之意】、【异权之力】。\n \n 闪避反击·卡提希娅\n 成功闪避后一定时间内短按普攻，将会攻击目标，造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

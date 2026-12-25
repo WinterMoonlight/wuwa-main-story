@@ -1,0 +1,68 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "名词图鉴",
+      "id": 133002014,
+      "title": "罗蕾莱",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "nounhandbook",
+        "id": 133002014
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "名词图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nounhandbook",
+            "id": 133002014
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 133002014
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_133002014_Title",
+              "raw": "罗蕾莱",
+              "text": "罗蕾莱",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_133002014_Text",
+              "raw": "居住在氤柔水境的回音生物。传说中，正是罗蕾莱的力量约束了狂暴的云海，使得拉古那城免遭被淹没的厄运。\n罗蕾莱具有净化云海中负面情绪的能力，但她本身也会受到这些恶念的影响。当这些恶念累积到临界点时，罗蕾莱便会成为「夜之女皇」，将怒火倾泻到任何附近的一切生物身上。",
+              "text": "居住在氤柔水境的回音生物。传说中，正是罗蕾莱的力量约束了狂暴的云海，使得拉古那城免遭被淹没的厄运。\n罗蕾莱具有净化云海中负面情绪的能力，但她本身也会受到这些恶念的影响。当这些恶念累积到临界点时，罗蕾莱便会成为「夜之女皇」，将怒火倾泻到任何附近的一切生物身上。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nountype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ChipType_104_TypeDescription",
+              "raw": "黎那汐塔",
+              "text": "黎那汐塔",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

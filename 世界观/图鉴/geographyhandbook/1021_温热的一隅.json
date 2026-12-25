@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1021,
+      "title": "温热的一隅",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1021
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1021
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1021_Name",
+              "raw": "温热的一隅",
+              "text": "温热的一隅",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1021_Descrtption",
+              "raw": "「曾经，你们于此度过漫漫长冬。」",
+              "text": "「曾经，你们于此度过漫漫长冬。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

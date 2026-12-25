@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100033,
+      "title": "冰原下的星炬",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100033
+      },
+      "metadata": {
+        "Type": 10700
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100033
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100033_Name",
+              "raw": "冰原下的星炬",
+              "text": "冰原下的星炬",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100033_Descrtption",
+              "raw": "第三章第一幕",
+              "text": "第三章第一幕",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10700
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10017_TypeDescription",
+              "raw": "第三章 驶向尚未点亮之星",
+              "text": "第三章 驶向尚未点亮之星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

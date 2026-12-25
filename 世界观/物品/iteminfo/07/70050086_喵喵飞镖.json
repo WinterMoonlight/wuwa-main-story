@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050086,
+      "title": "喵喵飞镖",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050086
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050086
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050086_Name",
+              "raw": "喵喵飞镖",
+              "text": "喵喵飞镖",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050086_AttributesDescription",
+              "raw": "露希尔认为这种飞镖的尾翼看起来很像尖尖的猫耳，所以就为它起了这个可爱的名字。",
+              "text": "露希尔认为这种飞镖的尾翼看起来很像尖尖的猫耳，所以就为它起了这个可爱的名字。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050086_BgDescription",
+              "raw": "dnt/废弃删除",
+              "text": "dnt/废弃删除",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050086_ObtainedShowDescription",
+              "raw": "露希尔所赠与的飞镖，尾翼酷似猫耳。",
+              "text": "露希尔所赠与的飞镖，尾翼酷似猫耳。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 33
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_33_Name",
+              "raw": "关卡道具",
+              "text": "关卡道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

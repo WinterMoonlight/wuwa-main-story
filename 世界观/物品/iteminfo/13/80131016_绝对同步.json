@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131016,
+      "title": "绝对同步",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131016
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131016
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_4.0Lahailuo",
+              "raw": "绝对同步",
+              "text": "绝对同步",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetSourceDesc_4.0Lahailuo",
+              "raw": "在「全息战略·同步」中完成全部挑战",
+              "text": "在「全息战略·同步」中完成全部挑战",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_4.0Lahailuo",
+              "raw": "同步率达到100%……那个人成为了模拟驾驶舱榜单上永远的传奇。",
+              "text": "同步率达到100%……那个人成为了模拟驾驶舱榜单上永远的传奇。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_4.0Lahailuo",
+              "raw": "在「全息战略·同步」中完成全部挑战",
+              "text": "在「全息战略·同步」中完成全部挑战",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

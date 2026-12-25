@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500024,
+      "title": "那隐而不发的野心",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500024
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500024
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500021_Name",
+              "raw": "那隐而不发的野心",
+              "text": "那隐而不发的野心",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500021_AttributesDescription",
+              "raw": "每对目标施放一层光噪效应，使衍射伤害提升12.5%，最多叠加10层，持续15秒\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "每对目标施放一层光噪效应，使衍射伤害提升12.5%，最多叠加10层，持续15秒\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500021_BgDescription",
+              "raw": "第一幕，岌岌无名的少年带着一把匕首上了船。最终幕，臭名昭著的海盗头子被亲信背刺，和一把匕首一起沉入海底。",
+              "text": "第一幕，岌岌无名的少年带着一把匕首上了船。最终幕，臭名昭著的海盗头子被亲信背刺，和一把匕首一起沉入海底。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500021_ObtainedShowDescription",
+              "raw": "每对目标施放一层光噪效应，使衍射伤害提升12.5%，最多叠加10层，持续15秒",
+              "text": "每对目标施放一层光噪效应，使衍射伤害提升12.5%，最多叠加10层，持续15秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

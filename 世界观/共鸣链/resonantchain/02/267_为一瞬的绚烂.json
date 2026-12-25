@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 267,
+      "title": "为一瞬的绚烂",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 267
+      },
+      "metadata": {
+        "GroupId": 1509,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 267
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_267_NodeName",
+              "raw": "为一瞬的绚烂",
+              "text": "为一瞬的绚烂",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_267_AttributesDescription",
+              "raw": "<color=Highlight>普攻·视觉冲击</color>和<color=Highlight>普攻·虹彩飞溅</color>的伤害倍率提升{4}。\n战斗状态期间，<color=Highlight>【<te href=150906>流光</te>】</color>大于等于120点时，每{0}秒获得一层<color=Highlight>预调色</color>，上限{1}层。每层<color=Highlight>预调色</color>使<color=Highlight>加色混合</color>的衍射伤害加成提升{2}。施放<color=Highlight>加色混合</color>期间不会获得<color=Highlight>预调色</color>，<color=Highlight>加色混合</color>结束时，移除所有<color=Highlight>预调色</color>。<color=Highlight>【<te href=150906>流光</te>】</color>小于120点时，每{3}秒失去一层预调色。\n非战斗状态期间，<color=Highlight>【<te href=150906>流光</te>】</color>大于等于120点时，每0.5秒获取一层<color=Highlight>预调色</color>，<color=Highlight>【<te href=150906>流光</te>】</color>小于120点时，每1秒失去一层<color=Highlight>预调色</color>。",
+              "text": "普攻·视觉冲击和普攻·虹彩飞溅的伤害倍率提升{4}。\n战斗状态期间，【流光】大于等于120点时，每{0}秒获得一层预调色，上限{1}层。每层预调色使加色混合的衍射伤害加成提升{2}。施放加色混合期间不会获得预调色，加色混合结束时，移除所有预调色。【流光】小于120点时，每{3}秒失去一层预调色。\n非战斗状态期间，【流光】大于等于120点时，每0.5秒获取一层预调色，【流光】小于120点时，每1秒失去一层预调色。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

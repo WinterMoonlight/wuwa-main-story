@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 11,
+      "title": "演练数据集",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 11
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 11
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_11_Name",
+              "raw": "演练数据集",
+              "text": "演练数据集",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_11_AttributesDescription",
+              "raw": "从全息战略·强袭中获得的战斗数据，可在演练商店中兑换各种奖励。",
+              "text": "从全息战略·强袭中获得的战斗数据，可在演练商店中兑换各种奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "获得说明": {
+              "key": "ItemInfo_11_ObtainedShowDescription",
+              "raw": "从全息战略·强袭中获得的战斗数据，可在演练商店中兑换各种奖励。",
+              "text": "从全息战略·强袭中获得的战斗数据，可在演练商店中兑换各种奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

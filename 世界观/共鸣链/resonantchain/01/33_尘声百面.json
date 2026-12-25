@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 33,
+      "title": "尘声百面",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 33
+      },
+      "metadata": {
+        "GroupId": 1,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 33
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_33_NodeName",
+              "raw": "尘声百面",
+              "text": "尘声百面",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_33_AttributesDescription",
+              "raw": "漂泊者的共鸣效率提升{0}。",
+              "text": "漂泊者的共鸣效率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

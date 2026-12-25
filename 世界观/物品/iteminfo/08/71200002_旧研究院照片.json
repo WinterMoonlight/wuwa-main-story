@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200002,
+      "title": "旧研究院照片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200002
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200002_Name",
+              "raw": "旧研究院照片",
+              "text": "旧研究院照片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200002_AttributesDescription",
+              "raw": "通往旧研究院的「钥匙」",
+              "text": "通往旧研究院的「钥匙」",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200002_BgDescription",
+              "raw": "曾经旧研究院尚在运转时拍摄的照片，对于所有者来说是一种留念，糟糕的那种。",
+              "text": "曾经旧研究院尚在运转时拍摄的照片，对于所有者来说是一种留念，糟糕的那种。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200002_ObtainedShowDescription",
+              "raw": "通往旧研究院的「钥匙」",
+              "text": "通往旧研究院的「钥匙」",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 120901,
+      "title": "基准模式",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 120901
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 120901
+          },
+          "fields": {
+            "名称": {
+              "key": "Term120901_Title",
+              "raw": "基准模式",
+              "text": "基准模式",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term120901_Desc",
+              "raw": "莫宁初始处于<color=Highlight>基准模式</color>，可获得<color=Highlight>【静质量能】</color>。",
+              "text": "莫宁初始处于基准模式，可获得【静质量能】。",
+              "status": "ok"
+            }
+          },
+          "term": "基准模式",
+          "arguments": [
+            "100",
+            "25",
+            "3",
+            "50%",
+            "30",
+            "8",
+            "3",
+            "100%",
+            "1%",
+            "0.25%",
+            "40%",
+            "30",
+            "3"
+          ],
+          "rendered": "莫宁初始处于基准模式，可获得【静质量能】。"
+        }
+      ]
+    }
+  ]
+}

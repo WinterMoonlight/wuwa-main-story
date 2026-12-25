@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001003,
+      "title": "雾里观花",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001003
+      },
+      "metadata": {
+        "SkillGroupId": 1403
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001003
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001003_SkillName",
+              "raw": "雾里观花",
+              "text": "雾里观花",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001003_SkillDescribe",
+              "raw": "在面前生成【<te href=850049>虚实之门</te>】，造成<color=Wind>气动伤害</color>且当攻击穿过【<te href=850049>虚实之门</te>】时攻击提升，【<te href=850049>虚实之门</te>】持续{0}秒。",
+              "text": "在面前生成【虚实之门】，造成气动伤害且当攻击穿过【虚实之门】时攻击提升，【虚实之门】持续{0}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001003_SkillResume",
+              "raw": "在面前生成【虚实之门】，造成<color=Wind>气动伤害</color>且当攻击穿过【虚实之门】时攻击提升。",
+              "text": "在面前生成【虚实之门】，造成气动伤害且当攻击穿过【虚实之门】时攻击提升。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001003_SkillDescribe",
+              "raw": "在面前生成【<te href=850049>虚实之门</te>】，造成<color=Wind>气动伤害</color>且当攻击穿过【<te href=850049>虚实之门</te>】时攻击提升，【<te href=850049>虚实之门</te>】持续{0}秒。",
+              "text": "在面前生成【虚实之门】，造成气动伤害且当攻击穿过【虚实之门】时攻击提升，【虚实之门】持续{0}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

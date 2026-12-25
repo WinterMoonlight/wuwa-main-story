@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 43020052,
+      "title": "声律萌芽",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 43020052
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 43020052
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_43020052_Title",
+              "raw": "武器突破材料",
+              "text": "武器突破材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43020052
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43020052_Name",
+              "raw": "声律萌芽",
+              "text": "声律萌芽",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020052_AttributesDescription",
+              "raw": "用于使用臂铠的角色的武器突破与技能升级的中级材料。",
+              "text": "用于使用臂铠的角色的武器突破与技能升级的中级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43020052_BgDescription",
+              "raw": "形似植物萌芽的奇物，仔细聆听似乎还能觉察到破土而出的轻笑。尽管它们永远无法成长为完整的植株。",
+              "text": "形似植物萌芽的奇物，仔细聆听似乎还能觉察到破土而出的轻笑。尽管它们永远无法成长为完整的植株。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020052_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

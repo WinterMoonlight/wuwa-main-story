@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010086,
+      "title": "神秘的完整藏宝图",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010086
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010086
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010086_Name",
+              "raw": "神秘的完整藏宝图",
+              "text": "神秘的完整藏宝图",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010086_AttributesDescription",
+              "raw": "已被拼凑完成的藏宝图，标识着某个宝藏。",
+              "text": "已被拼凑完成的藏宝图，标识着某个宝藏。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010086_BgDescription",
+              "raw": "海上航行的水手们除了要和大海搏斗，有时还要和海盗们拼个你死我活。只有赢家才能把财宝和鱼都带走。正因如此，这张藏宝图讲述的，其实是一场胜利。",
+              "text": "海上航行的水手们除了要和大海搏斗，有时还要和海盗们拼个你死我活。只有赢家才能把财宝和鱼都带走。正因如此，这张藏宝图讲述的，其实是一场胜利。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010086_ObtainedShowDescription",
+              "raw": "已被拼凑完成的藏宝图，标识着某个宝藏。",
+              "text": "已被拼凑完成的藏宝图，标识着某个宝藏。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

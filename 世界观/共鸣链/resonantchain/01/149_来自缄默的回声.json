@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 149,
+      "title": "来自缄默的回声",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 149
+      },
+      "metadata": {
+        "GroupId": 1505,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 149
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_149_NodeName",
+              "raw": "来自缄默的回声",
+              "text": "来自缄默的回声",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_149_AttributesDescription",
+              "raw": "<color=Highlight>普攻第三段</color>牵引范围增加{0}，共鸣回路<color=Highlight>演绎</color>牵引范围增加{1}。",
+              "text": "普攻第三段牵引范围增加{0}，共鸣回路演绎牵引范围增加{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

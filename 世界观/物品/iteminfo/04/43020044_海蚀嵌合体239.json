@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43020044,
+      "title": "海蚀嵌合体239",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43020044
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43020044
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43020044_Name",
+              "raw": "海蚀嵌合体239",
+              "text": "海蚀嵌合体239",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020044_AttributesDescription",
+              "raw": "用于使用长刃的角色的武器突破与技能升级的特级材料。",
+              "text": "用于使用长刃的角色的武器突破与技能升级的特级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43020044_BgDescription",
+              "raw": "呈现双层球壳嵌套结构的海蚀遗留物，具备令人叹为观止的平衡态。由于该物质是许多高精尖领域的必需品，当今世界对其采取了最严格的贸易限制政策。",
+              "text": "呈现双层球壳嵌套结构的海蚀遗留物，具备令人叹为观止的平衡态。由于该物质是许多高精尖领域的必需品，当今世界对其采取了最严格的贸易限制政策。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020044_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

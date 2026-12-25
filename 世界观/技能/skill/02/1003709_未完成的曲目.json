@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003709,
+      "title": "未完成的曲目",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003709
+      },
+      "metadata": {
+        "SkillGroupId": 1608
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003709
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003709_SkillName",
+              "raw": "未完成的曲目",
+              "text": "未完成的曲目",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003709_SkillDescribe",
+              "raw": "下一位登场角色湮灭伤害加深{0}，重击伤害加深{1}，效果持续{2}秒，若切换至其他角色则该效果提前结束。\n弗洛洛处于<color=Highlight><te href=160804>指挥状态</te></color>时施放此技能，此次<color=Highlight>指挥状态</color>期间，弗洛洛切换至其他角色时，赫卡忒将额外施放{3}次<color=Highlight>强化攻击·赫卡忒</color>。",
+              "text": "下一位登场角色湮灭伤害加深{0}，重击伤害加深{1}，效果持续{2}秒，若切换至其他角色则该效果提前结束。\n弗洛洛处于指挥状态时施放此技能，此次指挥状态期间，弗洛洛切换至其他角色时，赫卡忒将额外施放{3}次强化攻击·赫卡忒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003709_SkillResume",
+              "raw": "下一位登场角色湮灭伤害加深，重击伤害加深，若切换至其他角色则该效果提前结束。\n弗洛洛处于<color=Highlight>强化状态</color>时施放该技能，赫卡忒将额外施放<color=Highlight>强化攻击·赫卡忒</color>。",
+              "text": "下一位登场角色湮灭伤害加深，重击伤害加深，若切换至其他角色则该效果提前结束。\n弗洛洛处于强化状态时施放该技能，赫卡忒将额外施放强化攻击·赫卡忒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003709_MultiSkillDescribe",
+              "raw": "附近队伍中激活延奏技能的角色湮灭伤害加深{0}，重击伤害加深{1}，效果持续{2}秒，若切换至其他角色则该效果提前结束。\n弗洛洛处于<color=Highlight><te href=160804>指挥状态</te></color>时施放此技能，此次<color=Highlight>指挥状态</color>期间，弗洛洛切换至其他角色时，赫卡忒将额外施放{3}次<color=Highlight>强化攻击·赫卡忒</color>。",
+              "text": "附近队伍中激活延奏技能的角色湮灭伤害加深{0}，重击伤害加深{1}，效果持续{2}秒，若切换至其他角色则该效果提前结束。\n弗洛洛处于指挥状态时施放此技能，此次指挥状态期间，弗洛洛切换至其他角色时，赫卡忒将额外施放{3}次强化攻击·赫卡忒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

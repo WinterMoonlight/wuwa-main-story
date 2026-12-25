@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200019,
+      "title": "《寻幽记》（样书）",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200019
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200019
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200019_Name",
+              "raw": "《寻幽记》（样书）",
+              "text": "《寻幽记》（样书）",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200019_AttributesDescription",
+              "raw": "在云梭上拾得的小说，讲述了一名寻幽客在蜃境中遭遇的种种诡事。内页有一些临时写下的留言。",
+              "text": "在云梭上拾得的小说，讲述了一名寻幽客在蜃境中遭遇的种种诡事。内页有一些临时写下的留言。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200019_BgDescription",
+              "raw": "《寻幽记》连载至今已有多部单行本付梓，在梦州有不少忠实读者。据说作者数月前便以“外出取材”为由暂停更新，引发众多读者催更。",
+              "text": "《寻幽记》连载至今已有多部单行本付梓，在梦州有不少忠实读者。据说作者数月前便以“外出取材”为由暂停更新，引发众多读者催更。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200019_ObtainedShowDescription",
+              "raw": "讲述寻幽客往事的小说。",
+              "text": "讲述寻幽客往事的小说。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

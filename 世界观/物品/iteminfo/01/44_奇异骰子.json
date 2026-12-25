@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 44,
+      "title": "奇异骰子",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 44
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 44
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_44_Name",
+              "raw": "奇异骰子",
+              "text": "奇异骰子",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_44_AttributesDescription",
+              "raw": "为热身赛准备的骰子，可在活动「小团快跑·热身赛」中使用。",
+              "text": "为热身赛准备的骰子，可在活动「小团快跑·热身赛」中使用。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_44_BgDescription",
+              "raw": "一枚看起来有些奇怪的骰子，似乎是为了保证某些比赛的趣味性而创造出来的——在它们的创造者看来，比拼运气比单纯的力量对抗要更有趣一些，特别是在占据劣势的一方莫名其妙地因为好运翻盘的时候。",
+              "text": "一枚看起来有些奇怪的骰子，似乎是为了保证某些比赛的趣味性而创造出来的——在它们的创造者看来，比拼运气比单纯的力量对抗要更有趣一些，特别是在占据劣势的一方莫名其妙地因为好运翻盘的时候。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_44_ObtainedShowDescription",
+              "raw": "为热身赛准备的骰子，可在活动「小团快跑·热身赛」中使用。",
+              "text": "为热身赛准备的骰子，可在活动「小团快跑·热身赛」中使用。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

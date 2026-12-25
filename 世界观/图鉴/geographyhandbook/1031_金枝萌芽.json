@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1031,
+      "title": "金枝萌芽",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1031
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1031
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1031_Name",
+              "raw": "金枝萌芽",
+              "text": "金枝萌芽",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1031_Descrtption",
+              "raw": "「以时间和孤独为养料，结成光的果实。」",
+              "text": "「以时间和孤独为养料，结成光的果实。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80700008,
+      "title": "F型还原素",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80700008
+      },
+      "metadata": {
+        "ItemType": 60016
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80700008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80700008_Name",
+              "raw": "F型还原素",
+              "text": "F型还原素",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80700008_AttributesDescription",
+              "raw": "用于培育寂静断崖虚蚀古代乔木的材料，通过探索寂静断崖获取。",
+              "text": "用于培育寂静断崖虚蚀古代乔木的材料，通过探索寂静断崖获取。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80700008_BgDescription",
+              "raw": "经深空研究院和虚质科学部勘探，在黯原地区发现如下：从虚质磁暴诱发变异的生命体和矿物中提取的还原性物质，可作用于远古植株还原培育工程。",
+              "text": "经深空研究院和虚质科学部勘探，在黯原地区发现如下：从虚质磁暴诱发变异的生命体和矿物中提取的还原性物质，可作用于远古植株还原培育工程。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80700008_ObtainedShowDescription",
+              "raw": "寂静断崖远古植株还原培育工程所需的重要材料。",
+              "text": "寂静断崖远古植株还原培育工程所需的重要材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60016
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

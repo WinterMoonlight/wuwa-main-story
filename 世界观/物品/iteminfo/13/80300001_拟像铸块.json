@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80300001,
+      "title": "拟像铸块",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80300001
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80300001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80300001_Name",
+              "raw": "拟像铸块",
+              "text": "拟像铸块",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80300001_AttributesDescription",
+              "raw": "由回音数据组成的模拟材料，用于在「潮蚀模拟」活动中升级作战装置。",
+              "text": "由回音数据组成的模拟材料，用于在「潮蚀模拟」活动中升级作战装置。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80300001_BgDescription",
+              "raw": "模仿标准金属铸块建构的虚拟材料。在实战中，使用印造台即可轻松将类似的材料加工成各种工件。",
+              "text": "模仿标准金属铸块建构的虚拟材料。在实战中，使用印造台即可轻松将类似的材料加工成各种工件。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80300001_ObtainedShowDescription",
+              "raw": "由回音数据组成的模拟材料，用于在「潮蚀模拟」活动中升级作战装置。",
+              "text": "由回音数据组成的模拟材料，用于在「潮蚀模拟」活动中升级作战装置。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

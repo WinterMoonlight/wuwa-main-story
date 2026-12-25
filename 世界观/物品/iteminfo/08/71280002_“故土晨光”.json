@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71280002,
+      "title": "“故土晨光”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71280002
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71280002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71280002_Name",
+              "raw": "“故土晨光”",
+              "text": "“故土晨光”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71280002_AttributesDescription",
+              "raw": "材质不明的工艺玩具，能感受到纤弱但温暖的频率。",
+              "text": "材质不明的工艺玩具，能感受到纤弱但温暖的频率。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71280002_BgDescription",
+              "raw": "于【烬潮之梦·七丘篇】中完成所有挑战的证明，献给战士们等待已久的英雄王。\n能从容器内感受到纤弱但温暖的频率。暂时不知道有什么作用。\n“我那令人怀念的故乡，如今是否已有鲜花开放？”",
+              "text": "于【烬潮之梦·七丘篇】中完成所有挑战的证明，献给战士们等待已久的英雄王。\n能从容器内感受到纤弱但温暖的频率。暂时不知道有什么作用。\n“我那令人怀念的故乡，如今是否已有鲜花开放？”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71280002_ObtainedShowDescription",
+              "raw": "于【烬潮之梦·七丘篇】中完成所有挑战的证明。",
+              "text": "于【烬潮之梦·七丘篇】中完成所有挑战的证明。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000048,
+      "title": "聚械机偶",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000048
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000048
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000482
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000060_Name",
+              "raw": "聚械机偶",
+              "text": "聚械机偶",
+              "status": "ok"
+            }
+          },
+          "skill_id": 280009
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 280009
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_280009_DescriptionEx",
+              "raw": "使用声骸技能，对周围的敌人造成一次{0}的导电伤害，并召唤聚械废料攻击敌人。废料命中目标时会造成{1}的导电伤害，并在一段时间后爆炸，造成{2}的导电伤害。\n 施放声骸技能后，自身攻击提升{3}，持续{4}秒。废料造成的伤害为角色的延奏技能伤害。 \n 技能冷却：{5}秒",
+              "text": "使用声骸技能，对周围的敌人造成一次{0}的导电伤害，并召唤聚械废料攻击敌人。废料命中目标时会造成{1}的导电伤害，并在一段时间后爆炸，造成{2}的导电伤害。\n 施放声骸技能后，自身攻击提升{3}，持续{4}秒。废料造成的伤害为角色的延奏技能伤害。 \n 技能冷却：{5}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_280009_SimplyDescription",
+              "raw": "对周围造成导电伤害并生成延迟爆炸的废料，提高自身的攻击。",
+              "text": "对周围造成导电伤害并生成延迟爆炸的废料，提高自身的攻击。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

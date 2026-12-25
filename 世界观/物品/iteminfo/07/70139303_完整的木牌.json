@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139303,
+      "title": "完整的木牌",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139303
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139303
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139303_Name",
+              "raw": "完整的木牌",
+              "text": "完整的木牌",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139303_AttributesDescription",
+              "raw": "将两块木牌拼合成完整的木牌",
+              "text": "将两块木牌拼合成完整的木牌",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139303_BgDescription",
+              "raw": "将两块木牌拼合成完整的木牌，篆刻的纹样依旧不可辨认，似乎在哪里见过可以放置这块木牌的凹槽？",
+              "text": "将两块木牌拼合成完整的木牌，篆刻的纹样依旧不可辨认，似乎在哪里见过可以放置这块木牌的凹槽？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139303_ObtainedShowDescription",
+              "raw": "将两块木牌拼合成完整的木牌",
+              "text": "将两块木牌拼合成完整的木牌",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004903,
+      "title": "网络行者",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004903
+      },
+      "metadata": {
+        "SkillGroupId": 1511
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004903
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004903_SkillName",
+              "raw": "网络行者",
+              "text": "网络行者",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004903_SkillDescribe",
+              "raw": "<size=40><color=Title>共鸣解放·网络行者</color></size>\n露西深潜赛博空间并展开协议界面，持续{0}秒。协议界面开启期间可选择共计{1}种不同的<color=Highlight>欺骗程式</color>，每种<color=Highlight>欺骗程式</color>消耗的Ram点数不同，初始露西拥有{2}点Ram点数。\n处于协议界面时，露西会依次标记视野中一定范围内的目标，被标记的目标将会受到后续所有<color=Highlight>欺骗程式</color>的效果。可通过调整露西的视角来标记更多目标。当视野中一定范围内无目标时，将无法施放任何<color=Highlight>欺骗程式</color>。\n处于协议界面时，当协议界面的持续时间结束或长按<color=Highlight>普攻</color>，将对所有标记目标发起<color=Highlight>覆写篡改</color>，造成<color=Light>衍射伤害</color>并退出协议界面，此次伤害为重击伤害。当所有Ram点数消耗完毕或剩余Ram点数无法再施放任何<color=Highlight>欺骗程式</color>时，点按<color=Highlight>普攻</color>将对所有标记目标发起<color=Highlight>覆写篡改</color>。\n该技能可在低空施放。\n<size=10></size>\n<color=Highlight>欺骗程式·集群入侵</color>\n消耗{3}点Ram。拓展标记视角，施放效果后无需调整视野，直接标记露西周围一定范围内的所有目标，同时对周围的标记目标造成<color=Light>衍射伤害</color>，此次伤害为重击伤害。\n<color=Highlight>欺骗程式·义体故障</color>\n消耗{4}点Ram。使所有标记目标受到伤害提升{5}%，持续{6}秒。\n<color=Highlight>欺骗程式·突破协议</color>\n消耗{7}点Ram。使所有标记目标降低{8}%的防御，持续{9}秒。\n<color=Highlight>欺骗程式·突触熔融</color>\n消耗{10}点Ram。对一定范围内的所有标记目标造成<color=Light>衍射伤害</color>，此次伤害为重击伤害。\n<color=Highlight>欺骗程式·运动失能</color>\n消耗{11}点Ram。对所有标记目标造成骇破伤害并降低{12}%的攻击，持续{13}秒。\n<color=Highlight>欺骗程式·武装故障</color>\n消耗{14}点Ram。使所有标记目标造成伤害时攻击有一定概率降低{15}%，持续{16}秒。\n<color=Highlight>欺骗程式·赛博精神病</color>\n消耗{17}点Ram。干扰所有标记目标使其变为中立阵营，并削减共振度。转变阵营的效果只对轻波级敌人生效。\n<size=10></size>\n<size=40><color=Title>共鸣解放·暗网深潜</color></size>\n露西处于<color=Highlight><te href=151102>算法压缩</te></color>状态且施放<color=Highlight>重击·多线程</color>后，<color=Highlight>共鸣解放·网络行者</color>替换为<color=Highlight>共鸣解放·暗网深潜</color>。拥有<color=Highlight>共鸣解放·网络行者</color>的所有效果，并使<color=Highlight>覆写篡改</color>伤害倍率大幅提升。\n施放<color=Highlight>共鸣解放·暗网深潜</color>后或露西退出<color=Highlight><te href=151102>算法压缩</te></color>状态，<color=Highlight>共鸣解放·暗网深潜</color>替换为<color=Highlight>共鸣解放·网络行者</color>。\n该技能可在低空施放。",
+              "text": "共鸣解放·网络行者\n露西深潜赛博空间并展开协议界面，持续{0}秒。协议界面开启期间可选择共计{1}种不同的欺骗程式，每种欺骗程式消耗的Ram点数不同，初始露西拥有{2}点Ram点数。\n处于协议界面时，露西会依次标记视野中一定范围内的目标，被标记的目标将会受到后续所有欺骗程式的效果。可通过调整露西的视角来标记更多目标。当视野中一定范围内无目标时，将无法施放任何欺骗程式。\n处于协议界面时，当协议界面的持续时间结束或长按普攻，将对所有标记目标发起覆写篡改，造成衍射伤害并退出协议界面，此次伤害为重击伤害。当所有Ram点数消耗完毕或剩余Ram点数无法再施放任何欺骗程式时，点按普攻将对所有标记目标发起覆写篡改。\n该技能可在低空施放。\n\n欺骗程式·集群入侵\n消耗{3}点Ram。拓展标记视角，施放效果后无需调整视野，直接标记露西周围一定范围内的所有目标，同时对周围的标记目标造成衍射伤害，此次伤害为重击伤害。\n欺骗程式·义体故障\n消耗{4}点Ram。使所有标记目标受到伤害提升{5}%，持续{6}秒。\n欺骗程式·突破协议\n消耗{7}点Ram。使所有标记目标降低{8}%的防御，持续{9}秒。\n欺骗程式·突触熔融\n消耗{10}点Ram。对一定范围内的所有标记目标造成衍射伤害，此次伤害为重击伤害。\n欺骗程式·运动失能\n消耗{11}点Ram。对所有标记目标造成骇破伤害并降低{12}%的攻击，持续{13}秒。\n欺骗程式·武装故障\n消耗{14}点Ram。使所有标记目标造成伤害时攻击有一定概率降低{15}%，持续{16}秒。\n欺骗程式·赛博精神病\n消耗{17}点Ram。干扰所有标记目标使其变为中立阵营，并削减共振度。转变阵营的效果只对轻波级敌人生效。\n\n共鸣解放·暗网深潜\n露西处于算法压缩状态且施放重击·多线程后，共鸣解放·网络行者替换为共鸣解放·暗网深潜。拥有共鸣解放·网络行者的所有效果，并使覆写篡改伤害倍率大幅提升。\n施放共鸣解放·暗网深潜后或露西退出算法压缩状态，共鸣解放·暗网深潜替换为共鸣解放·网络行者。\n该技能可在低空施放。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004903_SkillResume",
+              "raw": "<size=40><color=Title>共鸣解放·网络行者</color></size>\n施放技能时可选择施放共计{0}种不同的<color=Highlight>欺骗程式</color>效果并造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>共鸣解放·暗网深潜</color></size>\n露西处于<color=Highlight>算法压缩</color>状态且施放<color=Highlight>重击·多线程</color>后，<color=Highlight>共鸣解放·网络行者</color>替换为<color=Highlight>共鸣解放·暗网深潜</color>。拥有<color=Highlight>共鸣解放·网络行者</color>的所有效果，并造成更高的<color=Light>衍射伤害</color>。",
+              "text": "共鸣解放·网络行者\n施放技能时可选择施放共计{0}种不同的欺骗程式效果并造成衍射伤害。\n\n共鸣解放·暗网深潜\n露西处于算法压缩状态且施放重击·多线程后，共鸣解放·网络行者替换为共鸣解放·暗网深潜。拥有共鸣解放·网络行者的所有效果，并造成更高的衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004903_SkillDescribe",
+              "raw": "<size=40><color=Title>共鸣解放·网络行者</color></size>\n露西深潜赛博空间并展开协议界面，持续{0}秒。协议界面开启期间可选择共计{1}种不同的<color=Highlight>欺骗程式</color>，每种<color=Highlight>欺骗程式</color>消耗的Ram点数不同，初始露西拥有{2}点Ram点数。\n处于协议界面时，露西会依次标记视野中一定范围内的目标，被标记的目标将会受到后续所有<color=Highlight>欺骗程式</color>的效果。可通过调整露西的视角来标记更多目标。当视野中一定范围内无目标时，将无法施放任何<color=Highlight>欺骗程式</color>。\n处于协议界面时，当协议界面的持续时间结束或长按<color=Highlight>普攻</color>，将对所有标记目标发起<color=Highlight>覆写篡改</color>，造成<color=Light>衍射伤害</color>并退出协议界面，此次伤害为重击伤害。当所有Ram点数消耗完毕或剩余Ram点数无法再施放任何<color=Highlight>欺骗程式</color>时，点按<color=Highlight>普攻</color>将对所有标记目标发起<color=Highlight>覆写篡改</color>。\n该技能可在低空施放。\n<size=10></size>\n<color=Highlight>欺骗程式·集群入侵</color>\n消耗{3}点Ram。拓展标记视角，施放效果后无需调整视野，直接标记露西周围一定范围内的所有目标，同时对周围的标记目标造成<color=Light>衍射伤害</color>，此次伤害为重击伤害。\n<color=Highlight>欺骗程式·义体故障</color>\n消耗{4}点Ram。使所有标记目标受到伤害提升{5}%，持续{6}秒。\n<color=Highlight>欺骗程式·突破协议</color>\n消耗{7}点Ram。使所有标记目标降低{8}%的防御，持续{9}秒。\n<color=Highlight>欺骗程式·突触熔融</color>\n消耗{10}点Ram。对一定范围内的所有标记目标造成<color=Light>衍射伤害</color>，此次伤害为重击伤害。\n<color=Highlight>欺骗程式·运动失能</color>\n消耗{11}点Ram。对所有标记目标造成骇破伤害并降低{12}%的攻击，持续{13}秒。\n<color=Highlight>欺骗程式·武装故障</color>\n消耗{14}点Ram。使所有标记目标造成伤害时攻击有一定概率降低{15}%，持续{16}秒。\n<color=Highlight>欺骗程式·赛博精神病</color>\n消耗{17}点Ram。干扰所有标记目标使其变为中立阵营，并削减共振度。转变阵营的效果只对轻波级敌人生效。\n<size=10></size>\n<size=40><color=Title>共鸣解放·暗网深潜</color></size>\n露西处于<color=Highlight><te href=151102>算法压缩</te></color>状态且施放<color=Highlight>重击·多线程</color>后，<color=Highlight>共鸣解放·网络行者</color>替换为<color=Highlight>共鸣解放·暗网深潜</color>。拥有<color=Highlight>共鸣解放·网络行者</color>的所有效果，并使<color=Highlight>覆写篡改</color>伤害倍率大幅提升。\n施放<color=Highlight>共鸣解放·暗网深潜</color>后或露西退出<color=Highlight><te href=151102>算法压缩</te></color>状态，<color=Highlight>共鸣解放·暗网深潜</color>替换为<color=Highlight>共鸣解放·网络行者</color>。\n该技能可在低空施放。",
+              "text": "共鸣解放·网络行者\n露西深潜赛博空间并展开协议界面，持续{0}秒。协议界面开启期间可选择共计{1}种不同的欺骗程式，每种欺骗程式消耗的Ram点数不同，初始露西拥有{2}点Ram点数。\n处于协议界面时，露西会依次标记视野中一定范围内的目标，被标记的目标将会受到后续所有欺骗程式的效果。可通过调整露西的视角来标记更多目标。当视野中一定范围内无目标时，将无法施放任何欺骗程式。\n处于协议界面时，当协议界面的持续时间结束或长按普攻，将对所有标记目标发起覆写篡改，造成衍射伤害并退出协议界面，此次伤害为重击伤害。当所有Ram点数消耗完毕或剩余Ram点数无法再施放任何欺骗程式时，点按普攻将对所有标记目标发起覆写篡改。\n该技能可在低空施放。\n\n欺骗程式·集群入侵\n消耗{3}点Ram。拓展标记视角，施放效果后无需调整视野，直接标记露西周围一定范围内的所有目标，同时对周围的标记目标造成衍射伤害，此次伤害为重击伤害。\n欺骗程式·义体故障\n消耗{4}点Ram。使所有标记目标受到伤害提升{5}%，持续{6}秒。\n欺骗程式·突破协议\n消耗{7}点Ram。使所有标记目标降低{8}%的防御，持续{9}秒。\n欺骗程式·突触熔融\n消耗{10}点Ram。对一定范围内的所有标记目标造成衍射伤害，此次伤害为重击伤害。\n欺骗程式·运动失能\n消耗{11}点Ram。对所有标记目标造成骇破伤害并降低{12}%的攻击，持续{13}秒。\n欺骗程式·武装故障\n消耗{14}点Ram。使所有标记目标造成伤害时攻击有一定概率降低{15}%，持续{16}秒。\n欺骗程式·赛博精神病\n消耗{17}点Ram。干扰所有标记目标使其变为中立阵营，并削减共振度。转变阵营的效果只对轻波级敌人生效。\n\n共鸣解放·暗网深潜\n露西处于算法压缩状态且施放重击·多线程后，共鸣解放·网络行者替换为共鸣解放·暗网深潜。拥有共鸣解放·网络行者的所有效果，并使覆写篡改伤害倍率大幅提升。\n施放共鸣解放·暗网深潜后或露西退出算法压缩状态，共鸣解放·暗网深潜替换为共鸣解放·网络行者。\n该技能可在低空施放。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

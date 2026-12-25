@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 15,
+      "title": "生长的选择",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 15
+      },
+      "metadata": {
+        "GroupId": 1503,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 15
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_15_NodeName",
+              "raw": "生长的选择",
+              "text": "生长的选择",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_15_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>光合标记</color>的治疗效果加成提升{0}。",
+              "text": "共鸣解放光合标记的治疗效果加成提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

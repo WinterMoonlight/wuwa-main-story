@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 719005002,
+      "title": "破旧的口琴",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 719005002
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 719005002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_719005002_Name",
+              "raw": "破旧的口琴",
+              "text": "破旧的口琴",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_719005002_AttributesDescription",
+              "raw": "从淘金客老者手中得到的口琴，琴身表面承载着岁月的蚀刻。",
+              "text": "从淘金客老者手中得到的口琴，琴身表面承载着岁月的蚀刻。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_719005002_BgDescription",
+              "raw": "它见证过战火，见证过重逢，曾一度被风沙淹没，却最终在夕阳下响起了久违的旋律——那流淌出的每一个音符，都代表着对未来的祝福。",
+              "text": "它见证过战火，见证过重逢，曾一度被风沙淹没，却最终在夕阳下响起了久违的旋律——那流淌出的每一个音符，都代表着对未来的祝福。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050059,
+      "title": "奇怪的书",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050059
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050059
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050059_Name",
+              "raw": "奇怪的书",
+              "text": "奇怪的书",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050059_AttributesDescription",
+              "raw": "一本奇怪的书籍，有被海水侵蚀的痕迹。",
+              "text": "一本奇怪的书籍，有被海水侵蚀的痕迹。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050059_BgDescription",
+              "raw": "「幽灵之海」中浮现的奇怪书籍，似乎是开启某个书柜暗门的钥匙。\n书本无法打开，里面的内容无法查阅……这可能是件好事。",
+              "text": "「幽灵之海」中浮现的奇怪书籍，似乎是开启某个书柜暗门的钥匙。\n书本无法打开，里面的内容无法查阅……这可能是件好事。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050059_ObtainedShowDescription",
+              "raw": "一本奇怪的书籍，有被海水侵蚀的痕迹。",
+              "text": "一本奇怪的书籍，有被海水侵蚀的痕迹。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

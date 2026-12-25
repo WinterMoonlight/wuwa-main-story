@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80010047,
+      "title": "青枝月桂沙拉食谱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80010047
+      },
+      "metadata": {
+        "ItemType": 60000
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80010047
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80010047_Name",
+              "raw": "青枝月桂沙拉食谱",
+              "text": "青枝月桂沙拉食谱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80010047_AttributesDescription",
+              "raw": "使用后会习得青枝月桂沙拉的制作方法。",
+              "text": "使用后会习得青枝月桂沙拉的制作方法。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80010047_BgDescription",
+              "raw": "详尽记录着青枝月桂沙拉制作方法的食谱。",
+              "text": "详尽记录着青枝月桂沙拉制作方法的食谱。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80010047_ObtainedShowDescription",
+              "raw": "使用后会习得青枝月桂沙拉的制作方法。",
+              "text": "使用后会习得青枝月桂沙拉的制作方法。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60000
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 24
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_24_Name",
+              "raw": "食谱",
+              "text": "食谱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 155,
+      "title": "月下琴音",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 155
+      },
+      "metadata": {
+        "Type": 143
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 155
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_155_Name",
+              "raw": "月下琴音",
+              "text": "月下琴音",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_155_Descrtption",
+              "raw": "千思万绪，尽付素弦。",
+              "text": "千思万绪，尽付素弦。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 143
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_143_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 烟云幽远心剑鸣",
+              "text": "梦州·玄方地界 第四章 烟云幽远心剑鸣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

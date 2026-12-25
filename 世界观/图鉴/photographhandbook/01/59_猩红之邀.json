@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 59,
+      "title": "猩红之邀",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 59
+      },
+      "metadata": {
+        "Type": 114
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 59
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_55_Name",
+              "raw": "猩红之邀",
+              "text": "猩红之邀",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_55_Descrtption",
+              "raw": "“现在，由我来将这段尾声延续下去……”",
+              "text": "“现在，由我来将这段尾声延续下去……”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 114
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_114_TypeDescription",
+              "raw": "黎那汐塔 第二章 昔我悲伤，今却歌唱",
+              "text": "黎那汐塔 第二章 昔我悲伤，今却歌唱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 376,
+      "title": "愿您的过往沉入静港",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 376
+      },
+      "metadata": {
+        "GroupId": 1512,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 376
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_376_NodeName",
+              "raw": "愿您的过往沉入静港",
+              "text": "愿您的过往沉入静港",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_376_AttributesDescription",
+              "raw": "<color=Highlight>梦乡</color>提供的治疗量提升{0}。",
+              "text": "梦乡提供的治疗量提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

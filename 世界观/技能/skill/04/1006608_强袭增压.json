@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006608,
+      "title": "强袭增压",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006608
+      },
+      "metadata": {
+        "SkillGroupId": 7101
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006608
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006608_SkillName",
+              "raw": "强袭增压",
+              "text": "强袭增压",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006608_SkillDescribe",
+              "raw": "下一位登场角色声骸技能伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。",
+              "text": "下一位登场角色声骸技能伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006608_SkillResume",
+              "raw": "下一位登场角色声骸技能伤害加深。切换至其他角色该效果提前结束。",
+              "text": "下一位登场角色声骸技能伤害加深。切换至其他角色该效果提前结束。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006608_SkillDescribe",
+              "raw": "下一位登场角色声骸技能伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。",
+              "text": "下一位登场角色声骸技能伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42310040,
+      "title": "鸳鸯花",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42310040
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42310040
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42310040_Title",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310040
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310040_Name",
+              "raw": "鸳鸯花",
+              "text": "鸳鸯花",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310040_AttributesDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310040_BgDescription",
+              "raw": "鸳鸯花因并蒂双花的特点而得名。\n鸳鸯花可烹茶、制药膳，今州人也喜爱将其作为观赏盆栽培植。",
+              "text": "鸳鸯花因并蒂双花的特点而得名。\n鸳鸯花可烹茶、制药膳，今州人也喜爱将其作为观赏盆栽培植。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310040_ObtainedShowDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400244,
+      "title": "深海余蚀",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400244
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400244
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400244_Name",
+              "raw": "深海余蚀",
+              "text": "深海余蚀",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400244_AttributesDescription",
+              "raw": "海之女·荣光的灰烬掉落物，用于共鸣者突破。",
+              "text": "海之女·荣光的灰烬掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400244_BgDescription",
+              "raw": "竞技场上的掌声、喝彩，以及自我对荣耀的呐喊……\n她如同陷入深海一般，离这些往昔的声音越来越远，无法回应。在寂静深处，唯有鱼影不断于周身巡游。",
+              "text": "竞技场上的掌声、喝彩，以及自我对荣耀的呐喊……\n她如同陷入深海一般，离这些往昔的声音越来越远，无法回应。在寂静深处，唯有鱼影不断于周身巡游。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400244_ObtainedShowDescription",
+              "raw": "海之女·荣光的灰烬掉落物，用于共鸣者突破。",
+              "text": "海之女·荣光的灰烬掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 7
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_7_Name",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

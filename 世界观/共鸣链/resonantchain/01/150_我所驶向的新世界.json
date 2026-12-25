@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 150,
+      "title": "我所驶向的新世界",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 150
+      },
+      "metadata": {
+        "GroupId": 1505,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 150
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_150_NodeName",
+              "raw": "我所驶向的新世界",
+              "text": "我所驶向的新世界",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_150_AttributesDescription",
+              "raw": "变奏技能<color=Highlight>洞悉</color>伤害倍率提升{0}。施放变奏技能<color=Highlight>洞悉</color>时，守岸人的暴击伤害提升{1}。",
+              "text": "变奏技能洞悉伤害倍率提升{0}。施放变奏技能洞悉时，守岸人的暴击伤害提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

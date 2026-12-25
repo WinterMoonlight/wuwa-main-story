@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601090,
+      "title": "云凝乳香",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601090
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601090
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601090_Name",
+              "raw": "云凝乳香",
+              "text": "云凝乳香",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601090_AttributesDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601090_BgDescription",
+              "raw": "云凝树上凝结的乳色褶云状树脂，散发着特异的香气。\n云凝树被视作治愈与生生不息的象征——云凝树的树体受损后，会不断分泌树脂保护创口，直至树体愈合。拉古那人将云凝乳香视作「安愈的圣泪」。",
+              "text": "云凝树上凝结的乳色褶云状树脂，散发着特异的香气。\n云凝树被视作治愈与生生不息的象征——云凝树的树体受损后，会不断分泌树脂保护创口，直至树体愈合。拉古那人将云凝乳香视作「安愈的圣泪」。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601090_ObtainedShowDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

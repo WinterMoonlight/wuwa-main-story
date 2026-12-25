@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 256,
+      "title": "斩断循环的劫章",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 256
+      },
+      "metadata": {
+        "GroupId": 1508,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 256
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_256_NodeName",
+              "raw": "斩断循环的劫章",
+              "text": "斩断循环的劫章",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_256_AttributesDescription",
+              "raw": "<color=Highlight><te href=150801>虚无绞痕</te></color>效果替换为：\n拥有<color=Highlight><te href=150801>虚无绞痕</te></color>的目标受到角色直接造成的伤害时，千咲为目标附加{0}层<color=Highlight>【<te href=850012>虚湮效应</te>】</color>，该效果每{1}秒最多触发1次。",
+              "text": "虚无绞痕效果替换为：\n拥有虚无绞痕的目标受到角色直接造成的伤害时，千咲为目标附加{0}层【虚湮效应】，该效果每{1}秒最多触发1次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

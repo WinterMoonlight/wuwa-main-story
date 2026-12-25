@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002603,
+      "title": "啾啾专送",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002603
+      },
+      "metadata": {
+        "SkillGroupId": 1504
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002603
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002603_SkillName",
+              "raw": "啾啾专送",
+              "text": "啾啾专送",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002603_SkillDescribe",
+              "raw": "灯灯将啾啾巨大化之后投掷出去，攻击目标，造成<color=Thunder>导电伤害</color>。",
+              "text": "灯灯将啾啾巨大化之后投掷出去，攻击目标，造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002603_SkillResume",
+              "raw": "造成<color=Thunder>导电伤害</color>。",
+              "text": "造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002603_SkillDescribe",
+              "raw": "灯灯将啾啾巨大化之后投掷出去，攻击目标，造成<color=Thunder>导电伤害</color>。",
+              "text": "灯灯将啾啾巨大化之后投掷出去，攻击目标，造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000905,
+      "title": "岿然",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000905
+      },
+      "metadata": {
+        "SkillGroupId": 1601
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000905
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000905_SkillName",
+              "raw": "岿然",
+              "text": "岿然",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000905_SkillDescribe",
+              "raw": "成功触发重击<color=Highlight>后发制人</color>时，回复{0}耐力值。",
+              "text": "成功触发重击后发制人时，回复{0}耐力值。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000905_SkillResume",
+              "raw": "成功触发重击<color=Highlight>后发制人</color>时，回复{0}耐力值。",
+              "text": "成功触发重击后发制人时，回复{0}耐力值。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000905_SkillDescribe",
+              "raw": "成功触发重击<color=Highlight>后发制人</color>时，回复{0}耐力值。",
+              "text": "成功触发重击后发制人时，回复{0}耐力值。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

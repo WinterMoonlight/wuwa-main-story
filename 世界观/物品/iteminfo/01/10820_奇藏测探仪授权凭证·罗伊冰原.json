@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 10820,
+      "title": "奇藏测探仪授权凭证·罗伊冰原",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 10820
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 10820
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_10820_Name",
+              "raw": "奇藏测探仪授权凭证·罗伊冰原",
+              "text": "奇藏测探仪授权凭证·罗伊冰原",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_10820_AttributesDescription",
+              "raw": "用于开启奇藏测探仪在相应地区的使用权限。",
+              "text": "用于开启奇藏测探仪在相应地区的使用权限。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_10820_BgDescription",
+              "raw": "奇藏测探仪在罗伊冰原及周边区域的使用许可证明。为确保罗伊冰原及周边区域频率安全，请使用者持有此官方证明后，在已授权区域合规使用奇藏测探仪。",
+              "text": "奇藏测探仪在罗伊冰原及周边区域的使用许可证明。为确保罗伊冰原及周边区域频率安全，请使用者持有此官方证明后，在已授权区域合规使用奇藏测探仪。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_10810_ObtainedShowDescription",
+              "raw": "用于开启寻音声呐在相应地区的使用权限。",
+              "text": "用于开启寻音声呐在相应地区的使用权限。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

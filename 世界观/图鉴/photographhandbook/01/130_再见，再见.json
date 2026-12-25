@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 130,
+      "title": "再见，再见",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 130
+      },
+      "metadata": {
+        "Type": 137
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 130
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_130_Name",
+              "raw": "再见，再见",
+              "text": "再见，再见",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_130_Descrtption",
+              "raw": "与她再见，与他们道别。",
+              "text": "与她再见，与他们道别。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 137
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_137_TypeDescription",
+              "raw": "拉海洛 第三章 昨夜群星",
+              "text": "拉海洛 第三章 昨夜群星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

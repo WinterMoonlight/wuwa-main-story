@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000447,
+      "title": "高级拾遗封装箱·新联邦",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000447
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000447
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000447_Name",
+              "raw": "高级拾遗封装箱·新联邦",
+              "text": "高级拾遗封装箱·新联邦",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000447_AttributesDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的高级材料：\n<color=Rare4>高频战源声核*1</color>\n<color=Rare4>高频暴雨声核*1</color>\n<color=Rare4>高频人造声核*1</color>",
+              "text": "开启后可以自选获得一种武器突破与技能升级的高级材料：\n高频战源声核*1\n高频暴雨声核*1\n高频人造声核*1",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000447_BgDescription",
+              "raw": "由灰岭打造的封装箱，其中装载着人造残象过程中所需的各类素材。",
+              "text": "由灰岭打造的封装箱，其中装载着人造残象过程中所需的各类素材。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000180_ObtainedShowDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的高级材料。",
+              "text": "开启后可以自选获得一种武器突破与技能升级的高级材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

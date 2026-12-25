@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70060002,
+      "title": "破旧的简笔画",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70060002
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70060002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70060002_Name",
+              "raw": "破旧的简笔画",
+              "text": "破旧的简笔画",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70060002_AttributesDescription",
+              "raw": "看上去很破旧的简笔画，记载了一段记忆、一段过往，一份孩童的宝藏。",
+              "text": "看上去很破旧的简笔画，记载了一段记忆、一段过往，一份孩童的宝藏。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70060002_BgDescription",
+              "raw": "“我藏了宝藏，在画画的地方！”",
+              "text": "“我藏了宝藏，在画画的地方！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70060002_ObtainedShowDescription",
+              "raw": "看上去很破旧的简笔画，记载了一段记忆、一段过往，一份孩童的宝藏。",
+              "text": "看上去很破旧的简笔画，记载了一段记忆、一段过往，一份孩童的宝藏。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11100001
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_11100001_Title",
+              "raw": "破旧的简笔画",
+              "text": "破旧的简笔画",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11100001_Text",
+              "raw": "一幅关于一家人一起玩耍的画，看上去十分温馨。画的背后写着一句：“我藏了宝藏，在画画的地方！”笔触歪扭、稚嫩，但足够真诚。",
+              "text": "一幅关于一家人一起玩耍的画，看上去十分温馨。画的背后写着一句：“我藏了宝藏，在画画的地方！”笔触歪扭、稚嫩，但足够真诚。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

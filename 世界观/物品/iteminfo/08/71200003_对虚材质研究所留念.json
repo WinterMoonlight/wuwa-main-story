@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200003,
+      "title": "对虚材质研究所留念",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200003
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200003_Name",
+              "raw": "对虚材质研究所留念",
+              "text": "对虚材质研究所留念",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200003_AttributesDescription",
+              "raw": "通往对虚材质研究所的「钥匙」",
+              "text": "通往对虚材质研究所的「钥匙」",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200003_BgDescription",
+              "raw": "某人离开研究所前拍下的照片，但因为某些原因没能如愿拿走——他选择带更重要的东西离开。",
+              "text": "某人离开研究所前拍下的照片，但因为某些原因没能如愿拿走——他选择带更重要的东西离开。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200003_ObtainedShowDescription",
+              "raw": "通往对虚材质研究所的「钥匙」",
+              "text": "通往对虚材质研究所的「钥匙」",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

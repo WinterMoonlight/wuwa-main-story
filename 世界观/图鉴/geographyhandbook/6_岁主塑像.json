@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 6,
+      "title": "岁主塑像",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 6
+      },
+      "metadata": {
+        "GeographyTabType": 1,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 6
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyHandBook_6_Name",
+              "raw": "岁主塑像",
+              "text": "岁主塑像",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "GeographyHandBook6_TypeDescrtption",
+              "raw": "云陵谷",
+              "text": "云陵谷",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "GeographyHandBook6_Descrtption",
+              "raw": "云起而龙骧。",
+              "text": "云起而龙骧。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050053,
+      "title": "「塔」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050053
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050053
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050053_Name",
+              "raw": "「塔」",
+              "text": "「塔」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050053_AttributesDescription",
+              "raw": "旅行画师克劳迪亚赠送的画，画中是某处高塔遗迹的景色。",
+              "text": "旅行画师克劳迪亚赠送的画，画中是某处高塔遗迹的景色。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050053_BgDescription",
+              "raw": "传说中，伫立于狄萨莱海脊的三重冠塔埋藏着翡萨烈家族最初的荣誉。\n能从作画者细腻的笔触里感受到不安和迷惑。",
+              "text": "传说中，伫立于狄萨莱海脊的三重冠塔埋藏着翡萨烈家族最初的荣誉。\n能从作画者细腻的笔触里感受到不安和迷惑。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050053_ObtainedShowDescription",
+              "raw": "旅行画师克劳迪亚赠送的画，画中是某处高塔遗迹的景色。",
+              "text": "旅行画师克劳迪亚赠送的画，画中是某处高塔遗迹的景色。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

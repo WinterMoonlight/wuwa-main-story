@@ -1,0 +1,48 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 111007,
+      "title": "水云息",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 111007
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 111007
+          },
+          "fields": {
+            "名称": {
+              "key": "Term111007_Title",
+              "raw": "水云息",
+              "text": "水云息",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term111007_Desc",
+              "raw": "上限{0}点。\n<color=Highlight>浣尘时</color>期间：\n·<color=Highlight>普攻·浣尘时</color>、<color=Highlight>闪避反击·浣尘时</color>命中目标时，回复<color=Highlight>【水云息】</color>。\n·施放<color=Highlight>共鸣技能·浣尘时</color>期间为队伍中登场角色时，回复{1}点<color=Highlight>【水云息】</color>。\n·施放<color=Highlight>闪避·拨云雾见</color>触发成功闪避时，回复{2}点<color=Highlight>【水云息】</color>。\n退出<color=Highlight>浣尘时</color>时，清除所有<color=Highlight>【水云息】</color>。",
+              "text": "上限{0}点。\n浣尘时期间：\n·普攻·浣尘时、闪避反击·浣尘时命中目标时，回复【水云息】。\n·施放共鸣技能·浣尘时期间为队伍中登场角色时，回复{1}点【水云息】。\n·施放闪避·拨云雾见触发成功闪避时，回复{2}点【水云息】。\n退出浣尘时时，清除所有【水云息】。",
+              "status": "ok"
+            }
+          },
+          "term": "水云息",
+          "arguments": [
+            "120",
+            "40",
+            "35"
+          ],
+          "rendered": "上限120点。\n浣尘时期间：\n·普攻·浣尘时、闪避反击·浣尘时命中目标时，回复【水云息】。\n·施放共鸣技能·浣尘时期间为队伍中登场角色时，回复40点【水云息】。\n·施放闪避·拨云雾见触发成功闪避时，回复35点【水云息】。\n退出浣尘时时，清除所有【水云息】。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器投影",
+      "id": 80080009,
+      "title": "投影·千技成锋",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponskin",
+        "id": 80080009
+      },
+      "metadata": {
+        "IsShow": 1,
+        "WeaponSkinType": 2
+      },
+      "sections": [
+        {
+          "label": "武器投影",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponskin",
+            "id": 80080009
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponSkinConf_80080009_Name",
+              "raw": "投影·千技成锋",
+              "text": "投影·千技成锋",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponSkinConf_80080009_TypeDescription",
+              "raw": "武器投影",
+              "text": "武器投影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "WeaponSkinConf_80080009_AttributesDescription",
+              "raw": "可以更改武器外观的投影道具。",
+              "text": "可以更改武器外观的投影道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponSkinConf_80080009_BgDescription",
+              "raw": "能够改变迅刀外形的概念投影。\n这把迅刀的外观无疑参考了古代瑝珑兵器的形制，但设计者对它进行了天马行空的改造——原本金属制成的剑刃被极细的能量射流所代替。\n就像终焉矩阵中的很多例子一样，熟悉的东西将被数据异化为不曾存在之物。",
+              "text": "能够改变迅刀外形的概念投影。\n这把迅刀的外观无疑参考了古代瑝珑兵器的形制，但设计者对它进行了天马行空的改造——原本金属制成的剑刃被极细的能量射流所代替。\n就像终焉矩阵中的很多例子一样，熟悉的东西将被数据异化为不曾存在之物。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

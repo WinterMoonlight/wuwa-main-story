@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 60,
+      "title": "呜呜邮币",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 60
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 60
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_60_Name",
+              "raw": "呜呜邮币",
+              "text": "呜呜邮币",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_60_AttributesDescription",
+              "raw": "进行「呜呜精灵」特别企划抽奖的核销凭证。",
+              "text": "进行「呜呜精灵」特别企划抽奖的核销凭证。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_60_BgDescription",
+              "raw": "每当你完成订单，传回数据，呜呜邮币就会像睡前的热牛奶一样丝滑地进入账户。",
+              "text": "每当你完成订单，传回数据，呜呜邮币就会像睡前的热牛奶一样丝滑地进入账户。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_60_ObtainedShowDescription",
+              "raw": "每当你完成订单，传回数据，呜呜邮币就会像睡前的热牛奶一样丝滑地进入账户。",
+              "text": "每当你完成订单，传回数据，呜呜邮币就会像睡前的热牛奶一样丝滑地进入账户。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

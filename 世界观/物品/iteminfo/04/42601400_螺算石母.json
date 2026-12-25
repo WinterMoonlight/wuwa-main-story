@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601400,
+      "title": "螺算石母",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601400
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601400
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601400_Name",
+              "raw": "螺算石母",
+              "text": "螺算石母",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601400_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601400_BgDescription",
+              "raw": "在大多数罗伊人的记忆中，童年的第一门“算术课”并非来自星炬学院，而是一枚古老螺壳的切面。这类海螺化石试被称为 「螺算石母」，其内部结构自然形成一圈圈向心的凹槽，宛若神明刻下的数理宫格。年长者会教孩童将不同颜色与形状的小石与细棍投入壳格，模仿加减乘除、分配与配对……",
+              "text": "在大多数罗伊人的记忆中，童年的第一门“算术课”并非来自星炬学院，而是一枚古老螺壳的切面。这类海螺化石试被称为 「螺算石母」，其内部结构自然形成一圈圈向心的凹槽，宛若神明刻下的数理宫格。年长者会教孩童将不同颜色与形状的小石与细棍投入壳格，模仿加减乘除、分配与配对……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601400_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

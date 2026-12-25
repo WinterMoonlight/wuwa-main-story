@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 29,
+      "title": "滨海亚麻",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 29
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 29
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_29_Name",
+              "raw": "滨海亚麻",
+              "text": "滨海亚麻",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_29_AttributesDescription",
+              "raw": "黎乔利群岛特产的滨海亚麻，可以用来升级捕鱼科技。",
+              "text": "黎乔利群岛特产的滨海亚麻，可以用来升级捕鱼科技。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_29_BgDescription",
+              "raw": "黎乔利群岛特产的滨海亚麻，非常常见的粗加工材料。",
+              "text": "黎乔利群岛特产的滨海亚麻，非常常见的粗加工材料。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_29_ObtainedShowDescription",
+              "raw": "黎乔利群岛特产的滨海亚麻，可以用来升级捕鱼科技。",
+              "text": "黎乔利群岛特产的滨海亚麻，可以用来升级捕鱼科技。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

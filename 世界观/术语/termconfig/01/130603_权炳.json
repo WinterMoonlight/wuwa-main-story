@@ -1,0 +1,49 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 130603,
+      "title": "权炳",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 130603
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 130603
+          },
+          "fields": {
+            "名称": {
+              "key": "Term130603_Title",
+              "raw": "权炳",
+              "text": "权炳",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term130603_Desc",
+              "raw": "【权炳】上限为{0}点。\n·<color=Highlight>常态攻击</color>造成伤害时，可以获得【权炳】。\n·施放<color=Highlight>变奏技能·灼金的巡行</color>时回复{1}【权炳】。\n·施放<color=Highlight>共鸣技能·斩锋</color>时回复{2}【权炳】。\n·施放<color=Highlight>共鸣解放·誓锋不殒</color>时回复{3}【权炳】。",
+              "text": "【权炳】上限为{0}点。\n·常态攻击造成伤害时，可以获得【权炳】。\n·施放变奏技能·灼金的巡行时回复{1}【权炳】。\n·施放共鸣技能·斩锋时回复{2}【权炳】。\n·施放共鸣解放·誓锋不殒时回复{3}【权炳】。",
+              "status": "ok"
+            }
+          },
+          "term": "权炳",
+          "arguments": [
+            "100",
+            "20%",
+            "10%",
+            "40%"
+          ],
+          "rendered": "【权炳】上限为100点。\n·常态攻击造成伤害时，可以获得【权炳】。\n·施放变奏技能·灼金的巡行时回复20%【权炳】。\n·施放共鸣技能·斩锋时回复10%【权炳】。\n·施放共鸣解放·誓锋不殒时回复40%【权炳】。"
+        }
+      ]
+    }
+  ]
+}

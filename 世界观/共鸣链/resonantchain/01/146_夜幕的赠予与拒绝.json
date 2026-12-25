@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 146,
+      "title": "夜幕的赠予与拒绝",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 146
+      },
+      "metadata": {
+        "GroupId": 1505,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 146
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_146_NodeName",
+              "raw": "夜幕的赠予与拒绝",
+              "text": "夜幕的赠予与拒绝",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_146_AttributesDescription",
+              "raw": "<color=Highlight><te href=850024>浅析星域</te></color>新增额外效果：附近队伍中的角色攻击提升{0}。",
+              "text": "浅析星域新增额外效果：附近队伍中的角色攻击提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

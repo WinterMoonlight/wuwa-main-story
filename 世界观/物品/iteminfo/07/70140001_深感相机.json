@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140001,
+      "title": "深感相机",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140001
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140001_Name",
+              "raw": "深感相机",
+              "text": "深感相机",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140001_AttributesDescription",
+              "raw": "装备后可以使用探索道具快捷拍照。",
+              "text": "装备后可以使用探索道具快捷拍照。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140001_BgDescription",
+              "raw": "该设备由先行公约定制，并为组织内的会员冒险家与记者配备，可以在野外考察时拍摄具有深感数据的环境影像。",
+              "text": "该设备由先行公约定制，并为组织内的会员冒险家与记者配备，可以在野外考察时拍摄具有深感数据的环境影像。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140001_ObtainedShowDescription",
+              "raw": "用于快捷拍照的探索工具。",
+              "text": "用于快捷拍照的探索工具。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

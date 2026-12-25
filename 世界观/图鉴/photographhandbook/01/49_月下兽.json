@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 49,
+      "title": "月下兽",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 49
+      },
+      "metadata": {
+        "Type": 110
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 49
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_49_Name",
+              "raw": "月下兽",
+              "text": "月下兽",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_49_Descrtption",
+              "raw": "月下的湖中，那巨影目光灼灼，伺机将你拉入永夜……",
+              "text": "月下的湖中，那巨影目光灼灼，伺机将你拉入永夜……",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 110
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_110_TypeDescription",
+              "raw": "活动任务 暗夜叩响白昼之门",
+              "text": "活动任务 暗夜叩响白昼之门",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

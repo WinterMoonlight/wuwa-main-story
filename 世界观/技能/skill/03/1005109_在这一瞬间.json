@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005109,
+      "title": "在这一瞬间",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005109
+      },
+      "metadata": {
+        "SkillGroupId": 1412
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005109
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005109_SkillName",
+              "raw": "在这一瞬间",
+              "text": "在这一瞬间",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005109_SkillDescribe",
+              "raw": "攻击目标，造成西格莉卡{0}攻击的<color=Wind>气动伤害</color>。西格莉卡给自身叠加{1}层<color=Highlight>凝语</color>，持续{2}秒。\n<size=10></size>\n<size=40><color=Title>凝语</color></size>\n附近队伍中所有角色施放声骸技能时，停滞目标，并减少{3}层<color=Highlight>凝语</color>，<color=Highlight>凝语</color>可叠加的层数上限为{4}层。\n西格莉卡被移出编队时清除全部<color=Highlight>凝语</color>层数。",
+              "text": "攻击目标，造成西格莉卡{0}攻击的气动伤害。西格莉卡给自身叠加{1}层凝语，持续{2}秒。\n\n凝语\n附近队伍中所有角色施放声骸技能时，停滞目标，并减少{3}层凝语，凝语可叠加的层数上限为{4}层。\n西格莉卡被移出编队时清除全部凝语层数。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005109_SkillResume",
+              "raw": "攻击目标，造成<color=Wind>气动伤害</color>。西格莉卡给自身叠加<color=Highlight>凝语</color>，使附近队伍中所有角色施放声骸技能时，可以停滞目标。",
+              "text": "攻击目标，造成气动伤害。西格莉卡给自身叠加凝语，使附近队伍中所有角色施放声骸技能时，可以停滞目标。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005109_MultiSkillDescribe",
+              "raw": "西格莉卡给自身叠加{0}层<color=Highlight>凝语</color>，持续{1}秒。\n<size=10></size>\n<size=40><color=Title>凝语</color></size>\n附近队伍中所有角色施放声骸技能时，停滞目标，并减少{2}层<color=Highlight>凝语</color>，<color=Highlight>凝语</color>可叠加的层数上限为{3}层。\n西格莉卡被移出编队时清除全部<color=Highlight>凝语</color>层数。",
+              "text": "西格莉卡给自身叠加{0}层凝语，持续{1}秒。\n\n凝语\n附近队伍中所有角色施放声骸技能时，停滞目标，并减少{2}层凝语，凝语可叠加的层数上限为{3}层。\n西格莉卡被移出编队时清除全部凝语层数。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

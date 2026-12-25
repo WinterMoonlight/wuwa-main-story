@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 36000016,
+      "title": "频整器",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 36000016
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 36000016
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_36000016_Name",
+              "raw": "频整器",
+              "text": "频整器",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_36000016_AttributesDescription",
+              "raw": "可消耗该材料对已开启所有辅音属性的五星声骸进行辅音属性数据重构。",
+              "text": "可消耗该材料对已开启所有辅音属性的五星声骸进行辅音属性数据重构。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_36000016_BgDescription",
+              "raw": "能够调整流动频率的仪器。它将人类的智慧与复杂的频率相互交融，让变化可感可触，使频率的形态最终变成使用者理想中的模样。",
+              "text": "能够调整流动频率的仪器。它将人类的智慧与复杂的频率相互交融，让变化可感可触，使频率的形态最终变成使用者理想中的模样。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_36000016_ObtainedShowDescription",
+              "raw": "可重构声骸属性的频整器",
+              "text": "可重构声骸属性的频整器",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 22
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_22_Name",
+              "raw": "声骸养成材料",
+              "text": "声骸养成材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 58
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_57_Name",
+              "raw": "周度演算卡",
+              "text": "周度演算卡",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

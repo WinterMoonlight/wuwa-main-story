@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50007,
+      "title": "捕梦波纹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50007
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50007_Name",
+              "raw": "捕梦波纹",
+              "text": "捕梦波纹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50007_AttributesDescription",
+              "raw": "使用后可在以下唤取中进行一次角色联动唤取：\n<color=#ffd12f>「梦 行于月畔」、「怒 烬中重燃」。</color>",
+              "text": "使用后可在以下唤取中进行一次角色联动唤取：\n「梦 行于月畔」、「怒 烬中重燃」。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50007_BgDescription",
+              "raw": "“我于浪潮之上高声呼唤，耀眼的波纹给予我回应，引领你穿过梦境。”",
+              "text": "“我于浪潮之上高声呼唤，耀眼的波纹给予我回应，引领你穿过梦境。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50007_ObtainedShowDescription",
+              "raw": "使用后可在以下唤取中进行一次角色联动唤取：\n<color=#ffd12f>「梦 行于月畔」、「怒 烬中重燃」。</color>",
+              "text": "使用后可在以下唤取中进行一次角色联动唤取：\n「梦 行于月畔」、「怒 烬中重燃」。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 17
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_17_Name",
+              "raw": "唤取凭证",
+              "text": "唤取凭证",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

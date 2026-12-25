@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71501003,
+      "title": "编造者—长夜孤灯",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71501003
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71501003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71501003_Name",
+              "raw": "编造者—长夜孤灯",
+              "text": "编造者—长夜孤灯",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71501003_AttributesDescription",
+              "raw": "敌人受到最终伤害提升15%，角色造成的声骸技能最终伤害提升25%。\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次。",
+              "text": "敌人受到最终伤害提升15%，角色造成的声骸技能最终伤害提升25%。\n\n该信物在冥歌海墟中最多使用2次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71501003_BgDescription",
+              "raw": "野花的刺已包裹玻璃外壳，藤蔓缠绕勾勒手中的弧度。少女观察良久，终于还是将手伸向绿植之下的火光。",
+              "text": "野花的刺已包裹玻璃外壳，藤蔓缠绕勾勒手中的弧度。少女观察良久，终于还是将手伸向绿植之下的火光。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71501003_ObtainedShowDescription",
+              "raw": "敌人受到最终伤害提升15%，角色造成的声骸技能最终伤害提升25%。",
+              "text": "敌人受到最终伤害提升15%，角色造成的声骸技能最终伤害提升25%。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

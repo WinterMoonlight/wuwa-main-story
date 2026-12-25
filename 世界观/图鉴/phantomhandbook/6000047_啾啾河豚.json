@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000047,
+      "title": "啾啾河豚",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000047
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000047
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_6000047_Name",
+              "raw": "啾啾河豚",
+              "text": "啾啾河豚",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_6000047_TypeDescrtption",
+              "raw": "异变动物",
+              "text": "异变动物",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_6000047_Intensity",
+              "raw": "轻波级",
+              "text": "轻波级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_6000047_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_6000047_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_6000047_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【气动伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【气动伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_6000047_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_6000047_Descrtption2",
+              "raw": "召唤啾啾河豚向前喷气，造成气动伤害。",
+              "text": "召唤啾啾河豚向前喷气，造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000472
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000130_Name",
+              "raw": "啾啾河豚",
+              "text": "啾啾河豚",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200027
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 921
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200027_DescriptionEx",
+              "raw": "使用声骸技能，召唤啾啾河豚，鼓气并向前喷气{0}次，每次造成{1}气动伤害并提供击退效果。\n技能冷却：{2}秒",
+              "text": "使用声骸技能，召唤啾啾河豚，鼓气并向前喷气{0}次，每次造成{1}气动伤害并提供击退效果。\n技能冷却：{2}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200027_SimplyDescription",
+              "raw": "召唤啾啾河豚，吹吐泡泡造成气动伤害并击退敌人。",
+              "text": "召唤啾啾河豚，吹吐泡泡造成气动伤害并击退敌人。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

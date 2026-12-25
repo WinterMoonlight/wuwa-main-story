@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130059,
+      "title": "深渊的光谱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130059
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130059
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_51",
+              "raw": "深渊的光谱",
+              "text": "深渊的光谱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_51",
+              "raw": "在黑夜边缘，有人曾点燃过一瞬的烟火。自那以后，明亮的，飞向天穹，晦暗的，永坠梦幻。",
+              "text": "在黑夜边缘，有人曾点燃过一瞬的烟火。自那以后，明亮的，飞向天穹，晦暗的，永坠梦幻。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_51",
+              "raw": "激活达妮娅的全部共鸣链",
+              "text": "激活达妮娅的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_51",
+              "raw": "激活达妮娅的全部共鸣链",
+              "text": "激活达妮娅的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

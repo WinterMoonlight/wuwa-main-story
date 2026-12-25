@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110449,
+      "title": "未竟之旅",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110449
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110449
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110449_Name",
+              "raw": "未竟之旅",
+              "text": "未竟之旅",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110449_AttributesDescription",
+              "raw": "初次来到拉海洛时的背景音乐。",
+              "text": "初次来到拉海洛时的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110449_BgDescription",
+              "raw": "完成潮汐任务「冰原下的星炬」后解锁。",
+              "text": "完成潮汐任务「冰原下的星炬」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110449_ObtainedShowDescription",
+              "raw": "需要填初次来到拉海洛时的背景音乐，完成潮汐任务「冰原下的星炬」后解锁。",
+              "text": "需要填初次来到拉海洛时的背景音乐，完成潮汐任务「冰原下的星炬」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

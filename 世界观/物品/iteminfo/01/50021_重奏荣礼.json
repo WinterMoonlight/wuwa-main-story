@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50021,
+      "title": "重奏荣礼",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50021
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50021
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50021_Name",
+              "raw": "重奏荣礼",
+              "text": "重奏荣礼",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50021_AttributesDescription",
+              "raw": "获取后解锁重奏荣礼",
+              "text": "获取后解锁重奏荣礼",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50021_BgDescription",
+              "raw": "再次聆听潮声，追寻索拉里斯遗落的奇藏珍品。",
+              "text": "再次聆听潮声，追寻索拉里斯遗落的奇藏珍品。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50021_ObtainedShowDescription",
+              "raw": "获取后解锁重奏荣礼",
+              "text": "获取后解锁重奏荣礼",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 32
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_32_Name",
+              "raw": "先约电台",
+              "text": "先约电台",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

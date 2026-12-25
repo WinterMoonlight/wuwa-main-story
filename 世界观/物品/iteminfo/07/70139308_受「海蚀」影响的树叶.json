@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139308,
+      "title": "受「海蚀」影响的树叶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139308
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139308
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139313_Name",
+              "raw": "受「海蚀」影响的树叶",
+              "text": "受「海蚀」影响的树叶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139313_AttributesDescription",
+              "raw": "今汐给予的信物之二",
+              "text": "今汐给予的信物之二",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139313_BgDescription",
+              "raw": "检测出双重残象频率波动的紫色叶片，频率波动相互重叠反而掩盖了彼此的信息，变得更加难以感知捕捉。\n难道是树木生长的地方存在有两个无音区？",
+              "text": "检测出双重残象频率波动的紫色叶片，频率波动相互重叠反而掩盖了彼此的信息，变得更加难以感知捕捉。\n难道是树木生长的地方存在有两个无音区？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139313_ObtainedShowDescription",
+              "raw": "今汐给予的信物之二",
+              "text": "今汐给予的信物之二",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

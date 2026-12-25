@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 325,
+      "title": "雨洗千山皆入画",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 325
+      },
+      "metadata": {
+        "GroupId": 1110,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 325
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_325_NodeName",
+              "raw": "雨洗千山皆入画",
+              "text": "雨洗千山皆入画",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_325_AttributesDescription",
+              "raw": "持有<color=Highlight><te href=111011>烟岚</te></color>的角色为目标附加<color=Highlight>【<te href=850180>异常效应</te>】</color>或造成<color=Highlight><te href=150811>异常效应伤害</te></color>后，也可以触发攻击提升效果。\n第3次<color=Highlight><te href=111010>翾舞</te></color>的时候获得的<color=Highlight><te href=111009>重明照影</te></color>的时间提升{1}。\n<color=Highlight>普攻·濯雨时</color>、<color=Highlight>重击·濯雨时</color>、<color=Highlight>下落攻击·重明枕露</color>和<color=Highlight>下落攻击·飞燕裁风</color>免疫打断。",
+              "text": "持有烟岚的角色为目标附加【异常效应】或造成异常效应伤害后，也可以触发攻击提升效果。\n第3次翾舞的时候获得的重明照影的时间提升{1}。\n普攻·濯雨时、重击·濯雨时、下落攻击·重明枕露和下落攻击·飞燕裁风免疫打断。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

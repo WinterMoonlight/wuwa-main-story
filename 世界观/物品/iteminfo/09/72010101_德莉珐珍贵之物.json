@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72010101,
+      "title": "德莉珐珍贵之物",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72010101
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72010101
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72010101_Name",
+              "raw": "德莉珐珍贵之物",
+              "text": "德莉珐珍贵之物",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72010101_AttributesDescription",
+              "raw": "使用后可查看信息",
+              "text": "使用后可查看信息",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72010101_BgDescription",
+              "raw": "德莉珐的童年，德莉珐的起点。",
+              "text": "德莉珐的童年，德莉珐的起点。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72010101_BgDescription",
+              "raw": "德莉珐的童年，德莉珐的起点。",
+              "text": "德莉珐的童年，德莉珐的起点。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

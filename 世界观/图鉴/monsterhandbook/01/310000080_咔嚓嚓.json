@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000080,
+      "title": "咔嚓嚓",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000080
+      },
+      "metadata": {
+        "MonsterId": 390070066,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000080
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_310000080_Name",
+              "raw": "咔嚓嚓",
+              "text": "咔嚓嚓",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_310000080_Descrtption",
+              "raw": "<color=#e15226>【热熔】</color>\n该敌人<color=#e15226>热熔伤害</color><color=#b49f50>抗性较高</color>。\n\n学名“热熔相声原体”，咕噜属咕噜种。没有智能，因形体类似炉钳，偶尔也会被叫作“炉钳兽”，热熔能量水平较低。",
+              "text": "【热熔】\n该敌人热熔伤害抗性较高。\n\n学名“热熔相声原体”，咕噜属咕噜种。没有智能，因形体类似炉钳，偶尔也会被叫作“炉钳兽”，热熔能量水平较低。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000080
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000080_Name",
+              "raw": "咔嚓嚓",
+              "text": "咔嚓嚓",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000080_UndiscoveredDes",
+              "raw": "广泛分布于野外的呓语种残象，可驱动少量热熔属性能量进行攻击，危险度隶属于轻波级。",
+              "text": "广泛分布于野外的呓语种残象，可驱动少量热熔属性能量进行攻击，危险度隶属于轻波级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000080_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n稚形的类人残象，身上流淌着炽红的岩浆，仿佛随时要沸腾一般。\n当它战斗时，岩浆中会迸发出火花，发出“咔嚓嚓”的声音。",
+              "text": "该敌人热熔伤害抗性提高。\n稚形的类人残象，身上流淌着炽红的岩浆，仿佛随时要沸腾一般。\n当它战斗时，岩浆中会迸发出火花，发出“咔嚓嚓”的声音。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

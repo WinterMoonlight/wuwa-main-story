@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110555,
+      "title": "开往梦乡的列车",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110555
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110555
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110555_Name",
+              "raw": "开往梦乡的列车",
+              "text": "开往梦乡的列车",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110555_AttributesDescription",
+              "raw": "灵魂列车在白天播放的背景音乐。",
+              "text": "灵魂列车在白天播放的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110555_BgDescription",
+              "raw": "完成潮汐任务「予以明日的花束」后解锁。",
+              "text": "完成潮汐任务「予以明日的花束」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110555_ObtainedShowDescription",
+              "raw": "灵魂列车在白天播放的背景音乐。完成潮汐任务「予以明日的花束」后解锁。",
+              "text": "灵魂列车在白天播放的背景音乐。完成潮汐任务「予以明日的花束」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

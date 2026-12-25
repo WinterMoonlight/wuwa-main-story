@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "动物图鉴",
+      "id": 1,
+      "title": "覆雪",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "animalhandbook",
+        "id": 1
+      },
+      "metadata": {
+        "MeshId": 390213
+      },
+      "sections": [
+        {
+          "label": "动物图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "animalhandbook",
+            "id": 1
+          },
+          "fields": {
+            "名称": {
+              "key": "AnimalHandBook_1_Name",
+              "raw": "覆雪",
+              "text": "覆雪",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "AnimalHandBook_1_TypeDescrtption",
+              "raw": "鸟类",
+              "text": "鸟类",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "AnimalHandBook_1_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "AnimalHandBook_1_Descrtption",
+              "raw": "覆雪是栖息在无音区的小型鸟类，属于鸠鸽科鸽属。通体纯白，尾黑，且上面长有黑石，嘴呈紫色，蜡膜洋红，脚和趾亮红色。集群性强，常结群营巢，聚集在鸣潮场较强的地方，广泛分布于无音区周边的区域。",
+              "text": "覆雪是栖息在无音区的小型鸟类，属于鸠鸽科鸽属。通体纯白，尾黑，且上面长有黑石，嘴呈紫色，蜡膜洋红，脚和趾亮红色。集群性强，常结群营巢，聚集在鸣潮场较强的地方，广泛分布于无音区周边的区域。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

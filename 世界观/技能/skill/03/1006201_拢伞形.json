@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006201,
+      "title": "拢伞形",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006201
+      },
+      "metadata": {
+        "SkillGroupId": 1312
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006201
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006201_SkillName",
+              "raw": "拢伞形",
+              "text": "拢伞形",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006201_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n连续短按或按住<color=Highlight>普攻</color>，进行最多3段的连续攻击，造成<color=Thunder>导电伤害</color>。\n\n<size=40><color=Title>普攻·解伞形</color></size>\n<color=Highlight>念深</color>状态下，<color=Highlight>普攻</color>替换为<color=Highlight>普攻·解伞形</color>，进行最多4段的连续攻击，造成<color=Thunder>导电伤害</color>；\n长按<color=Highlight>普攻</color>，可连续施放<color=Highlight>普攻·解伞形第1段</color>、<color=Highlight>普攻·解伞形第2段</color>；\n施放<color=Highlight>普攻·解伞形第2段</color>后一定时间内，按住<color=Highlight>普攻</color>，可连续施放<color=Highlight>普攻·解伞形·旋雷破第1段</color>、<color=Highlight>普攻·解伞形·旋雷破第2段</color>；\n施放<color=Highlight>普攻·解伞形第3段</color>后一定时间内，按住<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·解伞形第4段</color>；\n施放<color=Highlight>普攻·解伞形·旋雷破第1段</color>后一定时间内，短按或按住<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·解伞形·旋雷破第2段</color>。\n\n<size=40><color=Title>普攻·解伞形·旋雷破</color></size>\n造成<color=Thunder>导电伤害</color>。\n\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n· <color=Highlight>念深</color>状态下，<color=Highlight>闪避反击</color>替换为<color=Highlight>闪避反击·解伞形</color>。\n· 施放该技能后一定时间内，短按<color=Highlight>普攻</color>可施放<color=Highlight>普攻第3段</color>。\n\n<size=40><color=Title>闪避反击·解伞形</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n· 施放该技能后一定时间内，短按<color=Highlight>普攻</color>可施放<color=Highlight>普攻·解伞形第3段</color>。\n· 施放该技能后一定时间内，长按<color=Highlight>普攻</color>可施放<color=Highlight>普攻·解伞形·旋雷破第1段</color>，造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻\n连续短按或按住普攻，进行最多3段的连续攻击，造成导电伤害。\n\n普攻·解伞形\n念深状态下，普攻替换为普攻·解伞形，进行最多4段的连续攻击，造成导电伤害；\n长按普攻，可连续施放普攻·解伞形第1段、普攻·解伞形第2段；\n施放普攻·解伞形第2段后一定时间内，按住普攻，可连续施放普攻·解伞形·旋雷破第1段、普攻·解伞形·旋雷破第2段；\n施放普攻·解伞形第3段后一定时间内，按住普攻，将会施放普攻·解伞形第4段；\n施放普攻·解伞形·旋雷破第1段后一定时间内，短按或按住普攻，将会施放普攻·解伞形·旋雷破第2段。\n\n普攻·解伞形·旋雷破\n造成导电伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n· 念深状态下，闪避反击替换为闪避反击·解伞形。\n· 施放该技能后一定时间内，短按普攻可施放普攻第3段。\n\n闪避反击·解伞形\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n· 施放该技能后一定时间内，短按普攻可施放普攻·解伞形第3段。\n· 施放该技能后一定时间内，长按普攻可施放普攻·解伞形·旋雷破第1段，造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006201_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Thunder>导电伤害</color>。\n\n<size=40><color=Title>普攻·解伞形</color></size>\n<color=Highlight>念深</color>状态下，<color=Highlight>普攻</color>替换为<color=Highlight>普攻·解伞形</color>，进行最多4段的连续攻击，造成<color=Thunder>导电伤害</color>。\n\n<size=40><color=Title>普攻·解伞形·旋雷破</color></size>\n施放<color=Highlight>普攻·解伞形第2段</color>后一定时间内，长按<color=Highlight>普攻</color>可连续施放<color=Highlight>普攻·解伞形·旋雷破第1段</color>、<color=Highlight>普攻·解伞形·旋雷破第2段</color>，造成<color=Thunder>导电伤害</color>。\n\n<size=40><color=Title>空中攻击</color></size>\n造成<color=Thunder>导电伤害</color>。\n\n<size=40><color=Title>闪避反击</color></size>\n造成<color=Thunder>导电伤害</color>。\n· <color=Highlight>念深</color>状态下，<color=Highlight>闪避反击</color>替换为<color=Highlight>闪避反击·解伞形</color>。\n\n<size=40><color=Title>闪避反击·解伞形</color></size>\n造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻\n造成导电伤害。\n\n普攻·解伞形\n念深状态下，普攻替换为普攻·解伞形，进行最多4段的连续攻击，造成导电伤害。\n\n普攻·解伞形·旋雷破\n施放普攻·解伞形第2段后一定时间内，长按普攻可连续施放普攻·解伞形·旋雷破第1段、普攻·解伞形·旋雷破第2段，造成导电伤害。\n\n空中攻击\n造成导电伤害。\n\n闪避反击\n造成导电伤害。\n· 念深状态下，闪避反击替换为闪避反击·解伞形。\n\n闪避反击·解伞形\n造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006201_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n连续短按或按住<color=Highlight>普攻</color>，进行最多3段的连续攻击，造成<color=Thunder>导电伤害</color>。\n\n<size=40><color=Title>普攻·解伞形</color></size>\n<color=Highlight>念深</color>状态下，<color=Highlight>普攻</color>替换为<color=Highlight>普攻·解伞形</color>，进行最多4段的连续攻击，造成<color=Thunder>导电伤害</color>；\n长按<color=Highlight>普攻</color>，可连续施放<color=Highlight>普攻·解伞形第1段</color>、<color=Highlight>普攻·解伞形第2段</color>；\n施放<color=Highlight>普攻·解伞形第2段</color>后一定时间内，按住<color=Highlight>普攻</color>，可连续施放<color=Highlight>普攻·解伞形·旋雷破第1段</color>、<color=Highlight>普攻·解伞形·旋雷破第2段</color>；\n施放<color=Highlight>普攻·解伞形第3段</color>后一定时间内，按住<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·解伞形第4段</color>；\n施放<color=Highlight>普攻·解伞形·旋雷破第1段</color>后一定时间内，短按或按住<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·解伞形·旋雷破第2段</color>。\n\n<size=40><color=Title>普攻·解伞形·旋雷破</color></size>\n造成<color=Thunder>导电伤害</color>。\n\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n· <color=Highlight>念深</color>状态下，<color=Highlight>闪避反击</color>替换为<color=Highlight>闪避反击·解伞形</color>。\n· 施放该技能后一定时间内，短按<color=Highlight>普攻</color>可施放<color=Highlight>普攻第3段</color>。\n\n<size=40><color=Title>闪避反击·解伞形</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n· 施放该技能后一定时间内，短按<color=Highlight>普攻</color>可施放<color=Highlight>普攻·解伞形第3段</color>。\n· 施放该技能后一定时间内，长按<color=Highlight>普攻</color>可施放<color=Highlight>普攻·解伞形·旋雷破第1段</color>，造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻\n连续短按或按住普攻，进行最多3段的连续攻击，造成导电伤害。\n\n普攻·解伞形\n念深状态下，普攻替换为普攻·解伞形，进行最多4段的连续攻击，造成导电伤害；\n长按普攻，可连续施放普攻·解伞形第1段、普攻·解伞形第2段；\n施放普攻·解伞形第2段后一定时间内，按住普攻，可连续施放普攻·解伞形·旋雷破第1段、普攻·解伞形·旋雷破第2段；\n施放普攻·解伞形第3段后一定时间内，按住普攻，将会施放普攻·解伞形第4段；\n施放普攻·解伞形·旋雷破第1段后一定时间内，短按或按住普攻，将会施放普攻·解伞形·旋雷破第2段。\n\n普攻·解伞形·旋雷破\n造成导电伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n· 念深状态下，闪避反击替换为闪避反击·解伞形。\n· 施放该技能后一定时间内，短按普攻可施放普攻第3段。\n\n闪避反击·解伞形\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n· 施放该技能后一定时间内，短按普攻可施放普攻·解伞形第3段。\n· 施放该技能后一定时间内，长按普攻可施放普攻·解伞形·旋雷破第1段，造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

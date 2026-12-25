@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 143,
+      "title": "决心",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 143
+      },
+      "metadata": {
+        "Type": 140
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 143
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_143_Name",
+              "raw": "决心",
+              "text": "决心",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_143_Descrtption",
+              "raw": "如果答案藏在死亡的身后，那我们就去那！",
+              "text": "如果答案藏在死亡的身后，那我们就去那！",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 140
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_140_TypeDescription",
+              "raw": "拉海洛 第三章 我们选择天空",
+              "text": "拉海洛 第三章 我们选择天空",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

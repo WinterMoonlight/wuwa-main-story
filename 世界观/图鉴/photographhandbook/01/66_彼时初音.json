@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 66,
+      "title": "彼时初音",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 66
+      },
+      "metadata": {
+        "Type": 117
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 66
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_66_Name",
+              "raw": "彼时初音",
+              "text": "彼时初音",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_66_Descrtption",
+              "raw": "飞鸟环绕的少女，诗与乐填满了她的大半世界。",
+              "text": "飞鸟环绕的少女，诗与乐填满了她的大半世界。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 117
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_117_TypeDescription",
+              "raw": "活动任务 唯你的长夏永不凋落",
+              "text": "活动任务 唯你的长夏永不凋落",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

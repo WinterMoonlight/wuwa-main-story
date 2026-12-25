@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 43020001,
+      "title": "初级能源核心",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 43020001
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 43020001
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_43020001_Title",
+              "raw": "武器经验材料",
+              "text": "武器经验材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43020001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43020001_Name",
+              "raw": "初级能源核心",
+              "text": "初级能源核心",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020001_AttributesDescription",
+              "raw": "使用后增加武器1000经验。",
+              "text": "使用后增加武器1000经验。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43020001_BgDescription",
+              "raw": "自黑石中提纯的液态能源，编号越高纯度越高。注入武器后可为武器提供相应的加成。",
+              "text": "自黑石中提纯的液态能源，编号越高纯度越高。注入武器后可为武器提供相应的加成。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020001_ObtainedShowDescription",
+              "raw": "使用后增加武器1000经验。",
+              "text": "使用后增加武器1000经验。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

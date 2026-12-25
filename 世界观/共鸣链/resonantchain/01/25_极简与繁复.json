@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 25,
+      "title": "极简与繁复",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 25
+      },
+      "metadata": {
+        "GroupId": 1103,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 25
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_25_NodeName",
+              "raw": "极简与繁复",
+              "text": "极简与繁复",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_25_AttributesDescription",
+              "raw": "施放共鸣技能<color=Highlight>应急预案</color>时，每消耗{0}点【<te href=850033>念意</te>】，白芷额外回复{1}点共鸣能量。",
+              "text": "施放共鸣技能应急预案时，每消耗{0}点【念意】，白芷额外回复{1}点共鸣能量。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

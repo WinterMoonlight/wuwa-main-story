@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 11,
+      "title": "远眺屏庭山",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 11
+      },
+      "metadata": {
+        "GeographyTabType": 1,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 11
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyHandBook_11_Name",
+              "raw": "远眺屏庭山",
+              "text": "远眺屏庭山",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "GeographyHandBook11_TypeDescrtption",
+              "raw": "虎口山脉",
+              "text": "虎口山脉",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "GeographyHandBook11_Descrtption",
+              "raw": "城外关山重重，城内万家灯火。",
+              "text": "城外关山重重，城内万家灯火。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

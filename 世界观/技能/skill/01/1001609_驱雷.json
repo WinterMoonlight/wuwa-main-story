@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001609,
+      "title": "驱雷",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001609
+      },
+      "metadata": {
+        "SkillGroupId": 1303
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001609
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001609_SkillName",
+              "raw": "驱雷",
+              "text": "驱雷",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001609_SkillDescribe",
+              "raw": "以技能目标为中心，降落闪电，对命中的敌人造成大量共振值伤害。",
+              "text": "以技能目标为中心，降落闪电，对命中的敌人造成大量共振值伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001609_SkillResume",
+              "raw": "对敌人造成大量共振值伤害。",
+              "text": "对敌人造成大量共振值伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001609_MultiSkillDescribe_1.1",
+              "raw": "以技能目标为中心，降落闪电，对命中的敌人造成大量共振值伤害。",
+              "text": "以技能目标为中心，降落闪电，对命中的敌人造成大量共振值伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 41100024,
+      "title": "全频啸叫声核",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 41100024
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 41100024
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_41100024_Title",
+              "raw": "共鸣者养成材料",
+              "text": "共鸣者养成材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41100024
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41100024_Name",
+              "raw": "全频啸叫声核",
+              "text": "全频啸叫声核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41100024_AttributesDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41100024_BgDescription",
+              "raw": "特殊啸叫种残象的声核结构，像是从凋零的黑石花中新生的种子。正如万象众生都起源于最初的一，这枚近似生命之源的种子同样包含无穷的可能性。",
+              "text": "特殊啸叫种残象的声核结构，像是从凋零的黑石花中新生的种子。正如万象众生都起源于最初的一，这枚近似生命之源的种子同样包含无穷的可能性。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41100024_ObtainedShowDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

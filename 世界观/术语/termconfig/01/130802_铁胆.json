@@ -1,0 +1,57 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 130802,
+      "title": "铁胆",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 130802
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 130802
+          },
+          "fields": {
+            "名称": {
+              "key": "Term130802_Title",
+              "raw": "铁胆",
+              "text": "铁胆",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term130802_Desc",
+              "raw": "处于<color=Highlight>【铁胆】</color>模式时，丽贝卡造成伤害无视目标{1}防御。",
+              "text": "处于【铁胆】模式时，丽贝卡造成伤害无视目标{1}防御。",
+              "status": "ok"
+            }
+          },
+          "term": "铁胆",
+          "arguments": [
+            "30%",
+            "15%",
+            "120",
+            "120",
+            "120",
+            "120",
+            "50",
+            "120",
+            "5",
+            "50",
+            "120",
+            "12"
+          ],
+          "rendered": "处于【铁胆】模式时，丽贝卡造成伤害无视目标15%防御。"
+        }
+      ]
+    }
+  ]
+}

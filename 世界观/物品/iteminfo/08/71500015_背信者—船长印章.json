@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500015,
+      "title": "背信者—船长印章",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500015
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500015_Name",
+              "raw": "背信者—船长印章",
+              "text": "背信者—船长印章",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500015_AttributesDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "背景": {
+              "key": "ItemInfo_71500015_BgDescription",
+              "raw": "因争夺印章而坠毁的船只，阴谋诡计将船帆点燃，桅杆推倒，到最后只剩印章。",
+              "text": "因争夺印章而坠毁的船只，阴谋诡计将船帆点燃，桅杆推倒，到最后只剩印章。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500015_ObtainedShowDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

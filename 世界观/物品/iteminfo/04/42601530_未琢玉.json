@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601530,
+      "title": "未琢玉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601530
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601530
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601530_Name",
+              "raw": "未琢玉",
+              "text": "未琢玉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601530_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601530_BgDescription",
+              "raw": "玄方地界玉石资源丰饶，居民将琢羽雕视为与玉共生的灵物，对其十分保护。若在山间拾得滚落的玉卵，会设法寻巢归还；唯有那些确已被亲鸟遗弃、无处可还的玉卵，才会被视作山野额外的馈赠，谨慎取用。待雏鸟平安破壳后，遗留的玉化卵壳则被赋予更高价值——人们将其雕琢成饰品赠与孩童，在其中寄托着“展翅高飞”的祝福。",
+              "text": "玄方地界玉石资源丰饶，居民将琢羽雕视为与玉共生的灵物，对其十分保护。若在山间拾得滚落的玉卵，会设法寻巢归还；唯有那些确已被亲鸟遗弃、无处可还的玉卵，才会被视作山野额外的馈赠，谨慎取用。待雏鸟平安破壳后，遗留的玉化卵壳则被赋予更高价值——人们将其雕琢成饰品赠与孩童，在其中寄托着“展翅高飞”的祝福。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601530_ObtainedShowDescription",
+              "raw": "玄方地界顶级掠食者琢羽雕的蛋，体积巨大，色泽青绿，莹润宛如玉石。",
+              "text": "玄方地界顶级掠食者琢羽雕的蛋，体积巨大，色泽青绿，莹润宛如玉石。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21030034,
+      "title": "穿击枪-26型",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21030034
+      },
+      "metadata": {
+        "ItemId": 21030034,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21030034
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21030034_WeaponName",
+              "raw": "穿击枪-26型",
+              "text": "穿击枪-26型",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21030034_BgDescription",
+              "raw": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能佩枪，代表着研究院的精研与缜密，直指深邃。",
+              "text": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能佩枪，代表着研究院的精研与缜密，直指深邃。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21030034_AttributesDescription",
+              "raw": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能佩枪，代表着研究院的精研与缜密，直指深邃。",
+              "text": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能佩枪，代表着研究院的精研与缜密，直指深邃。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21030034_ObtainedShowDescription",
+              "raw": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能佩枪，代表着研究院的精研与缜密，直指深邃。",
+              "text": "华胥研究院在此前源能武器的基础上进行自主改进、研发的第一把极具实用性的高性能佩枪，代表着研究院的精研与缜密，直指深邃。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21030034_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21030034_Desc",
+              "raw": "角色没有受到伤害时，每{0}秒攻击提升{1}，可叠加{2}层，持续{3}秒。受到伤害时，消耗{4}层状态，并回复角色{5}生命。",
+              "text": "角色没有受到伤害时，每{0}秒攻击提升{1}，可叠加{2}层，持续{3}秒。受到伤害时，消耗{4}层状态，并回复角色{5}生命。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 153
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030034_Name",
+              "raw": "穷理洞彻",
+              "text": "穷理洞彻",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "5",
+            "6%",
+            "2",
+            "8",
+            "1",
+            "5%"
+          ],
+          "rendered": "角色没有受到伤害时，每5秒攻击提升6%，可叠加2层，持续8秒。受到伤害时，消耗1层状态，并回复角色5%生命。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 154
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030034_Name",
+              "raw": "穷理洞彻",
+              "text": "穷理洞彻",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "5",
+            "7.5%",
+            "2",
+            "8",
+            "1",
+            "6.25%"
+          ],
+          "rendered": "角色没有受到伤害时，每5秒攻击提升7.5%，可叠加2层，持续8秒。受到伤害时，消耗1层状态，并回复角色6.25%生命。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 155
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030034_Name",
+              "raw": "穷理洞彻",
+              "text": "穷理洞彻",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "5",
+            "9%",
+            "2",
+            "8",
+            "1",
+            "7.5%"
+          ],
+          "rendered": "角色没有受到伤害时，每5秒攻击提升9%，可叠加2层，持续8秒。受到伤害时，消耗1层状态，并回复角色7.5%生命。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 156
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030034_Name",
+              "raw": "穷理洞彻",
+              "text": "穷理洞彻",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "5",
+            "10.5%",
+            "2",
+            "8",
+            "1",
+            "8.75%"
+          ],
+          "rendered": "角色没有受到伤害时，每5秒攻击提升10.5%，可叠加2层，持续8秒。受到伤害时，消耗1层状态，并回复角色8.75%生命。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 157
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030034_Name",
+              "raw": "穷理洞彻",
+              "text": "穷理洞彻",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "5",
+            "12%",
+            "2",
+            "8",
+            "1",
+            "10%"
+          ],
+          "rendered": "角色没有受到伤害时，每5秒攻击提升12%，可叠加2层，持续8秒。受到伤害时，消耗1层状态，并回复角色10%生命。"
+        }
+      ]
+    }
+  ]
+}

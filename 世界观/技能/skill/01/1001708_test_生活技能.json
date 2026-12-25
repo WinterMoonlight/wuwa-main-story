@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001708,
+      "title": "test/生活技能",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001708
+      },
+      "metadata": {
+        "SkillGroupId": 1604
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001708
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001708_SkillName",
+              "raw": "test/生活技能",
+              "text": "test/生活技能",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001708_SkillDescribe",
+              "raw": "test/暂无",
+              "text": "test/暂无",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001708_SkillResume",
+              "raw": "test/暂无",
+              "text": "test/暂无",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001708_SkillDescribe",
+              "raw": "test/暂无",
+              "text": "test/暂无",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

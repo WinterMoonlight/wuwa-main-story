@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 131,
+      "title": "人类的心脏",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 131
+      },
+      "metadata": {
+        "Type": 137
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 131
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_131_Name",
+              "raw": "人类的心脏",
+              "text": "人类的心脏",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_131_Descrtption",
+              "raw": "在那冰冷躯壳中跳动的，是“我们”予祂的心脏。",
+              "text": "在那冰冷躯壳中跳动的，是“我们”予祂的心脏。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 137
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_137_TypeDescription",
+              "raw": "拉海洛 第三章 昨夜群星",
+              "text": "拉海洛 第三章 昨夜群星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

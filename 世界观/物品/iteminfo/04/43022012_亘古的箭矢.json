@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43022012,
+      "title": "亘古的箭矢",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43022012
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43022012
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43022012_Name",
+              "raw": "亘古的箭矢",
+              "text": "亘古的箭矢",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020012_AttributesDescription",
+              "raw": "用于使用迅刀的角色的武器突破与技能升级的中级材料。",
+              "text": "用于使用迅刀的角色的武器突破与技能升级的中级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43022012_BgDescription",
+              "raw": "与洛施密特交战的高潮，人类彻底失去了自己引以为傲的现代武装，但战士们仍未停歇，他们射出一支支亘古以前的锈蚀箭矢，誓要那丧钟为其自己而鸣。",
+              "text": "与洛施密特交战的高潮，人类彻底失去了自己引以为傲的现代武装，但战士们仍未停歇，他们射出一支支亘古以前的锈蚀箭矢，誓要那丧钟为其自己而鸣。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020012_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

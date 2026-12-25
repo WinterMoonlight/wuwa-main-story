@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43022051,
+      "title": "凝滞的枪焰",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43022051
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43022051
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43022051_Name",
+              "raw": "凝滞的枪焰",
+              "text": "凝滞的枪焰",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020051_AttributesDescription",
+              "raw": "用于使用臂铠的角色的武器突破与技能升级的初级材料。",
+              "text": "用于使用臂铠的角色的武器突破与技能升级的初级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43022051_BgDescription",
+              "raw": "枪口喷出火花的一瞬，昭告着战争的开始。",
+              "text": "枪口喷出火花的一瞬，昭告着战争的开始。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020051_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

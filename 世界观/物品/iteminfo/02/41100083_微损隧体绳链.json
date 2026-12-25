@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41100083,
+      "title": "微损隧体绳链",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41100083
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41100083
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41100083_Name",
+              "raw": "微损隧体绳链",
+              "text": "微损隧体绳链",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41100023_AttributesDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41100083_BgDescription",
+              "raw": "微微受损的绳链，曾是罗伊族中传统的装饰物，罗伊人用绳子将隧群散落的零件串联起来，寓意着联结。但在罗伊人流民眼中，他们不再将隧群视作伙伴，他们攻击隧群，从其他罗伊人身上掠夺绳链，作为自己的战利品。",
+              "text": "微微受损的绳链，曾是罗伊族中传统的装饰物，罗伊人用绳子将隧群散落的零件串联起来，寓意着联结。但在罗伊人流民眼中，他们不再将隧群视作伙伴，他们攻击隧群，从其他罗伊人身上掠夺绳链，作为自己的战利品。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41100023_ObtainedShowDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 13
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_13_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

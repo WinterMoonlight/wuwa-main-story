@@ -1,0 +1,48 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 121205,
+      "title": "阳变阴合",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 121205
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 121205
+          },
+          "fields": {
+            "名称": {
+              "key": "Term121205_Title",
+              "raw": "阳变阴合",
+              "text": "阳变阴合",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term121205_Desc",
+              "raw": "景燃基于生命上限获得额外攻击：景燃每{0}点生命上限获得{1}点攻击，上限{2}。",
+              "text": "景燃基于生命上限获得额外攻击：景燃每{0}点生命上限获得{1}点攻击，上限{2}。",
+              "status": "ok"
+            }
+          },
+          "term": "阳变阴合",
+          "arguments": [
+            "1000",
+            "36",
+            "1800"
+          ],
+          "rendered": "景燃基于生命上限获得额外攻击：景燃每1000点生命上限获得36点攻击，上限1800。"
+        }
+      ]
+    }
+  ]
+}

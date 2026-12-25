@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 178,
+      "title": "再见，莉莉",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 178
+      },
+      "metadata": {
+        "Type": 146
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 178
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_178_Name",
+              "raw": "再见，莉莉",
+              "text": "再见，莉莉",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_178_Descrtption",
+              "raw": "孤独的花朵到了它凋零的时刻。即便无人为少女送别，她也想以最美的姿态离开这个世界。",
+              "text": "孤独的花朵到了它凋零的时刻。即便无人为少女送别，她也想以最美的姿态离开这个世界。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 146
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_146_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 予以明日的花束",
+              "text": "梦州·玄方地界 第四章 予以明日的花束",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

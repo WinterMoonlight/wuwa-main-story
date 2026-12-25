@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006510,
+      "title": "裁妄作蕊",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006510
+      },
+      "metadata": {
+        "SkillGroupId": 1213
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006510
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006510_SkillName",
+              "raw": "裁妄作蕊",
+              "text": "裁妄作蕊",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006510_SkillDescribe",
+              "raw": "目标<color=Highlight>【偏谐值】</color>满时，安娜可对其施放<color=Highlight><te href=100001>【谐度破坏】</te></color>。\n<size=10></size>\n处于<color=Highlight>共鸣模态·恒谐</color>时，获得以下效果：\n·安娜拥有为目标附加<color=Highlight><te href=100006>【恒谐·偏移】</te></color>的能力。\n·安娜拥有响应<color=Highlight><te href=100007>【恒谐·干涉】</te></color>的能力。\n·响应<color=Highlight><te href=100007>【恒谐·干涉】</te></color>：拥有响应<color=Highlight><te href=100007>【恒谐·干涉】</te></color>能力的角色对处于<color=Highlight><te href=100007>【恒谐·干涉】</te></color>状态下的目标造成伤害时，移除1层<color=Highlight><te href=100007>【恒谐·干涉】</te></color>，同一目标每1秒最多触发1次；\n附近队伍中的角色通过此方式移除<color=Highlight><te href=100007>【恒谐·干涉】</te></color>时，安娜自身将施放<color=Highlight>恒谐响应·裁妄作蕊</color>，造成<color=Highlight>【<te href=121304>恒谐伤害</te>】</color>，响应<color=Highlight><te href=100007>【恒谐·干涉】</te></color>时造成的伤害无法移除<color=Highlight><te href=100007>【恒谐·干涉】</te></color>。\n<size=10></size>\n处于<color=Highlight>共鸣模态·震谐</color>时，获得以下效果：\n·安娜拥有为目标附加<color=Highlight><te href=100002>【震谐·偏移】</te></color>的能力。\n·安娜拥有响应<color=Highlight><te href=100004>【震谐·干涉】</te></color>的能力。\n响应<color=Highlight><te href=100004>【震谐·干涉】</te></color>：队伍中的角色对目标造成<color=Highlight><te href=100001>【谐度破坏】</te></color>伤害并使其进入<color=Highlight><te href=100004>【震谐·干涉】</te></color>状态时，安娜将施放<color=Highlight>震谐响应·裁妄作蕊</color>，同一目标每8秒仅可受到1次该伤害。",
+              "text": "目标【偏谐值】满时，安娜可对其施放【谐度破坏】。\n\n处于共鸣模态·恒谐时，获得以下效果：\n·安娜拥有为目标附加【恒谐·偏移】的能力。\n·安娜拥有响应【恒谐·干涉】的能力。\n·响应【恒谐·干涉】：拥有响应【恒谐·干涉】能力的角色对处于【恒谐·干涉】状态下的目标造成伤害时，移除1层【恒谐·干涉】，同一目标每1秒最多触发1次；\n附近队伍中的角色通过此方式移除【恒谐·干涉】时，安娜自身将施放恒谐响应·裁妄作蕊，造成【恒谐伤害】，响应【恒谐·干涉】时造成的伤害无法移除【恒谐·干涉】。\n\n处于共鸣模态·震谐时，获得以下效果：\n·安娜拥有为目标附加【震谐·偏移】的能力。\n·安娜拥有响应【震谐·干涉】的能力。\n响应【震谐·干涉】：队伍中的角色对目标造成【谐度破坏】伤害并使其进入【震谐·干涉】状态时，安娜将施放震谐响应·裁妄作蕊，同一目标每8秒仅可受到1次该伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006510_SkillResume",
+              "raw": "目标<color=Highlight>【偏谐值】</color>满时，安娜可对其施放<color=Highlight>【谐度破坏】</color>。\n处于<color=Highlight>共鸣模态·恒谐</color>时，获得以下效果：\n安娜拥有为目标附加<color=Highlight>【恒谐·偏移】</color>的能力。\n安娜拥有响应<color=Highlight>【恒谐·干涉】</color>的能力。\n处于<color=Highlight>共鸣模态·震谐</color>时，获得以下效果：\n安娜拥有为目标附加<color=Highlight>【震谐·偏移】</color>的能力。\n安娜拥有响应<color=Highlight>【震谐·干涉】</color>的能力。",
+              "text": "目标【偏谐值】满时，安娜可对其施放【谐度破坏】。\n处于共鸣模态·恒谐时，获得以下效果：\n安娜拥有为目标附加【恒谐·偏移】的能力。\n安娜拥有响应【恒谐·干涉】的能力。\n处于共鸣模态·震谐时，获得以下效果：\n安娜拥有为目标附加【震谐·偏移】的能力。\n安娜拥有响应【震谐·干涉】的能力。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006510_SkillDescribe",
+              "raw": "目标<color=Highlight>【偏谐值】</color>满时，安娜可对其施放<color=Highlight><te href=100001>【谐度破坏】</te></color>。\n<size=10></size>\n处于<color=Highlight>共鸣模态·恒谐</color>时，获得以下效果：\n·安娜拥有为目标附加<color=Highlight><te href=100006>【恒谐·偏移】</te></color>的能力。\n·安娜拥有响应<color=Highlight><te href=100007>【恒谐·干涉】</te></color>的能力。\n·响应<color=Highlight><te href=100007>【恒谐·干涉】</te></color>：拥有响应<color=Highlight><te href=100007>【恒谐·干涉】</te></color>能力的角色对处于<color=Highlight><te href=100007>【恒谐·干涉】</te></color>状态下的目标造成伤害时，移除1层<color=Highlight><te href=100007>【恒谐·干涉】</te></color>，同一目标每1秒最多触发1次；\n附近队伍中的角色通过此方式移除<color=Highlight><te href=100007>【恒谐·干涉】</te></color>时，安娜自身将施放<color=Highlight>恒谐响应·裁妄作蕊</color>，造成<color=Highlight>【<te href=121304>恒谐伤害</te>】</color>，响应<color=Highlight><te href=100007>【恒谐·干涉】</te></color>时造成的伤害无法移除<color=Highlight><te href=100007>【恒谐·干涉】</te></color>。\n<size=10></size>\n处于<color=Highlight>共鸣模态·震谐</color>时，获得以下效果：\n·安娜拥有为目标附加<color=Highlight><te href=100002>【震谐·偏移】</te></color>的能力。\n·安娜拥有响应<color=Highlight><te href=100004>【震谐·干涉】</te></color>的能力。\n响应<color=Highlight><te href=100004>【震谐·干涉】</te></color>：队伍中的角色对目标造成<color=Highlight><te href=100001>【谐度破坏】</te></color>伤害并使其进入<color=Highlight><te href=100004>【震谐·干涉】</te></color>状态时，安娜将施放<color=Highlight>震谐响应·裁妄作蕊</color>，同一目标每8秒仅可受到1次该伤害。",
+              "text": "目标【偏谐值】满时，安娜可对其施放【谐度破坏】。\n\n处于共鸣模态·恒谐时，获得以下效果：\n·安娜拥有为目标附加【恒谐·偏移】的能力。\n·安娜拥有响应【恒谐·干涉】的能力。\n·响应【恒谐·干涉】：拥有响应【恒谐·干涉】能力的角色对处于【恒谐·干涉】状态下的目标造成伤害时，移除1层【恒谐·干涉】，同一目标每1秒最多触发1次；\n附近队伍中的角色通过此方式移除【恒谐·干涉】时，安娜自身将施放恒谐响应·裁妄作蕊，造成【恒谐伤害】，响应【恒谐·干涉】时造成的伤害无法移除【恒谐·干涉】。\n\n处于共鸣模态·震谐时，获得以下效果：\n·安娜拥有为目标附加【震谐·偏移】的能力。\n·安娜拥有响应【震谐·干涉】的能力。\n响应【震谐·干涉】：队伍中的角色对目标造成【谐度破坏】伤害并使其进入【震谐·干涉】状态时，安娜将施放震谐响应·裁妄作蕊，同一目标每8秒仅可受到1次该伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

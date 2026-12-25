@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80840001,
+      "title": "呜呜欢乐集",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80840001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80840001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80840001_Name",
+              "raw": "呜呜欢乐集",
+              "text": "呜呜欢乐集",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80840001_AttributesDescription",
+              "raw": "呜呜派对的宣传册。承袭自无尽的宴会，那些定格的瞬间，可衍生无限的欢乐。",
+              "text": "呜呜派对的宣传册。承袭自无尽的宴会，那些定格的瞬间，可衍生无限的欢乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80840001_BgDescription",
+              "raw": "或许无尽宴会已经走到尽头，但，唯有在无尽的尽头，才能再次衍生无限的可能，无限的欢喜……无限的欢喜，尽在呜呜派对！",
+              "text": "或许无尽宴会已经走到尽头，但，唯有在无尽的尽头，才能再次衍生无限的可能，无限的欢喜……无限的欢喜，尽在呜呜派对！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80840001_ObtainedShowDescription",
+              "raw": "呜呜派对的宣传册。承袭自无尽的宴会，那些定格的瞬间，可衍生无限的欢乐。",
+              "text": "呜呜派对的宣传册。承袭自无尽的宴会，那些定格的瞬间，可衍生无限的欢乐。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

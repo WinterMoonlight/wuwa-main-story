@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70163904,
+      "title": "“星星”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70163904
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70163904
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70163904_Name",
+              "raw": "“星星”",
+              "text": "“星星”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70163904_AttributesDescription",
+              "raw": "一颗晶莹剔透的星星，就像《珀伽索斯》里的北极星一样闪耀。",
+              "text": "一颗晶莹剔透的星星，就像《珀伽索斯》里的北极星一样闪耀。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70163904_BgDescription",
+              "raw": "在流放的路途中，大家一起围着“星星”唱《珀伽索斯》，互相打气，歌颂自由。哪里能让大家自由欢笑，哪里就是故乡。",
+              "text": "在流放的路途中，大家一起围着“星星”唱《珀伽索斯》，互相打气，歌颂自由。哪里能让大家自由欢笑，哪里就是故乡。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70163904_ObtainedShowDescription",
+              "raw": "一颗晶莹剔透的星星，就像《珀伽索斯》里的北极星一样闪耀。",
+              "text": "一颗晶莹剔透的星星，就像《珀伽索斯》里的北极星一样闪耀。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

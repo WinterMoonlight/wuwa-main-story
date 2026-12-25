@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 235,
+      "title": "如剑不动，相由心生",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 235
+      },
+      "metadata": {
+        "GroupId": 1411,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 235
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_235_NodeName",
+              "raw": "如剑不动，相由心生",
+              "text": "如剑不动，相由心生",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_235_AttributesDescription",
+              "raw": "<color=Highlight>答剑·弦歌不辍</color>、<color=Highlight>答剑·割股之心</color>、<color=Highlight>答剑·忠烈死节</color>免疫打断。\n仇远暴击提升{0}。",
+              "text": "答剑·弦歌不辍、答剑·割股之心、答剑·忠烈死节免疫打断。\n仇远暴击提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

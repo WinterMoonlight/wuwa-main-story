@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1003,
+      "title": "长夜将明",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1003
+      },
+      "metadata": {
+        "Type": 1001
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1003
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1001_Name",
+              "raw": "长夜将明",
+              "text": "长夜将明",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1001_Descrtption",
+              "raw": "过往需要铭记，却不能因此止步不前。",
+              "text": "过往需要铭记，却不能因此止步不前。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1001
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1001_TypeDescription",
+              "raw": "伴星任务 长夜将明",
+              "text": "伴星任务 长夜将明",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

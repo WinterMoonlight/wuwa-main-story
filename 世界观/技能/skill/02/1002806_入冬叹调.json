@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002806,
+      "title": "入冬叹调",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002806
+      },
+      "metadata": {
+        "SkillGroupId": 1107
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002806
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002806_SkillName",
+              "raw": "入冬叹调",
+              "text": "入冬叹调",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002806_SkillDescribe",
+              "raw": "攻击目标，造成<color=Ice>冷凝伤害</color>。",
+              "text": "攻击目标，造成冷凝伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002806_SkillResume",
+              "raw": "攻击目标，造成<color=Ice>冷凝伤害</color>。",
+              "text": "攻击目标，造成冷凝伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002806_SkillDescribe",
+              "raw": "攻击目标，造成<color=Ice>冷凝伤害</color>。",
+              "text": "攻击目标，造成冷凝伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

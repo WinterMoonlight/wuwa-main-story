@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 391070105,
+      "title": "异相·寒霜陆龟",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 391070105
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 391070105
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60001345
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000030_Name",
+              "raw": "异相·寒霜陆龟",
+              "text": "异相·寒霜陆龟",
+              "status": "ok"
+            }
+          },
+          "skill_id": 201033
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 1661
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200033_DescriptionEx",
+              "raw": "使用声骸技能，幻形为寒霜陆龟，同时缓慢回复生命值。幻形过程中再次使用声骸技能可退出幻形状态。\n技能冷却：{0}秒",
+              "text": "使用声骸技能，幻形为寒霜陆龟，同时缓慢回复生命值。幻形过程中再次使用声骸技能可退出幻形状态。\n技能冷却：{0}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200033_SimplyDescription",
+              "raw": "幻形为寒霜陆龟，期间缓慢回复生命值。",
+              "text": "幻形为寒霜陆龟，期间缓慢回复生命值。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

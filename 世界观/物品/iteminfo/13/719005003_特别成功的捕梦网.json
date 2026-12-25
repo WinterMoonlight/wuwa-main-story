@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 719005003,
+      "title": "特别成功的捕梦网",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 719005003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 719005003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_719005003_Name",
+              "raw": "特别成功的捕梦网",
+              "text": "特别成功的捕梦网",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_719005003_AttributesDescription",
+              "raw": "马蒂奇在睡梦中做出的捕梦网，除了能自己使用外，还有帮助他人稳定梦境的额外功效。",
+              "text": "马蒂奇在睡梦中做出的捕梦网，除了能自己使用外，还有帮助他人稳定梦境的额外功效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_719005003_BgDescription",
+              "raw": "马蒂奇觉得这份捕梦网做得特别成功，便将它赠与了你。据他所说，制作它时自己不知怎么睡着了，梦中好像还看见一只猫。",
+              "text": "马蒂奇觉得这份捕梦网做得特别成功，便将它赠与了你。据他所说，制作它时自己不知怎么睡着了，梦中好像还看见一只猫。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

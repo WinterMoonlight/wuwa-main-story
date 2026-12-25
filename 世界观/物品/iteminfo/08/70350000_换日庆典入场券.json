@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70350000,
+      "title": "换日庆典入场券",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70350000
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70350000
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70350000_Name",
+              "raw": "换日庆典入场券",
+              "text": "换日庆典入场券",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70350000_AttributesDescription",
+              "raw": "进入换日庆典会场需要的入场劵凭证，也是参加过换日庆典的纪念。",
+              "text": "进入换日庆典会场需要的入场劵凭证，也是参加过换日庆典的纪念。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70350000_BgDescription",
+              "raw": "隧者以自己的炉芯放射出光和热，庇护了极寒之地的生灵。罗伊人感念隧者的恩惠，将炉芯奉为太阳，并因此而自发地收集隧者的“细胞零件”，将此作为自己一族的使命。如今，罗伊人终于完成了他们长久以来的夙愿。为了庆祝新的太阳升起，也为了提醒族人勿忘使命，他们举办“换日庆典”。",
+              "text": "隧者以自己的炉芯放射出光和热，庇护了极寒之地的生灵。罗伊人感念隧者的恩惠，将炉芯奉为太阳，并因此而自发地收集隧者的“细胞零件”，将此作为自己一族的使命。如今，罗伊人终于完成了他们长久以来的夙愿。为了庆祝新的太阳升起，也为了提醒族人勿忘使命，他们举办“换日庆典”。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70350000_ObtainedShowDescription",
+              "raw": "换日庆典入场券",
+              "text": "换日庆典入场券",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

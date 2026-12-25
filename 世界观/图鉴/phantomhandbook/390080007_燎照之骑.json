@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390080007,
+      "title": "燎照之骑",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390080007
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390080007
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390080007_Name",
+              "raw": "燎照之骑",
+              "text": "燎照之骑",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390080007_TypeDescrtption",
+              "raw": "残象-失序种",
+              "text": "残象-失序种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390080007_Intensity",
+              "raw": "怒涛级",
+              "text": "怒涛级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390080007_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390080007_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390080007_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【暴击伤害】\n【热熔伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【暴击伤害】\n【热熔伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390080007_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390080007_Descrtption2",
+              "raw": "变身燎照之骑发动斩击，造成热熔伤害，长按可追加一次劈砍，造成热熔伤害，随后引发爆炸，造成热熔伤害。",
+              "text": "变身燎照之骑发动斩击，造成热熔伤害，长按可追加一次劈砍，造成热熔伤害，随后引发爆炸，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000322
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_330000020_Name",
+              "raw": "燎照之骑",
+              "text": "燎照之骑",
+              "status": "ok"
+            }
+          },
+          "skill_id": 280002
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 622
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_280002_DescriptionEx",
+              "raw": "短按声骸技能，幻形为燎照之骑发动斩击，可连续使用最多3次。分别造成{0}、{1}、{2}的热熔伤害。\n最后一段命中敌人后，自身热熔伤害加成提升{3}，普攻伤害加成提升{4}，持续{5}秒。\n长按声骸技能，持续幻形为燎照之骑并进入骑行状态，结束时对前方的目标造成一次{2}的热熔伤害。\n技能冷却：{6}秒",
+              "text": "短按声骸技能，幻形为燎照之骑发动斩击，可连续使用最多3次。分别造成{0}、{1}、{2}的热熔伤害。\n最后一段命中敌人后，自身热熔伤害加成提升{3}，普攻伤害加成提升{4}，持续{5}秒。\n长按声骸技能，持续幻形为燎照之骑并进入骑行状态，结束时对前方的目标造成一次{2}的热熔伤害。\n技能冷却：{6}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_280002_SimplyDescription",
+              "raw": "幻形为燎照之骑，连续攻击敌人造成热熔伤害，提高自身的热熔和普攻伤害。\n长按声骸技能可以持续幻形为骑行状态的燎照之骑。",
+              "text": "幻形为燎照之骑，连续攻击敌人造成热熔伤害，提高自身的热熔和普攻伤害。\n长按声骸技能可以持续幻形为骑行状态的燎照之骑。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

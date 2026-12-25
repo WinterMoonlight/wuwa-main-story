@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601020,
+      "title": "窃金指爪",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601020
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601020
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601020_Name",
+              "raw": "窃金指爪",
+              "text": "窃金指爪",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601020_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601020_BgDescription",
+              "raw": "星币伏翼的指爪。\n星币伏翼喜欢偷窃金光闪闪的东西，其灵巧的指爪在黎那汐塔被视作“带来财运的护身符”。\n拉古那的商人们在谈生意前，往往会在口袋内怀揣上一枚小小的窃金指爪。",
+              "text": "星币伏翼的指爪。\n星币伏翼喜欢偷窃金光闪闪的东西，其灵巧的指爪在黎那汐塔被视作“带来财运的护身符”。\n拉古那的商人们在谈生意前，往往会在口袋内怀揣上一枚小小的窃金指爪。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601020_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

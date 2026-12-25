@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200006,
+      "title": "泛黄的学生宿舍照片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200006
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200006_Name",
+              "raw": "泛黄的学生宿舍照片",
+              "text": "泛黄的学生宿舍照片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200006_AttributesDescription",
+              "raw": "通往一间学生宿舍的「钥匙」",
+              "text": "通往一间学生宿舍的「钥匙」",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200006_BgDescription",
+              "raw": "一间普通的学生宿舍照片，画面有些虚焦。",
+              "text": "一间普通的学生宿舍照片，画面有些虚焦。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200006_ObtainedShowDescription",
+              "raw": "通往一间学生宿舍的「钥匙」",
+              "text": "通往一间学生宿舍的「钥匙」",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

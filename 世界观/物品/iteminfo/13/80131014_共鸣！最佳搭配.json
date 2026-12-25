@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131014,
+      "title": "共鸣！最佳搭配",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131014
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131014
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_RoverRogue",
+              "raw": "共鸣！最佳搭配",
+              "text": "共鸣！最佳搭配",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetSourceDesc_RoverRogue",
+              "raw": "在活动「群声共振模拟域」中，通过「场景6：高效歼灭」",
+              "text": "在活动「群声共振模拟域」中，通过「场景6：高效歼灭」",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_RoverRogue",
+              "raw": "来、开始战斗吧！胜利的法则已然确定！",
+              "text": "来、开始战斗吧！胜利的法则已然确定！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_RoverRogue",
+              "raw": "在活动「群声共振模拟域」中，通过「场景6：高效歼灭」",
+              "text": "在活动「群声共振模拟域」中，通过「场景6：高效歼灭」",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

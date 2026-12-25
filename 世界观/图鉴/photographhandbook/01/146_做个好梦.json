@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 146,
+      "title": "做个好梦",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 146
+      },
+      "metadata": {
+        "Type": 140
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 146
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_146_Name",
+              "raw": "做个好梦",
+              "text": "做个好梦",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_146_Descrtption",
+              "raw": "做个好梦吧，老师，做个有关星空的梦。",
+              "text": "做个好梦吧，老师，做个有关星空的梦。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 140
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_140_TypeDescription",
+              "raw": "拉海洛 第三章 我们选择天空",
+              "text": "拉海洛 第三章 我们选择天空",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

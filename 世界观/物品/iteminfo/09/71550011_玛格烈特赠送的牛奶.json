@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71550011,
+      "title": "玛格烈特赠送的牛奶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71550011
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71550011
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71550011_Name",
+              "raw": "玛格烈特赠送的牛奶",
+              "text": "玛格烈特赠送的牛奶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80050005_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80050005_BgDescription",
+              "raw": "天然的乳制品，不仅可以适合直接饮用，也可为菜肴提供独特的奶香风味。",
+              "text": "天然的乳制品，不仅可以适合直接饮用，也可为菜肴提供独特的奶香风味。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

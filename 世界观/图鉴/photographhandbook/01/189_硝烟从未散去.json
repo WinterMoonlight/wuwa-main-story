@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 189,
+      "title": "硝烟从未散去",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 189
+      },
+      "metadata": {
+        "Type": 147
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 189
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_189_Name",
+              "raw": "硝烟从未散去",
+              "text": "硝烟从未散去",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_189_Descrtption",
+              "raw": "那些错谬不该被记住，那份苦痛不该被遗忘。",
+              "text": "那些错谬不该被记住，那份苦痛不该被遗忘。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 147
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_147_TypeDescription",
+              "raw": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "text": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

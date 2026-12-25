@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42310120,
+      "title": "锦色贝",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42310120
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310120
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310120_Name",
+              "raw": "锦色贝",
+              "text": "锦色贝",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310120_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310120_BgDescription",
+              "raw": "锦色贝是一种珍珠贝。光线的照射下，其珍珠层会散发奇异的虹彩光泽。\n每到退潮时，沙滩上就会出现大量锦色贝。",
+              "text": "锦色贝是一种珍珠贝。光线的照射下，其珍珠层会散发奇异的虹彩光泽。\n每到退潮时，沙滩上就会出现大量锦色贝。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310120_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

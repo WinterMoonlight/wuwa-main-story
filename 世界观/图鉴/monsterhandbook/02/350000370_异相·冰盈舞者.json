@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 350000370,
+      "title": "异相·冰盈舞者",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 350000370
+      },
+      "metadata": {
+        "MonsterId": 6010196,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 350000370
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 350000370
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000370_Name",
+              "raw": "异相·冰盈舞者",
+              "text": "异相·冰盈舞者",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000830_UndiscoveredDes",
+              "raw": "以冰为裙的类人残象，动作轻盈优雅。",
+              "text": "以冰为裙的类人残象，动作轻盈优雅。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000830_DiscoveredDes",
+              "raw": "该敌人<color=Ice>冷凝伤害</color><color=HighlightB>抗性提高</color>。\n以冰为裙的类人残象，动作轻盈优雅。脚下锋利的冰刃既是它模仿人类花滑姿态的工具，也是撕裂敌人的利器。它能敏锐地感受冰面上的一切变化，一望无际冰面就如它的双眼。于是它便通过冰面的倒影将人类的花滑姿态尽收眼底，不断学习、模仿，并运用到自己的攻击手段中，不知不觉中，它将人类花样滑冰的崇高艺术演绎成了一场寂静无声的死亡之舞。",
+              "text": "该敌人冷凝伤害抗性提高。\n以冰为裙的类人残象，动作轻盈优雅。脚下锋利的冰刃既是它模仿人类花滑姿态的工具，也是撕裂敌人的利器。它能敏锐地感受冰面上的一切变化，一望无际冰面就如它的双眼。于是它便通过冰面的倒影将人类的花滑姿态尽收眼底，不断学习、模仿，并运用到自己的攻击手段中，不知不觉中，它将人类花样滑冰的崇高艺术演绎成了一场寂静无声的死亡之舞。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

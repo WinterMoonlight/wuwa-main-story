@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50015,
+      "title": "升级寰宇特约",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50015
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50015_Name",
+              "raw": "升级寰宇特约",
+              "text": "升级寰宇特约",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50015_AttributesDescription",
+              "raw": "可用于解锁先约电台的寰宇频道，并获得额外的特权奖励。\n通过完成电台任务，可以获得丰厚奖励。",
+              "text": "可用于解锁先约电台的寰宇频道，并获得额外的特权奖励。\n通过完成电台任务，可以获得丰厚奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50015_BgDescription",
+              "raw": "现在就开始收听寰宇频道吧，这些讯息准能让你在野外获得意外发现！",
+              "text": "现在就开始收听寰宇频道吧，这些讯息准能让你在野外获得意外发现！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50015_ObtainedShowDescription",
+              "raw": "解锁先约电台的寰宇特约。",
+              "text": "解锁先约电台的寰宇特约。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 32
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_32_Name",
+              "raw": "先约电台",
+              "text": "先约电台",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

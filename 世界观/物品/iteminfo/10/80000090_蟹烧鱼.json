@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000090,
+      "title": "蟹烧鱼",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000090
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000090
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000090_Name",
+              "raw": "蟹烧鱼",
+              "text": "蟹烧鱼",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000090_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者30%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000090_BgDescription",
+              "raw": "取鲜活鱼肉，以糖醋汁调和，文火慢烩，烹出仿蟹的鲜美风味。虽不见蟹，却有蟹味。\n这道渊城名菜传承已久，人们对其风味的评价，也随年代流转而众说纷纭。在玄方地界流传的菜谱，保留了口味最为人接受的制法。它最正宗的味道，却已少有人知晓了。",
+              "text": "取鲜活鱼肉，以糖醋汁调和，文火慢烩，烹出仿蟹的鲜美风味。虽不见蟹，却有蟹味。\n这道渊城名菜传承已久，人们对其风味的评价，也随年代流转而众说纷纭。在玄方地界流传的菜谱，保留了口味最为人接受的制法。它最正宗的味道，却已少有人知晓了。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000090_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者30%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

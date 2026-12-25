@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005702,
+      "title": "翠落画屏",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005702
+      },
+      "metadata": {
+        "SkillGroupId": 1110
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005702
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005702_SkillName",
+              "raw": "翠落画屏",
+              "text": "翠落画屏",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005702_SkillDescribe",
+              "raw": "<size=40><color=Title>共鸣技能·浣尘时</color></size>\n<color=Highlight><te href=111005>浣尘时</te></color>期间，<color=Highlight>【<te href=111007>水云息</te>】</color>没满时，短按<color=Highlight>共鸣技能</color>施放。穗穗向前突进，造成<color=Ice>冷凝伤害</color>。施放期间，若穗穗为队伍中登场角色，则回复<color=Highlight>【<te href=111007>水云息</te>】</color>。\n可在低空中施放。\n该技能与<color=Highlight>共鸣技能·濯雨时</color>共享冷却时间。\n<size=10></size>\n<size=40><color=Title>醒春潮</color></size>\n<color=Highlight><te href=111005>浣尘时</te></color>期间，<color=Highlight>【<te href=111007>水云息</te>】</color>满时，<color=Highlight>共鸣技能·浣尘时</color>替换为<color=Highlight>醒春潮</color>。施放时，消耗所有<color=Highlight>【<te href=111007>水云息</te>】</color>，牵引周围的目标，进入<color=Highlight><te href=111006>濯雨时</te></color>，造成<color=Ice>冷凝伤害</color>，为命中的目标附加1次<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n<size=10></size>\n<size=40><color=Title>润物</color></size>\n施放<color=Highlight>醒春潮</color>和<color=Highlight>变奏技能·泠泠漱玉声</color>时，使附近队伍中所有角色获得1层<color=Highlight><te href=111001>润物</te></color>，每25秒最多触发1次。角色登场时，会消耗<color=Highlight><te href=111001>润物</te></color>，使穗穗为其回复生命值。\n<size=10></size>\n<size=40><color=Title>共鸣技能·濯雨时</color></size>\n<color=Highlight><te href=111006>濯雨时</te></color>期间，<color=Highlight>共鸣技能·浣尘时</color>替换为<color=Highlight>共鸣技能·濯雨时</color>。\n短按<color=Highlight>共鸣技能</color>施放。穗穗向前突进，造成<color=Ice>冷凝伤害</color>。施放期间，若穗穗为队伍中登场角色，则回复<color=Highlight>【<te href=111008>芳菲信</te>】</color>。\n可在低空中施放。\n该技能与<color=Highlight>共鸣技能·浣尘时</color>共享冷却时间。",
+              "text": "共鸣技能·浣尘时\n浣尘时期间，【水云息】没满时，短按共鸣技能施放。穗穗向前突进，造成冷凝伤害。施放期间，若穗穗为队伍中登场角色，则回复【水云息】。\n可在低空中施放。\n该技能与共鸣技能·濯雨时共享冷却时间。\n\n醒春潮\n浣尘时期间，【水云息】满时，共鸣技能·浣尘时替换为醒春潮。施放时，消耗所有【水云息】，牵引周围的目标，进入濯雨时，造成冷凝伤害，为命中的目标附加1次【霜渐效应】。\n\n润物\n施放醒春潮和变奏技能·泠泠漱玉声时，使附近队伍中所有角色获得1层润物，每25秒最多触发1次。角色登场时，会消耗润物，使穗穗为其回复生命值。\n\n共鸣技能·濯雨时\n濯雨时期间，共鸣技能·浣尘时替换为共鸣技能·濯雨时。\n短按共鸣技能施放。穗穗向前突进，造成冷凝伤害。施放期间，若穗穗为队伍中登场角色，则回复【芳菲信】。\n可在低空中施放。\n该技能与共鸣技能·浣尘时共享冷却时间。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005702_SkillResume",
+              "raw": "<size=40><color=Title>共鸣技能·水扇形态</color></size>\n<color=Highlight>水扇形态</color>期间可施放。穗穗向前突进，造成<color=Ice>冷凝伤害</color>。\n<size=10></size>\n<size=40><color=Title>醒春潮</color></size>\n<color=Highlight>水扇形态</color>期间，<color=Highlight>【水扇形态能量】</color>满时可施放。进入<color=Highlight>水袖形态</color>，造成<color=Ice>冷凝伤害</color>。\n<size=10></size>\n<size=40><color=Title>润物</color></size>\n施放<color=Highlight>醒春潮</color>和<color=Highlight>变奏技能·泠泠漱玉声</color>时，使附近队伍中所有角色获得<color=Highlight>润物</color>。角色登场时，消耗<color=Highlight>润物</color>并回复生命值。\n<size=10></size>\n<size=40><color=Title>共鸣技能·水袖形态</color></size>\n<color=Highlight>水袖形态</color>期间可施放。穗穗向前突进，造成<color=Ice>冷凝伤害</color>。",
+              "text": "共鸣技能·水扇形态\n水扇形态期间可施放。穗穗向前突进，造成冷凝伤害。\n\n醒春潮\n水扇形态期间，【水扇形态能量】满时可施放。进入水袖形态，造成冷凝伤害。\n\n润物\n施放醒春潮和变奏技能·泠泠漱玉声时，使附近队伍中所有角色获得润物。角色登场时，消耗润物并回复生命值。\n\n共鸣技能·水袖形态\n水袖形态期间可施放。穗穗向前突进，造成冷凝伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005702_SkillDescribe",
+              "raw": "<size=40><color=Title>共鸣技能·浣尘时</color></size>\n<color=Highlight><te href=111005>浣尘时</te></color>期间，<color=Highlight>【<te href=111007>水云息</te>】</color>没满时，短按<color=Highlight>共鸣技能</color>施放。穗穗向前突进，造成<color=Ice>冷凝伤害</color>。施放期间，若穗穗为队伍中登场角色，则回复<color=Highlight>【<te href=111007>水云息</te>】</color>。\n可在低空中施放。\n该技能与<color=Highlight>共鸣技能·濯雨时</color>共享冷却时间。\n<size=10></size>\n<size=40><color=Title>醒春潮</color></size>\n<color=Highlight><te href=111005>浣尘时</te></color>期间，<color=Highlight>【<te href=111007>水云息</te>】</color>满时，<color=Highlight>共鸣技能·浣尘时</color>替换为<color=Highlight>醒春潮</color>。施放时，消耗所有<color=Highlight>【<te href=111007>水云息</te>】</color>，牵引周围的目标，进入<color=Highlight><te href=111006>濯雨时</te></color>，造成<color=Ice>冷凝伤害</color>，为命中的目标附加1次<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n<size=10></size>\n<size=40><color=Title>润物</color></size>\n施放<color=Highlight>醒春潮</color>和<color=Highlight>变奏技能·泠泠漱玉声</color>时，使附近队伍中所有角色获得1层<color=Highlight><te href=111001>润物</te></color>，每25秒最多触发1次。角色登场时，会消耗<color=Highlight><te href=111001>润物</te></color>，使穗穗为其回复生命值。\n<size=10></size>\n<size=40><color=Title>共鸣技能·濯雨时</color></size>\n<color=Highlight><te href=111006>濯雨时</te></color>期间，<color=Highlight>共鸣技能·浣尘时</color>替换为<color=Highlight>共鸣技能·濯雨时</color>。\n短按<color=Highlight>共鸣技能</color>施放。穗穗向前突进，造成<color=Ice>冷凝伤害</color>。施放期间，若穗穗为队伍中登场角色，则回复<color=Highlight>【<te href=111008>芳菲信</te>】</color>。\n可在低空中施放。\n该技能与<color=Highlight>共鸣技能·浣尘时</color>共享冷却时间。",
+              "text": "共鸣技能·浣尘时\n浣尘时期间，【水云息】没满时，短按共鸣技能施放。穗穗向前突进，造成冷凝伤害。施放期间，若穗穗为队伍中登场角色，则回复【水云息】。\n可在低空中施放。\n该技能与共鸣技能·濯雨时共享冷却时间。\n\n醒春潮\n浣尘时期间，【水云息】满时，共鸣技能·浣尘时替换为醒春潮。施放时，消耗所有【水云息】，牵引周围的目标，进入濯雨时，造成冷凝伤害，为命中的目标附加1次【霜渐效应】。\n\n润物\n施放醒春潮和变奏技能·泠泠漱玉声时，使附近队伍中所有角色获得1层润物，每25秒最多触发1次。角色登场时，会消耗润物，使穗穗为其回复生命值。\n\n共鸣技能·濯雨时\n濯雨时期间，共鸣技能·浣尘时替换为共鸣技能·濯雨时。\n短按共鸣技能施放。穗穗向前突进，造成冷凝伤害。施放期间，若穗穗为队伍中登场角色，则回复【芳菲信】。\n可在低空中施放。\n该技能与共鸣技能·浣尘时共享冷却时间。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

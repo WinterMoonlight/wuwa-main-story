@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000019,
+      "title": "清芬鱼汤",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000019
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000019
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000019_Name",
+              "raw": "清芬鱼汤",
+              "text": "清芬鱼汤",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000019_AttributesDescription",
+              "raw": "恢复40点耐力。",
+              "text": "恢复40点耐力。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000019_BgDescription",
+              "raw": "会让人觉得全身变得暖融融的鱼汤，似乎喝下就不怕冷了。瑝珑的部分家庭常将其作为病号餐提供给生病的家人。",
+              "text": "会让人觉得全身变得暖融融的鱼汤，似乎喝下就不怕冷了。瑝珑的部分家庭常将其作为病号餐提供给生病的家人。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000019_ObtainedShowDescription",
+              "raw": "恢复40点耐力。",
+              "text": "恢复40点耐力。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

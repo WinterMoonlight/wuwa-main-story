@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001014,
+      "title": "昨日今州",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001014
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001014_Name",
+              "raw": "昨日今州",
+              "text": "昨日今州",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001014_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者10%攻击力和8%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者10%攻击力和8%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001014_BgDescription",
+              "raw": "大部分人都不爱吃忌炎将军做的菜，但夜归的老将士却都很喜欢。\n这一锅菜多肉少的烩菜，是前线战士们无数往昔的缩影，是他们忘不了的旧味。",
+              "text": "大部分人都不爱吃忌炎将军做的菜，但夜归的老将士却都很喜欢。\n这一锅菜多肉少的烩菜，是前线战士们无数往昔的缩影，是他们忘不了的旧味。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001014_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者10%攻击力和8%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者10%攻击力和8%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

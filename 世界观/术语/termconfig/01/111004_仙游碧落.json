@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 111004,
+      "title": "仙游碧落",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 111004
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 111004
+          },
+          "fields": {
+            "名称": {
+              "key": "Term111004_Title",
+              "raw": "仙游碧落",
+              "text": "仙游碧落",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term111004_Desc",
+              "raw": "<color=Highlight>山河水境</color>存在期间，穗穗施放<color=Highlight>延奏技能·渌水盈盈</color>时，会进入<color=Highlight>仙游碧落</color>状态，持续{0}秒。期间穗穗不是队伍中登场角色时，会依附于<color=Highlight>山河水境</color>之上进行飞仙演舞，并根据施放<color=Highlight>延奏技能·渌水盈盈</color>时消耗的<color=Highlight>【芳菲信】</color>，每隔一定时间进行一次<color=Highlight>翾舞</color>。\n穗穗为队伍中登场角色时，暂停飞仙演舞。\n<color=Highlight>山河水境</color>不存在时，退出<color=Highlight>仙游碧落</color>状态。",
+              "text": "山河水境存在期间，穗穗施放延奏技能·渌水盈盈时，会进入仙游碧落状态，持续{0}秒。期间穗穗不是队伍中登场角色时，会依附于山河水境之上进行飞仙演舞，并根据施放延奏技能·渌水盈盈时消耗的【芳菲信】，每隔一定时间进行一次翾舞。\n穗穗为队伍中登场角色时，暂停飞仙演舞。\n山河水境不存在时，退出仙游碧落状态。",
+              "status": "ok"
+            }
+          },
+          "term": "仙游碧落",
+          "arguments": [
+            "30"
+          ],
+          "rendered": "山河水境存在期间，穗穗施放延奏技能·渌水盈盈时，会进入仙游碧落状态，持续30秒。期间穗穗不是队伍中登场角色时，会依附于山河水境之上进行飞仙演舞，并根据施放延奏技能·渌水盈盈时消耗的【芳菲信】，每隔一定时间进行一次翾舞。\n穗穗为队伍中登场角色时，暂停飞仙演舞。\n山河水境不存在时，退出仙游碧落状态。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130027,
+      "title": "墨染云水间",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130027
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130027
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_21",
+              "raw": "墨染云水间",
+              "text": "墨染云水间",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_21",
+              "raw": "她偏爱丹青色，虽非最绚丽的色彩，却也能画出惊艳万变之姿。\n这是画中折枝自己的颜色，她期盼着有一天，那个普通的自己也能爆发出引人惊叹的力量。\n至少，从见面的自我介绍开始……",
+              "text": "她偏爱丹青色，虽非最绚丽的色彩，却也能画出惊艳万变之姿。\n这是画中折枝自己的颜色，她期盼着有一天，那个普通的自己也能爆发出引人惊叹的力量。\n至少，从见面的自我介绍开始……",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_21",
+              "raw": "激活折枝的全部共鸣链",
+              "text": "激活折枝的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_21",
+              "raw": "激活折枝的全部共鸣链",
+              "text": "激活折枝的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601480,
+      "title": "星之梦",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601480
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601480
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601480_Name",
+              "raw": "星之梦",
+              "text": "星之梦",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601420_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601480_BgDescription",
+              "raw": "不知何时出现，仿佛来自另一个世界的奇异植物，在贫瘠的墙面上努力汲取着养分，会盛开如星空般绚丽的花朵。",
+              "text": "不知何时出现，仿佛来自另一个世界的奇异植物，在贫瘠的墙面上努力汲取着养分，会盛开如星空般绚丽的花朵。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601420_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

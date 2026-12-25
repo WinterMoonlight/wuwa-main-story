@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71190003,
+      "title": "达妮娅的生日纪念",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71190003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71190003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71190003_Name",
+              "raw": "达妮娅的生日纪念",
+              "text": "达妮娅的生日纪念",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71190003_AttributesDescription",
+              "raw": "一张拍摄于达妮娅生日时的合影，画面中，她流露出了平日里难得一见的活力与热情。",
+              "text": "一张拍摄于达妮娅生日时的合影，画面中，她流露出了平日里难得一见的活力与热情。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71190003_BgDescription",
+              "raw": "对她而言，这平和的一日就是最值得纪念的一天。\n于是，她要和最好的朋友们在一起。",
+              "text": "对她而言，这平和的一日就是最值得纪念的一天。\n于是，她要和最好的朋友们在一起。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71190003_ObtainedShowDescription",
+              "raw": "一张拍摄于达妮娅生日时的合影，画面中，她流露出了平日里难得一见的活力与热情。",
+              "text": "一张拍摄于达妮娅生日时的合影，画面中，她流露出了平日里难得一见的活力与热情。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 28050006
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_28050006_Title",
+              "raw": "达妮娅的生日纪念",
+              "text": "达妮娅的生日纪念",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_28050006_Text",
+              "raw": "对她而言，这平和的一日就是最值得纪念的一天。\n于是，她要和最好的朋友们在一起。",
+              "text": "对她而言，这平和的一日就是最值得纪念的一天。\n于是，她要和最好的朋友们在一起。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050001,
+      "title": "无音区地质数据",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050001_Name",
+              "raw": "无音区地质数据",
+              "text": "无音区地质数据",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050001_AttributesDescription",
+              "raw": "从无音区采集的地质数据。",
+              "text": "从无音区采集的地质数据。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050001_BgDescription",
+              "raw": "悲鸣后，无音区遍布大地，作为孕育残象的温床之一，其地质数据对于研究者而言是不可多得的调研样本。",
+              "text": "悲鸣后，无音区遍布大地，作为孕育残象的温床之一，其地质数据对于研究者而言是不可多得的调研样本。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050001_ObtainedShowDescription",
+              "raw": "从无音区采集的地质数据。",
+              "text": "从无音区采集的地质数据。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

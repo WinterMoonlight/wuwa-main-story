@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005304,
+      "title": "伪物弥留",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005304
+      },
+      "metadata": {
+        "SkillGroupId": 1211
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005304
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005304_SkillName",
+              "raw": "伪物弥留",
+              "text": "伪物弥留",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005304_SkillDescribe",
+              "raw": "处于<color=Highlight>布景之形</color>进入战斗时，<color=Highlight>【<te href=121101>黯核</te>】</color>不足{0}枚则回复至{1}枚，<color=Highlight>【<te href=121102>虚质粒子</te>】</color>不足{2}点则回复至{3}点。该效果每{4}秒可触发1次。",
+              "text": "处于布景之形进入战斗时，【黯核】不足{0}枚则回复至{1}枚，【虚质粒子】不足{2}点则回复至{3}点。该效果每{4}秒可触发1次。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005304_SkillResume",
+              "raw": "处于<color=Highlight>粉形态</color>进入战斗时，获得<color=Highlight>【能量点】</color>与<color=Highlight>【特殊能量】</color>。",
+              "text": "处于粉形态进入战斗时，获得【能量点】与【特殊能量】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005304_SkillDescribe",
+              "raw": "处于<color=Highlight>布景之形</color>进入战斗时，<color=Highlight>【<te href=121101>黯核</te>】</color>不足{0}枚则回复至{1}枚，<color=Highlight>【<te href=121102>虚质粒子</te>】</color>不足{2}点则回复至{3}点。该效果每{4}秒可触发1次。",
+              "text": "处于布景之形进入战斗时，【黯核】不足{0}枚则回复至{1}枚，【虚质粒子】不足{2}点则回复至{3}点。该效果每{4}秒可触发1次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

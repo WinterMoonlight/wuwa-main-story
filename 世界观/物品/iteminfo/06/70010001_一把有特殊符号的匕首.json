@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010001,
+      "title": "一把有特殊符号的匕首",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010001
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010001_Name",
+              "raw": "一把有特殊符号的匕首",
+              "text": "一把有特殊符号的匕首",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010001_AttributesDescription",
+              "raw": "从兹先生那里得到的小刀。",
+              "text": "从兹先生那里得到的小刀。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010001_BgDescription",
+              "raw": "一把精巧的小刀，上面刻着类似鳄鱼的生物纹样。",
+              "text": "一把精巧的小刀，上面刻着类似鳄鱼的生物纹样。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010001_ObtainedShowDescription",
+              "raw": "从兹先生那里得到的小刀。",
+              "text": "从兹先生那里得到的小刀。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 41400114,
+      "title": "不息坏灭",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 41400114
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 41400114
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_41400114_Title",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400114
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400114_Name",
+              "raw": "不息坏灭",
+              "text": "不息坏灭",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400114_AttributesDescription",
+              "raw": "伤痕掉落物，用于技能的升级。",
+              "text": "伤痕掉落物，用于技能的升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400114_BgDescription",
+              "raw": "伤痕的手中带有黑羊标记的卡牌，其上附着的烈焰仿佛永远不会熄灭。而那股烈焰将与伤痕永不止息的破坏欲望一道永远燃烧。",
+              "text": "伤痕的手中带有黑羊标记的卡牌，其上附着的烈焰仿佛永远不会熄灭。而那股烈焰将与伤痕永不止息的破坏欲望一道永远燃烧。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400114_ObtainedShowDescription",
+              "raw": "伤痕掉落物，用于技能的升级。",
+              "text": "伤痕掉落物，用于技能的升级。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

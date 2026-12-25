@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002607,
+      "title": "信号闪耀",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002607
+      },
+      "metadata": {
+        "SkillGroupId": 1504
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002607
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002607_SkillName",
+              "raw": "信号闪耀",
+              "text": "信号闪耀",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002607_SkillDescribe",
+              "raw": "<size=40><color=Title>强化·前扑</color></size>\n当【黄灯光能】满时，共鸣技能替换为<color=Highlight>强化·前扑</color>，造成<color=Thunder>导电伤害</color>，并进入<color=Highlight>红灯聚光</color>模式，此次伤害为普攻伤害。\n<color=Highlight>红灯聚光</color>模式期间，<color=Highlight>红灯·普攻</color>和<color=Highlight>红灯·重击</color>造成伤害的倍率提升，回复的【光能】增加。\n施放4次普攻或重击后，退出<color=Highlight>红灯聚光</color>模式。\n\n<size=40><color=Title>强化·后撤</color></size>\n当【红灯光能】满时，共鸣技能替换为<color=Highlight>强化·后撤</color>，造成<color=Thunder>导电伤害</color>，并进入<color=Highlight>黄灯聚光</color>模式，此次伤害为普攻伤害。\n<color=Highlight>黄灯聚光</color>模式期间，<color=Highlight>飞星</color>替换为<color=Highlight>强光</color>，造成伤害的倍率提升，回复的【光能】增加。\n施放6次<color=Highlight>强光</color>后，退出<color=Highlight>黄灯聚光</color>模式。\n\n<size=40><color=Title>强光穿射</color></size>\n灯灯施放延奏技能时，消耗当前模式的全部【光能】。\n消耗的【光能】大于等于{0}点时，可施放强光穿射，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害。\n每{0}点【光能】可使强光穿射的伤害段数加{1}，最多{2}段。\n\n<size=40><color=Title>黄灯光能获取规则</color></size>\n上限{3}点。\n<color=Highlight>黄灯·普攻</color>命中目标，可获得【黄灯光能】。\n<color=Highlight>飞星</color>命中目标，可获得【黄灯光能】。\n<color=Highlight>强光</color>命中目标，可获得【黄灯光能】。\n共鸣技能<color=Highlight>强化·后撤</color>命中目标，可获得【黄灯光能】。\n施放变奏技能<color=Highlight>专项派送</color>时，可获得【黄灯光能】。\n\n<size=40><color=Title>红灯光能获取规则</color></size>\n上限{3}点。\n<color=Highlight>红灯</color>或<color=Highlight>红灯聚光</color>模式期间，常态攻击<color=Highlight>前路领航</color>命中目标，可获得【红灯光能】。",
+              "text": "强化·前扑\n当【黄灯光能】满时，共鸣技能替换为强化·前扑，造成导电伤害，并进入红灯聚光模式，此次伤害为普攻伤害。\n红灯聚光模式期间，红灯·普攻和红灯·重击造成伤害的倍率提升，回复的【光能】增加。\n施放4次普攻或重击后，退出红灯聚光模式。\n\n强化·后撤\n当【红灯光能】满时，共鸣技能替换为强化·后撤，造成导电伤害，并进入黄灯聚光模式，此次伤害为普攻伤害。\n黄灯聚光模式期间，飞星替换为强光，造成伤害的倍率提升，回复的【光能】增加。\n施放6次强光后，退出黄灯聚光模式。\n\n强光穿射\n灯灯施放延奏技能时，消耗当前模式的全部【光能】。\n消耗的【光能】大于等于{0}点时，可施放强光穿射，造成导电伤害，此次伤害为普攻伤害。\n每{0}点【光能】可使强光穿射的伤害段数加{1}，最多{2}段。\n\n黄灯光能获取规则\n上限{3}点。\n黄灯·普攻命中目标，可获得【黄灯光能】。\n飞星命中目标，可获得【黄灯光能】。\n强光命中目标，可获得【黄灯光能】。\n共鸣技能强化·后撤命中目标，可获得【黄灯光能】。\n施放变奏技能专项派送时，可获得【黄灯光能】。\n\n红灯光能获取规则\n上限{3}点。\n红灯或红灯聚光模式期间，常态攻击前路领航命中目标，可获得【红灯光能】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002607_SkillResume",
+              "raw": "<size=40><color=Title>强化·前扑</color></size>\n当【黄灯光能】满时，共鸣技能替换为<color=Highlight>强化·前扑</color>，造成<color=Thunder>导电伤害</color>，并进入强化版的<color=Highlight>红灯模式</color>：<color=Highlight>红灯聚光</color>模式。\n\n<size=40><color=Title>强化·后撤</color></size>\n当【红灯光能】满时，共鸣技能替换为<color=Highlight>强化·后撤</color>，造成<color=Thunder>导电伤害</color>，并进入强化版的<color=Highlight>黄灯模式</color>：<color=Highlight>黄灯聚光</color>模式。\n\n<size=40><color=Title>强光穿射</color></size>\n灯灯施放延奏技能时，消耗当前模式的全部【光能】。\n消耗的【光能】大于等于{0}点时，可施放强光穿射，造成<color=Thunder>导电伤害</color>，并且消耗的【光能】越多，伤害段数越高。\n\n<size=40><color=Title>黄灯光能获取规则</color></size>\n上限{3}点。\n<color=Highlight>黄灯·普攻</color>、<color=Highlight>飞星</color>、<color=Highlight>强光</color>、<color=Highlight>强化·后撤</color>命中目标；施放<color=Highlight>变奏技能</color>，可获得【黄灯光能】。\n\n<size=40><color=Title>红灯光能获取规则</color></size>\n上限{3}点。\n<color=Highlight>红灯</color>或<color=Highlight>红灯聚光</color>模式期间，<color=Highlight>常态攻击</color>命中目标，可获得【红灯光能】。",
+              "text": "强化·前扑\n当【黄灯光能】满时，共鸣技能替换为强化·前扑，造成导电伤害，并进入强化版的红灯模式：红灯聚光模式。\n\n强化·后撤\n当【红灯光能】满时，共鸣技能替换为强化·后撤，造成导电伤害，并进入强化版的黄灯模式：黄灯聚光模式。\n\n强光穿射\n灯灯施放延奏技能时，消耗当前模式的全部【光能】。\n消耗的【光能】大于等于{0}点时，可施放强光穿射，造成导电伤害，并且消耗的【光能】越多，伤害段数越高。\n\n黄灯光能获取规则\n上限{3}点。\n黄灯·普攻、飞星、强光、强化·后撤命中目标；施放变奏技能，可获得【黄灯光能】。\n\n红灯光能获取规则\n上限{3}点。\n红灯或红灯聚光模式期间，常态攻击命中目标，可获得【红灯光能】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002607_SkillDescribe",
+              "raw": "<size=40><color=Title>强化·前扑</color></size>\n当【黄灯光能】满时，共鸣技能替换为<color=Highlight>强化·前扑</color>，造成<color=Thunder>导电伤害</color>，并进入<color=Highlight>红灯聚光</color>模式，此次伤害为普攻伤害。\n<color=Highlight>红灯聚光</color>模式期间，<color=Highlight>红灯·普攻</color>和<color=Highlight>红灯·重击</color>造成伤害的倍率提升，回复的【光能】增加。\n施放4次普攻或重击后，退出<color=Highlight>红灯聚光</color>模式。\n\n<size=40><color=Title>强化·后撤</color></size>\n当【红灯光能】满时，共鸣技能替换为<color=Highlight>强化·后撤</color>，造成<color=Thunder>导电伤害</color>，并进入<color=Highlight>黄灯聚光</color>模式，此次伤害为普攻伤害。\n<color=Highlight>黄灯聚光</color>模式期间，<color=Highlight>飞星</color>替换为<color=Highlight>强光</color>，造成伤害的倍率提升，回复的【光能】增加。\n施放6次<color=Highlight>强光</color>后，退出<color=Highlight>黄灯聚光</color>模式。\n\n<size=40><color=Title>强光穿射</color></size>\n灯灯施放延奏技能时，消耗当前模式的全部【光能】。\n消耗的【光能】大于等于{0}点时，可施放强光穿射，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害。\n每{0}点【光能】可使强光穿射的伤害段数加{1}，最多{2}段。\n\n<size=40><color=Title>黄灯光能获取规则</color></size>\n上限{3}点。\n<color=Highlight>黄灯·普攻</color>命中目标，可获得【黄灯光能】。\n<color=Highlight>飞星</color>命中目标，可获得【黄灯光能】。\n<color=Highlight>强光</color>命中目标，可获得【黄灯光能】。\n共鸣技能<color=Highlight>强化·后撤</color>命中目标，可获得【黄灯光能】。\n施放变奏技能<color=Highlight>专项派送</color>时，可获得【黄灯光能】。\n\n<size=40><color=Title>红灯光能获取规则</color></size>\n上限{3}点。\n<color=Highlight>红灯</color>或<color=Highlight>红灯聚光</color>模式期间，常态攻击<color=Highlight>前路领航</color>命中目标，可获得【红灯光能】。",
+              "text": "强化·前扑\n当【黄灯光能】满时，共鸣技能替换为强化·前扑，造成导电伤害，并进入红灯聚光模式，此次伤害为普攻伤害。\n红灯聚光模式期间，红灯·普攻和红灯·重击造成伤害的倍率提升，回复的【光能】增加。\n施放4次普攻或重击后，退出红灯聚光模式。\n\n强化·后撤\n当【红灯光能】满时，共鸣技能替换为强化·后撤，造成导电伤害，并进入黄灯聚光模式，此次伤害为普攻伤害。\n黄灯聚光模式期间，飞星替换为强光，造成伤害的倍率提升，回复的【光能】增加。\n施放6次强光后，退出黄灯聚光模式。\n\n强光穿射\n灯灯施放延奏技能时，消耗当前模式的全部【光能】。\n消耗的【光能】大于等于{0}点时，可施放强光穿射，造成导电伤害，此次伤害为普攻伤害。\n每{0}点【光能】可使强光穿射的伤害段数加{1}，最多{2}段。\n\n黄灯光能获取规则\n上限{3}点。\n黄灯·普攻命中目标，可获得【黄灯光能】。\n飞星命中目标，可获得【黄灯光能】。\n强光命中目标，可获得【黄灯光能】。\n共鸣技能强化·后撤命中目标，可获得【黄灯光能】。\n施放变奏技能专项派送时，可获得【黄灯光能】。\n\n红灯光能获取规则\n上限{3}点。\n红灯或红灯聚光模式期间，常态攻击前路领航命中目标，可获得【红灯光能】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

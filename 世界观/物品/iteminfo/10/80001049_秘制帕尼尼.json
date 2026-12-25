@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001049,
+      "title": "秘制帕尼尼",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001049
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001049
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001049_Name",
+              "raw": "秘制帕尼尼",
+              "text": "秘制帕尼尼",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001049_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者28%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者28%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001049_BgDescription",
+              "raw": "坎特蕾拉亲手制作的帕尼尼。\n烘烤得恰到好处的酥脆面包，塞满精心调味的海鲜内馅——\n一口下去，丰润的滋味顺着咽喉滑进肠胃，满足感填满腹腔。\n和秘药的玄妙不同，是一种简单温暖的味道。",
+              "text": "坎特蕾拉亲手制作的帕尼尼。\n烘烤得恰到好处的酥脆面包，塞满精心调味的海鲜内馅——\n一口下去，丰润的滋味顺着咽喉滑进肠胃，满足感填满腹腔。\n和秘药的玄妙不同，是一种简单温暖的味道。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001049_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者28%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者28%共鸣效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

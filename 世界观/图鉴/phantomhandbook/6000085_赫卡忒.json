@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000085,
+      "title": "赫卡忒",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000085
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000085
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000852
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000100_Name",
+              "raw": "赫卡忒",
+              "text": "赫卡忒",
+              "status": "ok"
+            }
+          },
+          "skill_id": 280016
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 280016
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_280016_DescriptionEx",
+              "raw": "使用声骸技能，在周身召唤3个持续旋舞的「冥月侍女」。「冥月侍女」的旋刃将对敌人造成{0}的湮灭伤害。旋刃成功触发逆势回击时，重置「冥月侍女」存在的时间。\n在首位装配该声骸技能时，自身协同攻击造成的伤害提升{1}。\n技能冷却：{2}秒",
+              "text": "使用声骸技能，在周身召唤3个持续旋舞的「冥月侍女」。「冥月侍女」的旋刃将对敌人造成{0}的湮灭伤害。旋刃成功触发逆势回击时，重置「冥月侍女」存在的时间。\n在首位装配该声骸技能时，自身协同攻击造成的伤害提升{1}。\n技能冷却：{2}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_280016_SimplyDescription",
+              "raw": "召唤旋舞的「冥月侍女」，对周围敌人造成湮灭伤害。「冥月侍女」的旋刃成功触发逆势回击时重置其存在时间。在首位装配时提高自身的协同攻击伤害。",
+              "text": "召唤旋舞的「冥月侍女」，对周围敌人造成湮灭伤害。「冥月侍女」的旋刃成功触发逆势回击时重置其存在时间。在首位装配时提高自身的协同攻击伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

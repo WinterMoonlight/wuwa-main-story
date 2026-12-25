@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 391077024,
+      "title": "异相·磐石守卫",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 391077024
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 391077024
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60001245
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000020_Name",
+              "raw": "异相·磐石守卫",
+              "text": "异相·磐石守卫",
+              "status": "ok"
+            }
+          },
+          "skill_id": 201022
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 1421
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200022_DescriptionEx",
+              "raw": "使用声骸技能，幻形为磐石守卫。可在一段时间内进行防御，受到攻击后会对敌人直接造成一次基于自身生命上限{0}的衍射伤害，并进行一次追击造成生命上限{0}的衍射伤害。\n幻形期间可以再次使用声骸技能退出幻形。\n若受到的为<color=Highlight>特殊技</color>攻击，则会击破敌人的<color=Highlight>特殊技</color>，获得自身生命上限30%的护盾，并进行两段追击，每段造成基于自身生命上限{1}的衍射伤害，同时发射三道地裂波，每道造成生命上限{2}衍射伤害。\n 技能冷却：{3}秒",
+              "text": "使用声骸技能，幻形为磐石守卫。可在一段时间内进行防御，受到攻击后会对敌人直接造成一次基于自身生命上限{0}的衍射伤害，并进行一次追击造成生命上限{0}的衍射伤害。\n幻形期间可以再次使用声骸技能退出幻形。\n若受到的为特殊技攻击，则会击破敌人的特殊技，获得自身生命上限30%的护盾，并进行两段追击，每段造成基于自身生命上限{1}的衍射伤害，同时发射三道地裂波，每道造成生命上限{2}衍射伤害。\n 技能冷却：{3}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200022_SimplyDescription",
+              "raw": "幻形为磐石守卫，进入防御状态，受到<color=Highlight>特殊技</color>攻击时进行防御反击，击破敌人的<color=Highlight>特殊技</color>，造成基于角色生命上限的衍射伤害。",
+              "text": "幻形为磐石守卫，进入防御状态，受到特殊技攻击时进行防御反击，击破敌人的特殊技，造成基于角色生命上限的衍射伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

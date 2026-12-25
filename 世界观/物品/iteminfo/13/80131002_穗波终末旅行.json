@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131002,
+      "title": "穗波终末旅行",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131002
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131002
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_SuiBo",
+              "raw": "穗波终末旅行",
+              "text": "穗波终末旅行",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80131002_AttributesDescription",
+              "raw": "在活动「穗波怪异物语」中获得的特殊奖励。",
+              "text": "在活动「穗波怪异物语」中获得的特殊奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_SuiBo",
+              "raw": "即便身处残破的蜃景中，仍然能构筑出令人心安的归宿。",
+              "text": "即便身处残破的蜃景中，仍然能构筑出令人心安的归宿。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80131001_AttributesDescription",
+              "raw": "在活动「潮蚀模拟」中获得的特殊奖励，记录着在「全局防卫测试」挑战中成功抵御的最高残象波次。",
+              "text": "在活动「潮蚀模拟」中获得的特殊奖励，记录着在「全局防卫测试」挑战中成功抵御的最高残象波次。",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

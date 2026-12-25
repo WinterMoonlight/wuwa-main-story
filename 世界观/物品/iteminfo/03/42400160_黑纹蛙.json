@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42400160,
+      "title": "黑纹蛙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42400160
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400160
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400160_Name",
+              "raw": "黑纹蛙",
+              "text": "黑纹蛙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400160_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400160_BgDescription",
+              "raw": "湖泽江畔常见的小型蛙类，多栖居于水草丰茂的滩涂，下雨时会出来觅食蜗牛与蚯蚓，因此雨后时常能见到越过道路，试图返回水泽的黑纹蛙。",
+              "text": "湖泽江畔常见的小型蛙类，多栖居于水草丰茂的滩涂，下雨时会出来觅食蜗牛与蚯蚓，因此雨后时常能见到越过道路，试图返回水泽的黑纹蛙。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400160_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

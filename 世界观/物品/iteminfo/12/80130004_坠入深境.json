@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130004,
+      "title": "坠入深境",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130004
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130004
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Tower_1",
+              "raw": "坠入深境",
+              "text": "坠入深境",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Tower_1",
+              "raw": "你触碰到了深塔的边界，真理距你一墙之隔。",
+              "text": "你触碰到了深塔的边界，真理距你一墙之隔。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Tower_1",
+              "raw": "累计1期在「逆境深塔·深境区」获得全部印记",
+              "text": "累计1期在「逆境深塔·深境区」获得全部印记",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Tower_1",
+              "raw": "累计1期在「逆境深塔·深境区」获得全部印记",
+              "text": "累计1期在「逆境深塔·深境区」获得全部印记",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

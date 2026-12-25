@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050006,
+      "title": "遗落的钥匙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050006
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050006_Name",
+              "raw": "遗落的钥匙",
+              "text": "遗落的钥匙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050006_AttributesDescription",
+              "raw": "悲鸣前款式的钥匙。",
+              "text": "悲鸣前款式的钥匙。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050006_BgDescription",
+              "raw": "虽然是悲鸣前的钥匙，但因为特殊的做工似乎并没有怎么受到海水的侵蚀。似乎能打开附近某个房间的门。",
+              "text": "虽然是悲鸣前的钥匙，但因为特殊的做工似乎并没有怎么受到海水的侵蚀。似乎能打开附近某个房间的门。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050006_ObtainedShowDescription",
+              "raw": "悲鸣前款式的钥匙。",
+              "text": "悲鸣前款式的钥匙。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 33
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_33_Name",
+              "raw": "关卡道具",
+              "text": "关卡道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

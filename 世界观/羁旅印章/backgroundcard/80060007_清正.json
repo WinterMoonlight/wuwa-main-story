@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "cards",
+      "kind": "羁旅印章",
+      "id": 80060007,
+      "title": "清正",
+      "source": {
+        "file": "db_personal_card.db",
+        "table": "backgroundcard",
+        "id": 80060007
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "羁旅印章",
+          "source": {
+            "file": "db_personal_card.db",
+            "table": "backgroundcard",
+            "id": 80060007
+          },
+          "fields": {
+            "名称": {
+              "key": "BackgroundCard_80060007_Title",
+              "raw": "清正",
+              "text": "清正",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "BackgroundCard_80060007_AttributesDescription",
+              "raw": "玉佩清正澄澈，恰如持有者的内心。",
+              "text": "玉佩清正澄澈，恰如持有者的内心。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "BackgroundCard_80060000_TypeDescription",
+              "raw": "羁旅印章",
+              "text": "羁旅印章",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "获取提示": {
+              "key": "BackgroundCard_80060001_Tips",
+              "raw": "敬请期待。",
+              "text": "敬请期待。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

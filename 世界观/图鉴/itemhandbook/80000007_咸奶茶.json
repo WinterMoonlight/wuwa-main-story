@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 80000007,
+      "title": "咸奶茶",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 80000007
+      },
+      "metadata": {
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 80000007
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_80000007_Title",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000007_Name",
+              "raw": "咸奶茶",
+              "text": "咸奶茶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000007_AttributesDescription",
+              "raw": "在野外击败敌人时获得的贝币增加25%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "在野外击败敌人时获得的贝币增加25%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000007_BgDescription",
+              "raw": "高糖高盐的饮料，由瑝珑矿工钟爱的茶饮发展而来。寒冷的冬天里要是能喝上一碗咸奶茶，全身都会暖融融起来。",
+              "text": "高糖高盐的饮料，由瑝珑矿工钟爱的茶饮发展而来。寒冷的冬天里要是能喝上一碗咸奶茶，全身都会暖融融起来。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000007_ObtainedShowDescription",
+              "raw": "在野外击败敌人时获得的贝币增加25%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "在野外击败敌人时获得的贝币增加25%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 2
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_2_Descrtption",
+              "raw": "美食",
+              "text": "美食",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

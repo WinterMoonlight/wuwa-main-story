@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 350000480,
+      "title": "异相·失航机鲨",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 350000480
+      },
+      "metadata": {
+        "MonsterId": 6010236,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 350000480
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 350000480
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000480_Name",
+              "raw": "异相·失航机鲨",
+              "text": "异相·失航机鲨",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000740_UndiscoveredDes",
+              "raw": "受海蚀现象影响，战机残骸重构而成的轰鸣种残象，有着海洋掠食者的特征。",
+              "text": "受海蚀现象影响，战机残骸重构而成的轰鸣种残象，有着海洋掠食者的特征。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000740_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n该敌人防御提高。\n失航机鲨受到的恒谐伤害最终提升60%。\n于旧时代陷入沉寂的战机残骸们，受海蚀现象的影响，与残象融合重构为仅余捕猎本能的凶猛掠食者。因其体内的导航系统仍在断续运作，它们仍在沿着早已失效的既定“航路”，在荒漠间往复巡游。",
+              "text": "该敌人热熔伤害抗性提高。\n该敌人防御提高。\n失航机鲨受到的恒谐伤害最终提升60%。\n于旧时代陷入沉寂的战机残骸们，受海蚀现象的影响，与残象融合重构为仅余捕猎本能的凶猛掠食者。因其体内的导航系统仍在断续运作，它们仍在沿着早已失效的既定“航路”，在荒漠间往复巡游。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

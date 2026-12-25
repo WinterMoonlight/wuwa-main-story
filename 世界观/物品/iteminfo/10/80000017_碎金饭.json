@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000017,
+      "title": "碎金饭",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000017
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000017
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000017_Name",
+              "raw": "碎金饭",
+              "text": "碎金饭",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000017_AttributesDescription",
+              "raw": "减少队伍中所有共鸣者20%纵跑、游泳耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者20%纵跑、游泳耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000017_BgDescription",
+              "raw": "今州家家都会做的蛋炒饭。颗颗米饭外金内白，有“金裹银”的祝愿。矿场常用蛋炒饭做晚饭讨彩，将辛苦和勤俭拌进饭中，预祝平安顺遂。",
+              "text": "今州家家都会做的蛋炒饭。颗颗米饭外金内白，有“金裹银”的祝愿。矿场常用蛋炒饭做晚饭讨彩，将辛苦和勤俭拌进饭中，预祝平安顺遂。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000017_ObtainedShowDescription",
+              "raw": "减少队伍中所有共鸣者20%纵跑、游泳耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者20%纵跑、游泳耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

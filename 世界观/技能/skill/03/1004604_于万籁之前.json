@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004604,
+      "title": "于万籁之前",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004604
+      },
+      "metadata": {
+        "SkillGroupId": 1210
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004604
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004604_SkillName",
+              "raw": "于万籁之前",
+              "text": "于万籁之前",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004604_SkillDescribe",
+              "raw": "处于<color=Highlight><te href=121001>即刻响应</te></color>状态时，<color=Highlight>重击·爱弥斯</color>、<color=Highlight>重击·机兵</color>造成的伤害加深{0}。",
+              "text": "处于即刻响应状态时，重击·爱弥斯、重击·机兵造成的伤害加深{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004604_SkillResume",
+              "raw": "处于<color=Highlight>重击增强</color>状态时，<color=Highlight>重击</color>造成的伤害加深。",
+              "text": "处于重击增强状态时，重击造成的伤害加深。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004604_SkillDescribe",
+              "raw": "处于<color=Highlight><te href=121001>即刻响应</te></color>状态时，<color=Highlight>重击·爱弥斯</color>、<color=Highlight>重击·机兵</color>造成的伤害加深{0}。",
+              "text": "处于即刻响应状态时，重击·爱弥斯、重击·机兵造成的伤害加深{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

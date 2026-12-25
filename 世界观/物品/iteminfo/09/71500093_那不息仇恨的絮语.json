@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500093,
+      "title": "那不息仇恨的絮语",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500093
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500093
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500089_Name",
+              "raw": "那不息仇恨的絮语",
+              "text": "那不息仇恨的絮语",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500089_AttributesDescription",
+              "raw": "衍射伤害最终提升20%。重击伤害最终提升40%，普攻伤害最终提升40%。\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次。",
+              "text": "衍射伤害最终提升20%。重击伤害最终提升40%，普攻伤害最终提升40%。\n\n该信物在冥歌海墟中最多使用2次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500089_BgDescription",
+              "raw": "年轻人忍受了二十年的屈辱和嘲弄，终于找到机会将子弹送进了仇敌的心脏，从他父亲死后就萦绕在他耳边的乐曲随之停息。二十年后，他仇敌的儿子用同样的方式结束了折磨自己的耳语。",
+              "text": "年轻人忍受了二十年的屈辱和嘲弄，终于找到机会将子弹送进了仇敌的心脏，从他父亲死后就萦绕在他耳边的乐曲随之停息。二十年后，他仇敌的儿子用同样的方式结束了折磨自己的耳语。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500089_ObtainedShowDescription",
+              "raw": "衍射伤害最终提升20%。重击伤害最终提升40%，普攻伤害最终提升40%。",
+              "text": "衍射伤害最终提升20%。重击伤害最终提升40%，普攻伤害最终提升40%。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

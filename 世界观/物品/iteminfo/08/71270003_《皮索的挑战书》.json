@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71270003,
+      "title": "《皮索的挑战书》",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71270003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71270003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71270003_Name",
+              "raw": "《皮索的挑战书》",
+              "text": "《皮索的挑战书》",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71270003_AttributesDescription",
+              "raw": "在三王峰附近的瀑布后捡到的纸条，使用后可查看详情。",
+              "text": "在三王峰附近的瀑布后捡到的纸条，使用后可查看详情。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71270003_BgDescription",
+              "raw": "\"它就在预言之所的旁侧，猎号之下。\"",
+              "text": "\"它就在预言之所的旁侧，猎号之下。\"",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71270003_ObtainedShowDescription",
+              "raw": "获得《皮索的挑战书》。",
+              "text": "获得《皮索的挑战书》。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

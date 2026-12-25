@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 23,
+      "title": "颠覆无常",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 23
+      },
+      "metadata": {
+        "GroupId": 1102,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 23
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_23_NodeName",
+              "raw": "颠覆无常",
+              "text": "颠覆无常",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_23_AttributesDescription",
+              "raw": "共鸣回路<color=Highlight>冰绽</color>的暴击伤害提升{0}。\n即使没有成功引爆，【<te href=850036>冰棘</te>】、【<te href=850035>冰棱</te>】、【<te href=850037>冰川</te>】也会在消失时直接爆炸。",
+              "text": "共鸣回路冰绽的暴击伤害提升{0}。\n即使没有成功引爆，【冰棘】、【冰棱】、【冰川】也会在消失时直接爆炸。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

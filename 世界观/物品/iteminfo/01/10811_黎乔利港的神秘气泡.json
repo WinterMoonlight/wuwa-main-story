@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 10811,
+      "title": "黎乔利港的神秘气泡",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 10811
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 10811
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_10811_Name",
+              "raw": "黎乔利港的神秘气泡",
+              "text": "黎乔利港的神秘气泡",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_10811_AttributesDescription",
+              "raw": "漂浮着的神秘气泡，里面可能藏着某种鱼。购买成功后会自动在当前码头附近生成一个「神秘气泡」。每隔一段时间，「神秘气泡」会自动帮助漂泊者捕捞蟹类和海胆渔获。",
+              "text": "漂浮着的神秘气泡，里面可能藏着某种鱼。购买成功后会自动在当前码头附近生成一个「神秘气泡」。每隔一段时间，「神秘气泡」会自动帮助漂泊者捕捞蟹类和海胆渔获。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_10811_BgDescription",
+              "raw": "据说是溯海之鲸的吐息形成的气泡，鱼类会受到吸引而钻到气泡里安逸地生活……直到渔民们戳破它们那泡泡般的安宁。",
+              "text": "据说是溯海之鲸的吐息形成的气泡，鱼类会受到吸引而钻到气泡里安逸地生活……直到渔民们戳破它们那泡泡般的安宁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_10811_ObtainedShowDescription",
+              "raw": "漂浮着的神秘气泡，里面可能藏着某种鱼。购买成功后会自动在当前码头附近生成一个「神秘气泡」。每隔一段时间，「神秘气泡」会自动帮助漂泊者捕捞蟹类和海胆渔获。",
+              "text": "漂浮着的神秘气泡，里面可能藏着某种鱼。购买成功后会自动在当前码头附近生成一个「神秘气泡」。每隔一段时间，「神秘气泡」会自动帮助漂泊者捕捞蟹类和海胆渔获。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 72,
+      "title": "将手交付仇敌",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 72
+      },
+      "metadata": {
+        "Type": 120
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 72
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_72_Name",
+              "raw": "将手交付仇敌",
+              "text": "将手交付仇敌",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_72_Descrtption",
+              "raw": "她是你的眼睛，你是她的利刃。",
+              "text": "她是你的眼睛，你是她的利刃。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 120
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_120_TypeDescription",
+              "raw": "黎那汐塔 第二章 捕梦于神秘园中",
+              "text": "黎那汐塔 第二章 捕梦于神秘园中",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

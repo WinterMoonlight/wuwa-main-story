@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001709,
+      "title": "唤声",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001709
+      },
+      "metadata": {
+        "SkillGroupId": 1604
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001709
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001709_SkillName",
+              "raw": "唤声",
+              "text": "唤声",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001709_SkillDescribe",
+              "raw": "召唤湮灭场攻击目标，每{0}秒对湮灭场范围内的目标造成{1}攻击的<color=Dark>湮灭伤害</color>，持续{2}秒。",
+              "text": "召唤湮灭场攻击目标，每{0}秒对湮灭场范围内的目标造成{1}攻击的湮灭伤害，持续{2}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001709_SkillResume",
+              "raw": "召唤湮灭场攻击目标，每{0}秒造成{1}攻击的<color=Dark>湮灭伤害</color>，持续{2}秒。",
+              "text": "召唤湮灭场攻击目标，每{0}秒造成{1}攻击的湮灭伤害，持续{2}秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001709_MultiSkillDescribe_1.1",
+              "raw": "召唤湮灭场攻击目标，每{0}秒对湮灭场范围内的目标造成{1}攻击的<color=Dark>湮灭伤害</color>，持续{2}秒。",
+              "text": "召唤湮灭场攻击目标，每{0}秒对湮灭场范围内的目标造成{1}攻击的湮灭伤害，持续{2}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

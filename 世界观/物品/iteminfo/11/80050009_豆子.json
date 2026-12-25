@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80050009,
+      "title": "豆子",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80050009
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80050009
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80050009_Name",
+              "raw": "豆子",
+              "text": "豆子",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80050009_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80050009_BgDescription",
+              "raw": "豆目豆科植物的果实，富含蛋白质有着植物肉的美称。",
+              "text": "豆目豆科植物的果实，富含蛋白质有着植物肉的美称。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80050009_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 31
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_31_Name",
+              "raw": "存在异常，如有疑问请联系官方客服",
+              "text": "存在异常，如有疑问请联系官方客服",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

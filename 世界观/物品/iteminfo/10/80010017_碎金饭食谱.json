@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80010017,
+      "title": "碎金饭食谱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80010017
+      },
+      "metadata": {
+        "ItemType": 60000
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80010017
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80010017_Name",
+              "raw": "碎金饭食谱",
+              "text": "碎金饭食谱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80010017_AttributesDescription",
+              "raw": "使用后会习得碎金饭的制作方法。",
+              "text": "使用后会习得碎金饭的制作方法。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80010017_BgDescription",
+              "raw": "详尽记录着碎金饭制作方法的食谱。",
+              "text": "详尽记录着碎金饭制作方法的食谱。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80010017_ObtainedShowDescription",
+              "raw": "使用后会习得碎金饭的制作方法。",
+              "text": "使用后会习得碎金饭的制作方法。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60000
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 24
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_24_Name",
+              "raw": "食谱",
+              "text": "食谱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

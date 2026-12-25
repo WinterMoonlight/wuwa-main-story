@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000560,
+      "title": "隐迹铁影",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000560
+      },
+      "metadata": {
+        "MonsterId": 6000186,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000560
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000560
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000560_Name",
+              "raw": "隐迹铁影",
+              "text": "隐迹铁影",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000560_UndiscoveredDes",
+              "raw": "能够隐匿自身外形的机械体，拥有敏锐的知觉，能依靠尾巴上的检测装置探查敌人的踪迹。",
+              "text": "能够隐匿自身外形的机械体，拥有敏锐的知觉，能依靠尾巴上的检测装置探查敌人的踪迹。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000560_DiscoveredDes",
+              "raw": "该敌人<color=Dark>湮灭伤害</color><color=HighlightB>抗性提高</color>。\n隐迹铁影在隐身状态下，全属性抗性提高30%；\n隐迹铁影在被谐度破坏命中后，会脱离隐身状态；\n隐迹铁影处于震谐·偏移状态下，被谐度破坏命中时，会额外受到其25%最大生命值的伤害，该效果仅触发一次。\n能够隐匿自身外形的机械体，因其自身机械零件受到虚质干扰，导致其视觉和听觉分化异常而严重退化，却也赋予了它更敏锐的知觉，它能依靠尾巴上的检测装置感知频率变化，从而探查敌人的行踪。",
+              "text": "该敌人湮灭伤害抗性提高。\n隐迹铁影在隐身状态下，全属性抗性提高30%；\n隐迹铁影在被谐度破坏命中后，会脱离隐身状态；\n隐迹铁影处于震谐·偏移状态下，被谐度破坏命中时，会额外受到其25%最大生命值的伤害，该效果仅触发一次。\n能够隐匿自身外形的机械体，因其自身机械零件受到虚质干扰，导致其视觉和听觉分化异常而严重退化，却也赋予了它更敏锐的知觉，它能依靠尾巴上的检测装置感知频率变化，从而探查敌人的行踪。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

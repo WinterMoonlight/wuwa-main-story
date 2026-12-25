@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 90,
+      "title": "正义的践行",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 90
+      },
+      "metadata": {
+        "GroupId": 1302,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 90
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_90_NodeName",
+              "raw": "正义的践行",
+              "text": "正义的践行",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_90_AttributesDescription",
+              "raw": "施放共鸣解放<color=Highlight>破天雷灭击</color>后的30秒内，吟霖的<color=Highlight>普攻</color>命中目标时额外触发<color=Highlight>疾霆昭彰</color>，造成吟霖攻击力419.59%的<color=Thunder>导电伤害</color>，每段<color=Highlight>普攻</color>可触发1次，最多触发4次，此次伤害为共鸣技能伤害。",
+              "text": "施放共鸣解放破天雷灭击后的30秒内，吟霖的普攻命中目标时额外触发疾霆昭彰，造成吟霖攻击力419.59%的导电伤害，每段普攻可触发1次，最多触发4次，此次伤害为共鸣技能伤害。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

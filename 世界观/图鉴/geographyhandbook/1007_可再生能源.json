@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1007,
+      "title": "可再生能源",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1007
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1007
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1007_Name",
+              "raw": "可再生能源",
+              "text": "可再生能源",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1007_Descrtption",
+              "raw": "「吃太多的话，会被当做应急电源抓走的。」",
+              "text": "「吃太多的话，会被当做应急电源抓走的。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

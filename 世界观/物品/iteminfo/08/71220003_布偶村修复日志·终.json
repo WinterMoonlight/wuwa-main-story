@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71220003,
+      "title": "布偶村修复日志·终",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71220003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71220003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71220003_Name",
+              "raw": "布偶村修复日志·终",
+              "text": "布偶村修复日志·终",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71220003_AttributesDescription",
+              "raw": "修复布偶村期间的最终纪念。",
+              "text": "修复布偶村期间的最终纪念。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71220003_BgDescription",
+              "raw": "与布偶村的伙伴们一同修复家园的证明，也是与声骸伙伴的珍贵回忆——“没有人需要你，那我需要你。没有人接纳你，那我接纳你。”",
+              "text": "与布偶村的伙伴们一同修复家园的证明，也是与声骸伙伴的珍贵回忆——“没有人需要你，那我需要你。没有人接纳你，那我接纳你。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71220003_ObtainedShowDescription",
+              "raw": "修复布偶村期间的最终纪念。",
+              "text": "修复布偶村期间的最终纪念。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

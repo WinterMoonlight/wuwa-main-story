@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 155,
+      "title": "快件已顺利签收",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 155
+      },
+      "metadata": {
+        "GroupId": 1504,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 155
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_155_NodeName",
+              "raw": "快件已顺利签收",
+              "text": "快件已顺利签收",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_155_AttributesDescription",
+              "raw": "【光能】充满时，<color=Highlight>强光穿射</color>造成的伤害倍率提升{0}。",
+              "text": "【光能】充满时，强光穿射造成的伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

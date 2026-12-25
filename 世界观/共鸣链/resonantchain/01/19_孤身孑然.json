@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 19,
+      "title": "孤身孑然",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 19
+      },
+      "metadata": {
+        "GroupId": 1102,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 19
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_19_NodeName",
+              "raw": "孤身孑然",
+              "text": "孤身孑然",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_19_AttributesDescription",
+              "raw": "施放<color=Highlight>第5段普攻</color>时，散华自身暴击提升{0}，持续{1}秒。",
+              "text": "施放第5段普攻时，散华自身暴击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

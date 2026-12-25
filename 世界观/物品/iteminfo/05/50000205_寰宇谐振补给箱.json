@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000205,
+      "title": "寰宇谐振补给箱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000205
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000205
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000205_Name",
+              "raw": "寰宇谐振补给箱",
+              "text": "寰宇谐振补给箱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000205_AttributesDescription",
+              "raw": "开启后可自选获得一件逐猎之咆系列武器的专属谐振材料，或往期寰宇开拓武器的专属谐振材料：\n<color=Rare4>烙金银杏*1</color>\n<color=Rare4>狩天鹫羽*1</color>",
+              "text": "开启后可自选获得一件逐猎之咆系列武器的专属谐振材料，或往期寰宇开拓武器的专属谐振材料：\n烙金银杏*1\n狩天鹫羽*1",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000205_BgDescription",
+              "raw": "由先行公约提供，内置武器坯料的补给箱，与寰宇开拓武器箱更新保持同步。",
+              "text": "由先行公约提供，内置武器坯料的补给箱，与寰宇开拓武器箱更新保持同步。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000205_ObtainedShowDescription",
+              "raw": "开启后可自选获得一件逐猎之咆系列武器的专属谐振材料，或往期寰宇开拓武器的专属谐振材料。",
+              "text": "开启后可自选获得一件逐猎之咆系列武器的专属谐振材料，或往期寰宇开拓武器的专属谐振材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 110901,
+      "title": "印象",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 110901
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 110901
+          },
+          "fields": {
+            "名称": {
+              "key": "Term110901_Title",
+              "raw": "印象",
+              "text": "印象",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term110901_Desc",
+              "raw": "<color=Highlight>【印象】</color>上限{12}点。\n施放<color=Highlight>变奏技能·剪辑</color>期间，回复{13}点<color=Highlight>【印象】</color>。\n施放<color=Highlight>共鸣技能·追光</color>期间，回复{14}点<color=Highlight>【印象】</color>。\n施放<color=Highlight>普攻第3段·可圈可点</color>期间，回复{14}点<color=Highlight>【印象】</color>。\n施放<color=Highlight>共鸣技能·补光</color>或<color=Highlight>普攻第3段·乏善可陈</color>期间，回复{15}点<color=Highlight>【印象】</color>。",
+              "text": "【印象】上限{12}点。\n施放变奏技能·剪辑期间，回复{13}点【印象】。\n施放共鸣技能·追光期间，回复{14}点【印象】。\n施放普攻第3段·可圈可点期间，回复{14}点【印象】。\n施放共鸣技能·补光或普攻第3段·乏善可陈期间，回复{15}点【印象】。",
+              "status": "ok"
+            }
+          },
+          "term": "印象",
+          "arguments": [
+            "4",
+            "30",
+            "4",
+            "1",
+            "2",
+            "0.5",
+            "1",
+            "30",
+            "1",
+            "10%",
+            "5",
+            "1",
+            "150",
+            "100",
+            "50",
+            "25",
+            "3",
+            "50"
+          ],
+          "rendered": "【印象】上限150点。\n施放变奏技能·剪辑期间，回复100点【印象】。\n施放共鸣技能·追光期间，回复50点【印象】。\n施放普攻第3段·可圈可点期间，回复50点【印象】。\n施放共鸣技能·补光或普攻第3段·乏善可陈期间，回复25点【印象】。"
+        }
+      ]
+    }
+  ]
+}

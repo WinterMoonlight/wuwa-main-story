@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001004,
+      "title": "零失误演绎",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001004
+      },
+      "metadata": {
+        "SkillGroupId": 1403
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001004
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001004_SkillName",
+              "raw": "零失误演绎",
+              "text": "零失误演绎",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001004_SkillDescribe",
+              "raw": "秋水的<color=Highlight>重击</color>必定暴击，每{0}秒可触发1次。",
+              "text": "秋水的重击必定暴击，每{0}秒可触发1次。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001004_SkillResume",
+              "raw": "秋水的<color=Highlight>重击</color>必定暴击，每{0}秒可触发1次。",
+              "text": "秋水的重击必定暴击，每{0}秒可触发1次。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001004_SkillDescribe",
+              "raw": "秋水的<color=Highlight>重击</color>必定暴击，每{0}秒可触发1次。",
+              "text": "秋水的重击必定暴击，每{0}秒可触发1次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

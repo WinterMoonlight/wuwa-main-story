@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001603,
+      "title": "寂土重明",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001603
+      },
+      "metadata": {
+        "SkillGroupId": 1303
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001603
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001603_SkillName",
+              "raw": "寂土重明",
+              "text": "寂土重明",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001603_SkillDescribe",
+              "raw": "唤醒雷电之力，为附近队伍中所有角色提供共鸣回路<color=Highlight>雷厉风行</color>状态，持续{0}秒，并全力攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>",
+              "text": "唤醒雷电之力，为附近队伍中所有角色提供共鸣回路雷厉风行状态，持续{0}秒，并全力攻击目标，造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001603_SkillResume",
+              "raw": "为附近队伍中所有角色提供<color=Highlight>雷厉风行</color>状态，并对目标造成<color=Thunder>导电伤害</color>。",
+              "text": "为附近队伍中所有角色提供雷厉风行状态，并对目标造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001603_SkillDescribe",
+              "raw": "唤醒雷电之力，为附近队伍中所有角色提供共鸣回路<color=Highlight>雷厉风行</color>状态，持续{0}秒，并全力攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>",
+              "text": "唤醒雷电之力，为附近队伍中所有角色提供共鸣回路雷厉风行状态，持续{0}秒，并全力攻击目标，造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

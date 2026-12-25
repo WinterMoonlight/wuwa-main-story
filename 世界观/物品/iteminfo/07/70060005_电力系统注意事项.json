@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70060005,
+      "title": "电力系统注意事项",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70060005
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70060005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70060005_Name",
+              "raw": "电力系统注意事项",
+              "text": "电力系统注意事项",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70060005_AttributesDescription",
+              "raw": "无光之森电力系统相关的注意事项",
+              "text": "无光之森电力系统相关的注意事项",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70060005_BgDescription",
+              "raw": "针对感应蓄能模组而专门制定的操作注意事项，能指导相关人员完成电力系统的维护。",
+              "text": "针对感应蓄能模组而专门制定的操作注意事项，能指导相关人员完成电力系统的维护。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70060005_ObtainedShowDescription",
+              "raw": "电力系统注意事项的记录",
+              "text": "电力系统注意事项的记录",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 102801002
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_102801002_Title",
+              "raw": "存在异常，如有疑问请联系官方客服",
+              "text": "存在异常，如有疑问请联系官方客服",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_102801002_Text",
+              "raw": "感应蓄能模组注意事项\n    1.操作人员需注意，感应模块不同颜色对应高低不同的电压，必须与对应的蓄能插槽匹配。\n    2.可通过变感装置改变感应模块的电压，使其满足需求。\n    3.由于缺乏保养，模组附近可能存在障碍物，需先清理方可使用。\n    例：\n    废墟掩埋（直接清理即可）\n    丛棘陷阱（可通过爆裂鸣晶加以破坏）\n    鸣融黑石（可通过激活鸣聚闪电加以破坏）",
+              "text": "感应蓄能模组注意事项\n    1.操作人员需注意，感应模块不同颜色对应高低不同的电压，必须与对应的蓄能插槽匹配。\n    2.可通过变感装置改变感应模块的电压，使其满足需求。\n    3.由于缺乏保养，模组附近可能存在障碍物，需先清理方可使用。\n    例：\n    废墟掩埋（直接清理即可）\n    丛棘陷阱（可通过爆裂鸣晶加以破坏）\n    鸣融黑石（可通过激活鸣聚闪电加以破坏）",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

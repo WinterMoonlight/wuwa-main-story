@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006309,
+      "title": "熏香绽放",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006309
+      },
+      "metadata": {
+        "SkillGroupId": 1512
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006309
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006309_SkillName",
+              "raw": "熏香绽放",
+              "text": "熏香绽放",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006309_SkillDescribe",
+              "raw": "队伍中的角色全伤害加深25%，持续30秒。",
+              "text": "队伍中的角色全伤害加深25%，持续30秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006309_SkillResume",
+              "raw": "队伍中的角色全伤害加深，持续30秒。",
+              "text": "队伍中的角色全伤害加深，持续30秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006309_MultiSkillDescribe",
+              "raw": "附近队伍中的角色全伤害加深25%，持续30秒。",
+              "text": "附近队伍中的角色全伤害加深25%，持续30秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

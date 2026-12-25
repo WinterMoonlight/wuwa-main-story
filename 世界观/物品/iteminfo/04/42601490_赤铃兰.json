@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601490,
+      "title": "赤铃兰",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601490
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601490
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601490_Name",
+              "raw": "赤铃兰",
+              "text": "赤铃兰",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601430_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601490_BgDescription",
+              "raw": "背井离乡的种子，成熟时会结出赤红色，如铃铛一般的果实。苇原人习惯用这些果实作为祭品进献神明，如果祈愿时铃铛轻响，说明神明听到了你的呼唤。",
+              "text": "背井离乡的种子，成熟时会结出赤红色，如铃铛一般的果实。苇原人习惯用这些果实作为祭品进献神明，如果祈愿时铃铛轻响，说明神明听到了你的呼唤。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601430_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

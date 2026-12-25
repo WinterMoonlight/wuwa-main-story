@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601320,
+      "title": "松塔",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601320
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601320
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601320_Name",
+              "raw": "松塔",
+              "text": "松塔",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601320_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601320_BgDescription",
+              "raw": "缓慢地成熟于低矮的针叶簇中的松果，外壳厚实，却掩不住内部温润的坚果香。果仁带有轻微的松脂甜味，经过烘烤后会散发出柔和的焦香，是冰原旅者用来补充体力的天然能量来源。",
+              "text": "缓慢地成熟于低矮的针叶簇中的松果，外壳厚实，却掩不住内部温润的坚果香。果仁带有轻微的松脂甜味，经过烘烤后会散发出柔和的焦香，是冰原旅者用来补充体力的天然能量来源。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601320_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

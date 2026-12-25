@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004302,
+      "title": "遁影牵雷",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004302
+      },
+      "metadata": {
+        "SkillGroupId": 1307
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004302
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004302_SkillName",
+              "raw": "遁影牵雷",
+              "text": "遁影牵雷",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004302_SkillDescribe",
+              "raw": "攻击目标，造成<color=Thunder>导电伤害</color>，并持续牵引周围的目标。\n·施放<color=Highlight>共鸣技能</color>后，一定时间内<color=Highlight>短按普攻</color>，将会释放<color=Highlight>普攻第四段</color>。",
+              "text": "攻击目标，造成导电伤害，并持续牵引周围的目标。\n·施放共鸣技能后，一定时间内短按普攻，将会释放普攻第四段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004302_SkillResume",
+              "raw": "攻击目标，造成<color=Thunder>导电伤害</color>，并持续牵引周围的目标。",
+              "text": "攻击目标，造成导电伤害，并持续牵引周围的目标。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004302_SkillDescribe",
+              "raw": "攻击目标，造成<color=Thunder>导电伤害</color>，并持续牵引周围的目标。\n·施放<color=Highlight>共鸣技能</color>后，一定时间内<color=Highlight>短按普攻</color>，将会释放<color=Highlight>普攻第四段</color>。",
+              "text": "攻击目标，造成导电伤害，并持续牵引周围的目标。\n·施放共鸣技能后，一定时间内短按普攻，将会释放普攻第四段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 53005,
+      "title": "城市午茶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 53005
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 53005
+          },
+          "fields": {
+            "名称": {
+              "key": "RoleSkin_81011507_TitleName",
+              "raw": "城市午茶",
+              "text": "城市午茶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "RoleSkin_AttributesDescription",
+              "raw": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "text": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "RoleSkin_81011507_BgDescription",
+              "raw": "她倚靠着栏杆，毛衣勾勒出恰到好处的优雅与慵懒——偶尔换换风格也不错。\n赞妮偏过头，俯瞰脚下延展的高楼。午后阳光正好，高楼在脚下延展，她只是静静望着，任城市的喧嚣化作片刻的闲适。",
+              "text": "她倚靠着栏杆，毛衣勾勒出恰到好处的优雅与慵懒——偶尔换换风格也不错。\n赞妮偏过头，俯瞰脚下延展的高楼。午后阳光正好，高楼在脚下延展，她只是静静望着，任城市的喧嚣化作片刻的闲适。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

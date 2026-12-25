@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 90000001,
+      "title": "共鸣者经验",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 90000001
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 90000001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_90000001_Name",
+              "raw": "共鸣者经验",
+              "text": "共鸣者经验",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_90000001_AttributesDescription",
+              "raw": "共鸣者在历练中获得的经验提升，累计至一定数值后可提升共鸣者等级。",
+              "text": "共鸣者在历练中获得的经验提升，累计至一定数值后可提升共鸣者等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_90000001_BgDescription",
+              "raw": "这是共鸣者历练的证明。",
+              "text": "这是共鸣者历练的证明。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_90000001_ObtainedShowDescription",
+              "raw": "累计至一定数量后可提升共鸣者等级。",
+              "text": "累计至一定数量后可提升共鸣者等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_1_Name",
+              "raw": "经验",
+              "text": "经验",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

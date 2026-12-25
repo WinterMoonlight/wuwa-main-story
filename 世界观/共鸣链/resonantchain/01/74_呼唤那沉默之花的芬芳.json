@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 74,
+      "title": "呼唤那沉默之花的芬芳",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 74
+      },
+      "metadata": {
+        "GroupId": 1603,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 74
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_74_NodeName",
+              "raw": "呼唤那沉默之花的芬芳",
+              "text": "呼唤那沉默之花的芬芳",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_74_AttributesDescription",
+              "raw": "共鸣回路<color=Highlight>一日花</color>伤害倍率提升{0}。",
+              "text": "共鸣回路一日花伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

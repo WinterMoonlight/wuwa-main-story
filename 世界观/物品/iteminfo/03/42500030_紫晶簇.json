@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42500030,
+      "title": "紫晶簇",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42500030
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42500030
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42500030_Name",
+              "raw": "紫晶簇",
+              "text": "紫晶簇",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42500030_AttributesDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42500030_BgDescription",
+              "raw": "分布广泛的矿物，那独一无二的深邃紫色却极具辨识度。因为质地易碎，这种矿物对于加工设备的要求也非常高。",
+              "text": "分布广泛的矿物，那独一无二的深邃紫色却极具辨识度。因为质地易碎，这种矿物对于加工设备的要求也非常高。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42500030_ObtainedShowDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 46
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_46_Name",
+              "raw": "印造材料",
+              "text": "印造材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

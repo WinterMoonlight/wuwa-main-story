@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000903,
+      "title": "不动如山",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000903
+      },
+      "metadata": {
+        "SkillGroupId": 1601
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000903
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000903_SkillName",
+              "raw": "不动如山",
+              "text": "不动如山",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000903_SkillDescribe",
+              "raw": "对目标发动一次基于桃祈防御力的攻击，造成<color=Dark>湮灭伤害</color>。",
+              "text": "对目标发动一次基于桃祈防御力的攻击，造成湮灭伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000903_SkillResume",
+              "raw": "对目标发动一次基于桃祈防御力的攻击，造成<color=Dark>湮灭伤害</color>。",
+              "text": "对目标发动一次基于桃祈防御力的攻击，造成湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000903_SkillDescribe",
+              "raw": "对目标发动一次基于桃祈防御力的攻击，造成<color=Dark>湮灭伤害</color>。",
+              "text": "对目标发动一次基于桃祈防御力的攻击，造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

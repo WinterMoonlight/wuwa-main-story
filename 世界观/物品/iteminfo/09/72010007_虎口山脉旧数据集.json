@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72010007,
+      "title": "虎口山脉旧数据集",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72010007
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72010007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72010007_Name",
+              "raw": "虎口山脉旧数据集",
+              "text": "虎口山脉旧数据集",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72010007_AttributesDescription",
+              "raw": "于虎口山脉各处拾到的旧数据集。",
+              "text": "于虎口山脉各处拾到的旧数据集。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72010007_BgDescription",
+              "raw": "似乎是矿工工作人员随手的记录。今州剧场的说书人似乎在收集这些。",
+              "text": "似乎是矿工工作人员随手的记录。今州剧场的说书人似乎在收集这些。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72010007_ObtainedShowDescription",
+              "raw": "于虎口山脉各处拾到的旧数据集。",
+              "text": "于虎口山脉各处拾到的旧数据集。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

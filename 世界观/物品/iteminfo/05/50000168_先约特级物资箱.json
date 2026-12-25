@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000168,
+      "title": "先约特级物资箱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000168
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000168
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000168_Name",
+              "raw": "先约特级物资箱",
+              "text": "先约特级物资箱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000168_AttributesDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的特级材料：\n<color=Rare5>异构金属液滴*1</color>\n<color=Rare5>高纯晶化燃素*1</color>\n<color=Rare5>急板涡流*1</color>\n<color=Rare5>海蚀嵌合体239*1</color>\n<color=Rare5>声律花蕾*1</color>",
+              "text": "开启后可以自选获得一种武器突破与技能升级的特级材料：\n异构金属液滴*1\n高纯晶化燃素*1\n急板涡流*1\n海蚀嵌合体239*1\n声律花蕾*1",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000168_BgDescription",
+              "raw": "商城为客户发放的特供补给箱，由呜呜物流送达至客户手中，领取后可获得丰厚的补给。",
+              "text": "商城为客户发放的特供补给箱，由呜呜物流送达至客户手中，领取后可获得丰厚的补给。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000047_ObtainedShowDescription",
+              "raw": "联觉等级达到要求后可领取的特供补给包。",
+              "text": "联觉等级达到要求后可领取的特供补给包。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

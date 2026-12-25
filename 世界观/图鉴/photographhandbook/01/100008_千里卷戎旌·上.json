@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100008,
+      "title": "千里卷戎旌·上",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100008
+      },
+      "metadata": {
+        "Type": 10100
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100008
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100008_Name",
+              "raw": "千里卷戎旌·上",
+              "text": "千里卷戎旌·上",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100008_Descrtption",
+              "raw": "第一章第六幕·上",
+              "text": "第一章第六幕·上",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10100
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10001_TypeDescription",
+              "raw": "第一章 但觉今州胜旧州",
+              "text": "第一章 但觉今州胜旧州",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

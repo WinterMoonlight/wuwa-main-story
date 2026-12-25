@@ -1,0 +1,194 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21030104,
+      "title": "阳焰",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21030104
+      },
+      "metadata": {
+        "ItemId": 21030104,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21030104
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21030104_WeaponName",
+              "raw": "阳焰",
+              "text": "阳焰",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21030104_BgDescription",
+              "raw": "七丘授予杰出角斗士的佩枪。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "text": "七丘授予杰出角斗士的佩枪。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21030104_AttributesDescription",
+              "raw": "七丘授予杰出角斗士的佩枪。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "text": "七丘授予杰出角斗士的佩枪。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21030104_ObtainedShowDescription",
+              "raw": "七丘授予杰出角斗士的佩枪。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "text": "七丘授予杰出角斗士的佩枪。武器上的雕纹以狩王鹫为原型设计。狩王鹫是天生的猎手，也是七丘人在这片土地上最初的伙伴。这份情谊无需用笔墨锚定，它永不蒙尘，永远如灼日般璀璨高洁。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21030104_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21030104_Desc",
+              "raw": "造成普攻或重击伤害时，攻击和重击伤害加成提升{0}，可叠加{1}层，持续{2}秒，每{3}秒可触发{4}次。",
+              "text": "造成普攻或重击伤害时，攻击和重击伤害加成提升{0}，可叠加{1}层，持续{2}秒，每{3}秒可触发{4}次。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 581
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030104_Name",
+              "raw": "狩潮之誓",
+              "text": "狩潮之誓",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "2.2%",
+            "4",
+            "7",
+            "1",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，攻击和重击伤害加成提升2.2%，可叠加4层，持续7秒，每1秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 582
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030104_Name",
+              "raw": "狩潮之誓",
+              "text": "狩潮之誓",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "3.4%",
+            "4",
+            "7",
+            "1",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，攻击和重击伤害加成提升3.4%，可叠加4层，持续7秒，每1秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 583
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030104_Name",
+              "raw": "狩潮之誓",
+              "text": "狩潮之誓",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "4.7%",
+            "4",
+            "7",
+            "1",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，攻击和重击伤害加成提升4.7%，可叠加4层，持续7秒，每1秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 584
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030104_Name",
+              "raw": "狩潮之誓",
+              "text": "狩潮之誓",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "5.9%",
+            "4",
+            "7",
+            "1",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，攻击和重击伤害加成提升5.9%，可叠加4层，持续7秒，每1秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 585
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030104_Name",
+              "raw": "狩潮之誓",
+              "text": "狩潮之誓",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "7.2%",
+            null,
+            "7",
+            "1",
+            "1"
+          ],
+          "rendered": "造成普攻或重击伤害时，攻击和重击伤害加成提升7.2%，可叠加{1}层，持续7秒，每1秒可触发1次。"
+        }
+      ]
+    }
+  ]
+}

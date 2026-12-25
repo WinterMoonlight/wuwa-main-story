@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 286,
+      "title": "失去着，收获着",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 286
+      },
+      "metadata": {
+        "GroupId": 1412,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 286
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_286_NodeName",
+              "raw": "失去着，收获着",
+              "text": "失去着，收获着",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_286_AttributesDescription",
+              "raw": "队伍中的角色施放声骸技能时，使队伍中的角色攻击提升{0}，持续{1}秒。",
+              "text": "队伍中的角色施放声骸技能时，使队伍中的角色攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

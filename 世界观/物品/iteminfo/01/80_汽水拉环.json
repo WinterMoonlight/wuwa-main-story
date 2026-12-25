@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80,
+      "title": "汽水拉环",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80_Name",
+              "raw": "汽水拉环",
+              "text": "汽水拉环",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80_AttributesDescription",
+              "raw": "货币，用于商店兑换道具",
+              "text": "货币，用于商店兑换道具",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80_BgDescription",
+              "raw": "“实体的钱花起来多心疼啊，非要用实体货币的话……你把这拉环当硬币，凑合凑合用得了……”",
+              "text": "“实体的钱花起来多心疼啊，非要用实体货币的话……你把这拉环当硬币，凑合凑合用得了……”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80_ObtainedShowDescription",
+              "raw": "货币，用于商店兑换道具",
+              "text": "货币，用于商店兑换道具",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

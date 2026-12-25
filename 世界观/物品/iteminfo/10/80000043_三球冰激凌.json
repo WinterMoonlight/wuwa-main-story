@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000043,
+      "title": "三球冰激凌",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000043
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000043
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000043_Name",
+              "raw": "三球冰激凌",
+              "text": "三球冰激凌",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000043_AttributesDescription",
+              "raw": "减少队伍中所有共鸣者15%翱翔耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者15%翱翔耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000043_BgDescription",
+              "raw": "整整装了三个球的冰激凌，三个球在脆筒上达成了完美的视觉平衡，每一个球的味道都不同，每一口都是幸福的味道。",
+              "text": "整整装了三个球的冰激凌，三个球在脆筒上达成了完美的视觉平衡，每一个球的味道都不同，每一口都是幸福的味道。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000043_ObtainedShowDescription",
+              "raw": "减少队伍中所有共鸣者15%翱翔耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者15%翱翔耐力消耗，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

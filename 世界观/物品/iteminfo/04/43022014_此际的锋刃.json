@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43022014,
+      "title": "此际的锋刃",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43022014
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43022014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43022014_Name",
+              "raw": "此际的锋刃",
+              "text": "此际的锋刃",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020014_AttributesDescription",
+              "raw": "用于使用迅刀的角色的武器突破与技能升级的特级材料。",
+              "text": "用于使用迅刀的角色的武器突破与技能升级的特级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43022014_BgDescription",
+              "raw": "与洛施密特交战的开端，是人类文明高举着以黑石铸就的利刃，向鸣式发起声势浩荡的总攻。",
+              "text": "与洛施密特交战的开端，是人类文明高举着以黑石铸就的利刃，向鸣式发起声势浩荡的总攻。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020014_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

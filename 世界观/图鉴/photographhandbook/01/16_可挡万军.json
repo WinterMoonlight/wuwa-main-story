@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 16,
+      "title": "可挡万军",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 16
+      },
+      "metadata": {
+        "Type": 102
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 16
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_13_Name",
+              "raw": "可挡万军",
+              "text": "可挡万军",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_13_Descrtption",
+              "raw": "千军阵中，重振士气。",
+              "text": "千军阵中，重振士气。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 102
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_102_TypeDescription",
+              "raw": "瑝珑 第一章 撞金止行阵",
+              "text": "瑝珑 第一章 撞金止行阵",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

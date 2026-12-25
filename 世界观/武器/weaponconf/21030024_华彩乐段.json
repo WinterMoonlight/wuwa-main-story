@@ -1,0 +1,184 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21030024,
+      "title": "华彩乐段",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21030024
+      },
+      "metadata": {
+        "ItemId": 21030024,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21030024
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21030024_WeaponName",
+              "raw": "华彩乐段",
+              "text": "华彩乐段",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21030024_BgDescription",
+              "raw": "以乐谱频率为灵感创作的佩枪。音阶上行，手持此枪，将以破空之势贯穿雷霆，演绎绝妙乐章。",
+              "text": "以乐谱频率为灵感创作的佩枪。音阶上行，手持此枪，将以破空之势贯穿雷霆，演绎绝妙乐章。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21030024_AttributesDescription",
+              "raw": "以乐谱频率为灵感创作的佩枪。音阶上行，手持此枪，将以破空之势贯穿雷霆，演绎绝妙乐章。",
+              "text": "以乐谱频率为灵感创作的佩枪。音阶上行，手持此枪，将以破空之势贯穿雷霆，演绎绝妙乐章。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21030024_ObtainedShowDescription",
+              "raw": "以乐谱频率为灵感创作的佩枪。音阶上行，手持此枪，将以破空之势贯穿雷霆，演绎绝妙乐章。",
+              "text": "以乐谱频率为灵感创作的佩枪。音阶上行，手持此枪，将以破空之势贯穿雷霆，演绎绝妙乐章。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21030024_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21030024_Desc",
+              "raw": "施放共鸣技能时，回复{0}点协奏能量，每{1}秒可触发{2}次。",
+              "text": "施放共鸣技能时，回复{0}点协奏能量，每{1}秒可触发{2}次。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 66
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_66_Name",
+              "raw": "咏叹之音",
+              "text": "咏叹之音",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "8",
+            "20",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复8点协奏能量，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 67
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_67_Name",
+              "raw": "咏叹之音",
+              "text": "咏叹之音",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "10",
+            "20",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复10点协奏能量，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 68
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_68_Name",
+              "raw": "咏叹之音",
+              "text": "咏叹之音",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "12",
+            "20",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复12点协奏能量，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 69
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_69_Name",
+              "raw": "咏叹之音",
+              "text": "咏叹之音",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "14",
+            "20",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复14点协奏能量，每20秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 70
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_70_Name",
+              "raw": "咏叹之音",
+              "text": "咏叹之音",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "16",
+            "20",
+            "1"
+          ],
+          "rendered": "施放共鸣技能时，回复16点协奏能量，每20秒可触发1次。"
+        }
+      ]
+    }
+  ]
+}

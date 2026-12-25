@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71300505,
+      "title": "捐赠凭证Ⅱ",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71300505
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71300505
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71300505_Name",
+              "raw": "捐赠凭证Ⅱ",
+              "text": "捐赠凭证Ⅱ",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71300505_AttributesDescription",
+              "raw": "简集发放给捐赠者的硬质卡片,可凭此在简集处领取分红。",
+              "text": "简集发放给捐赠者的硬质卡片,可凭此在简集处领取分红。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71300505_BgDescription",
+              "raw": "看起来有些怪异的数据卡,据说可以通过其储存的秘钥来证明持有者捐赠过一笔款项。",
+              "text": "看起来有些怪异的数据卡,据说可以通过其储存的秘钥来证明持有者捐赠过一笔款项。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71300505_ObtainedShowDescription",
+              "raw": "简集发放给捐赠者的硬质卡片,可凭此在简集处领取分红。",
+              "text": "简集发放给捐赠者的硬质卡片,可凭此在简集处领取分红。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

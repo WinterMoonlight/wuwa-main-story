@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004801,
+      "title": "混搭战术",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004801
+      },
+      "metadata": {
+        "SkillGroupId": 1308
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004801
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004801_SkillName",
+              "raw": "混搭战术",
+              "text": "混搭战术",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004801_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·猎手</color></size>\n进行最多3段的攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击·猎手</color></size>\n<color=Highlight>长按普攻</color>，消耗耐力并持续对敌人进行射击，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害。\n·若在长按过程中<color=Highlight>松开普攻</color>，且此时不处于施放<color=Highlight>战术闪避·猎手</color>期间，可以施放<color=Highlight>重击·吃枪子吧！·猎手</color>。\n<size=10></size>\n<size=40><color=Title>重击·吃枪子吧！·猎手</color></size>\n造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中突袭！·猎手</color></size>\n从空中空翻落地。\n施放该技能后保持<color=Highlight>长按普攻</color>可施放<color=Highlight>重击·猎手</color>，且不需要消耗耐力。\n<size=10></size>\n<size=40><color=Title>空中攻击·猎手</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·猎手</color></size>\n成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>战术闪避·猎手</color></size>\n<color=Highlight>短按闪避</color>，闪避期间会攻击目标，造成<color=Thunder>导电伤害</color>。\n可以在进行以下操作时施放（需在地面时）：\n·进行<color=Highlight>普攻·猎手</color>期间。\n·进行<color=Highlight>重击·猎手</color>期间。\n·进行<color=Highlight>重击·吃枪子吧！·猎手</color>期间。\n·施放<color=Highlight>空中突袭！·猎手</color>期间。\n·施放<color=Highlight>战术闪避·猎手</color>期间。\n·施放<color=Highlight>共鸣技能</color>期间。\n·施放<color=Highlight>变奏技能</color>期间。\n使用<color=Highlight>战术闪避·猎手</color>成功闪避时，额外造成<color=Thunder>导电伤害</color>。\n施放该技能后保持<color=Highlight>长按普攻</color>可施放<color=Highlight>重击·猎手</color>，且不需要消耗耐力。\n<size=10></size>\n<size=40><color=Title>普攻·铁胆</color></size>\n进行最多3段的攻击，造成<color=Thunder>导电伤害</color>。\n施放<color=Highlight>战术闪避·铁胆</color>一定时间内不会重置<color=Highlight>普攻·铁胆</color>连击段数。\n<size=10></size>\n<size=40><color=Title>重击·铁胆</color></size>\n消耗耐力攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·铁胆</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·铁胆</color></size>\n成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>战术闪避·铁胆</color></size>\n<color=Highlight>短按闪避</color>，闪避期间会攻击目标，造成<color=Thunder>导电伤害</color>。\n可以在进行以下操作时施放（需在地面时）：\n·进行<color=Highlight>普攻·铁胆</color>期间。\n·施放<color=Highlight>战术闪避·铁胆</color>期间。\n·施放<color=Highlight>共鸣技能</color>期间。\n·施放<color=Highlight>变奏技能</color>期间。\n使用<color=Highlight>战术闪避·铁胆</color>成功闪避时，额外造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻·猎手\n进行最多3段的攻击，造成导电伤害。\n\n重击·猎手\n长按普攻，消耗耐力并持续对敌人进行射击，造成导电伤害，此次伤害为普攻伤害。\n·若在长按过程中松开普攻，且此时不处于施放战术闪避·猎手期间，可以施放重击·吃枪子吧！·猎手。\n\n重击·吃枪子吧！·猎手\n造成导电伤害。\n\n空中突袭！·猎手\n从空中空翻落地。\n施放该技能后保持长按普攻可施放重击·猎手，且不需要消耗耐力。\n\n空中攻击·猎手\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n闪避反击·猎手\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n\n战术闪避·猎手\n短按闪避，闪避期间会攻击目标，造成导电伤害。\n可以在进行以下操作时施放（需在地面时）：\n·进行普攻·猎手期间。\n·进行重击·猎手期间。\n·进行重击·吃枪子吧！·猎手期间。\n·施放空中突袭！·猎手期间。\n·施放战术闪避·猎手期间。\n·施放共鸣技能期间。\n·施放变奏技能期间。\n使用战术闪避·猎手成功闪避时，额外造成导电伤害。\n施放该技能后保持长按普攻可施放重击·猎手，且不需要消耗耐力。\n\n普攻·铁胆\n进行最多3段的攻击，造成导电伤害。\n施放战术闪避·铁胆一定时间内不会重置普攻·铁胆连击段数。\n\n重击·铁胆\n消耗耐力攻击目标，造成导电伤害。\n\n空中攻击·铁胆\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n闪避反击·铁胆\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n\n战术闪避·铁胆\n短按闪避，闪避期间会攻击目标，造成导电伤害。\n可以在进行以下操作时施放（需在地面时）：\n·进行普攻·铁胆期间。\n·施放战术闪避·铁胆期间。\n·施放共鸣技能期间。\n·施放变奏技能期间。\n使用战术闪避·铁胆成功闪避时，额外造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004801_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n<color=Highlight>长按普攻</color>，造成<color=Thunder>导电伤害</color>。<color=Highlight>【猎手】</color><color=Highlight>重击</color>保持长按会持续造成<color=Thunder>导电伤害</color>，<color=Highlight>【铁胆】</color><color=Highlight>重击</color>则是造成一次<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>特殊闪避</color></size>\n在施放<color=Highlight>普攻</color>、<color=Highlight>重击·猎手</color>、<color=Highlight>空中突袭！·猎手</color>、<color=Highlight>共鸣技能</color>、<color=Highlight>变奏技能</color>或<color=Highlight>特殊闪避</color>期间，<color=Highlight>短按闪避</color>，造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻\n造成导电伤害。\n\n重击\n长按普攻，造成导电伤害。【猎手】重击保持长按会持续造成导电伤害，【铁胆】重击则是造成一次导电伤害。\n\n特殊闪避\n在施放普攻、重击·猎手、空中突袭！·猎手、共鸣技能、变奏技能或特殊闪避期间，短按闪避，造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004801_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻·猎手</color></size>\n进行最多3段的攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击·猎手</color></size>\n<color=Highlight>长按普攻</color>，消耗耐力并持续对敌人进行射击，造成<color=Thunder>导电伤害</color>，此次伤害为普攻伤害。\n·若在长按过程中<color=Highlight>松开普攻</color>，且此时不处于施放<color=Highlight>战术闪避·猎手</color>期间，可以施放<color=Highlight>重击·吃枪子吧！·猎手</color>。\n<size=10></size>\n<size=40><color=Title>重击·吃枪子吧！·猎手</color></size>\n造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中突袭！·猎手</color></size>\n从空中空翻落地。\n施放该技能后保持<color=Highlight>长按普攻</color>可施放<color=Highlight>重击·猎手</color>，且不需要消耗耐力。\n<size=10></size>\n<size=40><color=Title>空中攻击·猎手</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·猎手</color></size>\n成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>战术闪避·猎手</color></size>\n<color=Highlight>短按闪避</color>，闪避期间会攻击目标，造成<color=Thunder>导电伤害</color>。\n可以在进行以下操作时施放（需在地面时）：\n·进行<color=Highlight>普攻·猎手</color>期间。\n·进行<color=Highlight>重击·猎手</color>期间。\n·进行<color=Highlight>重击·吃枪子吧！·猎手</color>期间。\n·施放<color=Highlight>空中突袭！·猎手</color>期间。\n·施放<color=Highlight>战术闪避·猎手</color>期间。\n·施放<color=Highlight>共鸣技能</color>期间。\n·施放<color=Highlight>变奏技能</color>期间。\n使用<color=Highlight>战术闪避·猎手</color>成功闪避时，额外造成<color=Thunder>导电伤害</color>。\n施放该技能后保持<color=Highlight>长按普攻</color>可施放<color=Highlight>重击·猎手</color>，且不需要消耗耐力。\n<size=10></size>\n<size=40><color=Title>普攻·铁胆</color></size>\n进行最多3段的攻击，造成<color=Thunder>导电伤害</color>。\n施放<color=Highlight>战术闪避·铁胆</color>一定时间内不会重置<color=Highlight>普攻·铁胆</color>连击段数。\n<size=10></size>\n<size=40><color=Title>重击·铁胆</color></size>\n消耗耐力攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·铁胆</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·铁胆</color></size>\n成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>战术闪避·铁胆</color></size>\n<color=Highlight>短按闪避</color>，闪避期间会攻击目标，造成<color=Thunder>导电伤害</color>。\n可以在进行以下操作时施放（需在地面时）：\n·进行<color=Highlight>普攻·铁胆</color>期间。\n·施放<color=Highlight>战术闪避·铁胆</color>期间。\n·施放<color=Highlight>共鸣技能</color>期间。\n·施放<color=Highlight>变奏技能</color>期间。\n使用<color=Highlight>战术闪避·铁胆</color>成功闪避时，额外造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻·猎手\n进行最多3段的攻击，造成导电伤害。\n\n重击·猎手\n长按普攻，消耗耐力并持续对敌人进行射击，造成导电伤害，此次伤害为普攻伤害。\n·若在长按过程中松开普攻，且此时不处于施放战术闪避·猎手期间，可以施放重击·吃枪子吧！·猎手。\n\n重击·吃枪子吧！·猎手\n造成导电伤害。\n\n空中突袭！·猎手\n从空中空翻落地。\n施放该技能后保持长按普攻可施放重击·猎手，且不需要消耗耐力。\n\n空中攻击·猎手\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n闪避反击·猎手\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n\n战术闪避·猎手\n短按闪避，闪避期间会攻击目标，造成导电伤害。\n可以在进行以下操作时施放（需在地面时）：\n·进行普攻·猎手期间。\n·进行重击·猎手期间。\n·进行重击·吃枪子吧！·猎手期间。\n·施放空中突袭！·猎手期间。\n·施放战术闪避·猎手期间。\n·施放共鸣技能期间。\n·施放变奏技能期间。\n使用战术闪避·猎手成功闪避时，额外造成导电伤害。\n施放该技能后保持长按普攻可施放重击·猎手，且不需要消耗耐力。\n\n普攻·铁胆\n进行最多3段的攻击，造成导电伤害。\n施放战术闪避·铁胆一定时间内不会重置普攻·铁胆连击段数。\n\n重击·铁胆\n消耗耐力攻击目标，造成导电伤害。\n\n空中攻击·铁胆\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n闪避反击·铁胆\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n\n战术闪避·铁胆\n短按闪避，闪避期间会攻击目标，造成导电伤害。\n可以在进行以下操作时施放（需在地面时）：\n·进行普攻·铁胆期间。\n·施放战术闪避·铁胆期间。\n·施放共鸣技能期间。\n·施放变奏技能期间。\n使用战术闪避·铁胆成功闪避时，额外造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

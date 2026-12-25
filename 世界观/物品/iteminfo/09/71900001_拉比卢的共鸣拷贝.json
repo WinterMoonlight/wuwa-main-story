@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71900001,
+      "title": "拉比卢的共鸣拷贝",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71900001
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71900001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71900001_Name",
+              "raw": "拉比卢的共鸣拷贝",
+              "text": "拉比卢的共鸣拷贝",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71900001_AttributesDescription",
+              "raw": "装有拉比卢共鸣力的共鸣拷贝，能作为密钥，解析并吸收蕴含相同频率的涂鸦。",
+              "text": "装有拉比卢共鸣力的共鸣拷贝，能作为密钥，解析并吸收蕴含相同频率的涂鸦。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71900001_BgDescription",
+              "raw": "那是她尚且清醒时留下的频率。其中封存着遗言，封存着悔恨，也封存着嘱托。",
+              "text": "那是她尚且清醒时留下的频率。其中封存着遗言，封存着悔恨，也封存着嘱托。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71900001_ObtainedShowDescription",
+              "raw": "装有拉比卢共鸣力的共鸣拷贝。",
+              "text": "装有拉比卢共鸣力的共鸣拷贝。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

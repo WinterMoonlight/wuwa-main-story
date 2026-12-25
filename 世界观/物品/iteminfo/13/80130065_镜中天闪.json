@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130065,
+      "title": "镜中天闪",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130065
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130065
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_57",
+              "raw": "镜中天闪",
+              "text": "镜中天闪",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_57",
+              "raw": "此为镜中所映之影，渊底所沉之心，如今连同希望与明日一起交付与你。那个本不该由你解开的谜，如今正等待着一个无人曾预料的答案。",
+              "text": "此为镜中所映之影，渊底所沉之心，如今连同希望与明日一起交付与你。那个本不该由你解开的谜，如今正等待着一个无人曾预料的答案。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_57",
+              "raw": "激活漂泊者·导电的全部共鸣链",
+              "text": "激活漂泊者·导电的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_57",
+              "raw": "激活漂泊者·导电的全部共鸣链",
+              "text": "激活漂泊者·导电的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "合鸣图鉴",
+      "id": 5,
+      "title": "彻空冥雷",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomfetterhandbook",
+        "id": 5
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "合鸣图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomfetterhandbook",
+            "id": 5
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomfetter",
+            "id": 5
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomFetter_3_Name",
+              "raw": "彻空冥雷",
+              "text": "彻空冥雷",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PhantomFetter_5_EffectDefineDescription",
+              "raw": "来自某个失落年代的和鸣，属于尚未加冕的王者。有些声音看似被遗忘，但若要唤醒它们，往往只需一小段熟悉的旋律。",
+              "text": "来自某个失落年代的和鸣，属于尚未加冕的王者。有些声音看似被遗忘，但若要唤醒它们，往往只需一小段熟悉的旋律。",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "PhantomFetter_5_EffectDescription",
+              "raw": "导电伤害提升10%",
+              "text": "导电伤害提升10%",
+              "status": "ok"
+            },
+            "效果简述": {
+              "key": "PhantomFetter_5_SimplyEffectDesc",
+              "raw": "导电伤害提升",
+              "text": "导电伤害提升",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

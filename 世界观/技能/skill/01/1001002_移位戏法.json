@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001002,
+      "title": "移位戏法",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001002
+      },
+      "metadata": {
+        "SkillGroupId": 1403
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001002
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001002_SkillName",
+              "raw": "移位戏法",
+              "text": "移位戏法",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001002_SkillDescribe",
+              "raw": "<size=40><color=Title>雾化幻影</color></size>\n施放【<te href=850048>雾气</te>】和{0}个【雾化分身】嘲讽周围的目标，分身会继承秋水一定比例生命值，并在幻影周围生成{1}颗【雾化子弹】，造成<color=Wind>气动伤害</color>。\n<size=10> </size>\n<size=40><color=Title>雾化子弹</color></size>\n造成<color=Wind>气动伤害</color>，此次伤害为共鸣技能伤害。",
+              "text": "雾化幻影\n施放【雾气】和{0}个【雾化分身】嘲讽周围的目标，分身会继承秋水一定比例生命值，并在幻影周围生成{1}颗【雾化子弹】，造成气动伤害。\n \n雾化子弹\n造成气动伤害，此次伤害为共鸣技能伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001002_SkillResume",
+              "raw": "<size=40><color=Title>雾化幻影</color></size>\n施放【雾气】和{0}个【雾化分身】嘲讽周围的目标，分身会继承秋水部分生命值，并生成{1}颗【雾化子弹】，造成<color=Wind>气动伤害</color>。",
+              "text": "雾化幻影\n施放【雾气】和{0}个【雾化分身】嘲讽周围的目标，分身会继承秋水部分生命值，并生成{1}颗【雾化子弹】，造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001002_SkillDescribe",
+              "raw": "<size=40><color=Title>雾化幻影</color></size>\n施放【<te href=850048>雾气</te>】和{0}个【雾化分身】嘲讽周围的目标，分身会继承秋水一定比例生命值，并在幻影周围生成{1}颗【雾化子弹】，造成<color=Wind>气动伤害</color>。\n<size=10> </size>\n<size=40><color=Title>雾化子弹</color></size>\n造成<color=Wind>气动伤害</color>，此次伤害为共鸣技能伤害。",
+              "text": "雾化幻影\n施放【雾气】和{0}个【雾化分身】嘲讽周围的目标，分身会继承秋水一定比例生命值，并在幻影周围生成{1}颗【雾化子弹】，造成气动伤害。\n \n雾化子弹\n造成气动伤害，此次伤害为共鸣技能伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

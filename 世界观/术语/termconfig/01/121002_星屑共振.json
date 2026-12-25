@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 121002,
+      "title": "星屑共振",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 121002
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 121002
+          },
+          "fields": {
+            "名称": {
+              "key": "Term121002_Title",
+              "raw": "星屑共振",
+              "text": "星屑共振",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term121002_Desc",
+              "raw": "<color=Highlight>星屑共振</color>状态，根据<color=Highlight>共鸣模态</color>提升共鸣技能<color=Highlight>光翼共奏</color>效果：\n·处于<color=Highlight>共鸣模态·震谐</color>时，共鸣技能<color=Highlight>光翼共奏</color>期间，额外造成的<color=Highlight>震谐伤害</color>次数提升至{0}次。\n·处于<color=Highlight>共鸣模态·聚爆</color>时，共鸣技能<color=Highlight>光翼共奏</color>引爆的<color=Highlight>【聚爆效应】</color>，对<color=Highlight>【聚爆效应】</color>主目标的伤害倍率额外提升{1}，该倍率提升效果与<color=Highlight>聚爆轨迹</color>的倍率提升效果相互叠加。",
+              "text": "星屑共振状态，根据共鸣模态提升共鸣技能光翼共奏效果：\n·处于共鸣模态·震谐时，共鸣技能光翼共奏期间，额外造成的震谐伤害次数提升至{0}次。\n·处于共鸣模态·聚爆时，共鸣技能光翼共奏引爆的【聚爆效应】，对【聚爆效应】主目标的伤害倍率额外提升{1}，该倍率提升效果与聚爆轨迹的倍率提升效果相互叠加。",
+              "status": "ok"
+            }
+          },
+          "term": "星屑共振",
+          "arguments": [
+            "10",
+            "200%"
+          ],
+          "rendered": "星屑共振状态，根据共鸣模态提升共鸣技能光翼共奏效果：\n·处于共鸣模态·震谐时，共鸣技能光翼共奏期间，额外造成的震谐伤害次数提升至10次。\n·处于共鸣模态·聚爆时，共鸣技能光翼共奏引爆的【聚爆效应】，对【聚爆效应】主目标的伤害倍率额外提升200%，该倍率提升效果与聚爆轨迹的倍率提升效果相互叠加。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43020004,
+      "title": "特级能源核心",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43020004
+      },
+      "metadata": {
+        "ItemType": 4
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43020004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43020004_Name",
+              "raw": "特级能源核心",
+              "text": "特级能源核心",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020004_AttributesDescription",
+              "raw": "使用后增加武器20000经验。",
+              "text": "使用后增加武器20000经验。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43020004_BgDescription",
+              "raw": "储存了大量黑石能源的补充件，其能量密度能让绝大多数黑石武器充分运转。许多老练的共鸣者通常会预先装配这种补充件进行预热，以防止在紧张激烈的战斗中武器出现故障。",
+              "text": "储存了大量黑石能源的补充件，其能量密度能让绝大多数黑石武器充分运转。许多老练的共鸣者通常会预先装配这种补充件进行预热，以防止在紧张激烈的战斗中武器出现故障。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020004_ObtainedShowDescription",
+              "raw": "使用后增加武器20000经验。",
+              "text": "使用后增加武器20000经验。",
+              "status": "ok"
+            }
+          },
+          "item_type": 4
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 12
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_12_Name",
+              "raw": "武器经验材料",
+              "text": "武器经验材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 7,
+      "title": "旧雨将至",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 7
+      },
+      "metadata": {
+        "GeographyTabType": 1,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 7
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyHandBook_7_Name",
+              "raw": "旧雨将至",
+              "text": "旧雨将至",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "GeographyHandBook7_TypeDescrtption",
+              "raw": "荒石高地",
+              "text": "荒石高地",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "GeographyHandBook7_Descrtption",
+              "raw": "好雨天留客，嗟叹旧时影。",
+              "text": "好雨天留客，嗟叹旧时影。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

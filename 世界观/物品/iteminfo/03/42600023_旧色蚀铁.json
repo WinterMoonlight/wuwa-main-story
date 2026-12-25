@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42600023,
+      "title": "旧色蚀铁",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42600023
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42600023
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42600023_Name",
+              "raw": "旧色蚀铁",
+              "text": "旧色蚀铁",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42600023_AttributesDescription",
+              "raw": "可用于提高武器<color=#ca6dff>旧齿</color>的谐振等级。",
+              "text": "可用于提高武器旧齿的谐振等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42600023_BgDescription",
+              "raw": "卡卡罗用来修整武器「旧齿」的材料。如今，风沙已过，但沉默的金属仍旧在这里等待着它的归处。",
+              "text": "卡卡罗用来修整武器「旧齿」的材料。如今，风沙已过，但沉默的金属仍旧在这里等待着它的归处。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42600023_ObtainedShowDescription",
+              "raw": "可用于提高旧齿的谐振等级。",
+              "text": "可用于提高旧齿的谐振等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

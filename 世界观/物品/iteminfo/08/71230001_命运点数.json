@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71230001,
+      "title": "命运点数",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71230001
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71230001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71230001_Name",
+              "raw": "命运点数",
+              "text": "命运点数",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71230001_AttributesDescription",
+              "raw": "参与《方块对决：命运博弈》挑战可获得的虚拟点数，可用于提升「收集者」秘藏的等级。",
+              "text": "参与《方块对决：命运博弈》挑战可获得的虚拟点数，可用于提升「收集者」秘藏的等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71230001_BgDescription",
+              "raw": "记录着玩家挑战《命运博弈》经历的数字载体。虽然研究它们并不会让运气变得更好，但能够快速提升玩家对游戏策略的理解。",
+              "text": "记录着玩家挑战《命运博弈》经历的数字载体。虽然研究它们并不会让运气变得更好，但能够快速提升玩家对游戏策略的理解。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71230001_ObtainedShowDescription",
+              "raw": "参与《方块对决：命运博弈》挑战可获得的虚拟点数，可用于提升「收集者」秘藏的等级。",
+              "text": "参与《方块对决：命运博弈》挑战可获得的虚拟点数，可用于提升「收集者」秘藏的等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

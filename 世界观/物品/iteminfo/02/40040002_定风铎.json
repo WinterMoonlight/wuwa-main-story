@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 40040002,
+      "title": "定风铎",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 40040002
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 40040002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_40040002_Name",
+              "raw": "定风铎",
+              "text": "定风铎",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_40040002_AttributesDescription",
+              "raw": "上交给弦歌可以换取资源。",
+              "text": "上交给弦歌可以换取资源。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_40040002_BgDescription",
+              "raw": "定风铎可以存声留音，将这些声音转为能量。可用它来润音调弦。\n似乎有人一直在收集，可以用它来换取资源。",
+              "text": "定风铎可以存声留音，将这些声音转为能量。可用它来润音调弦。\n似乎有人一直在收集，可以用它来换取资源。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_40040002_ObtainedShowDescription",
+              "raw": "上交给弦歌可以换取资源。",
+              "text": "上交给弦歌可以换取资源。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

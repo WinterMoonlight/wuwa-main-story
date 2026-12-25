@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001505,
+      "title": "目标专注",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001505
+      },
+      "metadata": {
+        "SkillGroupId": 1302
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001505
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001505_SkillName",
+              "raw": "目标专注",
+              "text": "目标专注",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001505_SkillDescribe",
+              "raw": "共鸣技能<color=Highlight>召雷磁爆</color>命中带有<color=Highlight><te href=850029>缚罪标记</te></color>的目标伤害提升{0}，并且触发该效果时攻击提升{1}，持续{2}秒。",
+              "text": "共鸣技能召雷磁爆命中带有缚罪标记的目标伤害提升{0}，并且触发该效果时攻击提升{1}，持续{2}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001505_SkillResume",
+              "raw": "共鸣技能<color=Highlight>召雷磁爆</color>命中带有<color=Highlight>缚罪标记</color>的目标伤害提升{0}，并且触发该效果时攻击提升{1}，持续{2}秒。",
+              "text": "共鸣技能召雷磁爆命中带有缚罪标记的目标伤害提升{0}，并且触发该效果时攻击提升{1}，持续{2}秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001505_SkillDescribe",
+              "raw": "共鸣技能<color=Highlight>召雷磁爆</color>命中带有<color=Highlight><te href=850029>缚罪标记</te></color>的目标伤害提升{0}，并且触发该效果时攻击提升{1}，持续{2}秒。",
+              "text": "共鸣技能召雷磁爆命中带有缚罪标记的目标伤害提升{0}，并且触发该效果时攻击提升{1}，持续{2}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

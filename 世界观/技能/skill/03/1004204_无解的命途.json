@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004204,
+      "title": "无解的命途",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004204
+      },
+      "metadata": {
+        "SkillGroupId": 1508
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004204
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004204_SkillName",
+              "raw": "无解的命途",
+              "text": "无解的命途",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004204_SkillDescribe",
+              "raw": "队伍中的角色击败拥有<color=Highlight><te href=150801>虚无绞痕</te></color>的目标时，重置千咲的共鸣技能<color=Highlight>解弦之眼</color>冷却时间，该效果每{0}秒最多触发1次。",
+              "text": "队伍中的角色击败拥有虚无绞痕的目标时，重置千咲的共鸣技能解弦之眼冷却时间，该效果每{0}秒最多触发1次。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004204_SkillResume",
+              "raw": "队伍中的角色击败拥有<color=Highlight>标记</color>的目标时，重置千咲的<color=Highlight>共鸣技能</color>冷却时间。",
+              "text": "队伍中的角色击败拥有标记的目标时，重置千咲的共鸣技能冷却时间。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004204_SkillDescribe",
+              "raw": "队伍中的角色击败拥有<color=Highlight><te href=150801>虚无绞痕</te></color>的目标时，重置千咲的共鸣技能<color=Highlight>解弦之眼</color>冷却时间，该效果每{0}秒最多触发1次。",
+              "text": "队伍中的角色击败拥有虚无绞痕的目标时，重置千咲的共鸣技能解弦之眼冷却时间，该效果每{0}秒最多触发1次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

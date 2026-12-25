@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 195,
+      "title": "日复一日的通勤",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 195
+      },
+      "metadata": {
+        "GroupId": 1507,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 195
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_195_NodeName",
+              "raw": "日复一日的通勤",
+              "text": "日复一日的通勤",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_195_AttributesDescription",
+              "raw": "处于<color=Highlight><te href=850064>灼焰形态</te></color>时每消耗{0}点【<te href=850065>焰光</te>】，本次共鸣解放<color=Highlight>终绝将至之刻</color>最后一段伤害倍率增加{1}，最多增加{2}。",
+              "text": "处于灼焰形态时每消耗{0}点【焰光】，本次共鸣解放终绝将至之刻最后一段伤害倍率增加{1}，最多增加{2}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 167,
+      "title": "重建乐土，在舞台上",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 167
+      },
+      "metadata": {
+        "GroupId": 1606,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 167
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_167_NodeName",
+              "raw": "重建乐土，在舞台上",
+              "text": "重建乐土，在舞台上",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_167_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>即兴喜剧，开场</color>伤害倍率提升{0}，<color=Highlight>重击</color>伤害倍率提升{1}。",
+              "text": "共鸣解放即兴喜剧，开场伤害倍率提升{0}，重击伤害倍率提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

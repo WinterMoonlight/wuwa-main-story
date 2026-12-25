@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 110,
+      "title": "道者稚徒",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 110
+      },
+      "metadata": {
+        "GroupId": 1405,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 110
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_110_NodeName",
+              "raw": "道者稚徒",
+              "text": "道者稚徒",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_110_AttributesDescription",
+              "raw": "共鸣技能<color=Highlight>静气循行</color>的使用次数额外增加1次。",
+              "text": "共鸣技能静气循行的使用次数额外增加1次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

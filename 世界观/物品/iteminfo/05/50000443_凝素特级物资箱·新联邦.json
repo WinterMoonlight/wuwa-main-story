@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000443,
+      "title": "凝素特级物资箱·新联邦",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000443
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000443
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000443_Name",
+              "raw": "凝素特级物资箱·新联邦",
+              "text": "凝素特级物资箱·新联邦",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000443_AttributesDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的特级材料：\n<color=Rare5>此际的锋刃*1</color>\n<color=Rare5>回音壳体*1</color>\n<color=Rare5>暴雨蚀岩*1</color>\n<color=Rare5>孽生的骸翼*1</color>\n<color=Rare5>毁灭的轰燃*1</color>",
+              "text": "开启后可以自选获得一种武器突破与技能升级的特级材料：\n此际的锋刃*1\n回音壳体*1\n暴雨蚀岩*1\n孽生的骸翼*1\n毁灭的轰燃*1",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000443_BgDescription",
+              "raw": "旧联邦遗留的补给箱。过去在战争期间，凝素产物被列为了军用物资，且严禁给共鸣者使用。",
+              "text": "旧联邦遗留的补给箱。过去在战争期间，凝素产物被列为了军用物资，且严禁给共鸣者使用。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000176_ObtainedShowDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的特级材料。",
+              "text": "开启后可以自选获得一种武器突破与技能升级的特级材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

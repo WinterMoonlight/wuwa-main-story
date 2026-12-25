@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 46,
+      "title": "冒险？好有趣！",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 46
+      },
+      "metadata": {
+        "GroupId": 1203,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 46
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_46_NodeName",
+              "raw": "冒险？好有趣！",
+              "text": "冒险？好有趣！",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_46_AttributesDescription",
+              "raw": "施放重击<color=Highlight>黑咩·暴走之炎</color>时，队伍中的角色热熔伤害加成提升{0}，效果持续{1}秒。",
+              "text": "施放重击黑咩·暴走之炎时，队伍中的角色热熔伤害加成提升{0}，效果持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

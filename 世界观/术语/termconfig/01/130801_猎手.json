@@ -1,0 +1,57 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 130801,
+      "title": "猎手",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 130801
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 130801
+          },
+          "fields": {
+            "名称": {
+              "key": "Term130801_Title",
+              "raw": "猎手",
+              "text": "猎手",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term130801_Desc",
+              "raw": "处于<color=Highlight>【猎手】</color>模式时，丽贝卡暴击伤害提升{0}。",
+              "text": "处于【猎手】模式时，丽贝卡暴击伤害提升{0}。",
+              "status": "ok"
+            }
+          },
+          "term": "猎手",
+          "arguments": [
+            "30%",
+            "15%",
+            "120",
+            "120",
+            "120",
+            "120",
+            "50",
+            "120",
+            "5",
+            "50",
+            "120",
+            "12"
+          ],
+          "rendered": "处于【猎手】模式时，丽贝卡暴击伤害提升30%。"
+        }
+      ]
+    }
+  ]
+}

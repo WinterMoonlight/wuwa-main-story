@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004106,
+      "title": "攻其必救",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004106
+      },
+      "metadata": {
+        "SkillGroupId": 1411
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004106
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004106_SkillName",
+              "raw": "攻其必救",
+              "text": "攻其必救",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004106_SkillDescribe",
+              "raw": "攻击目标，造成<color=Wind>气动伤害</color>，此次伤害视为重击伤害。\n施放该技能后一定时间内短按<color=Highlight>普攻</color>，将施放普攻<color=Highlight>答剑·质黑相青</color>第三段。",
+              "text": "攻击目标，造成气动伤害，此次伤害视为重击伤害。\n施放该技能后一定时间内短按普攻，将施放普攻答剑·质黑相青第三段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004106_SkillResume",
+              "raw": "造成<color=Wind>气动伤害</color>。\n施放该技能后一定时间内短按<color=Highlight>普攻</color>，将施放普攻<color=Highlight>答剑·质黑相青</color>第三段。",
+              "text": "造成气动伤害。\n施放该技能后一定时间内短按普攻，将施放普攻答剑·质黑相青第三段。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004106_SkillDescribe",
+              "raw": "攻击目标，造成<color=Wind>气动伤害</color>，此次伤害视为重击伤害。\n施放该技能后一定时间内短按<color=Highlight>普攻</color>，将施放普攻<color=Highlight>答剑·质黑相青</color>第三段。",
+              "text": "攻击目标，造成气动伤害，此次伤害视为重击伤害。\n施放该技能后一定时间内短按普攻，将施放普攻答剑·质黑相青第三段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

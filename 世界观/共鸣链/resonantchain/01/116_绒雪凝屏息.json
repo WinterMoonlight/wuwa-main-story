@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 116,
+      "title": "绒雪凝屏息",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 116
+      },
+      "metadata": {
+        "GroupId": 1304,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 116
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_116_NodeName",
+              "raw": "绒雪凝屏息",
+              "text": "绒雪凝屏息",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_116_AttributesDescription",
+              "raw": "今汐处于非战斗状态大于{0}秒时，回复{1}点【<te href=850002>韶光</te>】，每{2}秒只生效{3}次。",
+              "text": "今汐处于非战斗状态大于{0}秒时，回复{1}点【韶光】，每{2}秒只生效{3}次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

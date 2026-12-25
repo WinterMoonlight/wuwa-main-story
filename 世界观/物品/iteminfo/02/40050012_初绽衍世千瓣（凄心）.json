@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 40050012,
+      "title": "初绽衍世千瓣（凄心）",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 40050012
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 40050012
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_40050012_Name",
+              "raw": "初绽衍世千瓣（凄心）",
+              "text": "初绽衍世千瓣（凄心）",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_40050012_AttributesDescription",
+              "raw": "交予天罗狐影使凄心域的心域稳定值<color=#a49336>+500</color>",
+              "text": "交予天罗狐影使凄心域的心域稳定值+500",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_40050012_BgDescription",
+              "raw": "凄心域的初绽衍世千瓣",
+              "text": "凄心域的初绽衍世千瓣",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_40050012_ObtainedShowDescription",
+              "raw": "在梦枢天罗收集的初绽衍世千瓣（凄心）",
+              "text": "在梦枢天罗收集的初绽衍世千瓣（凄心）",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

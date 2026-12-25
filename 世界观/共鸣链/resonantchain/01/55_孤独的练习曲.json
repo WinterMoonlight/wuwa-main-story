@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 55,
+      "title": "孤独的练习曲",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 55
+      },
+      "metadata": {
+        "GroupId": 1204,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 55
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_55_NodeName",
+              "raw": "孤独的练习曲",
+              "text": "孤独的练习曲",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_55_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight><te href=850038>浮翼狂想</te></color>持续期间，队伍中登场角色施放共鸣技能时，莫特斐会进行协同攻击，打出{0}发共鸣解放<color=Highlight>加强音</color>，造成<color=Fire>热熔伤害</color>。",
+              "text": "共鸣解放浮翼狂想持续期间，队伍中登场角色施放共鸣技能时，莫特斐会进行协同攻击，打出{0}发共鸣解放加强音，造成热熔伤害。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

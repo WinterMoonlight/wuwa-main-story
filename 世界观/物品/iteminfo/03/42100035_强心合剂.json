@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42100035,
+      "title": "强心合剂",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42100035
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42100035
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42100035_Name",
+              "raw": "强心合剂",
+              "text": "强心合剂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42100035_AttributesDescription",
+              "raw": "可使队伍中指定共鸣者在首次受到致命伤害时免疫该次伤害，并回复生命上限25%的生命值，持续时间60秒，在多人游戏中仅对自己的角色生效。",
+              "text": "可使队伍中指定共鸣者在首次受到致命伤害时免疫该次伤害，并回复生命上限25%的生命值，持续时间60秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42100035_BgDescription",
+              "raw": "将不同功效的合剂联装后制成的特殊产品，能够提供各种意想不到的增益效果。",
+              "text": "将不同功效的合剂联装后制成的特殊产品，能够提供各种意想不到的增益效果。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42100035_AttributesDescription",
+              "raw": "可使队伍中指定共鸣者在首次受到致命伤害时免疫该次伤害，并回复生命上限25%的生命值，持续时间60秒，在多人游戏中仅对自己的角色生效。",
+              "text": "可使队伍中指定共鸣者在首次受到致命伤害时免疫该次伤害，并回复生命上限25%的生命值，持续时间60秒，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 20
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_20_Name",
+              "raw": "药品",
+              "text": "药品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

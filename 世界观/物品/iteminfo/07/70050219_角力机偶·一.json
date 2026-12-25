@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050219,
+      "title": "角力机偶·一",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050219
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050219
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050219_Name",
+              "raw": "角力机偶·一",
+              "text": "角力机偶·一",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050219_AttributesDescription",
+              "raw": "组成角力机偶的部件之一，集齐三个部件后交给甲大王即可获得奖励。",
+              "text": "组成角力机偶的部件之一，集齐三个部件后交给甲大王即可获得奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050219_BgDescription",
+              "raw": "从取偶匣中获得的角力机偶部件。\n据甲大王所说，角力机偶是机偶兵团中最好斗的战士，也战斗力最强的战士之一。它永远在准备着下一场战斗，它脚下所在的地方便是永恒的擂台。",
+              "text": "从取偶匣中获得的角力机偶部件。\n据甲大王所说，角力机偶是机偶兵团中最好斗的战士，也战斗力最强的战士之一。它永远在准备着下一场战斗，它脚下所在的地方便是永恒的擂台。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050219_ObtainedShowDescription",
+              "raw": "组成角力机偶的部件之一，集齐三个部件后交给甲大王即可获得奖励。",
+              "text": "组成角力机偶的部件之一，集齐三个部件后交给甲大王即可获得奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

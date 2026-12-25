@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 93,
+      "title": "千岛源起",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 93
+      },
+      "metadata": {
+        "Type": 125
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 93
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_93_Name",
+              "raw": "千岛源起",
+              "text": "千岛源起",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_93_Descrtption",
+              "raw": "祂将一切希望留给人们，指引人们走向自由的生路；祂自联结的渴望中降诞，将恐惧带至每一个自由的心灵。",
+              "text": "祂将一切希望留给人们，指引人们走向自由的生路；祂自联结的渴望中降诞，将恐惧带至每一个自由的心灵。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 125
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_125_TypeDescription",
+              "raw": "黎那汐塔 第二章 暗潮将映的黎明",
+              "text": "黎那汐塔 第二章 暗潮将映的黎明",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

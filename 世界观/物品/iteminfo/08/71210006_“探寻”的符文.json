@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71210006,
+      "title": "“探寻”的符文",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71210006
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71210006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71210006_Name",
+              "raw": "“探寻”的符文",
+              "text": "“探寻”的符文",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71210006_AttributesDescription",
+              "raw": "西格莉卡为你刻印下的符文。",
+              "text": "西格莉卡为你刻印下的符文。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71210006_BgDescription",
+              "raw": "西格莉卡为你刻印下的符文，你能感觉到那份符文中的力量温暖地流淌在掌心。\n它能帮助你看清逸散在拉海洛各处的罗伊符文碎片，以还原它们原本的样子。\n到底是谁，通过怎样的方式，依靠罗伊符文在平原上蚀刻下那些零散的讯息？",
+              "text": "西格莉卡为你刻印下的符文，你能感觉到那份符文中的力量温暖地流淌在掌心。\n它能帮助你看清逸散在拉海洛各处的罗伊符文碎片，以还原它们原本的样子。\n到底是谁，通过怎样的方式，依靠罗伊符文在平原上蚀刻下那些零散的讯息？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71210006_ObtainedShowDescription",
+              "raw": "西格莉卡为你刻印下的符文。",
+              "text": "西格莉卡为你刻印下的符文。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

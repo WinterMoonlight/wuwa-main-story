@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 350000140,
+      "title": "异相·琉璃刀伶",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 350000140
+      },
+      "metadata": {
+        "MonsterId": 6010080,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 350000140
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 350000140
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000140_Name",
+              "raw": "异相·琉璃刀伶",
+              "text": "异相·琉璃刀伶",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000290_UndiscoveredDes",
+              "raw": "破碎的遗迹彩窗构筑而成的人形残象，一举一动皆能折射出令人目眩神迷的光芒。",
+              "text": "破碎的遗迹彩窗构筑而成的人形残象，一举一动皆能折射出令人目眩神迷的光芒。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000290_DiscoveredDes",
+              "raw": "该敌人<color=Thunder>导电伤害</color><color=HighlightB>抗性提高</color>。\n破碎的遗迹彩窗构筑而成的人形拟态残象，一举一动皆能折射出令人目眩神迷的光芒，散发着破而后立的坚毅之美。\n构成琉璃刀伶的彩窗千扇千面、各有成色，使得每一个刀伶都成为了独一无二的存在。",
+              "text": "该敌人导电伤害抗性提高。\n破碎的遗迹彩窗构筑而成的人形拟态残象，一举一动皆能折射出令人目眩神迷的光芒，散发着破而后立的坚毅之美。\n构成琉璃刀伶的彩窗千扇千面、各有成色，使得每一个刀伶都成为了独一无二的存在。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

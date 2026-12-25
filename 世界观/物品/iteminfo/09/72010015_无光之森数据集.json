@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72010015,
+      "title": "无光之森数据集",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72010015
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72010015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72010015_Name",
+              "raw": "无光之森数据集",
+              "text": "无光之森数据集",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72010015_AttributesDescription",
+              "raw": "于无光之森各处拾到的旧数据集。",
+              "text": "于无光之森各处拾到的旧数据集。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72010015_BgDescription",
+              "raw": "似乎是研究人员的日志，其中还有老熟人的批注。今州剧场的说书人似乎在收集这些。",
+              "text": "似乎是研究人员的日志，其中还有老熟人的批注。今州剧场的说书人似乎在收集这些。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72010015_ObtainedShowDescription",
+              "raw": "于无光之森各处拾到的旧数据集。",
+              "text": "于无光之森各处拾到的旧数据集。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

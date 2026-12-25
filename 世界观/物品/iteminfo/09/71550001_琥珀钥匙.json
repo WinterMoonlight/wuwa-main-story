@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71550001,
+      "title": "琥珀钥匙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71550001
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71550001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71550001_Name",
+              "raw": "琥珀钥匙",
+              "text": "琥珀钥匙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71550001_AttributesDescription",
+              "raw": "一枚琥珀，可能是开启宝藏的钥匙。",
+              "text": "一枚琥珀，可能是开启宝藏的钥匙。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71550001_BgDescription",
+              "raw": "“这看起来是一块琥珀，这色泽还挺好看。把这个带上，去下一个岛吧。”",
+              "text": "“这看起来是一块琥珀，这色泽还挺好看。把这个带上，去下一个岛吧。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71550001_ObtainedShowDescription",
+              "raw": "一枚琥珀，可能是开启宝藏的钥匙。",
+              "text": "一枚琥珀，可能是开启宝藏的钥匙。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

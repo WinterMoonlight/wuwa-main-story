@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 261,
+      "title": "递归的蓝图",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 261
+      },
+      "metadata": {
+        "GroupId": 1209,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 261
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_261_NodeName",
+              "raw": "递归的蓝图",
+              "text": "递归的蓝图",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_261_AttributesDescription",
+              "raw": "施放<color=Highlight>共鸣技能·分布式阵列</color>时，额外回复自身{0}点协奏能量，并回复{1}点<color=Highlight><te href=120904>【相对动能】</te></color>，每{2}秒可触发1次。",
+              "text": "施放共鸣技能·分布式阵列时，额外回复自身{0}点协奏能量，并回复{1}点【相对动能】，每{2}秒可触发1次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

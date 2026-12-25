@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500018,
+      "title": "狂欢者—船长印章",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500018
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500018
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500018_Name",
+              "raw": "狂欢者—船长印章",
+              "text": "狂欢者—船长印章",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500018_AttributesDescription",
+              "raw": "所有属性伤害加深25%\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "所有属性伤害加深25%\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500018_BgDescription",
+              "raw": "恶党击沉他们的帆船，企图让欢笑消弭于无声处。于是他们在燃烧的大海上奏乐舞蹈，用生命献上最后的狂欢。",
+              "text": "恶党击沉他们的帆船，企图让欢笑消弭于无声处。于是他们在燃烧的大海上奏乐舞蹈，用生命献上最后的狂欢。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500018_ObtainedShowDescription",
+              "raw": "所有属性伤害加深25%",
+              "text": "所有属性伤害加深25%",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

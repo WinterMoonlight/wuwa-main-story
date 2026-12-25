@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140012,
+      "title": "星图核心",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140012
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140012
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140012_Name",
+              "raw": "星图核心",
+              "text": "星图核心",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140012_AttributesDescription",
+              "raw": "压缩存储悲鸣关键因素的星图核心，需要带回调律大厅重新上传。",
+              "text": "压缩存储悲鸣关键因素的星图核心，需要带回调律大厅重新上传。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140012_BgDescription",
+              "raw": "倘若星星也会惨叫，这便是寰宇之内最为哀恸的声音。",
+              "text": "倘若星星也会惨叫，这便是寰宇之内最为哀恸的声音。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140012_ObtainedShowDescription",
+              "raw": "压缩存储悲鸣关键因素的星图核心。",
+              "text": "压缩存储悲鸣关键因素的星图核心。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

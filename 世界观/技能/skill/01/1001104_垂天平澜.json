@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001104,
+      "title": "垂天平澜",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001104
+      },
+      "metadata": {
+        "SkillGroupId": 1404
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001104
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001104_SkillName",
+              "raw": "垂天平澜",
+              "text": "垂天平澜",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001104_SkillDescribe",
+              "raw": "施放变奏技能<color=Highlight>攻其不备</color>后，忌炎的攻击提升{0}，持续{1}秒。",
+              "text": "施放变奏技能攻其不备后，忌炎的攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001104_SkillResume",
+              "raw": "施放变奏技能<color=Highlight>攻其不备</color>后，忌炎的攻击提升{0}，持续{1}秒。",
+              "text": "施放变奏技能攻其不备后，忌炎的攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001104_SkillDescribe",
+              "raw": "施放变奏技能<color=Highlight>攻其不备</color>后，忌炎的攻击提升{0}，持续{1}秒。",
+              "text": "施放变奏技能攻其不备后，忌炎的攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

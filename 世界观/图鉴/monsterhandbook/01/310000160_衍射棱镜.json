@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000160,
+      "title": "衍射棱镜",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000160
+      },
+      "metadata": {
+        "MonsterId": 390077016,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000160
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_310000160_Name",
+              "raw": "衍射棱镜",
+              "text": "衍射棱镜",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_310000160_Descrtption",
+              "raw": "<color=#d4bf5f>【衍射】</color>\n该敌人<color=#b49f50>免疫</color><color=#d4bf5f>衍射伤害</color>。\n\n衍射棱镜属于自然种残象，其矿物外壳特殊的构造可有效约束吸收到的光子，故而有着较高的衍射能量等级，可供其进行射线攻击。数年前某国境内数量暴涨，同时传出其声骸可制成永明灯的谣言，但最终以造成四位数的事故而告终。“严禁用于照明”，摘自《声骸使用指南》……新联邦版限定。",
+              "text": "【衍射】\n该敌人免疫衍射伤害。\n\n衍射棱镜属于自然种残象，其矿物外壳特殊的构造可有效约束吸收到的光子，故而有着较高的衍射能量等级，可供其进行射线攻击。数年前某国境内数量暴涨，同时传出其声骸可制成永明灯的谣言，但最终以造成四位数的事故而告终。“严禁用于照明”，摘自《声骸使用指南》……新联邦版限定。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000160
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000160_Name",
+              "raw": "衍射棱镜",
+              "text": "衍射棱镜",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000160_UndiscoveredDes",
+              "raw": "野外易聚集的静默种残象，其形如黄金之石，危险度隶属于轻波级。",
+              "text": "野外易聚集的静默种残象，其形如黄金之石，危险度隶属于轻波级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000160_DiscoveredDes",
+              "raw": "该敌人<color=Light>衍射伤害</color><color=HighlightB>抗性提高</color>。\n常见的矿物残象，岩体散发着灼眼而刺目的耀光。\n本身的战斗力较低，一旦被摧毁便会释放出的强大的能量，周遭的残象会因此得到强化。",
+              "text": "该敌人衍射伤害抗性提高。\n常见的矿物残象，岩体散发着灼眼而刺目的耀光。\n本身的战斗力较低，一旦被摧毁便会释放出的强大的能量，周遭的残象会因此得到强化。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

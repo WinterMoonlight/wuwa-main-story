@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000301,
+      "title": "育苗",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000301
+      },
+      "metadata": {
+        "SkillGroupId": 1503
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000301
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000301_SkillName",
+              "raw": "育苗",
+              "text": "育苗",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000301_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n培育藤蔓进行最多5段攻击，造成<color=Light>衍射伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n消耗耐力往前冲刺，并造成<color=Light>衍射伤害</color>。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力，在空中进行最多3段的连续攻击，造成<color=Light>衍射伤害</color>。\n<size=10> </size>\n<size=40><color=Title>空中重击</color></size>\n在空中长按<color=Highlight>普攻</color>，消耗耐力进行空中下落攻击，造成<color=Light>衍射伤害</color>。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Light>衍射伤害</color>。",
+              "text": "普攻\n培育藤蔓进行最多5段攻击，造成衍射伤害。\n \n重击\n消耗耐力往前冲刺，并造成衍射伤害。\n \n空中攻击\n消耗耐力，在空中进行最多3段的连续攻击，造成衍射伤害。\n \n空中重击\n在空中长按普攻，消耗耐力进行空中下落攻击，造成衍射伤害。\n \n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成衍射伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000301_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力，造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力，造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中重击</color></size>\n在空中长按<color=Highlight>普攻</color>，消耗耐力，造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n造成<color=Light>衍射伤害</color>。",
+              "text": "普攻\n造成衍射伤害。\n\n重击\n消耗耐力，造成衍射伤害。\n\n空中攻击\n消耗耐力，造成衍射伤害。\n\n空中重击\n在空中长按普攻，消耗耐力，造成衍射伤害。\n\n闪避反击\n造成衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000301_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n培育藤蔓进行最多5段攻击，造成<color=Light>衍射伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n消耗耐力往前冲刺，并造成<color=Light>衍射伤害</color>。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力，在空中进行最多3段的连续攻击，造成<color=Light>衍射伤害</color>。\n<size=10> </size>\n<size=40><color=Title>空中重击</color></size>\n在空中长按<color=Highlight>普攻</color>，消耗耐力进行空中下落攻击，造成<color=Light>衍射伤害</color>。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Light>衍射伤害</color>。",
+              "text": "普攻\n培育藤蔓进行最多5段攻击，造成衍射伤害。\n \n重击\n消耗耐力往前冲刺，并造成衍射伤害。\n \n空中攻击\n消耗耐力，在空中进行最多3段的连续攻击，造成衍射伤害。\n \n空中重击\n在空中长按普攻，消耗耐力进行空中下落攻击，造成衍射伤害。\n \n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成衍射伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

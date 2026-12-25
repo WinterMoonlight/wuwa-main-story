@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80090002,
+      "title": "璀璨遨游",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80090002
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80090002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80090002_Name",
+              "raw": "璀璨遨游",
+              "text": "璀璨遨游",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80090002_AttributesDescription",
+              "raw": "获得后可解锁「璀璨遨游」",
+              "text": "获得后可解锁「璀璨遨游」",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80090002_BgDescription",
+              "raw": "使用该特技后可以看见一枚专为使用者燃放的阿布烟花。为充分开发隧铠的功用，在常见的飞行特技之外，深空联合为其准备了展示趣味性的空间。",
+              "text": "使用该特技后可以看见一枚专为使用者燃放的阿布烟花。为充分开发隧铠的功用，在常见的飞行特技之外，深空联合为其准备了展示趣味性的空间。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 75
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_75_Name",
+              "raw": "隧铠自由特技",
+              "text": "隧铠自由特技",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

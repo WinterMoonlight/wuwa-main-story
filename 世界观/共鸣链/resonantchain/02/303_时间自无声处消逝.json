@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 303,
+      "title": "时间自无声处消逝",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 303
+      },
+      "metadata": {
+        "GroupId": 1109,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 303
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_303_NodeName",
+              "raw": "时间自无声处消逝",
+              "text": "时间自无声处消逝",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_303_AttributesDescription",
+              "raw": "<color=Highlight>断舍离</color>的伤害倍率提升{0}。",
+              "text": "断舍离的伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

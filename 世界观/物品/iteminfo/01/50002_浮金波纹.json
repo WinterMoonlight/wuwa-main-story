@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50002,
+      "title": "浮金波纹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50002
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50002_Name",
+              "raw": "浮金波纹",
+              "text": "浮金波纹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50002_AttributesDescription",
+              "raw": "使用后可进行一次角色活动唤取。",
+              "text": "使用后可进行一次角色活动唤取。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50002_BgDescription",
+              "raw": "“我于浪潮之上高声呼唤,耀眼的波纹给予我回应,你将如约而至。”",
+              "text": "“我于浪潮之上高声呼唤,耀眼的波纹给予我回应,你将如约而至。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50002_ObtainedShowDescription",
+              "raw": "角色活动唤取道具。",
+              "text": "角色活动唤取道具。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 17
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_17_Name",
+              "raw": "唤取凭证",
+              "text": "唤取凭证",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

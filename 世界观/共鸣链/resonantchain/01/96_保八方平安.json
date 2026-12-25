@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 96,
+      "title": "保八方平安",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 96
+      },
+      "metadata": {
+        "GroupId": 1303,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 96
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_96_NodeName",
+              "raw": "保八方平安",
+              "text": "保八方平安",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_96_AttributesDescription",
+              "raw": "处在共鸣技能<color=Highlight>雷之楔</color>范围内的附近队伍中所有角色将持续获得效果：防御提升{0}，该效果持续时间{1}秒。",
+              "text": "处在共鸣技能雷之楔范围内的附近队伍中所有角色将持续获得效果：防御提升{0}，该效果持续时间{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80900001,
+      "title": "银河古币",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80900001
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80900001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80900001_Name",
+              "raw": "银河古币",
+              "text": "银河古币",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80900001_AttributesDescription",
+              "raw": "从无尽宴会中找到的硬币频率，可用于在柯布·科波处交换陈设。",
+              "text": "从无尽宴会中找到的硬币频率，可用于在柯布·科波处交换陈设。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80900001_BgDescription",
+              "raw": "早已停止流通的古老货币频率，外形类似莫内，其上绘制着流动的星芒。",
+              "text": "早已停止流通的古老货币频率，外形类似莫内，其上绘制着流动的星芒。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80900001_ObtainedShowDescription",
+              "raw": "早已停止流通的古老货币频率，外形类似莫内，其上绘制着流动的星芒。",
+              "text": "早已停止流通的古老货币频率，外形类似莫内，其上绘制着流动的星芒。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

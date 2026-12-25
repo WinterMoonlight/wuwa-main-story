@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390070069,
+      "title": "呜咔咔",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390070069
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390070069
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390070069_Name",
+              "raw": "呜咔咔",
+              "text": "呜咔咔",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390070069_TypeDescrtption",
+              "raw": "残象-咕噜种",
+              "text": "残象-咕噜种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390070069_Intensity",
+              "raw": "轻波级",
+              "text": "轻波级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390070069_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390070069_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390070069_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【湮灭伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【湮灭伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390070069_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390070069_Descrtption2",
+              "raw": "召唤呜咔咔进行引爆，造成的湮灭伤害，并制造负能区域，区域每次造成湮灭伤害。位于该区域的角色将受到少量伤害，但会额外恢复共鸣能量。",
+              "text": "召唤呜咔咔进行引爆，造成的湮灭伤害，并制造负能区域，区域每次造成湮灭伤害。位于该区域的角色将受到少量伤害，但会额外恢复共鸣能量。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000092
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000110_Name",
+              "raw": "呜咔咔",
+              "text": "呜咔咔",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200007
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 401
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200007_DescriptionEx",
+              "raw": "使用声骸技能，召唤呜咔咔向敌人冲撞撕咬，冲撞时命中的敌人将受到{0}湮灭伤害，被撕咬命中的敌人将受到{1}湮灭伤害，并持续削减共振度，在{2}秒内共削减{3}。\n技能冷却：{4}秒",
+              "text": "使用声骸技能，召唤呜咔咔向敌人冲撞撕咬，冲撞时命中的敌人将受到{0}湮灭伤害，被撕咬命中的敌人将受到{1}湮灭伤害，并持续削减共振度，在{2}秒内共削减{3}。\n技能冷却：{4}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200007_SimplyDescription",
+              "raw": "召唤呜咔咔冲撞撕咬敌人造成湮灭伤害，并可削减敌人共振度。",
+              "text": "召唤呜咔咔冲撞撕咬敌人造成湮灭伤害，并可削减敌人共振度。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

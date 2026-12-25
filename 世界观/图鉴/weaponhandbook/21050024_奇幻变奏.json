@@ -1,0 +1,74 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "武器图鉴",
+      "id": 21050024,
+      "title": "奇幻变奏",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "weaponhandbook",
+        "id": 21050024
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "武器图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "weaponhandbook",
+            "id": 21050024
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21050024
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21050024_WeaponName",
+              "raw": "奇幻变奏",
+              "text": "奇幻变奏",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21050024_BgDescription",
+              "raw": "以乐谱频率为灵感创作的音感仪。音阶下行，手持此器，将以洞悉之态寻觅战策，协奏就此变调。",
+              "text": "以乐谱频率为灵感创作的音感仪。音阶下行，手持此器，将以洞悉之态寻觅战策，协奏就此变调。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21050024_AttributesDescription",
+              "raw": "以乐谱频率为灵感创作的音感仪。音阶下行，手持此器，将以洞悉之态寻觅战策，协奏就此变调。",
+              "text": "以乐谱频率为灵感创作的音感仪。音阶下行，手持此器，将以洞悉之态寻觅战策，协奏就此变调。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21050024_ObtainedShowDescription",
+              "raw": "以乐谱频率为灵感创作的音感仪。音阶下行，手持此器，将以洞悉之态寻觅战策，协奏就此变调。",
+              "text": "以乐谱频率为灵感创作的音感仪。音阶下行，手持此器，将以洞悉之态寻觅战策，协奏就此变调。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21050024_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21050024_Desc",
+              "raw": "施放共鸣技能时，回复{0}点协奏能量，每{1}秒可触发{2}次。",
+              "text": "施放共鸣技能时，回复{0}点协奏能量，每{1}秒可触发{2}次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

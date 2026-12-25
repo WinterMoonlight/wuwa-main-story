@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000710,
+      "title": "绝息魄",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000710
+      },
+      "metadata": {
+        "MonsterId": 6000224,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000710
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000710
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000710_Name",
+              "raw": "绝息魄",
+              "text": "绝息魄",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000710_UndiscoveredDes",
+              "raw": "天演溯心所造，寂然若渊的机傀。",
+              "text": "天演溯心所造，寂然若渊的机傀。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000710_DiscoveredDes",
+              "raw": "该敌人<color=Thunder>导电伤害</color><color=HighlightB>抗性提高</color>。\n夺取心的部分权限后，天演溯心仿照其创造心傀之法，塑造出为战而生的机傀——「绝息魄」。\n绝息魄身形纤秀，如雪中倩影般在凄心域中漫无目的地游荡着，看似对世间兴趣缺缺，但是只要遇见「心」所造的机傀、重塑文明之匣的天人，绝息魄便会将凝滞异象化作箭矢，发起攻击。\n不过，相较于躁烈狂暴的解形煞，绝息魄沉静迟缓，两者始终难以默契配合，二者的关系就连天演溯心也难以调和。",
+              "text": "该敌人导电伤害抗性提高。\n夺取心的部分权限后，天演溯心仿照其创造心傀之法，塑造出为战而生的机傀——「绝息魄」。\n绝息魄身形纤秀，如雪中倩影般在凄心域中漫无目的地游荡着，看似对世间兴趣缺缺，但是只要遇见「心」所造的机傀、重塑文明之匣的天人，绝息魄便会将凝滞异象化作箭矢，发起攻击。\n不过，相较于躁烈狂暴的解形煞，绝息魄沉静迟缓，两者始终难以默契配合，二者的关系就连天演溯心也难以调和。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

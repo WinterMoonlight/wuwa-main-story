@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400024,
+      "title": "霍闪声核",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400024
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400024
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400024_Name",
+              "raw": "霍闪声核",
+              "text": "霍闪声核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400024_AttributesDescription",
+              "raw": "云闪之鳞的掉落物，用于共鸣者突破。",
+              "text": "云闪之鳞的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400024_BgDescription",
+              "raw": "云闪之鳞的核心。如同一场微缩的雷暴，核心在频闪之间辐射着刺目的辉光。",
+              "text": "云闪之鳞的核心。如同一场微缩的雷暴，核心在频闪之间辐射着刺目的辉光。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400024_ObtainedShowDescription",
+              "raw": "云闪之鳞的掉落物，用于共鸣者突破。",
+              "text": "云闪之鳞的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 7
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_7_Name",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

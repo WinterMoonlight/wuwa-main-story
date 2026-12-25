@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43022052,
+      "title": "恍惚的烟尘",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43022052
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43022052
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43022052_Name",
+              "raw": "恍惚的烟尘",
+              "text": "恍惚的烟尘",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020052_AttributesDescription",
+              "raw": "用于使用臂铠的角色的武器突破与技能升级的中级材料。",
+              "text": "用于使用臂铠的角色的武器突破与技能升级的中级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43022052_BgDescription",
+              "raw": "榴弹爆炸的烟尘弥散，如同葬礼的帷幕被拉开。",
+              "text": "榴弹爆炸的烟尘弥散，如同葬礼的帷幕被拉开。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020052_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71020001,
+      "title": "战地记录6010：入秋",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71020001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71020001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71020001_Name",
+              "raw": "战地记录6010：入秋",
+              "text": "战地记录6010：入秋",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71020001_AttributesDescription",
+              "raw": "古旧的数据芯片，可使用终端查阅内容。",
+              "text": "古旧的数据芯片，可使用终端查阅内容。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71020001_BgDescription",
+              "raw": "在归墟港市拾取的数据芯片，似乎是某位战士的战地记录。",
+              "text": "在归墟港市拾取的数据芯片，似乎是某位战士的战地记录。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71020001_ObtainedShowDescription",
+              "raw": "古旧的数据芯片，可使用终端查阅内容。",
+              "text": "古旧的数据芯片，可使用终端查阅内容。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 29
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_29_Name",
+              "raw": "回音残片",
+              "text": "回音残片",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000100,
+      "title": "暗鬓狼（成体）",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000100
+      },
+      "metadata": {
+        "MonsterId": 390077033,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000100
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_320000100_Name",
+              "raw": "暗鬓狼（成体）",
+              "text": "暗鬓狼（成体）",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_320000100_Descrtption",
+              "raw": "<color=#7e1f57>【湮灭】</color>\n该敌人<color=#7e1f57>湮灭伤害</color><color=#b49f50>抗性较高</color>。\n学名“恐鬣暗狼”。成年狼体型巨大，昼伏夜出，属于群居动物，有很强的社会性和攻击性。其茂密的鬃毛对湮灭属性攻击有一定免疫性。",
+              "text": "【湮灭】\n该敌人湮灭伤害抗性较高。\n学名“恐鬣暗狼”。成年狼体型巨大，昼伏夜出，属于群居动物，有很强的社会性和攻击性。其茂密的鬃毛对湮灭属性攻击有一定免疫性。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000100
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000100_Name",
+              "raw": "暗鬃狼",
+              "text": "暗鬃狼",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000100_UndiscoveredDes",
+              "raw": "广泛分布于野外的啸叫种残象，通常群体行动，常作为首领冲锋在前，危险度隶属于巨浪级。",
+              "text": "广泛分布于野外的啸叫种残象，通常群体行动，常作为首领冲锋在前，危险度隶属于巨浪级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000100_DiscoveredDes",
+              "raw": "该敌人<color=Dark>湮灭伤害</color><color=HighlightB>抗性提高</color>。\n在平原区域肆虐的拟态恶狼，以伺机而动的天性著称。\n为了对抗更加强大的敌人，暗鬃狼通常以狼群的形式狩猎，讲求伏击的艺术。",
+              "text": "该敌人湮灭伤害抗性提高。\n在平原区域肆虐的拟态恶狼，以伺机而动的天性著称。\n为了对抗更加强大的敌人，暗鬃狼通常以狼群的形式狩猎，讲求伏击的艺术。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

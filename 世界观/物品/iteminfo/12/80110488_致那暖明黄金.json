@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110488,
+      "title": "致那暖明黄金",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110488
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110488
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110488_Name",
+              "raw": "致那暖明黄金",
+              "text": "致那暖明黄金",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110488_AttributesDescription",
+              "raw": "「向着节拍起航」的背景音乐。",
+              "text": "「向着节拍起航」的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110488_BgDescription",
+              "raw": "完成潮汐任务「影下不落的黄金」后解锁。",
+              "text": "完成潮汐任务「影下不落的黄金」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110488_ObtainedShowDescription",
+              "raw": "「向着节拍起航」的背景音乐。",
+              "text": "「向着节拍起航」的背景音乐。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

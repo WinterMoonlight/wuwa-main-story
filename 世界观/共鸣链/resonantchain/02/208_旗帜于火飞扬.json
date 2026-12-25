@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 208,
+      "title": "旗帜于火飞扬",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 208
+      },
+      "metadata": {
+        "GroupId": 1207,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 208
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_208_NodeName",
+              "raw": "旗帜于火飞扬",
+              "text": "旗帜于火飞扬",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_208_AttributesDescription",
+              "raw": "<color=Highlight>狼舞的决意·极</color>的伤害倍率提升{0}。",
+              "text": "狼舞的决意·极的伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003006,
+      "title": "金色恩典",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003006
+      },
+      "metadata": {
+        "SkillGroupId": 1506
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003006
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003006_SkillName",
+              "raw": "金色恩典",
+              "text": "金色恩典",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003006_SkillDescribe",
+              "raw": "击退附近目标并造成<color=Light>衍射伤害</color>。",
+              "text": "击退附近目标并造成衍射伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003006_SkillResume",
+              "raw": "造成<color=Light>衍射伤害</color>。",
+              "text": "造成衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003006_SkillDescribe",
+              "raw": "击退附近目标并造成<color=Light>衍射伤害</color>。",
+              "text": "击退附近目标并造成衍射伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

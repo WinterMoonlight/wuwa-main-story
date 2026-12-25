@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 9,
+      "title": "不灭的火把",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 9
+      },
+      "metadata": {
+        "GroupId": 1202,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 9
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_9_NodeName",
+              "raw": "不灭的火把",
+              "text": "不灭的火把",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_9_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>炽烈焰火</color>对生命值低于{0}的目标，伤害提升{1}。",
+              "text": "共鸣解放炽烈焰火对生命值低于{0}的目标，伤害提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

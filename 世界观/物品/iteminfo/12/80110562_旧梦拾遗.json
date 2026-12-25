@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110562,
+      "title": "旧梦拾遗",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110562
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110562
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110562_Name",
+              "raw": "旧梦拾遗",
+              "text": "旧梦拾遗",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110562_AttributesDescription",
+              "raw": "进入梦路时的背景音乐。",
+              "text": "进入梦路时的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110562_BgDescription",
+              "raw": "在潮汐任务「锈骨的挽歌」后进入梦路后解锁。",
+              "text": "在潮汐任务「锈骨的挽歌」后进入梦路后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110562_ObtainedShowDescription",
+              "raw": "进入梦路时的背景音乐。在潮汐任务「锈骨的挽歌」后进入梦路后解锁。",
+              "text": "进入梦路时的背景音乐。在潮汐任务「锈骨的挽歌」后进入梦路后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

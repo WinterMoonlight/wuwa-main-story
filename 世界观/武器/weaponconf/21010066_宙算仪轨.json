@@ -1,0 +1,199 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21010066,
+      "title": "宙算仪轨",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21010066
+      },
+      "metadata": {
+        "ItemId": 21010066,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21010066
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21010066_WeaponName",
+              "raw": "宙算仪轨",
+              "text": "宙算仪轨",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21010066_BgDescription",
+              "raw": "一切规律皆可被观测，一切现象皆可被析解。\n正如理想远在光年之外，抵达的方法却在双手咫尺之间。",
+              "text": "一切规律皆可被观测，一切现象皆可被析解。\n正如理想远在光年之外，抵达的方法却在双手咫尺之间。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21010066_AttributesDescription",
+              "raw": "一切规律皆可被观测，一切现象皆可被析解。\n正如理想远在光年之外，抵达的方法却在双手咫尺之间。",
+              "text": "一切规律皆可被观测，一切现象皆可被析解。\n正如理想远在光年之外，抵达的方法却在双手咫尺之间。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21010066_ObtainedShowDescription",
+              "raw": "一切规律皆可被观测，一切现象皆可被析解。\n正如理想远在光年之外，抵达的方法却在双手咫尺之间。",
+              "text": "一切规律皆可被观测，一切现象皆可被析解。\n正如理想远在光年之外，抵达的方法却在双手咫尺之间。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21010066_TypeDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "效果": {
+              "key": "WeaponConf_21010066_Desc",
+              "raw": "防御提升{0}。施放共鸣技能时，回复自身{1}点协奏能量，每{2}秒可触发{3}次。造成治疗时，使附近队伍中所有角色的暴击伤害提升{4}，持续{5}秒，同名效果之间不可叠加。",
+              "text": "防御提升{0}。施放共鸣技能时，回复自身{1}点协奏能量，每{2}秒可触发{3}次。造成治疗时，使附近队伍中所有角色的暴击伤害提升{4}，持续{5}秒，同名效果之间不可叠加。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 606
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010066_Name",
+              "raw": "定解",
+              "text": "定解",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "16%",
+            "8",
+            "20",
+            "1",
+            "20%",
+            "4"
+          ],
+          "rendered": "防御提升16%。施放共鸣技能时，回复自身8点协奏能量，每20秒可触发1次。造成治疗时，使附近队伍中所有角色的暴击伤害提升20%，持续4秒，同名效果之间不可叠加。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 607
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010066_Name",
+              "raw": "定解",
+              "text": "定解",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "20%",
+            "10",
+            "20",
+            "1",
+            "25%",
+            "4"
+          ],
+          "rendered": "防御提升20%。施放共鸣技能时，回复自身10点协奏能量，每20秒可触发1次。造成治疗时，使附近队伍中所有角色的暴击伤害提升25%，持续4秒，同名效果之间不可叠加。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 608
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010066_Name",
+              "raw": "定解",
+              "text": "定解",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "24%",
+            "12",
+            "20",
+            "1",
+            "30%",
+            "4"
+          ],
+          "rendered": "防御提升24%。施放共鸣技能时，回复自身12点协奏能量，每20秒可触发1次。造成治疗时，使附近队伍中所有角色的暴击伤害提升30%，持续4秒，同名效果之间不可叠加。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 609
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010066_Name",
+              "raw": "定解",
+              "text": "定解",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "28%",
+            "14",
+            "20",
+            "1",
+            "35%",
+            "4"
+          ],
+          "rendered": "防御提升28%。施放共鸣技能时，回复自身14点协奏能量，每20秒可触发1次。造成治疗时，使附近队伍中所有角色的暴击伤害提升35%，持续4秒，同名效果之间不可叠加。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 610
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010066_Name",
+              "raw": "定解",
+              "text": "定解",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "32%",
+            "16",
+            "20",
+            "1",
+            "40%",
+            "4"
+          ],
+          "rendered": "防御提升32%。施放共鸣技能时，回复自身16点协奏能量，每20秒可触发1次。造成治疗时，使附近队伍中所有角色的暴击伤害提升40%，持续4秒，同名效果之间不可叠加。"
+        }
+      ]
+    }
+  ]
+}

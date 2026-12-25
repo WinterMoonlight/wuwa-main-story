@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 13,
+      "title": "勘察点数",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 13
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 13
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_13_Name",
+              "raw": "勘察点数",
+              "text": "勘察点数",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_13_AttributesDescription",
+              "raw": "可通过完成勘察任务获得。积攒一定数量后，可在潮汐觅闻活动中获得对应奖励。",
+              "text": "可通过完成勘察任务获得。积攒一定数量后，可在潮汐觅闻活动中获得对应奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 40
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_40_Name",
+              "raw": "活跃度",
+              "text": "活跃度",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

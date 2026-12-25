@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500010,
+      "title": "游猎-遗落令旗",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500010
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500010_Name",
+              "raw": "游猎-遗落令旗",
+              "text": "游猎-遗落令旗",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500010_AttributesDescription",
+              "raw": "角色每次造成伤害时，使下一次重击伤害加深4%，最多叠加5层，持续15秒\n\n该信物在冥歌海墟中不限制使用次数",
+              "text": "角色每次造成伤害时，使下一次重击伤害加深4%，最多叠加5层，持续15秒\n\n该信物在冥歌海墟中不限制使用次数",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500010_BgDescription",
+              "raw": "藏身于海雾之中的海盗船常使用的旗帜。",
+              "text": "藏身于海雾之中的海盗船常使用的旗帜。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500010_ObtainedShowDescription",
+              "raw": "角色每次造成伤害时，使下一次重击伤害加深4%，最多叠加5层，持续15秒",
+              "text": "角色每次造成伤害时，使下一次重击伤害加深4%，最多叠加5层，持续15秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42500100,
+      "title": "狩天鹫羽",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42500100
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42500100
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42500100_Name",
+              "raw": "狩天鹫羽",
+              "text": "狩天鹫羽",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42500100_AttributesDescription",
+              "raw": "可用于提高逐猎之咆系列武器的谐振等级。",
+              "text": "可用于提高逐猎之咆系列武器的谐振等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42500100_BgDescription",
+              "raw": "七丘工匠将武器坯料铸成狮鹫纹样，冰冷的金属隐含锐意。",
+              "text": "七丘工匠将武器坯料铸成狮鹫纹样，冰冷的金属隐含锐意。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42500100_ObtainedShowDescription",
+              "raw": "可用于提高逐猎之咆系列武器的谐振等级。",
+              "text": "可用于提高逐猎之咆系列武器的谐振等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

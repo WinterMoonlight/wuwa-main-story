@@ -1,0 +1,49 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 141201,
+      "title": "符文",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 141201
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 141201
+          },
+          "fields": {
+            "名称": {
+              "key": "Term141201_Title",
+              "raw": "符文",
+              "text": "符文",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term141201_Desc",
+              "raw": "<color=Highlight>【符文】</color>累积上限{0}枚，未拥有<color=Highlight>【句点】</color>时仅可累积{1}枚，达上限时再次获取<color=Highlight>【符文】</color>，已有<color=Highlight>【符文】</color>将左移一格，最左侧的<color=Highlight>【符文】</color>将被移除。拥有{2}点<color=Highlight>【句点】</color>后可继续累积{3}枚<color=Highlight>【符文】</color>。\n施放<color=Highlight>普攻·明悟</color>或<color=Highlight>闪避反击·解读</color>期间，<color=Highlight>普攻·明悟</color>或<color=Highlight>闪避反击·解读</color>命中目标时，可获取一枚<color=Highlight>【符文·期望】</color>。\n施放<color=Highlight>共鸣技能·大嘭嘭！</color>或<color=Highlight>共鸣技能·日灵帮帮忙</color>期间，<color=Highlight>共鸣技能·大嘭嘭！</color>或<color=Highlight>共鸣技能·日灵帮帮忙</color>命中目标时，可获取一枚<color=Highlight>【符文·答问】</color>。",
+              "text": "【符文】累积上限{0}枚，未拥有【句点】时仅可累积{1}枚，达上限时再次获取【符文】，已有【符文】将左移一格，最左侧的【符文】将被移除。拥有{2}点【句点】后可继续累积{3}枚【符文】。\n施放普攻·明悟或闪避反击·解读期间，普攻·明悟或闪避反击·解读命中目标时，可获取一枚【符文·期望】。\n施放共鸣技能·大嘭嘭！或共鸣技能·日灵帮帮忙期间，共鸣技能·大嘭嘭！或共鸣技能·日灵帮帮忙命中目标时，可获取一枚【符文·答问】。",
+              "status": "ok"
+            }
+          },
+          "term": "符文",
+          "arguments": [
+            "4",
+            "2",
+            "50",
+            "2"
+          ],
+          "rendered": "【符文】累积上限4枚，未拥有【句点】时仅可累积2枚，达上限时再次获取【符文】，已有【符文】将左移一格，最左侧的【符文】将被移除。拥有50点【句点】后可继续累积2枚【符文】。\n施放普攻·明悟或闪避反击·解读期间，普攻·明悟或闪避反击·解读命中目标时，可获取一枚【符文·期望】。\n施放共鸣技能·大嘭嘭！或共鸣技能·日灵帮帮忙期间，共鸣技能·大嘭嘭！或共鸣技能·日灵帮帮忙命中目标时，可获取一枚【符文·答问】。"
+        }
+      ]
+    }
+  ]
+}

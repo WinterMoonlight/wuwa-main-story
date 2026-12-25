@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100004,
+      "title": "撞金止行阵",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100004
+      },
+      "metadata": {
+        "Type": 10100
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100004
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100004_Name",
+              "raw": "撞金止行阵",
+              "text": "撞金止行阵",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100004_Descrtption",
+              "raw": "第一章第二幕",
+              "text": "第一章第二幕",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10100
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10001_TypeDescription",
+              "raw": "第一章 但觉今州胜旧州",
+              "text": "第一章 但觉今州胜旧州",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

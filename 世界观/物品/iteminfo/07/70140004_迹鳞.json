@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140004,
+      "title": "迹鳞",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140004
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140004_Name",
+              "raw": "迹鳞",
+              "text": "迹鳞",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140004_AttributesDescription",
+              "raw": "特殊的道具，装备后可开启长路鳞迹。",
+              "text": "特殊的道具，装备后可开启长路鳞迹。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140004_BgDescription",
+              "raw": "一枚晶莹剔透的鳞片，仿佛能从中看到一个别样的世界。其拥有名为“停影”的能力，能够记录周围的时空，以供日后再次经历。据说，它与岁主「角」有着千丝万缕的关系……",
+              "text": "一枚晶莹剔透的鳞片，仿佛能从中看到一个别样的世界。其拥有名为“停影”的能力，能够记录周围的时空，以供日后再次经历。据说，它与岁主「角」有着千丝万缕的关系……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140004_ObtainedShowDescription",
+              "raw": "特殊的道具，可用于开启长路鳞迹。",
+              "text": "特殊的道具，可用于开启长路鳞迹。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

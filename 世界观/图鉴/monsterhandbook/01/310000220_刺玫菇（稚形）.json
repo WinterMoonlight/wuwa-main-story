@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000220,
+      "title": "刺玫菇（稚形）",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000220
+      },
+      "metadata": {
+        "MonsterId": 390070079,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000220
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_310000220_Name",
+              "raw": "刺玫菇（稚形）",
+              "text": "刺玫菇（稚形）",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_310000220_Descrtption",
+              "raw": "<color=#7e1f57>【湮灭】</color>\n该敌人<color=#7e1f57>湮灭伤害</color><color=#b49f50>抗性较高</color>。\n“拟薇伞菌”幼体，喜阴喜湿的习性与成体一致。研究显示，刺玫菇在幼体阶段不具备吸收黑石中养分的能力，需要聚集在成体附近，吸收成体代谢后的产物作为养料才能存活。",
+              "text": "【湮灭】\n该敌人湮灭伤害抗性较高。\n“拟薇伞菌”幼体，喜阴喜湿的习性与成体一致。研究显示，刺玫菇在幼体阶段不具备吸收黑石中养分的能力，需要聚集在成体附近，吸收成体代谢后的产物作为养料才能存活。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000220
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000220_Name",
+              "raw": "刺玫菇（稚形）",
+              "text": "刺玫菇（稚形）",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000220_UndiscoveredDes",
+              "raw": "潮湿地带分布的静默种残象，常出现于更大体型的主体附近，危险度隶属于轻波级。",
+              "text": "潮湿地带分布的静默种残象，常出现于更大体型的主体附近，危险度隶属于轻波级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000220_DiscoveredDes",
+              "raw": "该敌人<color=Dark>湮灭伤害</color><color=HighlightB>抗性提高</color>。\n生长于潮湿地带的拟态菌菇，其菌伞盛放的姿态如同的玫瑰花蕊，故被称作刺玫菇。\n刺玫菇无法移动，其菌伞的核心能够集聚射线，攻击过往的生物。",
+              "text": "该敌人湮灭伤害抗性提高。\n生长于潮湿地带的拟态菌菇，其菌伞盛放的姿态如同的玫瑰花蕊，故被称作刺玫菇。\n刺玫菇无法移动，其菌伞的核心能够集聚射线，攻击过往的生物。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

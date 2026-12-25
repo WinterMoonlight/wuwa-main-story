@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71510103,
+      "title": "《黎那汐塔渔艺指南·第三章》",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71510103
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71510103
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71510103_Name",
+              "raw": "《黎那汐塔渔艺指南·第三章》",
+              "text": "《黎那汐塔渔艺指南·第三章》",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71510103_AttributesDescription",
+              "raw": "偶然获得的小册子，可以提升漂泊者的捕捞技巧，增加物资加工时获得的材料。",
+              "text": "偶然获得的小册子，可以提升漂泊者的捕捞技巧，增加物资加工时获得的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71510103_BgDescription",
+              "raw": "你已经学会了所有的捕鱼技巧，现在试试看，捉到那条鲸鱼吧！",
+              "text": "你已经学会了所有的捕鱼技巧，现在试试看，捉到那条鲸鱼吧！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71510103_ObtainedShowDescription",
+              "raw": "偶然获得的小册子，可以提升漂泊者的捕捞技巧，增加物资加工时获得的材料。",
+              "text": "偶然获得的小册子，可以提升漂泊者的捕捞技巧，增加物资加工时获得的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

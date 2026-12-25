@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006602,
+      "title": "制能共鸣",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006602
+      },
+      "metadata": {
+        "SkillGroupId": 7101
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006602
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006602_SkillName",
+              "raw": "制能共鸣",
+              "text": "制能共鸣",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006602_SkillDescribe",
+              "raw": "<size=40><color=Title>弹曳流光</color></size>\n短按<color=Highlight>共鸣技能</color>，发射{0}枚<color=Highlight>追猎飞弹</color>，命中目标造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>充能贯射</color></size>\n按住<color=Highlight>共鸣技能</color>，先锋者进入<color=Highlight>锋起势积</color>。<color=Highlight>锋起势积</color>持续时间越长，发射飞弹数量越多，至多发射{1}枚<color=Highlight>深啸飞弹</color>。<color=Highlight>锋起势积</color>期间松开<color=Highlight>共鸣技能</color>，发射<color=Highlight>深啸飞弹</color>命中目标造成<color=Thunder>导电伤害</color>。",
+              "text": "弹曳流光\n短按共鸣技能，发射{0}枚追猎飞弹，命中目标造成导电伤害。\n\n充能贯射\n按住共鸣技能，先锋者进入锋起势积。锋起势积持续时间越长，发射飞弹数量越多，至多发射{1}枚深啸飞弹。锋起势积期间松开共鸣技能，发射深啸飞弹命中目标造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006602_SkillResume",
+              "raw": "<size=40><color=Title>共鸣技能·探索模式</color></size>\n短按<color=Highlight>共鸣技能</color>，发射<color=Highlight>普通飞弹</color>造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>蓄力共鸣技能·探索模式</color></size>\n按住<color=Highlight>共鸣技能</color>可进行<color=Highlight>蓄力</color>。松开<color=Highlight>共鸣技能</color>，发射<color=Highlight>蓄力飞弹</color>造成<color=Thunder>导电伤害</color>。",
+              "text": "共鸣技能·探索模式\n短按共鸣技能，发射普通飞弹造成导电伤害。\n\n蓄力共鸣技能·探索模式\n按住共鸣技能可进行蓄力。松开共鸣技能，发射蓄力飞弹造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006602_SkillDescribe",
+              "raw": "<size=40><color=Title>弹曳流光</color></size>\n短按<color=Highlight>共鸣技能</color>，发射{0}枚<color=Highlight>追猎飞弹</color>，命中目标造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>充能贯射</color></size>\n按住<color=Highlight>共鸣技能</color>，先锋者进入<color=Highlight>锋起势积</color>。<color=Highlight>锋起势积</color>持续时间越长，发射飞弹数量越多，至多发射{1}枚<color=Highlight>深啸飞弹</color>。<color=Highlight>锋起势积</color>期间松开<color=Highlight>共鸣技能</color>，发射<color=Highlight>深啸飞弹</color>命中目标造成<color=Thunder>导电伤害</color>。",
+              "text": "弹曳流光\n短按共鸣技能，发射{0}枚追猎飞弹，命中目标造成导电伤害。\n\n充能贯射\n按住共鸣技能，先锋者进入锋起势积。锋起势积持续时间越长，发射飞弹数量越多，至多发射{1}枚深啸飞弹。锋起势积期间松开共鸣技能，发射深啸飞弹命中目标造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

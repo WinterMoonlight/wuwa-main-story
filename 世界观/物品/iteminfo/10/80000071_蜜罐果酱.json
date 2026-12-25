@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000071,
+      "title": "蜜罐果酱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000071
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000071
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000071_Name",
+              "raw": "蜜罐果酱",
+              "text": "蜜罐果酱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000071_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者25%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000071_BgDescription",
+              "raw": "将成熟的黄昏蜜罐采下，略加熬煮，去除多余的水分，再加入少许的糖。莓果的时间就此定格，也失去了使人微醺的神奇力量，在罐中安稳地延续一整年的甜蜜。",
+              "text": "将成熟的黄昏蜜罐采下，略加熬煮，去除多余的水分，再加入少许的糖。莓果的时间就此定格，也失去了使人微醺的神奇力量，在罐中安稳地延续一整年的甜蜜。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000071_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者25%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%治疗效果加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

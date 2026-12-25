@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 101002,
+      "title": "啸野归城",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 101002
+      },
+      "metadata": {
+        "Type": 10200
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 101002
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_101002_Name",
+              "raw": "啸野归城",
+              "text": "啸野归城",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_101002_Descrtption",
+              "raw": "凌阳",
+              "text": "凌阳",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10200
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10002_TypeDescription",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

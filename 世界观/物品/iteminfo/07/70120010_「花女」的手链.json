@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70120010,
+      "title": "「花女」的手链",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70120010
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70120010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70120010_Name",
+              "raw": "「花女」的手链",
+              "text": "「花女」的手链",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70120010_AttributesDescription",
+              "raw": "被储存在外事大厅的遗留物。",
+              "text": "被储存在外事大厅的遗留物。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70120010_BgDescription",
+              "raw": "可使用手链上残留的频率，去定位这名执花更多的遗留物所在位置。",
+              "text": "可使用手链上残留的频率，去定位这名执花更多的遗留物所在位置。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70120010_ObtainedShowDescription",
+              "raw": "被储存在外事大厅的遗留物。",
+              "text": "被储存在外事大厅的遗留物。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

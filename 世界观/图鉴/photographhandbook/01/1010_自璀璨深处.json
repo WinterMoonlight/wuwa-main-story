@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1010,
+      "title": "自璀璨深处",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1010
+      },
+      "metadata": {
+        "Type": 1010
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1010
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1010_Name",
+              "raw": "自璀璨深处",
+              "text": "自璀璨深处",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1010_Descrtption",
+              "raw": "枪其实就在那里，只要你做出决定，就拥有拿起它的资格。",
+              "text": "枪其实就在那里，只要你做出决定，就拥有拿起它的资格。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1010
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1010_TypeDescription",
+              "raw": "伴星任务 如果在雨夜，一个家族",
+              "text": "伴星任务 如果在雨夜，一个家族",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

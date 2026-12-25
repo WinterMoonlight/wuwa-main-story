@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42100031,
+      "title": "五号效果药剂",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42100031
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42100031
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42100031_Name",
+              "raw": "五号效果药剂",
+              "text": "五号效果药剂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42100020_AttributesDescription",
+              "raw": "饮用后为当前共鸣者回复生命上限20%的生命值和160点固定生命值。",
+              "text": "饮用后为当前共鸣者回复生命上限20%的生命值和160点固定生命值。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42100031_BgDescription",
+              "raw": "将不同功效的合剂联装后制成的特殊产品，能够提供各种意想不到的增益效果。",
+              "text": "将不同功效的合剂联装后制成的特殊产品，能够提供各种意想不到的增益效果。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42100020_AttributesDescription",
+              "raw": "饮用后为当前共鸣者回复生命上限20%的生命值和160点固定生命值。",
+              "text": "饮用后为当前共鸣者回复生命上限20%的生命值和160点固定生命值。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 20
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_20_Name",
+              "raw": "药品",
+              "text": "药品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000150,
+      "title": "流放者工匠",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000150
+      },
+      "metadata": {
+        "MonsterId": 0,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000150
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_320000150_Name",
+              "raw": "流放者工匠",
+              "text": "流放者工匠",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_320000150_Descrtption",
+              "raw": "<color=#d4bf5f>【衍射】</color>\n该敌人<color=#d4bf5f>衍射伤害</color><color=#b49f50>抗性较高</color>。\n\n在团伙中承担军师及技工职能的技术型流放者。其纤细的外形曾被误会为战斗能力欠缺，但有这种误解的人无一例外地吃了大苦头。",
+              "text": "【衍射】\n该敌人衍射伤害抗性较高。\n\n在团伙中承担军师及技工职能的技术型流放者。其纤细的外形曾被误会为战斗能力欠缺，但有这种误解的人无一例外地吃了大苦头。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000150
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000150_Name",
+              "raw": "流放者工匠",
+              "text": "流放者工匠",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000150_UndiscoveredDes",
+              "raw": "流放者中的工匠，通常出现在流放者聚居的营地中，负责武器装置的修造。",
+              "text": "流放者中的工匠，通常出现在流放者聚居的营地中，负责武器装置的修造。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000150_DiscoveredDes",
+              "raw": "该敌人<color=Light>衍射伤害</color><color=HighlightB>抗性提高</color>。\n流放者团队的女性共鸣者。身为机械师，流放者工匠负责武器与装置的修造。\n有效的发明能有效提升集群的生存概率，高效的武器能让集群在争夺中立于不败之地。",
+              "text": "该敌人衍射伤害抗性提高。\n流放者团队的女性共鸣者。身为机械师，流放者工匠负责武器与装置的修造。\n有效的发明能有效提升集群的生存概率，高效的武器能让集群在争夺中立于不败之地。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

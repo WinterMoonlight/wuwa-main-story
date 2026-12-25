@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72630004,
+      "title": "露希尔特制的招牌热狗",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72630004
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72630004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72630004_Name",
+              "raw": "露希尔特制的招牌热狗",
+              "text": "露希尔特制的招牌热狗",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72630004_AttributesDescription",
+              "raw": "根据露希尔的备注制作的热狗。不知是否出于心理作用，尝起来竟比普通热狗更美味。",
+              "text": "根据露希尔的备注制作的热狗。不知是否出于心理作用，尝起来竟比普通热狗更美味。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72630004_BgDescription",
+              "raw": "浇汁多多，烤肠脆脆，面包软软的招牌酸黄瓜热狗。这份传承了三代的独特“咒语”，如今以美食的形式呈现在你的面前。",
+              "text": "浇汁多多，烤肠脆脆，面包软软的招牌酸黄瓜热狗。这份传承了三代的独特“咒语”，如今以美食的形式呈现在你的面前。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72630004_ObtainedShowDescription",
+              "raw": "根据露希尔的备注特制的豪华淘金客热狗。",
+              "text": "根据露希尔的备注特制的豪华淘金客热狗。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

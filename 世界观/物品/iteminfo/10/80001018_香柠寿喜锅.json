@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001018,
+      "title": "香柠寿喜锅",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001018
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001018
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001018_Name",
+              "raw": "香柠寿喜锅",
+              "text": "香柠寿喜锅",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001018_AttributesDescription",
+              "raw": "声骸吸收概率提升22%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "声骸吸收概率提升22%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001018_BgDescription",
+              "raw": "清香柠檬融入浓郁汤底，酸甜解腻，鲜嫩回甘，是千咲擅长的料理。每逢冬日，窝在被炉内看着歌会，香味自锅中溢满房间，那是她记忆中最舒适的时间。",
+              "text": "清香柠檬融入浓郁汤底，酸甜解腻，鲜嫩回甘，是千咲擅长的料理。每逢冬日，窝在被炉内看着歌会，香味自锅中溢满房间，那是她记忆中最舒适的时间。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001018_ObtainedShowDescription",
+              "raw": "声骸吸收提升22%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "声骸吸收提升22%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

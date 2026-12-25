@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001803,
+      "title": "奋进·狮子奋迅，俱足万行",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001803
+      },
+      "metadata": {
+        "SkillGroupId": 1104
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001803
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001803_SkillName",
+              "raw": "奋进·狮子奋迅，俱足万行",
+              "text": "奋进·狮子奋迅，俱足万行",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001803_SkillDescribe",
+              "raw": "攻击目标，造成<color=Ice>冷凝伤害</color>，并受到<color=Highlight>狮子奋迅</color>祝福。\n<size=10> </size>\n<size=40><color=Title>狮子奋迅</color></size>\n凌阳的<color=Ice>冷凝伤害加成</color>提升{0}。",
+              "text": "攻击目标，造成冷凝伤害，并受到狮子奋迅祝福。\n \n狮子奋迅\n凌阳的冷凝伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001803_SkillResume",
+              "raw": "造成<color=Ice>冷凝伤害</color>，获得<color=Highlight>狮子奋迅</color>。\n<size=10></size>\n<size=40><color=Title>狮子奋迅</color></size>\n凌阳的<color=Ice>冷凝伤害加成</color>提升{0}。",
+              "text": "造成冷凝伤害，获得狮子奋迅。\n\n狮子奋迅\n凌阳的冷凝伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001803_SkillDescribe",
+              "raw": "攻击目标，造成<color=Ice>冷凝伤害</color>，并受到<color=Highlight>狮子奋迅</color>祝福。\n<size=10> </size>\n<size=40><color=Title>狮子奋迅</color></size>\n凌阳的<color=Ice>冷凝伤害加成</color>提升{0}。",
+              "text": "攻击目标，造成冷凝伤害，并受到狮子奋迅祝福。\n \n狮子奋迅\n凌阳的冷凝伤害加成提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 5,
+      "title": "咫尺月",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 5
+      },
+      "metadata": {
+        "GeographyTabType": 1,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 5
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyHandBook_5_Name",
+              "raw": "咫尺月",
+              "text": "咫尺月",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "GeographyHandBook5_TypeDescrtption",
+              "raw": "无光之森",
+              "text": "无光之森",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "GeographyHandBook5_Descrtption",
+              "raw": "「金色弯月挂树顶，从此巨榕无阴翳。」",
+              "text": "「金色弯月挂树顶，从此巨榕无阴翳。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

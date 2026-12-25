@@ -1,0 +1,42 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 850006,
+      "title": "协奏能量",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 850006
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 850006
+          },
+          "fields": {
+            "名称": {
+              "key": "Term850006_Title",
+              "raw": "协奏能量",
+              "text": "协奏能量",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term850006_Desc",
+              "raw": "协奏能量充满时切换共鸣者，离场角色会触发<color=Highlight>延奏技能</color>，并清空自身协奏能量，入场角色则会触发自身的<color=Highlight>变奏技能</color>。",
+              "text": "协奏能量充满时切换共鸣者，离场角色会触发延奏技能，并清空自身协奏能量，入场角色则会触发自身的变奏技能。",
+              "status": "ok"
+            }
+          },
+          "term": "协奏能量"
+        }
+      ]
+    }
+  ]
+}

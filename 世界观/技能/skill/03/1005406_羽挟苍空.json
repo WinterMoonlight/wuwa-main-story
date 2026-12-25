@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005406,
+      "title": "羽挟苍空",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005406
+      },
+      "metadata": {
+        "SkillGroupId": 1610
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005406
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006006_SkillName",
+              "raw": "羽挟苍空",
+              "text": "羽挟苍空",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006006_SkillDescribe",
+              "raw": "造成<color=Dark>湮灭伤害</color>，并回复{0}点<color=Highlight>【<te href=161002>苍翎</te>】</color>。\n<color=Highlight>变奏技能·羽挟苍空</color>造成伤害时，会为目标附加1层<color=Highlight>【<te href=850012>虚湮效应</te>】</color>。",
+              "text": "造成湮灭伤害，并回复{0}点【苍翎】。\n变奏技能·羽挟苍空造成伤害时，会为目标附加1层【虚湮效应】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006006_SkillResume",
+              "raw": "造成<color=Dark>湮灭伤害</color>，对目标附加<color=Highlight>【虚湮效应】</color>。",
+              "text": "造成湮灭伤害，对目标附加【虚湮效应】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006006_SkillDescribe",
+              "raw": "造成<color=Dark>湮灭伤害</color>，并回复{0}点<color=Highlight>【<te href=161002>苍翎</te>】</color>。\n<color=Highlight>变奏技能·羽挟苍空</color>造成伤害时，会为目标附加1层<color=Highlight>【<te href=850012>虚湮效应</te>】</color>。",
+              "text": "造成湮灭伤害，并回复{0}点【苍翎】。\n变奏技能·羽挟苍空造成伤害时，会为目标附加1层【虚湮效应】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

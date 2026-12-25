@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000104,
+      "title": "源塑计划武器补给箱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000104
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000104
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000201_Name",
+              "raw": "源塑计划武器补给箱",
+              "text": "源塑计划武器补给箱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000201_AttributesDescription",
+              "raw": "开启后可自选获得一把源塑计划系列武器：\n<color=Rare4>重破刃-41型*1</color>\n<color=Rare4>瞬斩刀-18型*1</color>\n<color=Rare4>穿击枪-26型*1</color>\n<color=Rare4>钢影拳-21丁型*1</color>\n<color=Rare4>鸣动仪-25型*1</color>",
+              "text": "开启后可自选获得一把源塑计划系列武器：\n重破刃-41型*1\n瞬斩刀-18型*1\n穿击枪-26型*1\n钢影拳-21丁型*1\n鸣动仪-25型*1",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000201_BgDescription",
+              "raw": "从虎口山脉的石琅处获得的特殊补给箱。",
+              "text": "从虎口山脉的石琅处获得的特殊补给箱。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

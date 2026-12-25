@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71270007,
+      "title": "一封战书",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71270007
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71270007
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71270007_Name",
+              "raw": "一封战书",
+              "text": "一封战书",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71270007_AttributesDescription",
+              "raw": "于阵亡角斗士身上回收的纸条。",
+              "text": "于阵亡角斗士身上回收的纸条。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71270007_BgDescription",
+              "raw": "第十场，我们就比谁先抵达受蚀地前吧，斐迪。",
+              "text": "第十场，我们就比谁先抵达受蚀地前吧，斐迪。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71270007_ObtainedShowDescription",
+              "raw": "于阵亡角斗士身上回收的纸条。",
+              "text": "于阵亡角斗士身上回收的纸条。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

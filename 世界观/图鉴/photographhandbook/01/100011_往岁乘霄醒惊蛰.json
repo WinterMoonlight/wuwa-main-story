@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100011,
+      "title": "往岁乘霄醒惊蛰",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100011
+      },
+      "metadata": {
+        "Type": 10100
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100011
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100011_Name",
+              "raw": "往岁乘霄醒惊蛰",
+              "text": "往岁乘霄醒惊蛰",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100011_Descrtption",
+              "raw": "第一章第七幕",
+              "text": "第一章第七幕",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10100
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10001_TypeDescription",
+              "raw": "第一章 但觉今州胜旧州",
+              "text": "第一章 但觉今州胜旧州",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

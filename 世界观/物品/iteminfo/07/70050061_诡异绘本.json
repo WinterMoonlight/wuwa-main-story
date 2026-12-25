@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050061,
+      "title": "诡异绘本",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050061
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050061
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050061_Name",
+              "raw": "诡异绘本",
+              "text": "诡异绘本",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050061_AttributesDescription",
+              "raw": "一本诡异的绘本，上面的字迹混乱而扭曲。",
+              "text": "一本诡异的绘本，上面的字迹混乱而扭曲。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050061_BgDescription",
+              "raw": "一本诡异的绘本，上面用歪歪扭扭的字迹写着诡异的歌谣。曾经那些幻想都化为无声的哭泣，落到纸上，化成干枯的泪滴。",
+              "text": "一本诡异的绘本，上面用歪歪扭扭的字迹写着诡异的歌谣。曾经那些幻想都化为无声的哭泣，落到纸上，化成干枯的泪滴。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050061_ObtainedShowDescription",
+              "raw": "一本诡异的绘本，上面的字迹混乱而扭曲。",
+              "text": "一本诡异的绘本，上面的字迹混乱而扭曲。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010061,
+      "title": "遗落的武器",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010061
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010061
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010061_Name",
+              "raw": "遗落的武器",
+              "text": "遗落的武器",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010061_AttributesDescription",
+              "raw": "遗落的武器。",
+              "text": "遗落的武器。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010061_BgDescription",
+              "raw": "蕴和落下的一把武器，是夜归内部比较老旧的制式。",
+              "text": "蕴和落下的一把武器，是夜归内部比较老旧的制式。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010061_ObtainedShowDescription",
+              "raw": "遗落的武器。",
+              "text": "遗落的武器。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

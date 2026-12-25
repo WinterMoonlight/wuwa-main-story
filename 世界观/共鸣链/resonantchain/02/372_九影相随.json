@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 372,
+      "title": "九影相随",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 372
+      },
+      "metadata": {
+        "GroupId": 1312,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 372
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_372_NodeName",
+              "raw": "九影相随",
+              "text": "九影相随",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_366_AttributesDescription",
+              "raw": "队伍中的角色每层<color=Highlight>【<te href=131111>同奏增益</te>】</color>的效果提升{0}，最多对{1}层<color=Highlight>【<te href=131111>同奏增益</te>】</color>生效。\n<color=Highlight>普攻·暝伞形·刻心念</color>的伤害倍率提升{2}。\n拥有<color=Highlight><te href=131204>禁锁契主</te></color>效果时，锁暝暴击伤害额外提升{3}。",
+              "text": "队伍中的角色每层【同奏增益】的效果提升{0}，最多对{1}层【同奏增益】生效。\n普攻·暝伞形·刻心念的伤害倍率提升{2}。\n拥有禁锁契主效果时，锁暝暴击伤害额外提升{3}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

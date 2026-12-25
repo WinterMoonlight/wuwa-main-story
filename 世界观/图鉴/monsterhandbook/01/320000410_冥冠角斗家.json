@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000410,
+      "title": "冥冠角斗家",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000410
+      },
+      "metadata": {
+        "MonsterId": 0,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000410
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000410
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000410_Name",
+              "raw": "冥冠角斗家",
+              "text": "冥冠角斗家",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000410_UndiscoveredDes",
+              "raw": "得行无监之斗的七丘角斗士，忠于无我的真理。",
+              "text": "得行无监之斗的七丘角斗士，忠于无我的真理。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000410_DiscoveredDes",
+              "raw": "该敌人<color=Dark>湮灭伤害</color><color=HighlightB>抗性提高</color>。\n得行无监之斗的七丘角斗士，与声骸为伴，择强而战。\n冥冠角斗家忠于无我的真理：消声于无名，匿迹于无形，躬身于黑暗中追寻真理的闪光。",
+              "text": "该敌人湮灭伤害抗性提高。\n得行无监之斗的七丘角斗士，与声骸为伴，择强而战。\n冥冠角斗家忠于无我的真理：消声于无名，匿迹于无形，躬身于黑暗中追寻真理的闪光。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

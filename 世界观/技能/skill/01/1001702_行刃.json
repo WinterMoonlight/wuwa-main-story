@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001702,
+      "title": "行刃",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001702
+      },
+      "metadata": {
+        "SkillGroupId": 1604
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001702
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001702_SkillName",
+              "raw": "行刃",
+              "text": "行刃",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001702_SkillDescribe",
+              "raw": "化音成羽造成<color=Dark>湮灭伤害</color>。",
+              "text": "化音成羽造成湮灭伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001702_SkillResume",
+              "raw": "化音成羽造成<color=Dark>湮灭伤害</color>。",
+              "text": "化音成羽造成湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001702_SkillDescribe",
+              "raw": "化音成羽造成<color=Dark>湮灭伤害</color>。",
+              "text": "化音成羽造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

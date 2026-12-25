@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040134,
+      "title": "稷廷实验室考察手记",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040134
+      },
+      "metadata": {
+        "Type": 5045
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040134
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040134
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040134_Title",
+              "raw": "稷廷实验室考察手记",
+              "text": "稷廷实验室考察手记",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040134_Text",
+              "raw": "《稷廷遗址实地考察手记·十三》\n重新实地探访考察稷廷消失的谜团，没有增加任何有用信息。\n现场遗迹、周边居民的笔录、华胥研究院的档案……整合起来的记录，依旧寥寥无几。\n有人说，稷廷为自己的傲慢付出了代价，也有人说，稷廷为人类的未来指明了一条道路。\n而彼时最先进的研究机构，在今州多地留下了难解的机巧，这究竟是意欲何为？\n（无意冒犯！私以为稷廷到处遗留装置的行为非常不环保，仅从我个人的角度予以谴责。）",
+              "text": "《稷廷遗址实地考察手记·十三》\n重新实地探访考察稷廷消失的谜团，没有增加任何有用信息。\n现场遗迹、周边居民的笔录、华胥研究院的档案……整合起来的记录，依旧寥寥无几。\n有人说，稷廷为自己的傲慢付出了代价，也有人说，稷廷为人类的未来指明了一条道路。\n而彼时最先进的研究机构，在今州多地留下了难解的机巧，这究竟是意欲何为？\n（无意冒犯！私以为稷廷到处遗留装置的行为非常不环保，仅从我个人的角度予以谴责。）",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5045
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040134_Title",
+              "raw": "稷廷实验室考察手记",
+              "text": "稷廷实验室考察手记",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

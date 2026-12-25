@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71110009,
+      "title": "渐毁理性",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71110009
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71110009
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71110009_Name",
+              "raw": "渐毁理性",
+              "text": "渐毁理性",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71110009_AttributesDescription",
+              "raw": "<color=#c19f51>【闪避】</color>全队进入「瞬闪」状态，受到伤害前将自动触发闪避，持续12秒，冷却15秒。\n被动：战斗状态下，每3秒获得1层「狂乱」，全队最终伤害提升5%，可叠加20层，受到伤害后移除所有层数。\n「狂乱」处于20层时，时间停止流逝。\n可使用次数：3",
+              "text": "【闪避】全队进入「瞬闪」状态，受到伤害前将自动触发闪避，持续12秒，冷却15秒。\n被动：战斗状态下，每3秒获得1层「狂乱」，全队最终伤害提升5%，可叠加20层，受到伤害后移除所有层数。\n「狂乱」处于20层时，时间停止流逝。\n可使用次数：3",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71110009_BgDescription",
+              "raw": "斗篷内部空无一物，但你总觉得有什么东西在其中好奇地窥伺着一切。",
+              "text": "斗篷内部空无一物，但你总觉得有什么东西在其中好奇地窥伺着一切。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 74
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_74_Name",
+              "raw": "沉淀物",
+              "text": "沉淀物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

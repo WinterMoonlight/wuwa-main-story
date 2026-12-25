@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200013,
+      "title": "同行留影",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200013
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200013
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200013_Name",
+              "raw": "同行留影",
+              "text": "同行留影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200013_AttributesDescription",
+              "raw": "洛瑟菈在记忆宫殿中拍摄的你，仅做留念。",
+              "text": "洛瑟菈在记忆宫殿中拍摄的你，仅做留念。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200013_BgDescription",
+              "raw": "某人看起来确实不太上相~",
+              "text": "某人看起来确实不太上相~",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200013_ObtainedShowDescription",
+              "raw": "洛瑟菈在记忆宫殿中拍摄的一张相片。",
+              "text": "洛瑟菈在记忆宫殿中拍摄的一张相片。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

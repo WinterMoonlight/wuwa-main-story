@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 160804,
+      "title": "指挥状态",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 160804
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 160804
+          },
+          "fields": {
+            "名称": {
+              "key": "Term160804_Title",
+              "raw": "指挥状态",
+              "text": "指挥状态",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term160804_Desc",
+              "raw": "攻击提升{1}。\n弗洛洛漂浮于空中，指挥赫卡忒进行战斗，赫卡忒将继承弗洛洛的属性。\n期间按获取顺序演奏<color=Highlight>【乐声】</color>，每枚<color=Highlight>【乐声】</color>演奏{0}秒。",
+              "text": "攻击提升{1}。\n弗洛洛漂浮于空中，指挥赫卡忒进行战斗，赫卡忒将继承弗洛洛的属性。\n期间按获取顺序演奏【乐声】，每枚【乐声】演奏{0}秒。",
+              "status": "ok"
+            }
+          },
+          "term": "指挥状态",
+          "arguments": [
+            "4",
+            "120%"
+          ],
+          "rendered": "攻击提升120%。\n弗洛洛漂浮于空中，指挥赫卡忒进行战斗，赫卡忒将继承弗洛洛的属性。\n期间按获取顺序演奏【乐声】，每枚【乐声】演奏4秒。"
+        }
+      ]
+    }
+  ]
+}

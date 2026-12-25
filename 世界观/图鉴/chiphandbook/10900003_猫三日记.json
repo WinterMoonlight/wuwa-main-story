@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 10900003,
+      "title": "猫三日记",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 10900003
+      },
+      "metadata": {
+        "Type": 5276
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 10900003
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 10900003
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_10900003_Title",
+              "raw": "猫三日记",
+              "text": "猫三日记",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_10900003_Text",
+              "raw": "虽然好不容易从破洞出来，但哥几个要回洞了！这回可不能叫破洞，得叫好洞，家洞！以后这洞就是咱哥几个的家了！",
+              "text": "虽然好不容易从破洞出来，但哥几个要回洞了！这回可不能叫破洞，得叫好洞，家洞！以后这洞就是咱哥几个的家了！",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5276
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_10900003_Title",
+              "raw": "猫三日记",
+              "text": "猫三日记",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

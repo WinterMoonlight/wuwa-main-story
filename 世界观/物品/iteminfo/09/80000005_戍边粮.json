@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000005,
+      "title": "戍边粮",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000005
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000005_Name",
+              "raw": "戍边粮",
+              "text": "戍边粮",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000005_AttributesDescription",
+              "raw": "减少队伍中指定共鸣者25%钩索冷却时间，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中指定共鸣者25%钩索冷却时间，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000005_BgDescription",
+              "raw": "今州镇戍军常备的干粮，便捷、方便、热量充足。每份都附有关于守护和思念的留言。长夜虽漫漫无边，但今州始终就在身后。",
+              "text": "今州镇戍军常备的干粮，便捷、方便、热量充足。每份都附有关于守护和思念的留言。长夜虽漫漫无边，但今州始终就在身后。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000005_ObtainedShowDescription",
+              "raw": "减少队伍中指定共鸣者25%钩索冷却时间，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中指定共鸣者25%钩索冷却时间，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

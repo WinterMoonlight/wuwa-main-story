@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70090004,
+      "title": "被遗忘的铭牌",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70090004
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70090004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70090004_Name",
+              "raw": "被遗忘的铭牌",
+              "text": "被遗忘的铭牌",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70090004_AttributesDescription",
+              "raw": "铁盒里整齐码着一摞金属铭牌，每一枚都刻着名字。",
+              "text": "铁盒里整齐码着一摞金属铭牌，每一枚都刻着名字。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70090004_BgDescription",
+              "raw": "荒弃平原士兵的身份铭牌，盒子被擦拭得很干净。",
+              "text": "荒弃平原士兵的身份铭牌，盒子被擦拭得很干净。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70090004_ObtainedShowDescription",
+              "raw": "在荒弃平原拾得的一盒铭牌。",
+              "text": "在荒弃平原拾得的一盒铭牌。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

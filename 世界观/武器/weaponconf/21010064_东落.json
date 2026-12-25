@@ -1,0 +1,209 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21010064,
+      "title": "东落",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21010064
+      },
+      "metadata": {
+        "ItemId": 21010064,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21010064
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21010064_WeaponName",
+              "raw": "东落",
+              "text": "东落",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21010064_BgDescription",
+              "raw": "因空中奇象而生的长刃。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却能发挥出星陨时那般无敌重力。",
+              "text": "因空中奇象而生的长刃。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却能发挥出星陨时那般无敌重力。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21010064_AttributesDescription",
+              "raw": "因空中奇象而生的长刃。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却能发挥出星陨时那般无敌重力。",
+              "text": "因空中奇象而生的长刃。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却能发挥出星陨时那般无敌重力。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21010064_ObtainedShowDescription",
+              "raw": "因空中奇象而生的长刃。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却能发挥出星陨时那般无敌重力。",
+              "text": "因空中奇象而生的长刃。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却能发挥出星陨时那般无敌重力。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21010064_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21010064_Desc",
+              "raw": "施放共鸣技能后{0}秒内，每{1}秒攻击提升{2}，可叠加{3}层。每{4}秒可触发{5}次。当层数达到{6}层后，{7}秒内重置全部层数。",
+              "text": "施放共鸣技能后{0}秒内，每{1}秒攻击提升{2}，可叠加{3}层。每{4}秒可触发{5}次。当层数达到{6}层后，{7}秒内重置全部层数。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 286
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010064_Name",
+              "raw": "潜能蕴蓄",
+              "text": "潜能蕴蓄",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12",
+            "2",
+            "3%",
+            "4",
+            "12",
+            "1",
+            "4",
+            "6"
+          ],
+          "rendered": "施放共鸣技能后12秒内，每2秒攻击提升3%，可叠加4层。每12秒可触发1次。当层数达到4层后，6秒内重置全部层数。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 287
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010064_Name",
+              "raw": "潜能蕴蓄",
+              "text": "潜能蕴蓄",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "12",
+            "2",
+            "3.75%",
+            "4",
+            "12",
+            "1",
+            "4",
+            "6"
+          ],
+          "rendered": "施放共鸣技能后12秒内，每2秒攻击提升3.75%，可叠加4层。每12秒可触发1次。当层数达到4层后，6秒内重置全部层数。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 288
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010064_Name",
+              "raw": "潜能蕴蓄",
+              "text": "潜能蕴蓄",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "12",
+            "2",
+            "4.5%",
+            "4",
+            "12",
+            "1",
+            "4",
+            "6"
+          ],
+          "rendered": "施放共鸣技能后12秒内，每2秒攻击提升4.5%，可叠加4层。每12秒可触发1次。当层数达到4层后，6秒内重置全部层数。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 289
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010064_Name",
+              "raw": "潜能蕴蓄",
+              "text": "潜能蕴蓄",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "12",
+            "2",
+            "5.25%",
+            "4",
+            "12",
+            "1",
+            "4",
+            "6"
+          ],
+          "rendered": "施放共鸣技能后12秒内，每2秒攻击提升5.25%，可叠加4层。每12秒可触发1次。当层数达到4层后，6秒内重置全部层数。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 290
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010064_Name",
+              "raw": "潜能蕴蓄",
+              "text": "潜能蕴蓄",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "12",
+            "2",
+            "6%",
+            "4",
+            "12",
+            "1",
+            "4",
+            "6"
+          ],
+          "rendered": "施放共鸣技能后12秒内，每2秒攻击提升6%，可叠加4层。每12秒可触发1次。当层数达到4层后，6秒内重置全部层数。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139309,
+      "title": "小型装置",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139309
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139309
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139309_Name",
+              "raw": "小型装置",
+              "text": "小型装置",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139309_AttributesDescription",
+              "raw": "今汐给予的信物之三",
+              "text": "今汐给予的信物之三",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139309_BgDescription",
+              "raw": "一个做工精巧的小型装置，盘面篆刻了古朴的文字，里层文字代表了瑝珑天之四灵，似乎暗含了方位信息。\n「东苍龙、西白虎、南朱雀、北玄武」。\n外层文字为十二地支，似乎暗含了时间信息。\n「子、丑、寅、卯、辰、巳、午、未、申、酉、戌、亥」。",
+              "text": "一个做工精巧的小型装置，盘面篆刻了古朴的文字，里层文字代表了瑝珑天之四灵，似乎暗含了方位信息。\n「东苍龙、西白虎、南朱雀、北玄武」。\n外层文字为十二地支，似乎暗含了时间信息。\n「子、丑、寅、卯、辰、巳、午、未、申、酉、戌、亥」。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139309_ObtainedShowDescription",
+              "raw": "今汐给予的信物之三",
+              "text": "今汐给予的信物之三",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

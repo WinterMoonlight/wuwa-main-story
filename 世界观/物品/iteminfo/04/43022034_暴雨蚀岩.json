@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43022034,
+      "title": "暴雨蚀岩",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43022034
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43022034
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43022034_Name",
+              "raw": "暴雨蚀岩",
+              "text": "暴雨蚀岩",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020034_AttributesDescription",
+              "raw": "用于使用音感仪的角色的武器突破与技能升级的特级材料。",
+              "text": "用于使用音感仪的角色的武器突破与技能升级的特级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43022034_BgDescription",
+              "raw": "暴雨洗涤着世界，在远海的回声中，陆地回归了海洋，人类则不复存在。文明不过是沧海一瞬，人们眼中的璀璨，将和人们曾带来的疮痍一同消弭。",
+              "text": "暴雨洗涤着世界，在远海的回声中，陆地回归了海洋，人类则不复存在。文明不过是沧海一瞬，人们眼中的璀璨，将和人们曾带来的疮痍一同消弭。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020034_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 42
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_42_Name",
+              "raw": "武器与技能素材",
+              "text": "武器与技能素材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

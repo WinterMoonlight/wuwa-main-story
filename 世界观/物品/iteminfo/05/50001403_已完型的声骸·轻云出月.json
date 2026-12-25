@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50001403,
+      "title": "已完型的声骸·轻云出月",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50001403
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50001403
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50001403_Name",
+              "raw": "已完型的声骸·轻云出月",
+              "text": "已完型的声骸·轻云出月",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50001403_AttributesDescription",
+              "raw": "开启后可获得以下5枚声骸：\n轻云出月套装·无常凶鹭·暴击\n轻云出月套装·坚岩斗士·共鸣效率\n轻云出月套装·绿熔蜥·共鸣效率\n轻云出月套装·裂变幼岩·攻击\n轻云出月套装·阿嗞嗞·攻击",
+              "text": "开启后可获得以下5枚声骸：\n轻云出月套装·无常凶鹭·暴击\n轻云出月套装·坚岩斗士·共鸣效率\n轻云出月套装·绿熔蜥·共鸣效率\n轻云出月套装·裂变幼岩·攻击\n轻云出月套装·阿嗞嗞·攻击",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50001403_ObtainedShowDescription",
+              "raw": "开启后可获得以下5枚声骸：\n轻云出月套装·无常凶鹭·暴击\n轻云出月套装·坚岩斗士·共鸣效率\n轻云出月套装·绿熔蜥·共鸣效率\n轻云出月套装·裂变幼岩·攻击\n轻云出月套装·阿嗞嗞·攻击",
+              "text": "开启后可获得以下5枚声骸：\n轻云出月套装·无常凶鹭·暴击\n轻云出月套装·坚岩斗士·共鸣效率\n轻云出月套装·绿熔蜥·共鸣效率\n轻云出月套装·裂变幼岩·攻击\n轻云出月套装·阿嗞嗞·攻击",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 41
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_41_Name",
+              "raw": "随机声骸道具",
+              "text": "随机声骸道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

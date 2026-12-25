@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010072,
+      "title": "《第二索拉》游戏礼包码",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010072
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010072
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010072_Name",
+              "raw": "《第二索拉》游戏礼包码",
+              "text": "《第二索拉》游戏礼包码",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010072_AttributesDescription",
+              "raw": "虚拟道具兑换码，可兑换《第二索拉》×珍宝糖水联名礼包。",
+              "text": "虚拟道具兑换码，可兑换《第二索拉》×珍宝糖水联名礼包。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010072_BgDescription",
+              "raw": "珍宝糖水和先行公约的《第二索拉》游戏联动开启，向第二索拉献上无尽的珍宝！\n本秘钥内含虚拟道具兑换码，可于《第二索拉》客户端内兑换珍宝糖水联动款限定礼包。",
+              "text": "珍宝糖水和先行公约的《第二索拉》游戏联动开启，向第二索拉献上无尽的珍宝！\n本秘钥内含虚拟道具兑换码，可于《第二索拉》客户端内兑换珍宝糖水联动款限定礼包。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010072_ObtainedShowDescription",
+              "raw": "虚拟道具兑换码，可兑换《第二索拉》×珍宝糖水联名礼包。",
+              "text": "虚拟道具兑换码，可兑换《第二索拉》×珍宝糖水联名礼包。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

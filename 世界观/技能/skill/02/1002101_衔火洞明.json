@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002101,
+      "title": "衔火洞明",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002101
+      },
+      "metadata": {
+        "SkillGroupId": 1205
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002101
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002101_SkillName",
+              "raw": "衔火洞明",
+              "text": "衔火洞明",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002101_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n施放<color=Highlight>地面普攻第4段</color>后进入<color=Highlight><te href=850003>心眼</te></color>状态，持续12秒。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力，在空中进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n施放<color=Highlight>空中攻击第4段</color>后进入<color=Highlight><te href=850003>心眼</te></color>状态，持续12秒。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n在地面长按<color=Highlight>普攻</color>，消耗耐力上挑攻击目标，造成<color=Fire>热熔伤害</color>。一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>空中攻击第3段</color>。\n<size=10> </size>\n<size=40><color=Title>空中重击</color></size>\n在空中长按<color=Highlight>普攻</color>或施放普攻<color=Highlight>心眼·冲</color>后一定时间内短按<color=Highlight>普攻</color>，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第3段</color>。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成热熔伤害。\n施放地面普攻第4段后进入心眼状态，持续12秒。\n \n空中攻击\n消耗耐力，在空中进行最多4段的连续攻击，造成热熔伤害。\n施放空中攻击第4段后进入心眼状态，持续12秒。\n \n重击\n在地面长按普攻，消耗耐力上挑攻击目标，造成热熔伤害。一定时间内短按普攻将会施放空中攻击第3段。\n \n空中重击\n在空中长按普攻或施放普攻心眼·冲后一定时间内短按普攻，消耗耐力进行空中下落攻击，造成热熔伤害。一定时间内短按普攻将会施放普攻第3段。\n \n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成热熔伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002101_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Fire>热熔伤害</color>。\n施放<color=Highlight>地面普攻第4段</color>后进入<color=Highlight>心眼</color>状态。\n\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力，造成<color=Fire>热熔伤害</color>。\n施放<color=Highlight>空中攻击第4段</color>后进入<color=Highlight>心眼</color>状态。\n\n<size=40><color=Title>重击</color></size>\n消耗耐力上挑攻击目标，造成<color=Fire>热熔伤害</color>。一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>空中攻击第3段</color>。\n\n<size=40><color=Title>空中重击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第3段</color>。\n\n<size=40><color=Title>闪避反击</color></size>\n造成<color=Fire>热熔伤害</color>。",
+              "text": "普攻\n造成热熔伤害。\n施放地面普攻第4段后进入心眼状态。\n\n空中攻击\n消耗耐力，造成热熔伤害。\n施放空中攻击第4段后进入心眼状态。\n\n重击\n消耗耐力上挑攻击目标，造成热熔伤害。一定时间内短按普攻将会施放空中攻击第3段。\n\n空中重击\n消耗耐力进行空中下落攻击，造成热熔伤害。一定时间内短按普攻将会施放普攻第3段。\n\n闪避反击\n造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002101_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n施放<color=Highlight>地面普攻第4段</color>后进入<color=Highlight><te href=850003>心眼</te></color>状态，持续12秒。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力，在空中进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n施放<color=Highlight>空中攻击第4段</color>后进入<color=Highlight><te href=850003>心眼</te></color>状态，持续12秒。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n在地面长按<color=Highlight>普攻</color>，消耗耐力上挑攻击目标，造成<color=Fire>热熔伤害</color>。一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>空中攻击第3段</color>。\n<size=10> </size>\n<size=40><color=Title>空中重击</color></size>\n在空中长按<color=Highlight>普攻</color>或施放普攻<color=Highlight>心眼·冲</color>后一定时间内短按<color=Highlight>普攻</color>，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第3段</color>。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成热熔伤害。\n施放地面普攻第4段后进入心眼状态，持续12秒。\n \n空中攻击\n消耗耐力，在空中进行最多4段的连续攻击，造成热熔伤害。\n施放空中攻击第4段后进入心眼状态，持续12秒。\n \n重击\n在地面长按普攻，消耗耐力上挑攻击目标，造成热熔伤害。一定时间内短按普攻将会施放空中攻击第3段。\n \n空中重击\n在空中长按普攻或施放普攻心眼·冲后一定时间内短按普攻，消耗耐力进行空中下落攻击，造成热熔伤害。一定时间内短按普攻将会施放普攻第3段。\n \n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

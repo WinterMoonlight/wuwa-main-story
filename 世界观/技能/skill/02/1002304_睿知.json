@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002304,
+      "title": "睿知",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002304
+      },
+      "metadata": {
+        "SkillGroupId": 1305
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002304
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002304_SkillName",
+              "raw": "睿知",
+              "text": "睿知",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002304_SkillDescribe",
+              "raw": "施放共鸣技能时，导电伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "text": "施放共鸣技能时，导电伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002304_SkillResume",
+              "raw": "施放共鸣技能时，导电伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "text": "施放共鸣技能时，导电伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002304_SkillDescribe",
+              "raw": "施放共鸣技能时，导电伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "text": "施放共鸣技能时，导电伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

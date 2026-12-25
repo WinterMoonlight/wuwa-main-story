@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80200002,
+      "title": "1周年纪念币",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80200002
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80200002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80200002_Name",
+              "raw": "1周年纪念币",
+              "text": "1周年纪念币",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80200002_AttributesDescription",
+              "raw": "纪念用电子货币，能够在布大王的兑换所换取物资和奖励。",
+              "text": "纪念用电子货币，能够在布大王的兑换所换取物资和奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80200002_BgDescription",
+              "raw": "《第二索拉》为纪念内测一周年所发行的活动货币，原本背面应该印有先行公约的标志，但不知为何被替换成了布大王的头像。布大王似乎对它们很感兴趣。",
+              "text": "《第二索拉》为纪念内测一周年所发行的活动货币，原本背面应该印有先行公约的标志，但不知为何被替换成了布大王的头像。布大王似乎对它们很感兴趣。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80200002_ObtainedShowDescription",
+              "raw": "纪念用电子货币，能够在布大王的兑换所换取物资和奖励。",
+              "text": "纪念用电子货币，能够在布大王的兑换所换取物资和奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

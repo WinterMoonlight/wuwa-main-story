@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004005,
+      "title": "食罪",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004005
+      },
+      "metadata": {
+        "SkillGroupId": 1208
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004005
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004005_SkillName",
+              "raw": "食罪",
+              "text": "食罪",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004005_SkillDescribe",
+              "raw": "嘉贝莉娜施放<color=Highlight>普攻第4段</color>，<color=Highlight>普攻·炽天猎杀第5段</color>，<color=Highlight>重击·燧发杀戮第3段</color>，<color=Highlight>重击·炼羽裁决第3段</color>时，回复{0}点耐力。",
+              "text": "嘉贝莉娜施放普攻第4段，普攻·炽天猎杀第5段，重击·燧发杀戮第3段，重击·炼羽裁决第3段时，回复{0}点耐力。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004005_SkillResume",
+              "raw": "嘉贝莉娜施放<color=Highlight>普攻</color>、<color=Highlight>强化普攻</color>、<color=Highlight>重击</color>、<color=Highlight>强化重击</color>最后一段时，回复耐力。",
+              "text": "嘉贝莉娜施放普攻、强化普攻、重击、强化重击最后一段时，回复耐力。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004005_SkillDescribe",
+              "raw": "嘉贝莉娜施放<color=Highlight>普攻第4段</color>，<color=Highlight>普攻·炽天猎杀第5段</color>，<color=Highlight>重击·燧发杀戮第3段</color>，<color=Highlight>重击·炼羽裁决第3段</color>时，回复{0}点耐力。",
+              "text": "嘉贝莉娜施放普攻第4段，普攻·炽天猎杀第5段，重击·燧发杀戮第3段，重击·炼羽裁决第3段时，回复{0}点耐力。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

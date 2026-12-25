@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500099,
+      "title": "那映照虚幻的燃灯",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500099
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500099
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500099_Name",
+              "raw": "那映照虚幻的燃灯",
+              "text": "那映照虚幻的燃灯",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500099_AttributesDescription",
+              "raw": "角色获得护盾时，自身热熔伤害加成提升3%，自身造成重击伤害最终提升2.5%，持续3秒，可叠加15层。重复获取时刷新持续时间。\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次。",
+              "text": "角色获得护盾时，自身热熔伤害加成提升3%，自身造成重击伤害最终提升2.5%，持续3秒，可叠加15层。重复获取时刷新持续时间。\n\n该信物在冥歌海墟中最多使用2次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500099_BgDescription",
+              "raw": "台下宾客满座，艺人点燃油灯，影人在幕布上投出栩栩如生的轮廓。而当他清清嗓子，张口欲唱时，却从他口中涌出了他从未听闻的唱段。",
+              "text": "台下宾客满座，艺人点燃油灯，影人在幕布上投出栩栩如生的轮廓。而当他清清嗓子，张口欲唱时，却从他口中涌出了他从未听闻的唱段。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500099_ObtainedShowDescription",
+              "raw": "角色获得护盾时，自身热熔伤害加成提升3%，自身造成重击伤害最终提升2.5%，持续3秒，可叠加15层。重复获取时刷新持续时间。",
+              "text": "角色获得护盾时，自身热熔伤害加成提升3%，自身造成重击伤害最终提升2.5%，持续3秒，可叠加15层。重复获取时刷新持续时间。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601250,
+      "title": "“来生”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601250
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601250
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601250_Name",
+              "raw": "“来生”",
+              "text": "“来生”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601250_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601250_BgDescription",
+              "raw": "纯白色的彼岸花。\n尚未被染成浓烈而妖冶的红色，抑或曾经的色彩已然褪去。只是安静开放，毫不起眼的花朵。也许，如同其名称而言，这些花是在暗示区别于“彼岸”的另一种可能？\n“此世未能完成的遗憾，将静待来生。”",
+              "text": "纯白色的彼岸花。\n尚未被染成浓烈而妖冶的红色，抑或曾经的色彩已然褪去。只是安静开放，毫不起眼的花朵。也许，如同其名称而言，这些花是在暗示区别于“彼岸”的另一种可能？\n“此世未能完成的遗憾，将静待来生。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601250_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

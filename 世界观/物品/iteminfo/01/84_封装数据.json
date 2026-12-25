@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 84,
+      "title": "封装数据",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 84
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 84
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71_Name",
+              "raw": "封装数据",
+              "text": "封装数据",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71_AttributesDescription",
+              "raw": "被妥善封装的重要数据，可用于在周期挑战「终焉矩阵」中兑换奖励。",
+              "text": "被妥善封装的重要数据，可用于在周期挑战「终焉矩阵」中兑换奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71_BgDescription",
+              "raw": "这些数据是过去无数文明留下的无价之宝。如今，它们却在对矩阵的袭击中被病毒撕碎、重组，弥散至数据空间之中……所幸，深空联合的技术足以修复它们。",
+              "text": "这些数据是过去无数文明留下的无价之宝。如今，它们却在对矩阵的袭击中被病毒撕碎、重组，弥散至数据空间之中……所幸，深空联合的技术足以修复它们。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71_ObtainedShowDescription",
+              "raw": "被妥善封装的重要数据，可用于在周期挑战「终焉矩阵」中兑换奖励。",
+              "text": "被妥善封装的重要数据，可用于在周期挑战「终焉矩阵」中兑换奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

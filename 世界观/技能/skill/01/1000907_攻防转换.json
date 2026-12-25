@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000907,
+      "title": "攻防转换",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000907
+      },
+      "metadata": {
+        "SkillGroupId": 1601
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000907
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000907_SkillName",
+              "raw": "攻防转换",
+              "text": "攻防转换",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000907_SkillDescribe",
+              "raw": "<size=40><color=Title>御反之隙</color></size>\n拥有【刚柔化势】时，施放重击<color=Highlight>后发制人</color>或变奏技能<color=Highlight>携攻守阵</color>后一定时间内，短按<color=Highlight>普攻</color>，可施放<color=Highlight>御反之隙</color>。\n进行最多3段的连续攻击，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害。\n<color=Highlight>御反之隙</color>命中目标时消耗{0}点【刚柔化势】，同时获得护盾。\n在施放变奏技能<color=Highlight>携攻守阵</color>后使用<color=Highlight>普攻</color>，可直接施放<color=Highlight>御反之隙</color>。\n<size=10> </size>\n<size=40><color=Title>刚柔化势获取规则</color></size>\n【刚柔化势】上限{1}点。\n<color=Highlight>第4段普攻</color>会消耗桃祈所有的【磐岩护壁】，并获得同等数量的【刚柔化势】。\n<color=Highlight>磐岩护壁</color>持续期间，队伍中登场角色受到攻击时，消耗{2}个【磐岩护壁】，回复【刚柔化势】。\n<color=Highlight>磐岩护壁</color>结束后，会消耗剩余的【磐岩护壁】，并获得等同数量的【刚柔化势】。",
+              "text": "御反之隙\n拥有【刚柔化势】时，施放重击后发制人或变奏技能携攻守阵后一定时间内，短按普攻，可施放御反之隙。\n进行最多3段的连续攻击，造成湮灭伤害，此次伤害为普攻伤害。\n御反之隙命中目标时消耗{0}点【刚柔化势】，同时获得护盾。\n在施放变奏技能携攻守阵后使用普攻，可直接施放御反之隙。\n \n刚柔化势获取规则\n【刚柔化势】上限{1}点。\n第4段普攻会消耗桃祈所有的【磐岩护壁】，并获得同等数量的【刚柔化势】。\n磐岩护壁持续期间，队伍中登场角色受到攻击时，消耗{2}个【磐岩护壁】，回复【刚柔化势】。\n磐岩护壁结束后，会消耗剩余的【磐岩护壁】，并获得等同数量的【刚柔化势】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000907_SkillResume",
+              "raw": "<size=40><color=Title>御反之隙</color></size>\n施放重击<color=Highlight>后发制人</color>或变奏技能<color=Highlight>携攻守阵</color>后一定时间内，短按<color=Highlight>普攻</color>，可施放<color=Highlight>御反之隙</color>。\n进行最多3段的连续攻击，造成<color=Dark>湮灭伤害</color>。\n<color=Highlight>御反之隙</color>命中目标时消耗{0}点【刚柔化势】，同时获得护盾。\n在施放变奏技能<color=Highlight>携攻守阵</color>后使用<color=Highlight>普攻</color>，可直接施放<color=Highlight>御反之隙</color>。\n<size=10></size>\n<size=40><color=Title>刚柔化势获取规则</color></size>\n【刚柔化势】上限{1}点。\n【刚柔化势】获取途径：【磐岩护壁】结束或被消耗时获得。\n<color=Highlight>第4段普攻</color>可消耗所有【磐岩护壁】。",
+              "text": "御反之隙\n施放重击后发制人或变奏技能携攻守阵后一定时间内，短按普攻，可施放御反之隙。\n进行最多3段的连续攻击，造成湮灭伤害。\n御反之隙命中目标时消耗{0}点【刚柔化势】，同时获得护盾。\n在施放变奏技能携攻守阵后使用普攻，可直接施放御反之隙。\n\n刚柔化势获取规则\n【刚柔化势】上限{1}点。\n【刚柔化势】获取途径：【磐岩护壁】结束或被消耗时获得。\n第4段普攻可消耗所有【磐岩护壁】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000907_SkillDescribe",
+              "raw": "<size=40><color=Title>御反之隙</color></size>\n拥有【刚柔化势】时，施放重击<color=Highlight>后发制人</color>或变奏技能<color=Highlight>携攻守阵</color>后一定时间内，短按<color=Highlight>普攻</color>，可施放<color=Highlight>御反之隙</color>。\n进行最多3段的连续攻击，造成<color=Dark>湮灭伤害</color>，此次伤害为普攻伤害。\n<color=Highlight>御反之隙</color>命中目标时消耗{0}点【刚柔化势】，同时获得护盾。\n在施放变奏技能<color=Highlight>携攻守阵</color>后使用<color=Highlight>普攻</color>，可直接施放<color=Highlight>御反之隙</color>。\n<size=10> </size>\n<size=40><color=Title>刚柔化势获取规则</color></size>\n【刚柔化势】上限{1}点。\n<color=Highlight>第4段普攻</color>会消耗桃祈所有的【磐岩护壁】，并获得同等数量的【刚柔化势】。\n<color=Highlight>磐岩护壁</color>持续期间，队伍中登场角色受到攻击时，消耗{2}个【磐岩护壁】，回复【刚柔化势】。\n<color=Highlight>磐岩护壁</color>结束后，会消耗剩余的【磐岩护壁】，并获得等同数量的【刚柔化势】。",
+              "text": "御反之隙\n拥有【刚柔化势】时，施放重击后发制人或变奏技能携攻守阵后一定时间内，短按普攻，可施放御反之隙。\n进行最多3段的连续攻击，造成湮灭伤害，此次伤害为普攻伤害。\n御反之隙命中目标时消耗{0}点【刚柔化势】，同时获得护盾。\n在施放变奏技能携攻守阵后使用普攻，可直接施放御反之隙。\n \n刚柔化势获取规则\n【刚柔化势】上限{1}点。\n第4段普攻会消耗桃祈所有的【磐岩护壁】，并获得同等数量的【刚柔化势】。\n磐岩护壁持续期间，队伍中登场角色受到攻击时，消耗{2}个【磐岩护壁】，回复【刚柔化势】。\n磐岩护壁结束后，会消耗剩余的【磐岩护壁】，并获得等同数量的【刚柔化势】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

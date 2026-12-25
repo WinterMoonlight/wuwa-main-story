@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42300120,
+      "title": "雀翎果",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42300120
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42300120
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42300120_Name",
+              "raw": "雀翎果",
+              "text": "雀翎果",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42300120_AttributesDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42300120_BgDescription",
+              "raw": "形似雀翎的浆果，虹镇人又称之为玲珑心。\n传说食之可益智，但因味道奇苦，不在食材之列。",
+              "text": "形似雀翎的浆果，虹镇人又称之为玲珑心。\n传说食之可益智，但因味道奇苦，不在食材之列。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42300120_ObtainedShowDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

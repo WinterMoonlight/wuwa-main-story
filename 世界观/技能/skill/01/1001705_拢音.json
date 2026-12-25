@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001705,
+      "title": "拢音",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001705
+      },
+      "metadata": {
+        "SkillGroupId": 1604
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001705
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001705_SkillName",
+              "raw": "拢音",
+              "text": "拢音",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001705_SkillDescribe",
+              "raw": "处于<color=Highlight><te href=850034>暗涌</te></color>状态时，<color=Highlight>普攻</color>命中目标时额外回复{0}点共鸣能量，该效果每秒可触发1次。",
+              "text": "处于暗涌状态时，普攻命中目标时额外回复{0}点共鸣能量，该效果每秒可触发1次。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001705_SkillResume",
+              "raw": "处于<color=Highlight>暗涌</color>状态时，<color=Highlight>普攻</color>命中目标时额外回复{0}点共鸣能量，该效果每秒可触发1次。",
+              "text": "处于暗涌状态时，普攻命中目标时额外回复{0}点共鸣能量，该效果每秒可触发1次。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001705_SkillDescribe",
+              "raw": "处于<color=Highlight><te href=850034>暗涌</te></color>状态时，<color=Highlight>普攻</color>命中目标时额外回复{0}点共鸣能量，该效果每秒可触发1次。",
+              "text": "处于暗涌状态时，普攻命中目标时额外回复{0}点共鸣能量，该效果每秒可触发1次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

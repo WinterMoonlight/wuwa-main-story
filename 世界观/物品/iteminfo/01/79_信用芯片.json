@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 79,
+      "title": "信用芯片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 79
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 79
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_79_Name",
+              "raw": "信用芯片",
+              "text": "信用芯片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_79_AttributesDescription",
+              "raw": "由边缘行者们带来的，流通于夜之城的数字货币。可收集此物向二人兑换奖励。",
+              "text": "由边缘行者们带来的，流通于夜之城的数字货币。可收集此物向二人兑换奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_79_BgDescription",
+              "raw": "“记住，能追溯去向的钱才是干净钱。”",
+              "text": "“记住，能追溯去向的钱才是干净钱。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_79_ObtainedShowDescription",
+              "raw": "由边缘行者们带来的，流通于夜之城的数字货币。可收集此物向二人兑换奖励。",
+              "text": "由边缘行者们带来的，流通于夜之城的数字货币。可收集此物向二人兑换奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

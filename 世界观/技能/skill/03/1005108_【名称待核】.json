@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005108,
+      "title": "【名称待核】",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005108
+      },
+      "metadata": {
+        "SkillGroupId": 1412
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005108
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005108_SkillName",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "技能描述": {
+              "key": "Skill_1005108_SkillDescribe",
+              "raw": "当前角色烹饪时有概率产出特色料理",
+              "text": "当前角色烹饪时有概率产出特色料理",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005108_SkillResume",
+              "raw": "当前角色烹饪时有概率产出特色料理",
+              "text": "当前角色烹饪时有概率产出特色料理",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005108_SkillDescribe",
+              "raw": "当前角色烹饪时有概率产出特色料理",
+              "text": "当前角色烹饪时有概率产出特色料理",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

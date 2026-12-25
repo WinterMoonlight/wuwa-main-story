@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003104,
+      "title": "「药」",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003104
+      },
+      "metadata": {
+        "SkillGroupId": 1607
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003104
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003104_SkillName",
+              "raw": "「药」",
+              "text": "「药」",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003104_SkillDescribe",
+              "raw": "治疗效果加成提升{0}。",
+              "text": "治疗效果加成提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003104_SkillDescribe",
+              "raw": "治疗效果加成提升{0}。",
+              "text": "治疗效果加成提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003104_SkillDescribe",
+              "raw": "治疗效果加成提升{0}。",
+              "text": "治疗效果加成提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000270,
+      "title": "寒霜陆龟",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000270
+      },
+      "metadata": {
+        "MonsterId": 390070105,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000270
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_310000270_Name",
+              "raw": "寒霜陆龟",
+              "text": "寒霜陆龟",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_310000270_Descrtption",
+              "raw": "<color=#1891e7>【冷凝】</color>\n该敌人<color=#1891e7>冷凝伤害</color><color=#b49f50>抗性较高</color>。\n\n学名“寒颚龟”，陆生爬行类异变生物。性情暴躁，会主动冲撞挑衅体型大于它的生物，尚无法确定此举是否和异变有关。在瑝珑，龟常被看作沉稳老练的象征，寒霜陆龟除外。",
+              "text": "【冷凝】\n该敌人冷凝伤害抗性较高。\n\n学名“寒颚龟”，陆生爬行类异变生物。性情暴躁，会主动冲撞挑衅体型大于它的生物，尚无法确定此举是否和异变有关。在瑝珑，龟常被看作沉稳老练的象征，寒霜陆龟除外。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000270
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000270_Name",
+              "raw": "寒霜陆龟",
+              "text": "寒霜陆龟",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000270_UndiscoveredDes",
+              "raw": "常见于浅水区域的啸叫种残象，据记录有主动冲撞攻击的行迹表现，推测其性情较为暴躁，危险度隶属于轻波级。",
+              "text": "常见于浅水区域的啸叫种残象，据记录有主动冲撞攻击的行迹表现，推测其性情较为暴躁，危险度隶属于轻波级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000270_DiscoveredDes",
+              "raw": "该敌人<color=Ice>冷凝伤害</color><color=HighlightB>抗性提高</color>。\n河岸常见的拟态陆龟，壳上凝结着少许冰晶，喜欢在寒冷的环境中酣眠。\n温暖的环境虽然能唤醒寒霜陆龟，但其冲动而暴躁的本性也会展露无遗。",
+              "text": "该敌人冷凝伤害抗性提高。\n河岸常见的拟态陆龟，壳上凝结着少许冰晶，喜欢在寒冷的环境中酣眠。\n温暖的环境虽然能唤醒寒霜陆龟，但其冲动而暴躁的本性也会展露无遗。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

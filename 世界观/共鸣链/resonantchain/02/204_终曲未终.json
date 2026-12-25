@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 204,
+      "title": "终曲未终",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 204
+      },
+      "metadata": {
+        "GroupId": 1407,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 204
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_204_NodeName",
+              "raw": "终曲未终",
+              "text": "终曲未终",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_204_AttributesDescription",
+              "raw": "夏空或<color=Highlight><te href=850059>合奏音影</te></color>在进入<color=Highlight><te href=850060>音律独奏</te></color>状态时可以对周围目标造成{0}的<color=Wind>气动伤害</color>，该伤害视为共鸣解放伤害。",
+              "text": "夏空或合奏音影在进入音律独奏状态时可以对周围目标造成{0}的气动伤害，该伤害视为共鸣解放伤害。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1025,
+      "title": "冰封的航路",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1025
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1025
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1025_Name",
+              "raw": "冰封的航路",
+              "text": "冰封的航路",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1025_Descrtption",
+              "raw": "「永恒的秩序由永恒的引擎所决定。」",
+              "text": "「永恒的秩序由永恒的引擎所决定。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

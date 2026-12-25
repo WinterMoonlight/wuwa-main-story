@@ -1,0 +1,184 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21030023,
+      "title": "源能佩枪·测叁",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21030023
+      },
+      "metadata": {
+        "ItemId": 21030023,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21030023
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21030023_WeaponName",
+              "raw": "源能佩枪·测叁",
+              "text": "源能佩枪·测叁",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21030023_BgDescription",
+              "raw": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型佩枪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "text": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型佩枪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21030023_AttributesDescription",
+              "raw": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型佩枪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "text": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型佩枪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21030023_ObtainedShowDescription",
+              "raw": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型佩枪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "text": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型佩枪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21030023_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21030023_Desc",
+              "raw": "施放闪避反击时，回复自身{0}生命值，每{1}秒可触发{2}次。",
+              "text": "施放闪避反击时，回复自身{0}生命值，每{1}秒可触发{2}次。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 127
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030023_Name",
+              "raw": "迅生",
+              "text": "迅生",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "1.6%",
+            "6",
+            "1"
+          ],
+          "rendered": "施放闪避反击时，回复自身1.6%生命值，每6秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 128
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030023_Name",
+              "raw": "迅生",
+              "text": "迅生",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "2%",
+            "6",
+            "1"
+          ],
+          "rendered": "施放闪避反击时，回复自身2%生命值，每6秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 129
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030023_Name",
+              "raw": "迅生",
+              "text": "迅生",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "2.4%",
+            "6",
+            "1"
+          ],
+          "rendered": "施放闪避反击时，回复自身2.4%生命值，每6秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 130
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030023_Name",
+              "raw": "迅生",
+              "text": "迅生",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "2.8%",
+            "6",
+            "1"
+          ],
+          "rendered": "施放闪避反击时，回复自身2.8%生命值，每6秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 131
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030023_Name",
+              "raw": "迅生",
+              "text": "迅生",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "3.2%",
+            "6",
+            "1"
+          ],
+          "rendered": "施放闪避反击时，回复自身3.2%生命值，每6秒可触发1次。"
+        }
+      ]
+    }
+  ]
+}

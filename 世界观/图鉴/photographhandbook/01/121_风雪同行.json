@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 121,
+      "title": "风雪同行",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 121
+      },
+      "metadata": {
+        "Type": 133
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 121
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_121_Name",
+              "raw": "风雪同行",
+              "text": "风雪同行",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_121_Descrtption",
+              "raw": "品尝甘甜，是为了不麻木。",
+              "text": "品尝甘甜，是为了不麻木。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 133
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_133_TypeDescription",
+              "raw": "罗伊冰原 第三章 日光落处",
+              "text": "罗伊冰原 第三章 日光落处",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

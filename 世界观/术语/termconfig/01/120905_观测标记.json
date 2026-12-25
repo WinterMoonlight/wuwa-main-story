@@ -1,0 +1,58 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 120905,
+      "title": "观测标记",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 120905
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 120905
+          },
+          "fields": {
+            "名称": {
+              "key": "Term120905_Title",
+              "raw": "观测标记",
+              "text": "观测标记",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term120905_Desc",
+              "raw": "队伍中的角色对拥有<color=Highlight>观测标记</color>的目标造成<color=Highlight>【谐度破坏】</color>伤害后，莫宁为目标附加<color=Highlight>干涉标记</color>，持续{5}秒。",
+              "text": "队伍中的角色对拥有观测标记的目标造成【谐度破坏】伤害后，莫宁为目标附加干涉标记，持续{5}秒。",
+              "status": "ok"
+            }
+          },
+          "term": "观测标记",
+          "arguments": [
+            "100",
+            "25",
+            "3",
+            "50%",
+            "30",
+            "8",
+            "3",
+            "100%",
+            "1%",
+            "0.25%",
+            "40%",
+            "30",
+            "3"
+          ],
+          "rendered": "队伍中的角色对拥有观测标记的目标造成【谐度破坏】伤害后，莫宁为目标附加干涉标记，持续8秒。"
+        }
+      ]
+    }
+  ]
+}

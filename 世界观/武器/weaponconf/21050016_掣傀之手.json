@@ -1,0 +1,194 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21050016,
+      "title": "掣傀之手",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21050016
+      },
+      "metadata": {
+        "ItemId": 21050016,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21050016
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21050016_WeaponName",
+              "raw": "掣傀之手",
+              "text": "掣傀之手",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21050016_BgDescription",
+              "raw": "金掌张开，绳索引动，凌空天象凝集其中，所向之敌会被无形的气势所压迫而无法动作，千束疾电造成的伤痕将永远无法愈合。",
+              "text": "金掌张开，绳索引动，凌空天象凝集其中，所向之敌会被无形的气势所压迫而无法动作，千束疾电造成的伤痕将永远无法愈合。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21050016_AttributesDescription",
+              "raw": "金掌张开，绳索引动，凌空天象凝集其中，所向之敌会被无形的气势所压迫而无法动作，千束疾电造成的伤痕将永远无法愈合。",
+              "text": "金掌张开，绳索引动，凌空天象凝集其中，所向之敌会被无形的气势所压迫而无法动作，千束疾电造成的伤痕将永远无法愈合。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21050016_ObtainedShowDescription",
+              "raw": "金掌张开，绳索引动，凌空天象凝集其中，所向之敌会被无形的气势所压迫而无法动作，千束疾电造成的伤痕将永远无法愈合。",
+              "text": "金掌张开，绳索引动，凌空天象凝集其中，所向之敌会被无形的气势所压迫而无法动作，千束疾电造成的伤痕将永远无法愈合。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21050016_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21050016_Desc",
+              "raw": "全属性伤害加成提升{0}。造成共鸣技能伤害时，自身攻击提升{1}，可叠加{2}层，效果持续{3}秒。自身不在场时，该效果攻击额外提升{4}。",
+              "text": "全属性伤害加成提升{0}。造成共鸣技能伤害时，自身攻击提升{1}，可叠加{2}层，效果持续{3}秒。自身不在场时，该效果攻击额外提升{4}。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 365
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050016_Name",
+              "raw": "密电增幅",
+              "text": "密电增幅",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "12%",
+            "2",
+            "5",
+            "12%"
+          ],
+          "rendered": "全属性伤害加成提升12%。造成共鸣技能伤害时，自身攻击提升12%，可叠加2层，效果持续5秒。自身不在场时，该效果攻击额外提升12%。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 366
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050016_Name",
+              "raw": "密电增幅",
+              "text": "密电增幅",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "15%",
+            "2",
+            "5",
+            "15%"
+          ],
+          "rendered": "全属性伤害加成提升15%。造成共鸣技能伤害时，自身攻击提升15%，可叠加2层，效果持续5秒。自身不在场时，该效果攻击额外提升15%。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 367
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050016_Name",
+              "raw": "密电增幅",
+              "text": "密电增幅",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "18%",
+            "2",
+            "5",
+            "18%"
+          ],
+          "rendered": "全属性伤害加成提升18%。造成共鸣技能伤害时，自身攻击提升18%，可叠加2层，效果持续5秒。自身不在场时，该效果攻击额外提升18%。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 368
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050016_Name",
+              "raw": "密电增幅",
+              "text": "密电增幅",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "21%",
+            "2",
+            "5",
+            "21%"
+          ],
+          "rendered": "全属性伤害加成提升21%。造成共鸣技能伤害时，自身攻击提升21%，可叠加2层，效果持续5秒。自身不在场时，该效果攻击额外提升21%。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 369
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050016_Name",
+              "raw": "密电增幅",
+              "text": "密电增幅",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "24%",
+            "2",
+            "5",
+            "24%"
+          ],
+          "rendered": "全属性伤害加成提升24%。造成共鸣技能伤害时，自身攻击提升24%，可叠加2层，效果持续5秒。自身不在场时，该效果攻击额外提升24%。"
+        }
+      ]
+    }
+  ]
+}

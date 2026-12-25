@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390070068,
+      "title": "呼咻咻",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390070068
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390070068
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390070068_Name",
+              "raw": "呼咻咻",
+              "text": "呼咻咻",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390070068_TypeDescrtption",
+              "raw": "残象-咕噜种",
+              "text": "残象-咕噜种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390070068_Intensity",
+              "raw": "轻波级",
+              "text": "轻波级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390070068_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390070068_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390070068_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【气动伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【气动伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390070068_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390070068_Descrtption2",
+              "raw": "召唤呼咻咻进行引爆，造成气动伤害，并制造低压区域，造成气动伤害。",
+              "text": "召唤呼咻咻进行引爆，造成气动伤害，并制造低压区域，造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000082
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000100_Name",
+              "raw": "呼咻咻",
+              "text": "呼咻咻",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200005
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 361
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200005_DescriptionEx",
+              "raw": "使用声骸技能，召唤呼咻咻引爆风压，造成{0}气动伤害并形成低气压区域。低压区域不断将敌人向中心聚拢，持续{1}秒，期间造成6次{2}的气动伤害伤害。\n技能冷却：{3}秒",
+              "text": "使用声骸技能，召唤呼咻咻引爆风压，造成{0}气动伤害并形成低气压区域。低压区域不断将敌人向中心聚拢，持续{1}秒，期间造成6次{2}的气动伤害伤害。\n技能冷却：{3}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200005_SimplyDescription",
+              "raw": "召唤呼咻咻进行引爆，造成气动伤害，并制造低压区域聚拢敌人。",
+              "text": "召唤呼咻咻进行引爆，造成气动伤害，并制造低压区域聚拢敌人。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

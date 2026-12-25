@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1013,
+      "title": "夜幕即兴",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1013
+      },
+      "metadata": {
+        "Type": 1012
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1013
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1013_Name",
+              "raw": "夜幕即兴",
+              "text": "夜幕即兴",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1013_Descrtption",
+              "raw": "“下次登台时我就有新自称了，一定会给观众带来新的惊喜！”",
+              "text": "“下次登台时我就有新自称了，一定会给观众带来新的惊喜！”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1012
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1012_TypeDescription",
+              "raw": "伴星任务 启航日，船长！",
+              "text": "伴星任务 启航日，船长！",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

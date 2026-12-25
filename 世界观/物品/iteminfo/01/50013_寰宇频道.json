@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50013,
+      "title": "寰宇频道",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50013
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50013
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50013_Name",
+              "raw": "寰宇频道",
+              "text": "寰宇频道",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50013_AttributesDescription",
+              "raw": "可用于解锁先约电台的寰宇频道。\n通过完成电台任务，可以获得丰厚奖励。",
+              "text": "可用于解锁先约电台的寰宇频道。\n通过完成电台任务，可以获得丰厚奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50013_BgDescription",
+              "raw": "解锁寰宇频道。",
+              "text": "解锁寰宇频道。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50013_ObtainedShowDescription",
+              "raw": "欢迎收听寰宇频道！接下来是晨间资讯速递……",
+              "text": "欢迎收听寰宇频道！接下来是晨间资讯速递……",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 32
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_32_Name",
+              "raw": "先约电台",
+              "text": "先约电台",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

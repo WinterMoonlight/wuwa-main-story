@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 12,
+      "title": "深境记录",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 12
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 12
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_12_Name",
+              "raw": "深境记录",
+              "text": "深境记录",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_12_AttributesDescription",
+              "raw": "从逆境深塔中带回的珍贵实验记录，可在深塔兑换所中兑换各种奖励。",
+              "text": "从逆境深塔中带回的珍贵实验记录，可在深塔兑换所中兑换各种奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

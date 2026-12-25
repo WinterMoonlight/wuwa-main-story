@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601720,
+      "title": "蒺藜海胆",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601720
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601720
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601720_Name",
+              "raw": "蒺藜海胆",
+              "text": "蒺藜海胆",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601720_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601720_BgDescription",
+              "raw": "蒺藜海胆大多栖息在岩石上，但布法罗山脉各处也能看到它们的身影。它们的外壳上密生小刺，能轻易钩住途经生物的皮毛，如苍耳一般迁徙，散布到各个角落。\n到了暴雨季，蒺藜海胆饱食浮游生物，正值最佳赏味期：腹内膏黄饱满，滋味鲜美，千金难换。\n“安布罗司说饮酒不能吃海鲜？没有蒺藜海胆相伴的酒是不完整的！”",
+              "text": "蒺藜海胆大多栖息在岩石上，但布法罗山脉各处也能看到它们的身影。它们的外壳上密生小刺，能轻易钩住途经生物的皮毛，如苍耳一般迁徙，散布到各个角落。\n到了暴雨季，蒺藜海胆饱食浮游生物，正值最佳赏味期：腹内膏黄饱满，滋味鲜美，千金难换。\n“安布罗司说饮酒不能吃海鲜？没有蒺藜海胆相伴的酒是不完整的！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601720_ObtainedShowDescription",
+              "raw": "状若蒺藜的海胆，通体荧蓝，壳内的膏黄鲜甜可口，是佐酒菜单上的明星。",
+              "text": "状若蒺藜的海胆，通体荧蓝，壳内的膏黄鲜甜可口，是佐酒菜单上的明星。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

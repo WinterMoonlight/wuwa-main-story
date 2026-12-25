@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139305,
+      "title": "黑色果实",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139305
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139305
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139305_Name",
+              "raw": "黑色果实",
+              "text": "黑色果实",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139305_AttributesDescription",
+              "raw": "今汐给予的信物之一",
+              "text": "今汐给予的信物之一",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139305_BgDescription",
+              "raw": "沉甸甸的暗色果实，一手堪堪掌握，散发着不易察觉的清香，看起来并没有什么异常之处。",
+              "text": "沉甸甸的暗色果实，一手堪堪掌握，散发着不易察觉的清香，看起来并没有什么异常之处。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139305_ObtainedShowDescription",
+              "raw": "今汐给予的信物之一",
+              "text": "今汐给予的信物之一",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71300501,
+      "title": "未送出的自白信",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71300501
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71300501
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71300501_Name",
+              "raw": "未送出的自白信",
+              "text": "未送出的自白信",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71300501_AttributesDescription",
+              "raw": "久梧写给索尼娅的自白信，包括几张草稿。",
+              "text": "久梧写给索尼娅的自白信，包括几张草稿。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71300501_BgDescription",
+              "raw": "写给索尼娅的自白信，经过多次涂抹、删改方才写成，或因缺少决心，成稿并未送出。",
+              "text": "写给索尼娅的自白信，经过多次涂抹、删改方才写成，或因缺少决心，成稿并未送出。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71300501_ObtainedShowDescription",
+              "raw": "久梧写给索尼娅的自白信，包括几张草稿。",
+              "text": "久梧写给索尼娅的自白信，包括几张草稿。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

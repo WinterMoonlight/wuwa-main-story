@@ -1,0 +1,199 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21050015,
+      "title": "漪澜浮录",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21050015
+      },
+      "metadata": {
+        "ItemId": 21050015,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21050015
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21050015_WeaponName",
+              "raw": "漪澜浮录",
+              "text": "漪澜浮录",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21050015_BgDescription",
+              "raw": "触碰它——在冰寒的矩阵之间，仿佛能触碰到围绕在天地之间的那片湖，它将指引你找到一切答案。怀抱此音感仪，消灭所有阻挡在你与真理之间的敌人。",
+              "text": "触碰它——在冰寒的矩阵之间，仿佛能触碰到围绕在天地之间的那片湖，它将指引你找到一切答案。怀抱此音感仪，消灭所有阻挡在你与真理之间的敌人。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21050015_AttributesDescription",
+              "raw": "触碰它——在冰寒的矩阵之间，仿佛能触碰到围绕在天地之间的那片湖，它将指引你找到一切答案。怀抱此音感仪，消灭所有阻挡在你与真理之间的敌人。",
+              "text": "触碰它——在冰寒的矩阵之间，仿佛能触碰到围绕在天地之间的那片湖，它将指引你找到一切答案。怀抱此音感仪，消灭所有阻挡在你与真理之间的敌人。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21050015_ObtainedShowDescription",
+              "raw": "触碰它——在冰寒的矩阵之间，仿佛能触碰到围绕在天地之间的那片湖，它将指引你找到一切答案。怀抱此音感仪，消灭所有阻挡在你与真理之间的敌人。",
+              "text": "触碰它——在冰寒的矩阵之间，仿佛能触碰到围绕在天地之间的那片湖，它将指引你找到一切答案。怀抱此音感仪，消灭所有阻挡在你与真理之间的敌人。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21050015_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21050015_Desc",
+              "raw": "共鸣效率提升{0}。造成普攻伤害时，普攻伤害加成提升{1}，可叠加{2}层，持续{3}秒，每{4}秒可触发{5}次。",
+              "text": "共鸣效率提升{0}。造成普攻伤害时，普攻伤害加成提升{1}，可叠加{2}层，持续{3}秒，每{4}秒可触发{5}次。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 51
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_51_Name",
+              "raw": "浮波万顷",
+              "text": "浮波万顷",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12.8%",
+            "3.2%",
+            "5",
+            "8",
+            "0.5",
+            "1"
+          ],
+          "rendered": "共鸣效率提升12.8%。造成普攻伤害时，普攻伤害加成提升3.2%，可叠加5层，持续8秒，每0.5秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 52
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_52_Name",
+              "raw": "浮波万顷",
+              "text": "浮波万顷",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "16%",
+            "4%",
+            "5",
+            "8",
+            "0.5",
+            "1"
+          ],
+          "rendered": "共鸣效率提升16%。造成普攻伤害时，普攻伤害加成提升4%，可叠加5层，持续8秒，每0.5秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 53
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_53_Name",
+              "raw": "浮波万顷",
+              "text": "浮波万顷",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "19.2%",
+            "4.8%",
+            "5",
+            "8",
+            "0.5",
+            "1"
+          ],
+          "rendered": "共鸣效率提升19.2%。造成普攻伤害时，普攻伤害加成提升4.8%，可叠加5层，持续8秒，每0.5秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 54
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_54_Name",
+              "raw": "浮波万顷",
+              "text": "浮波万顷",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "22.4%",
+            "5.6%",
+            "5",
+            "8",
+            "0.5",
+            "1"
+          ],
+          "rendered": "共鸣效率提升22.4%。造成普攻伤害时，普攻伤害加成提升5.6%，可叠加5层，持续8秒，每0.5秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 55
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_55_Name",
+              "raw": "浮波万顷",
+              "text": "浮波万顷",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "25.6%",
+            "6.4%",
+            "5",
+            "8",
+            "0.5",
+            "1"
+          ],
+          "rendered": "共鸣效率提升25.6%。造成普攻伤害时，普攻伤害加成提升6.4%，可叠加5层，持续8秒，每0.5秒可触发1次。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 32,
+      "title": "微物细语",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 32
+      },
+      "metadata": {
+        "GroupId": 1,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 32
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_32_NodeName",
+              "raw": "微物细语",
+              "text": "微物细语",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_32_AttributesDescription",
+              "raw": "漂泊者的衍射伤害加成提升{0}。",
+              "text": "漂泊者的衍射伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

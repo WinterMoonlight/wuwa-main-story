@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 69,
+      "title": "雾化转场",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 69
+      },
+      "metadata": {
+        "GroupId": 1403,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 69
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_69_NodeName",
+              "raw": "雾化转场",
+              "text": "雾化转场",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_69_AttributesDescription",
+              "raw": "秋水的<color=Highlight>普攻</color>或<color=Highlight>空中攻击</color>穿过【<te href=850048>雾气</te>】时，会额外生成2颗子弹，共造成<color=Highlight>普攻</color>或<color=Highlight>空中攻击</color>的{0}伤害。",
+              "text": "秋水的普攻或空中攻击穿过【雾气】时，会额外生成2颗子弹，共造成普攻或空中攻击的{0}伤害。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003003,
+      "title": "启明之誓愿",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003003
+      },
+      "metadata": {
+        "SkillGroupId": 1506
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003003
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003003_SkillName",
+              "raw": "启明之誓愿",
+              "text": "启明之誓愿",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003003_SkillDescribe",
+              "raw": "菲比将手中的光辉凝聚为启明之镜，用力敲碎，造成<color=Light>衍射伤害</color>。\n·<color=Highlight>赦罪</color>状态：伤害倍率提升{0}。\n·<color=Highlight>告解</color>状态：为命中的目标附加{1}层<color=Highlight>【<te href=850008>光噪效应</te>】</color>。",
+              "text": "菲比将手中的光辉凝聚为启明之镜，用力敲碎，造成衍射伤害。\n·赦罪状态：伤害倍率提升{0}。\n·告解状态：为命中的目标附加{1}层【光噪效应】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003003_SkillResume",
+              "raw": "造成<color=Light>衍射伤害</color>。\n·<color=Highlight>赦罪</color>状态：伤害倍率更高。\n·<color=Highlight>告解</color>状态：附加<color=Highlight>【光噪效应】</color>。",
+              "text": "造成衍射伤害。\n·赦罪状态：伤害倍率更高。\n·告解状态：附加【光噪效应】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003003_SkillDescribe",
+              "raw": "菲比将手中的光辉凝聚为启明之镜，用力敲碎，造成<color=Light>衍射伤害</color>。\n·<color=Highlight>赦罪</color>状态：伤害倍率提升{0}。\n·<color=Highlight>告解</color>状态：为命中的目标附加{1}层<color=Highlight>【<te href=850008>光噪效应</te>】</color>。",
+              "text": "菲比将手中的光辉凝聚为启明之镜，用力敲碎，造成衍射伤害。\n·赦罪状态：伤害倍率提升{0}。\n·告解状态：为命中的目标附加{1}层【光噪效应】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

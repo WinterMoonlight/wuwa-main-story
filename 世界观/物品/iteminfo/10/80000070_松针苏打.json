@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000070,
+      "title": "松针苏打",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000070
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000070
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000070_Name",
+              "raw": "松针苏打",
+              "text": "松针苏打",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000070_AttributesDescription",
+              "raw": "恢复80点耐力。",
+              "text": "恢复80点耐力。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000070_BgDescription",
+              "raw": "透明的容器中，气泡滋滋冒出，松针在玻璃瓶里浮沉。本为物尽其用而发明的营养补充饮料，却成了意想不到的美味。喝一口，松针的芳香萦绕在唇齿间，带着些许刺激的清甜如同凉风，把你的困倦统统吹走。",
+              "text": "透明的容器中，气泡滋滋冒出，松针在玻璃瓶里浮沉。本为物尽其用而发明的营养补充饮料，却成了意想不到的美味。喝一口，松针的芳香萦绕在唇齿间，带着些许刺激的清甜如同凉风，把你的困倦统统吹走。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000070_ObtainedShowDescription",
+              "raw": "恢复80点耐力。",
+              "text": "恢复80点耐力。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

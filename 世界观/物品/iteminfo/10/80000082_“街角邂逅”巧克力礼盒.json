@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000082,
+      "title": "“街角邂逅”巧克力礼盒",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000082
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000082
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000082_Name",
+              "raw": "“街角邂逅”巧克力礼盒",
+              "text": "“街角邂逅”巧克力礼盒",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000082_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者30%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000082_BgDescription",
+              "raw": "甜蜜的盒装巧克力承载着友人们的灿烂笑容，以这顷刻的快乐，与你一同分享，独属于城市街角的温柔回忆。",
+              "text": "甜蜜的盒装巧克力承载着友人们的灿烂笑容，以这顷刻的快乐，与你一同分享，独属于城市街角的温柔回忆。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000082_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者30%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

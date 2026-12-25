@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 378,
+      "title": "愿我的美梦永不落幕",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 378
+      },
+      "metadata": {
+        "GroupId": 1512,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 378
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_378_NodeName",
+              "raw": "愿我的美梦永不落幕",
+              "text": "愿我的美梦永不落幕",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_378_AttributesDescription",
+              "raw": "<color=Highlight>重击·梦之童话的落幕</color>、<color=Highlight>重击·梦之魇影的终结</color>造成的<color=Light>衍射伤害</color>提升{0}，<color=Highlight>变奏技能·永绽</color>造成的<color=Light>衍射伤害</color>提升{1}。",
+              "text": "重击·梦之童话的落幕、重击·梦之魇影的终结造成的衍射伤害提升{0}，变奏技能·永绽造成的衍射伤害提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

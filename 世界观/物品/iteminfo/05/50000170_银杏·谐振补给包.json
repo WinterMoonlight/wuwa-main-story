@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000170,
+      "title": "银杏·谐振补给包",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000170
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000170
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000170_Name",
+              "raw": "银杏·谐振补给包",
+              "text": "银杏·谐振补给包",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000170_AttributesDescription",
+              "raw": "开启后可获得一件恒金烙印系列武器的专属谐振材料。",
+              "text": "开启后可获得一件恒金烙印系列武器的专属谐振材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

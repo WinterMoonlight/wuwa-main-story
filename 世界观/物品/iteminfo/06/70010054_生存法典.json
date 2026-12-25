@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010054,
+      "title": "生存法典",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010054
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010054
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010054_Name",
+              "raw": "生存法典",
+              "text": "生存法典",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010054_AttributesDescription",
+              "raw": "供流放者翻阅获取野外求生技巧及经验。",
+              "text": "供流放者翻阅获取野外求生技巧及经验。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010054_BgDescription",
+              "raw": "流放者首领编纂的生存法典，里面包含了流放者的各类求生技巧及经验，不同营地使用的版本会有细微差异。",
+              "text": "流放者首领编纂的生存法典，里面包含了流放者的各类求生技巧及经验，不同营地使用的版本会有细微差异。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010054_ObtainedShowDescription",
+              "raw": "供流放者翻阅获取野外求生技巧及经验",
+              "text": "供流放者翻阅获取野外求生技巧及经验",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

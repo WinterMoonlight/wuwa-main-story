@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130038,
+      "title": "焰光灼夜",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130038
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130038
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_32",
+              "raw": "焰光灼夜",
+              "text": "焰光灼夜",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_32",
+              "raw": "一成不变有时候也不是坏事，至少它代表着安稳，工作中，赞妮最喜欢的便是这一词。\n打卡、吃饭、睡觉，偶尔再参与一下拯救世界的桥段，生活嘛，各有各的活法。",
+              "text": "一成不变有时候也不是坏事，至少它代表着安稳，工作中，赞妮最喜欢的便是这一词。\n打卡、吃饭、睡觉，偶尔再参与一下拯救世界的桥段，生活嘛，各有各的活法。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_32",
+              "raw": "激活赞妮的全部共鸣链",
+              "text": "激活赞妮的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_32",
+              "raw": "激活赞妮的全部共鸣链",
+              "text": "激活赞妮的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

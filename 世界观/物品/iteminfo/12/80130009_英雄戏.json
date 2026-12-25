@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130009,
+      "title": "英雄戏",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130009
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130009
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_3",
+              "raw": "英雄戏",
+              "text": "英雄戏",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_3",
+              "raw": "“话说炽焰游侠仍选择去挑战那个根本无法战胜的对手……”\n幕布后的少女挥舞着英雄人偶，不知是灯火还是什么缘故，那人偶在她手中熠熠发光。",
+              "text": "“话说炽焰游侠仍选择去挑战那个根本无法战胜的对手……”\n幕布后的少女挥舞着英雄人偶，不知是灯火还是什么缘故，那人偶在她手中熠熠发光。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_3",
+              "raw": "激活炽霞的全部共鸣链",
+              "text": "激活炽霞的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_3",
+              "raw": "激活炽霞的全部共鸣链",
+              "text": "激活炽霞的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

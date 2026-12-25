@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050064,
+      "title": "“焰光之爪”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050064
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050064
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050064_Name",
+              "raw": "“焰光之爪”",
+              "text": "“焰光之爪”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050064_AttributesDescription",
+              "raw": "赞妮曾经使用的指虎，「焰光的夜行者」传说的一部分。",
+              "text": "赞妮曾经使用的指虎，「焰光的夜行者」传说的一部分。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050064_BgDescription",
+              "raw": "这枚指虎曾陪伴她独自穿过无尽长夜，让她成为照亮阴影的唯一的光。而现在，黎明即将到来。「焰光的夜行者」终会成为传说，随后被人渐渐淡忘。但至少你会记住和她一同经历的一切。",
+              "text": "这枚指虎曾陪伴她独自穿过无尽长夜，让她成为照亮阴影的唯一的光。而现在，黎明即将到来。「焰光的夜行者」终会成为传说，随后被人渐渐淡忘。但至少你会记住和她一同经历的一切。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050064_ObtainedShowDescription",
+              "raw": "赞妮曾经使用的指虎。",
+              "text": "赞妮曾经使用的指虎。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

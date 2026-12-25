@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80700006,
+      "title": "精炼超缩基岩",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80700006
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80700006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80700006_Name",
+              "raw": "精炼超缩基岩",
+              "text": "精炼超缩基岩",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80700006_AttributesDescription",
+              "raw": "将数块超缩基岩进一步压缩后得到的产物，这一过程耗费了大量能源。",
+              "text": "将数块超缩基岩进一步压缩后得到的产物，这一过程耗费了大量能源。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80700006_BgDescription",
+              "raw": "旧款造路悬仪所需的定制材料。",
+              "text": "旧款造路悬仪所需的定制材料。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80700006_ObtainedShowDescription",
+              "raw": "击败敌人获取的材料，用于深空测界台的建造和道路建造。",
+              "text": "击败敌人获取的材料，用于深空测界台的建造和道路建造。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

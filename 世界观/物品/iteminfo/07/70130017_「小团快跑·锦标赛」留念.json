@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70130017,
+      "title": "「小团快跑·锦标赛」留念",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70130017
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70130017
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70130017_Name",
+              "raw": "「小团快跑·锦标赛」留念",
+              "text": "「小团快跑·锦标赛」留念",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70130017_AttributesDescription",
+              "raw": "先行公约赠送的赛事纪念照片，可放大查阅。",
+              "text": "先行公约赠送的赛事纪念照片，可放大查阅。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70130017_BgDescription",
+              "raw": "大家的激情将赛事推向白热化，正如那句名言，比赛第一……我是说，友谊第一！",
+              "text": "大家的激情将赛事推向白热化，正如那句名言，比赛第一……我是说，友谊第一！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70130017_ObtainedShowDescription",
+              "raw": "先行公约赠送的赛事纪念照片，可放大查阅。",
+              "text": "先行公约赠送的赛事纪念照片，可放大查阅。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 70130017
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_70130017_Title",
+              "raw": "「小团快跑·锦标赛」留念",
+              "text": "「小团快跑·锦标赛」留念",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_70130017_Text",
+              "raw": "“达妮娅选手目前正处于领先位置，西格莉卡选手不甘落后，而在她们面前……等等，是布大王！”\n“‘好啦，选手们！’布大王如此说道，‘让本王来看看你们的真本事吧！’”",
+              "text": "“达妮娅选手目前正处于领先位置，西格莉卡选手不甘落后，而在她们面前……等等，是布大王！”\n“‘好啦，选手们！’布大王如此说道，‘让本王来看看你们的真本事吧！’”",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

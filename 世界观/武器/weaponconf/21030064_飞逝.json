@@ -1,0 +1,184 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21030064,
+      "title": "飞逝",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21030064
+      },
+      "metadata": {
+        "ItemId": 21030064,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21030064
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21030064_WeaponName",
+              "raw": "飞逝",
+              "text": "飞逝",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21030064_BgDescription",
+              "raw": "因空中奇象而生的佩枪。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却稳定性极强，出枪弹雨有雷霆威力。",
+              "text": "因空中奇象而生的佩枪。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却稳定性极强，出枪弹雨有雷霆威力。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21030064_AttributesDescription",
+              "raw": "因空中奇象而生的佩枪。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却稳定性极强，出枪弹雨有雷霆威力。",
+              "text": "因空中奇象而生的佩枪。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却稳定性极强，出枪弹雨有雷霆威力。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21030064_ObtainedShowDescription",
+              "raw": "因空中奇象而生的佩枪。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却稳定性极强，出枪弹雨有雷霆威力。",
+              "text": "因空中奇象而生的佩枪。锻造者将目睹异星的感受融于武器之中，使它看起来镂空轻盈、却稳定性极强，出枪弹雨有雷霆威力。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21030064_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21030064_Desc",
+              "raw": "角色冲刺或闪避时，攻击提升{0}，持续{1}秒，可叠加{2}层。",
+              "text": "角色冲刺或闪避时，攻击提升{0}，持续{1}秒，可叠加{2}层。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 296
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030064_Name",
+              "raw": "一息万变",
+              "text": "一息万变",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "4%",
+            "8",
+            "3"
+          ],
+          "rendered": "角色冲刺或闪避时，攻击提升4%，持续8秒，可叠加3层。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 297
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030064_Name",
+              "raw": "一息万变",
+              "text": "一息万变",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "5%",
+            "8",
+            "3"
+          ],
+          "rendered": "角色冲刺或闪避时，攻击提升5%，持续8秒，可叠加3层。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 298
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030064_Name",
+              "raw": "一息万变",
+              "text": "一息万变",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "6%",
+            "8",
+            "3"
+          ],
+          "rendered": "角色冲刺或闪避时，攻击提升6%，持续8秒，可叠加3层。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 299
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030064_Name",
+              "raw": "一息万变",
+              "text": "一息万变",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "7%",
+            "8",
+            "3"
+          ],
+          "rendered": "角色冲刺或闪避时，攻击提升7%，持续8秒，可叠加3层。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 300
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21030064_Name",
+              "raw": "一息万变",
+              "text": "一息万变",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "8%",
+            "8",
+            "3"
+          ],
+          "rendered": "角色冲刺或闪避时，攻击提升8%，持续8秒，可叠加3层。"
+        }
+      ]
+    }
+  ]
+}

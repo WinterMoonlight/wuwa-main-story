@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 297,
+      "title": "黑夜与风中奔驰着赤杨",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 297
+      },
+      "metadata": {
+        "GroupId": 1211,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 297
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_297_NodeName",
+              "raw": "黑夜与风中奔驰着赤杨",
+              "text": "黑夜与风中奔驰着赤杨",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_297_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>帷幕终景·幻灭之形</color>伤害倍率提升{0}。\n<size=10></size>\n<color=Highlight>【<te href=121101>黯核</te>】</color>上限提升至{1}枚，处于<color=Highlight><te href=121106>熵变强化</te></color>时，<color=Highlight>【<te href=121101>黯核</te>】</color>的获取间隔缩短至{2}秒。\n<color=Highlight><te href=121104>熵变强化·布景之形</te></color>效果获得强化：每秒获得<color=Highlight>【<te href=121102>虚质粒子</te>】</color>提升至{3}点。\n<color=Highlight><te href=121103>熵变强化·幻灭之形</te></color>效果获得强化：施放共鸣解放<color=Highlight>帷幕终景·幻灭之形</color>时，额外回复{4}点协奏能量。\n<size=10></size>\n固有技能<color=Highlight>伪物弥留</color>效果强化：\n进入战斗时，<color=Highlight>【<te href=121101>黯核</te>】</color>与<color=Highlight>【<te href=121102>虚质粒子</te>】</color>回复至上限。该效果每{5}秒可触发1次。\n<size=10></size>\n<color=Highlight>【<te href=121101>黯核</te>】</color>数量达到上限时，施放<color=Highlight>普攻·布景之形第4段</color>、共鸣技能<color=Highlight>拟态泡泡·布景之形</color>消耗所有<color=Highlight>【<te href=121101>黯核</te>】</color>，使本次技能伤害倍率增加{6}，本次伤害为<color=Highlight>共鸣解放伤害</color>。",
+              "text": "共鸣解放帷幕终景·幻灭之形伤害倍率提升{0}。\n\n【黯核】上限提升至{1}枚，处于熵变强化时，【黯核】的获取间隔缩短至{2}秒。\n熵变强化·布景之形效果获得强化：每秒获得【虚质粒子】提升至{3}点。\n熵变强化·幻灭之形效果获得强化：施放共鸣解放帷幕终景·幻灭之形时，额外回复{4}点协奏能量。\n\n固有技能伪物弥留效果强化：\n进入战斗时，【黯核】与【虚质粒子】回复至上限。该效果每{5}秒可触发1次。\n\n【黯核】数量达到上限时，施放普攻·布景之形第4段、共鸣技能拟态泡泡·布景之形消耗所有【黯核】，使本次技能伤害倍率增加{6}，本次伤害为共鸣解放伤害。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000906,
+      "title": "携攻守阵",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000906
+      },
+      "metadata": {
+        "SkillGroupId": 1601
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000906
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000906_SkillName",
+              "raw": "携攻守阵",
+              "text": "携攻守阵",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000906_SkillDescribe",
+              "raw": "攻击目标，造成<color=Dark>湮灭伤害</color>。",
+              "text": "攻击目标，造成湮灭伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000906_SkillResume",
+              "raw": "造成<color=Dark>湮灭伤害</color>。",
+              "text": "造成湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000906_SkillDescribe",
+              "raw": "攻击目标，造成<color=Dark>湮灭伤害</color>。",
+              "text": "攻击目标，造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

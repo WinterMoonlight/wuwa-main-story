@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 851113,
+      "title": "「爆发·咖啡冲击」",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 851113
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 851113
+          },
+          "fields": {
+            "名称": {
+              "key": "Term851113_Title",
+              "raw": "「爆发·咖啡冲击」",
+              "text": "「爆发·咖啡冲击」",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term851113_Desc",
+              "raw": "「爆发·咖啡冲击」：造成当前护盾值<color=Highlight>{0}</color>的伤害。",
+              "text": "「爆发·咖啡冲击」：造成当前护盾值{0}的伤害。",
+              "status": "ok"
+            }
+          },
+          "term": "「爆发·咖啡冲击」",
+          "arguments": [
+            "150%"
+          ],
+          "rendered": "「爆发·咖啡冲击」：造成当前护盾值150%的伤害。"
+        }
+      ]
+    }
+  ]
+}

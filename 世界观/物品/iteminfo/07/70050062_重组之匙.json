@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050062,
+      "title": "重组之匙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050062
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050062
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050062_Name",
+              "raw": "重组之匙",
+              "text": "重组之匙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050062_AttributesDescription",
+              "raw": "通过回音试炼后获得的钥匙。利用它，或许能得知答案。",
+              "text": "通过回音试炼后获得的钥匙。利用它，或许能得知答案。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050062_BgDescription",
+              "raw": "通过回音试炼后获得的钥匙。利用它，或许能得知答案。",
+              "text": "通过回音试炼后获得的钥匙。利用它，或许能得知答案。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050062_ObtainedShowDescription",
+              "raw": "通过回音试炼后获得的钥匙。利用它，或许能得知答案。",
+              "text": "通过回音试炼后获得的钥匙。利用它，或许能得知答案。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

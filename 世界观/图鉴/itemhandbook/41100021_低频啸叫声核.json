@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 41100021,
+      "title": "低频啸叫声核",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 41100021
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 41100021
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_41100021_Title",
+              "raw": "共鸣者养成材料",
+              "text": "共鸣者养成材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41100021
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41100021_Name",
+              "raw": "低频啸叫声核",
+              "text": "低频啸叫声核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41100021_AttributesDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41100021_BgDescription",
+              "raw": "弱小啸叫种残象的声核结构，是黑石花凋零殆尽后残存的部分。无论拟态自然生物多么活灵活现，最终也只剩下这么一团扭曲的频率能量而已。",
+              "text": "弱小啸叫种残象的声核结构，是黑石花凋零殆尽后残存的部分。无论拟态自然生物多么活灵活现，最终也只剩下这么一团扭曲的频率能量而已。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41100021_ObtainedShowDescription",
+              "raw": "用于武器突破、共鸣者突破与技能升级。",
+              "text": "用于武器突破、共鸣者突破与技能升级。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

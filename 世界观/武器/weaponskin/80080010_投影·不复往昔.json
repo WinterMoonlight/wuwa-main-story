@@ -1,0 +1,56 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器投影",
+      "id": 80080010,
+      "title": "投影·不复往昔",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponskin",
+        "id": 80080010
+      },
+      "metadata": {
+        "IsShow": 1,
+        "WeaponSkinType": 5
+      },
+      "sections": [
+        {
+          "label": "武器投影",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponskin",
+            "id": 80080010
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponSkinConf_80080010_Name",
+              "raw": "投影·不复往昔",
+              "text": "投影·不复往昔",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponSkinConf_80080010_TypeDescription",
+              "raw": "武器投影",
+              "text": "武器投影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "WeaponSkinConf_80080010_AttributesDescription",
+              "raw": "可以更改武器外观的投影道具。",
+              "text": "可以更改武器外观的投影道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponSkinConf_80080010_BgDescription",
+              "raw": "能够改变音感仪外形的概念投影。\n似乎基于旧联邦某一座灯塔作为外形参考的概念投影，但原本应当明亮的灯光不复存在，取而代之的，是沉浮在暴雨中的鱼群幻象。\n就像终焉矩阵中的很多例子一样，熟悉的东西将被数据异化为不曾存在之物。",
+              "text": "能够改变音感仪外形的概念投影。\n似乎基于旧联邦某一座灯塔作为外形参考的概念投影，但原本应当明亮的灯光不复存在，取而代之的，是沉浮在暴雨中的鱼群幻象。\n就像终焉矩阵中的很多例子一样，熟悉的东西将被数据异化为不曾存在之物。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

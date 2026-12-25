@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 851109,
+      "title": "「增幅·点心制备」",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 851109
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 851109
+          },
+          "fields": {
+            "名称": {
+              "key": "Term851109_Title",
+              "raw": "「增幅·点心制备」",
+              "text": "「增幅·点心制备」",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term851109_Desc",
+              "raw": "达到<color=Highlight>{0}</color>层时，清除所有「增幅·点心制备」，对敌人发射<color=Highlight>{1}</color>枚「连击·甜品打击」。",
+              "text": "达到{0}层时，清除所有「增幅·点心制备」，对敌人发射{1}枚「连击·甜品打击」。",
+              "status": "ok"
+            }
+          },
+          "term": "「增幅·点心制备」",
+          "arguments": [
+            "6",
+            "3"
+          ],
+          "rendered": "达到6层时，清除所有「增幅·点心制备」，对敌人发射3枚「连击·甜品打击」。"
+        }
+      ]
+    }
+  ]
+}

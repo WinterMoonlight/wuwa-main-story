@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200014,
+      "title": "《无题 18 -布兰切西》",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200014
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200014_Name",
+              "raw": "《无题 18 -布兰切西》",
+              "text": "《无题 18 -布兰切西》",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200014_AttributesDescription",
+              "raw": "来自另一个世界的画作。至于真伪几何，你无从得知。",
+              "text": "来自另一个世界的画作。至于真伪几何，你无从得知。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200014_BgDescription",
+              "raw": "至少在这里你不能拿它反复换钱。",
+              "text": "至少在这里你不能拿它反复换钱。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200014_ObtainedShowDescription",
+              "raw": "一幅“知名”的大作。",
+              "text": "一幅“知名”的大作。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390077004,
+      "title": "紫羽鹭",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390077004
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390077004
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390077004_Name",
+              "raw": "紫羽鹭",
+              "text": "紫羽鹭",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390077004_TypeDescrtption",
+              "raw": "异变动物",
+              "text": "异变动物",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390077004_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390077004_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390077004_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390077004_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【导电伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【共鸣效率】\n【导电伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390077004_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390077004_Descrtption2",
+              "raw": "变身紫羽鹭发动之字冲锋，造成导电伤害。",
+              "text": "变身紫羽鹭发动之字冲锋，造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000122
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000020_Name",
+              "raw": "紫羽鹭",
+              "text": "紫羽鹭",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200017
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 22
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200017_DescriptionEx",
+              "raw": "使用声骸技能，幻形为紫羽鹭，在原地格挡，持续一段时间后进行反击，造成{0}导电伤害，在格挡过程中受到攻击则能提前反击，额外回复{1}点协奏能量。\n技能冷却：{2}秒",
+              "text": "使用声骸技能，幻形为紫羽鹭，在原地格挡，持续一段时间后进行反击，造成{0}导电伤害，在格挡过程中受到攻击则能提前反击，额外回复{1}点协奏能量。\n技能冷却：{2}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200017_SimplyDescription",
+              "raw": "幻形为紫羽鹭，格挡敌人攻击，反击造成导电伤害并可回复协奏能量。",
+              "text": "幻形为紫羽鹭，格挡敌人攻击，反击造成导电伤害并可回复协奏能量。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

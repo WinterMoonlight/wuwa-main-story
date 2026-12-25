@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 10800,
+      "title": "结晶溶剂",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 10800
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 10800
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_10800_Name",
+              "raw": "结晶溶剂",
+              "text": "结晶溶剂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_10800_AttributesDescription",
+              "raw": "使用后可增加60结晶波片。",
+              "text": "使用后可增加60结晶波片。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_10800_BgDescription",
+              "raw": "共鸣者随身必备的溶剂，可帮助自身稳定状态，提高结晶波片的数值水平。",
+              "text": "共鸣者随身必备的溶剂，可帮助自身稳定状态，提高结晶波片的数值水平。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_10800_ObtainedShowDescription",
+              "raw": "使用后可增加60结晶波片。",
+              "text": "使用后可增加60结晶波片。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

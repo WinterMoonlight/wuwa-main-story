@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005001,
+      "title": "抓拍",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005001
+      },
+      "metadata": {
+        "SkillGroupId": 1109
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005001
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005001_SkillName",
+              "raw": "抓拍",
+              "text": "抓拍",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005001_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多3段的连续攻击，造成<color=Ice>冷凝伤害</color>。\n施放<color=Highlight>普攻第3段</color>时，长按<color=Highlight>普攻</color>，展开<color=Highlight>聚焦环</color>，指针将在<color=Highlight>聚焦环</color>上移动。\n·若指针不在<color=Highlight>完美焦距</color>时抬起<color=Highlight>普攻</color>，洛瑟菈将施放<color=Highlight>普攻第3段·乏善可陈</color>，造成<color=Ice>冷凝伤害</color>并回复<color=Highlight>【<te href=110901>印象</te>】</color>。\n·若指针在<color=Highlight>完美焦距</color>时抬起<color=Highlight>普攻</color>，洛瑟菈则将施放<color=Highlight>普攻第3段·可圈可点</color>，造成更高的<color=Ice>冷凝伤害</color>并回复更多的<color=Highlight>【<te href=110901>印象</te>】</color>。\n若施放<color=Highlight>普攻第2段</color>后一定时间内短按<color=Highlight>普攻</color>，则不会展开<color=Highlight>聚焦环</color>，并直接施放<color=Highlight>普攻第3段·乏善可陈</color>。\n展开<color=Highlight>聚焦环</color>期间，<color=Highlight>完美焦距</color>区域将逐渐扩大。<color=Highlight>完美焦距</color>区域填满<color=Highlight>聚焦环</color>后则自动收起，洛瑟菈将直接施放<color=Highlight>普攻第3段·可圈可点</color>。\n长按<color=Highlight>普攻</color>时，可依次施放<color=Highlight>普攻第1、2、3段</color>，且施放<color=Highlight>普攻第3段</color>时将展开<color=Highlight>聚焦环</color>。\n\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Ice>冷凝伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第2段</color>。\n\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Ice>冷凝伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第3段</color>。",
+              "text": "普攻\n进行最多3段的连续攻击，造成冷凝伤害。\n施放普攻第3段时，长按普攻，展开聚焦环，指针将在聚焦环上移动。\n·若指针不在完美焦距时抬起普攻，洛瑟菈将施放普攻第3段·乏善可陈，造成冷凝伤害并回复【印象】。\n·若指针在完美焦距时抬起普攻，洛瑟菈则将施放普攻第3段·可圈可点，造成更高的冷凝伤害并回复更多的【印象】。\n若施放普攻第2段后一定时间内短按普攻，则不会展开聚焦环，并直接施放普攻第3段·乏善可陈。\n展开聚焦环期间，完美焦距区域将逐渐扩大。完美焦距区域填满聚焦环后则自动收起，洛瑟菈将直接施放普攻第3段·可圈可点。\n长按普攻时，可依次施放普攻第1、2、3段，且施放普攻第3段时将展开聚焦环。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成冷凝伤害。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成冷凝伤害。\n施放该技能后在一定时间内短按普攻将会施放普攻第3段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005001_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Ice>冷凝伤害</color>。\n施放<color=Highlight>普攻第3段</color>可展开<color=Highlight>轮盘</color>。\n指针成功落在<color=Highlight>高亮区间</color>时，洛瑟菈将造成更高的<color=Ice>冷凝伤害</color>，并回复更多的<color=Highlight>【特殊能量】</color>。\n\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Ice>冷凝伤害</color>。\n\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后短按<color=Highlight>普攻</color>，造成<color=Ice>冷凝伤害</color>。",
+              "text": "普攻\n造成冷凝伤害。\n施放普攻第3段可展开轮盘。\n指针成功落在高亮区间时，洛瑟菈将造成更高的冷凝伤害，并回复更多的【特殊能量】。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成冷凝伤害。\n\n闪避反击\n成功闪避后短按普攻，造成冷凝伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005001_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多3段的连续攻击，造成<color=Ice>冷凝伤害</color>。\n施放<color=Highlight>普攻第3段</color>时，长按<color=Highlight>普攻</color>，展开<color=Highlight>聚焦环</color>，指针将在<color=Highlight>聚焦环</color>上移动。\n·若指针不在<color=Highlight>完美焦距</color>时抬起<color=Highlight>普攻</color>，洛瑟菈将施放<color=Highlight>普攻第3段·乏善可陈</color>，造成<color=Ice>冷凝伤害</color>并回复<color=Highlight>【<te href=110901>印象</te>】</color>。\n·若指针在<color=Highlight>完美焦距</color>时抬起<color=Highlight>普攻</color>，洛瑟菈则将施放<color=Highlight>普攻第3段·可圈可点</color>，造成更高的<color=Ice>冷凝伤害</color>并回复更多的<color=Highlight>【<te href=110901>印象</te>】</color>。\n若施放<color=Highlight>普攻第2段</color>后一定时间内短按<color=Highlight>普攻</color>，则不会展开<color=Highlight>聚焦环</color>，并直接施放<color=Highlight>普攻第3段·乏善可陈</color>。\n展开<color=Highlight>聚焦环</color>期间，<color=Highlight>完美焦距</color>区域将逐渐扩大。<color=Highlight>完美焦距</color>区域填满<color=Highlight>聚焦环</color>后则自动收起，洛瑟菈将直接施放<color=Highlight>普攻第3段·可圈可点</color>。\n长按<color=Highlight>普攻</color>时，可依次施放<color=Highlight>普攻第1、2、3段</color>，且施放<color=Highlight>普攻第3段</color>时将展开<color=Highlight>聚焦环</color>。\n\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Ice>冷凝伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第2段</color>。\n\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Ice>冷凝伤害</color>。\n施放该技能后在一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第3段</color>。",
+              "text": "普攻\n进行最多3段的连续攻击，造成冷凝伤害。\n施放普攻第3段时，长按普攻，展开聚焦环，指针将在聚焦环上移动。\n·若指针不在完美焦距时抬起普攻，洛瑟菈将施放普攻第3段·乏善可陈，造成冷凝伤害并回复【印象】。\n·若指针在完美焦距时抬起普攻，洛瑟菈则将施放普攻第3段·可圈可点，造成更高的冷凝伤害并回复更多的【印象】。\n若施放普攻第2段后一定时间内短按普攻，则不会展开聚焦环，并直接施放普攻第3段·乏善可陈。\n展开聚焦环期间，完美焦距区域将逐渐扩大。完美焦距区域填满聚焦环后则自动收起，洛瑟菈将直接施放普攻第3段·可圈可点。\n长按普攻时，可依次施放普攻第1、2、3段，且施放普攻第3段时将展开聚焦环。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成冷凝伤害。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成冷凝伤害。\n施放该技能后在一定时间内短按普攻将会施放普攻第3段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

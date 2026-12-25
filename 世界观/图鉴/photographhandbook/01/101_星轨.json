@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 101,
+      "title": "星轨",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 101
+      },
+      "metadata": {
+        "Type": 129
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 101
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_101_Name",
+              "raw": "星轨",
+              "text": "星轨",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_101_Descrtption",
+              "raw": "“旅途愉快”",
+              "text": "“旅途愉快”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 129
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_129_TypeDescription",
+              "raw": "拉海洛 第三章 未知的既感",
+              "text": "拉海洛 第三章 未知的既感",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110476,
+      "title": "小小奇迹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110476
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110476
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110476_Name",
+              "raw": "小小奇迹",
+              "text": "小小奇迹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110476_AttributesDescription",
+              "raw": "飞行雪绒歌友会举办时的背景音乐",
+              "text": "飞行雪绒歌友会举办时的背景音乐",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110476_BgDescription",
+              "raw": "在潮汐任务「远航星」中，观看飞行雪绒歌友会后解锁。",
+              "text": "在潮汐任务「远航星」中，观看飞行雪绒歌友会后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110476_ObtainedShowDescription",
+              "raw": "飞行雪绒歌友会举办时的背景音乐，在潮汐任务「远航星」中，观看飞行雪绒歌友会后解锁。",
+              "text": "飞行雪绒歌友会举办时的背景音乐，在潮汐任务「远航星」中，观看飞行雪绒歌友会后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

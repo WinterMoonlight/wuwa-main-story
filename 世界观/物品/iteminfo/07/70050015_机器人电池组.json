@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050015,
+      "title": "机器人电池组",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050015
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050015_Name",
+              "raw": "机器人电池组",
+              "text": "机器人电池组",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050015_AttributesDescription",
+              "raw": "为瑝珑军用机器人配备的电池组，能为机器人全身供电。",
+              "text": "为瑝珑军用机器人配备的电池组，能为机器人全身供电。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050015_BgDescription",
+              "raw": "那些电能曾经载着谁人走遍群山，此后也会留在山中，留在谁身上。",
+              "text": "那些电能曾经载着谁人走遍群山，此后也会留在山中，留在谁身上。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050015_ObtainedShowDescription",
+              "raw": "为瑝珑军用机器人配备的电池组，能为机器人全身供电。",
+              "text": "为瑝珑军用机器人配备的电池组，能为机器人全身供电。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

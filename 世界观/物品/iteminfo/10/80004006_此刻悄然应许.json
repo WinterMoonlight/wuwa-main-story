@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80004006,
+      "title": "此刻悄然应许",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80004006
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80004006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80004006_Name",
+              "raw": "此刻悄然应许",
+              "text": "此刻悄然应许",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80004006_AttributesDescription",
+              "raw": "2026生日纪念曲，由伙伴们为你改编的特别定制版。",
+              "text": "2026生日纪念曲，由伙伴们为你改编的特别定制版。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80004006_BgDescription",
+              "raw": "轻盈而明亮的旋律，像在午后吹拂过你的那阵风，它藏着每一段同行的记忆，也藏着说不出口的感激和眷恋。当音符跃动，那些幸福的日子也在心间涌现，这是为你而作的歌，也是为你停驻的时间。生日快乐，漂泊者。",
+              "text": "轻盈而明亮的旋律，像在午后吹拂过你的那阵风，它藏着每一段同行的记忆，也藏着说不出口的感激和眷恋。当音符跃动，那些幸福的日子也在心间涌现，这是为你而作的歌，也是为你停驻的时间。生日快乐，漂泊者。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80004006_ObtainedShowDescription",
+              "raw": "2026生日纪念曲，由伙伴们为你改编的特别定制版。",
+              "text": "2026生日纪念曲，由伙伴们为你改编的特别定制版。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

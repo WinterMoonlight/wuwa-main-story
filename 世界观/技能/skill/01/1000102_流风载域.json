@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000102,
+      "title": "流风载域",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000102
+      },
+      "metadata": {
+        "SkillGroupId": 1402
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000102
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000102_SkillName",
+              "raw": "流风载域",
+              "text": "流风载域",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000102_SkillDescribe",
+              "raw": "使用迅刀划分风场，并将周围的目标牵引至风场中心，造成<color=Wind>气动伤害</color>。",
+              "text": "使用迅刀划分风场，并将周围的目标牵引至风场中心，造成气动伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000102_SkillResume",
+              "raw": "牵引目标，造成<color=Wind>气动伤害</color>。",
+              "text": "牵引目标，造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000102_SkillDescribe",
+              "raw": "使用迅刀划分风场，并将周围的目标牵引至风场中心，造成<color=Wind>气动伤害</color>。",
+              "text": "使用迅刀划分风场，并将周围的目标牵引至风场中心，造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

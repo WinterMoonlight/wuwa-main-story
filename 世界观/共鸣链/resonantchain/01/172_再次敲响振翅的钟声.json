@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 172,
+      "title": "再次敲响振翅的钟声",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 172
+      },
+      "metadata": {
+        "GroupId": 1506,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 172
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_172_NodeName",
+              "raw": "再次敲响振翅的钟声",
+              "text": "再次敲响振翅的钟声",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_172_AttributesDescription",
+              "raw": "<color=Highlight>普攻</color>、普攻<color=Highlight>夏弥尔之星</color>、<color=Highlight>闪避反击</color>、<color=Highlight>夏弥尔之星·闪避反击</color>命中目标时，目标衍射伤害抗性降低{0}，持续{1}秒。",
+              "text": "普攻、普攻夏弥尔之星、闪避反击、夏弥尔之星·闪避反击命中目标时，目标衍射伤害抗性降低{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

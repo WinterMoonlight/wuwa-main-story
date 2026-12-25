@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 350000050,
+      "title": "先锋幼岩",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 350000050
+      },
+      "metadata": {
+        "MonsterId": 390180010,
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 350000050
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_310000010_Name",
+              "raw": "先锋幼岩",
+              "text": "先锋幼岩",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_310000010_Descrtption",
+              "raw": "学名“岩宿滋养体”，自然属自然种。该残象多集群行动，常见于矿场和山间，经常和裂变幼岩一起出现，危险程度较低",
+              "text": "学名“岩宿滋养体”，自然属自然种。该残象多集群行动，常见于矿场和山间，经常和裂变幼岩一起出现，危险程度较低",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 350000050
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000050_Name",
+              "raw": "异相·飞廉之猩",
+              "text": "异相·飞廉之猩",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_330000050_UndiscoveredDes",
+              "raw": "无光之森的啸叫种残象，体型巨大，是统治此地的霸主，危险度隶属于怒涛级。",
+              "text": "无光之森的啸叫种残象，体型巨大，是统治此地的霸主，危险度隶属于怒涛级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_330000050_DiscoveredDes",
+              "raw": "该敌人<color=Wind>气动伤害</color><color=HighlightB>抗性提高</color>。\n栖居于中央巨榕的拟态巨猿，保护着猩群的领地，会对入侵者表现出极强的敌意。\n为避免与飞廉之猩正面遭遇，夜归与华胥研究院曾展开特种作战，为飞廉之猩戴上了定位手环，以观测其在森林中的动向。",
+              "text": "该敌人气动伤害抗性提高。\n栖居于中央巨榕的拟态巨猿，保护着猩群的领地，会对入侵者表现出极强的敌意。\n为避免与飞廉之猩正面遭遇，夜归与华胥研究院曾展开特种作战，为飞廉之猩戴上了定位手环，以观测其在森林中的动向。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

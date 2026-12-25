@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003004,
+      "title": "临在",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003004
+      },
+      "metadata": {
+        "SkillGroupId": 1506
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003004
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003004_SkillName",
+              "raw": "临在",
+              "text": "临在",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003004_SkillDescribe",
+              "raw": "空中重击每次可施放的次数增加{0}次。",
+              "text": "空中重击每次可施放的次数增加{0}次。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003004_SkillResume",
+              "raw": "空中重击每次可施放的次数增加{0}次。",
+              "text": "空中重击每次可施放的次数增加{0}次。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003004_SkillDescribe",
+              "raw": "空中重击每次可施放的次数增加{0}次。",
+              "text": "空中重击每次可施放的次数增加{0}次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004406,
+      "title": "归敛",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004406
+      },
+      "metadata": {
+        "SkillGroupId": 1209
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004406
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004406_SkillName",
+              "raw": "归敛",
+              "text": "归敛",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004406_SkillDescribe",
+              "raw": "攻击目标，造成<color=Fire>热熔伤害</color>，随后莫宁转入空中，清除<color=Highlight><te href=120903>【静质量能】</te></color>并进入<color=Highlight><te href=120902>广域观测模式</te></color>。",
+              "text": "攻击目标，造成热熔伤害，随后莫宁转入空中，清除【静质量能】并进入广域观测模式。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004406_SkillResume",
+              "raw": "造成<color=Fire>热熔伤害</color>，并进入<color=Highlight>空中模式</color>。",
+              "text": "造成热熔伤害，并进入空中模式。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004406_SkillDescribe",
+              "raw": "攻击目标，造成<color=Fire>热熔伤害</color>，随后莫宁转入空中，清除<color=Highlight><te href=120903>【静质量能】</te></color>并进入<color=Highlight><te href=120902>广域观测模式</te></color>。",
+              "text": "攻击目标，造成热熔伤害，随后莫宁转入空中，清除【静质量能】并进入广域观测模式。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

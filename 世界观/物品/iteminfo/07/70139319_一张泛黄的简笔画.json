@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139319,
+      "title": "一张泛黄的简笔画",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139319
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139319
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139319_Name",
+              "raw": "一张泛黄的简笔画",
+              "text": "一张泛黄的简笔画",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139319_AttributesDescription",
+              "raw": "从归魂互助会营地里获得的简笔画。",
+              "text": "从归魂互助会营地里获得的简笔画。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139319_BgDescription",
+              "raw": "夹在一本破旧日记本中的简笔画，笔触相当稚嫩，能够看出上面画着四个人的家庭，似乎是日记的主人在小时候对家人的印象。",
+              "text": "夹在一本破旧日记本中的简笔画，笔触相当稚嫩，能够看出上面画着四个人的家庭，似乎是日记的主人在小时候对家人的印象。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139319_ObtainedShowDescription",
+              "raw": "这是一张泛黄的简笔画。",
+              "text": "这是一张泛黄的简笔画。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 101400013
+          },
+          "fields": {
+            "标题": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "正文": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

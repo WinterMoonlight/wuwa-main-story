@@ -1,0 +1,74 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "武器图鉴",
+      "id": 21040024,
+      "title": "呼啸重音",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "weaponhandbook",
+        "id": 21040024
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "武器图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "weaponhandbook",
+            "id": 21040024
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21040024
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21040024_WeaponName",
+              "raw": "呼啸重音",
+              "text": "呼啸重音",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21040024_BgDescription",
+              "raw": "以乐谱频率为灵感创作的臂铠。音阶下行，臂有此铠，以巨浪之音呼啸狂怒，锻造高昂交响。",
+              "text": "以乐谱频率为灵感创作的臂铠。音阶下行，臂有此铠，以巨浪之音呼啸狂怒，锻造高昂交响。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21040024_AttributesDescription",
+              "raw": "以乐谱频率为灵感创作的臂铠。音阶下行，臂有此铠，以巨浪之音呼啸狂怒，锻造高昂交响。",
+              "text": "以乐谱频率为灵感创作的臂铠。音阶下行，臂有此铠，以巨浪之音呼啸狂怒，锻造高昂交响。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21040024_ObtainedShowDescription",
+              "raw": "以乐谱频率为灵感创作的臂铠。音阶下行，臂有此铠，以巨浪之音呼啸狂怒，锻造高昂交响。",
+              "text": "以乐谱频率为灵感创作的臂铠。音阶下行，臂有此铠，以巨浪之音呼啸狂怒，锻造高昂交响。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21040024_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21040024_Desc",
+              "raw": "施放共鸣技能时，回复{0}点协奏能量，每{1}秒可触发{2}次。",
+              "text": "施放共鸣技能时，回复{0}点协奏能量，每{1}秒可触发{2}次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

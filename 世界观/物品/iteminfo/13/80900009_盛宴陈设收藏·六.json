@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80900009,
+      "title": "盛宴陈设收藏·六",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80900009
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80900009
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80900009_Name",
+              "raw": "盛宴陈设收藏·六",
+              "text": "盛宴陈设收藏·六",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80900009_AttributesDescription",
+              "raw": "该收藏集中包含陈设「埃弗拉德座钟」、「菊石桌钟」、「桌椅组合·都市」、「“鹫选盛宴”肉罐头」、「童梦赠礼」。",
+              "text": "该收藏集中包含陈设「埃弗拉德座钟」、「菊石桌钟」、「桌椅组合·都市」、「“鹫选盛宴”肉罐头」、「童梦赠礼」。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80900004_BgDescription",
+              "raw": "柯布·科波赠与的礼物，内含多种陈设的频率。",
+              "text": "柯布·科波赠与的礼物，内含多种陈设的频率。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80900009_ObtainedShowDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

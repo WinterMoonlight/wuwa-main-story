@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80700051,
+      "title": "清尘念·浮声",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80700051
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80700051
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80700051_Name",
+              "raw": "清尘念·浮声",
+              "text": "清尘念·浮声",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80700051_AttributesDescription",
+              "raw": "造型典雅的七弦琴，是清宵特地为你准备的入门礼，寄托了她对你的心意。可交互使用。",
+              "text": "造型典雅的七弦琴，是清宵特地为你准备的入门礼，寄托了她对你的心意。可交互使用。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80700051_BgDescription",
+              "raw": "此琴内蕴剑意，周身常有云烟萦绕，抚琴听之，弦音如剑鸣般清越。数百年前，清宵无意中取得一对稀世罕有的琴胚——若以精纯剑气雕琢多日，便可斫造成型，映照物主心相。其中一张琴胚成了她惯常使用的琴，另一张则珍藏至今，直到不久前才启封。\n“他日若能遇见知音……便将这张琴赠予那个人吧。”",
+              "text": "此琴内蕴剑意，周身常有云烟萦绕，抚琴听之，弦音如剑鸣般清越。数百年前，清宵无意中取得一对稀世罕有的琴胚——若以精纯剑气雕琢多日，便可斫造成型，映照物主心相。其中一张琴胚成了她惯常使用的琴，另一张则珍藏至今，直到不久前才启封。\n“他日若能遇见知音……便将这张琴赠予那个人吧。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80700051_ObtainedShowDescription",
+              "raw": "清宵所赠送的七弦琴，你的专属入门礼。",
+              "text": "清宵所赠送的七弦琴，你的专属入门礼。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 64
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_64_Name",
+              "raw": "乐器",
+              "text": "乐器",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

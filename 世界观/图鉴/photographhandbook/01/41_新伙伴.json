@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 41,
+      "title": "新伙伴",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 41
+      },
+      "metadata": {
+        "Type": 107
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 41
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_41_Name",
+              "raw": "新伙伴",
+              "text": "新伙伴",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_41_Descrtption",
+              "raw": "放宽心放宽心，有我陪你，肯定顺顺利利！",
+              "text": "放宽心放宽心，有我陪你，肯定顺顺利利！",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 107
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_107_TypeDescription",
+              "raw": "瑝珑 第一章 行路遇新知",
+              "text": "瑝珑 第一章 行路遇新知",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

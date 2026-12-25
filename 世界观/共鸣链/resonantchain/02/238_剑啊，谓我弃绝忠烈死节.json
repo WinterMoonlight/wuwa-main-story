@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 238,
+      "title": "剑啊，谓我弃绝忠烈死节",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 238
+      },
+      "metadata": {
+        "GroupId": 1411,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 238
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_238_NodeName",
+              "raw": "剑啊，谓我弃绝忠烈死节",
+              "text": "剑啊，谓我弃绝忠烈死节",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_238_AttributesDescription",
+              "raw": "仇远攻击提升{0}。",
+              "text": "仇远攻击提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

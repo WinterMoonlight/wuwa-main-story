@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42400070,
+      "title": "霄凤蝶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42400070
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400070
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400070_Name",
+              "raw": "霄凤蝶",
+              "text": "霄凤蝶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400070_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400070_BgDescription",
+              "raw": "一种大型凤蝶，常在植被茂盛的林地或者其他环境中的植被密集区活动，成对飞行在高空，以花蜜为食，不易被捕获。\n因为繁殖能力较高，且对生存环境的适应性较强，是最为常见的蝴蝶。",
+              "text": "一种大型凤蝶，常在植被茂盛的林地或者其他环境中的植被密集区活动，成对飞行在高空，以花蜜为食，不易被捕获。\n因为繁殖能力较高，且对生存环境的适应性较强，是最为常见的蝴蝶。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400070_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

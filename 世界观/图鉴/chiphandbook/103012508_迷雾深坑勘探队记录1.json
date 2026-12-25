@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 103012508,
+      "title": "迷雾深坑勘探队记录1",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 103012508
+      },
+      "metadata": {
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 103012508
+          },
+          "fields": {
+            "附注": {
+              "key": "ChipHandBook_103012508_VoiceDescrtption",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 103012508
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_103012508_Title",
+              "raw": "迷雾深坑勘探队记录1",
+              "text": "迷雾深坑勘探队记录1",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_103012508_Text",
+              "raw": "我们沉入了迷雾几秒钟，或者几分钟？我现在还没有缓过劲来，失温和恐惧依然让我浑身发颤，整个人都像是刚从冰柜里被取出来，僵硬地蜷缩着，无法正常思考。\n那是什么……我们经历了什么……我们现在在哪？\n他们，被雾带走的同伴们，又在哪里？\n……\n我会继续记录的，这能让我的头脑维持运转。直到我解出这些问题。",
+              "text": "我们沉入了迷雾几秒钟，或者几分钟？我现在还没有缓过劲来，失温和恐惧依然让我浑身发颤，整个人都像是刚从冰柜里被取出来，僵硬地蜷缩着，无法正常思考。\n那是什么……我们经历了什么……我们现在在哪？\n他们，被雾带走的同伴们，又在哪里？\n……\n我会继续记录的，这能让我的头脑维持运转。直到我解出这些问题。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 3
+          },
+          "fields": {
+            "分类": {
+              "key": "ChipType_3_TypeDescription",
+              "raw": "迷雾深坑勘探记录",
+              "text": "迷雾深坑勘探记录",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

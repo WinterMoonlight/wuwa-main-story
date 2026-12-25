@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400234,
+      "title": "群儡的秽冕",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400234
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400234
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400234_Name",
+              "raw": "群儡的秽冕",
+              "text": "群儡的秽冕",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400234_AttributesDescription",
+              "raw": "伪作的神王的掉落物，用于共鸣者突破。",
+              "text": "伪作的神王的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400234_BgDescription",
+              "raw": "伪作的神王已然破碎的冠冕。\n傀儡在融合万众的渴望下被造出，因而展现为它渴望之物的形貌，然而其为王的身份，或是作为个体的存在，一切皆是虚伪——当潮水退去，那残留的，象征权与力的冠冕，仅是被黑潮所污秽的假面。",
+              "text": "伪作的神王已然破碎的冠冕。\n傀儡在融合万众的渴望下被造出，因而展现为它渴望之物的形貌，然而其为王的身份，或是作为个体的存在，一切皆是虚伪——当潮水退去，那残留的，象征权与力的冠冕，仅是被黑潮所污秽的假面。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400234_ObtainedShowDescription",
+              "raw": "伪作的神王的掉落物，用于共鸣者突破。",
+              "text": "伪作的神王的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 7
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_7_Name",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

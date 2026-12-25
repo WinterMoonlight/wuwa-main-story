@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110482,
+      "title": "将苏之森",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110482
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110482
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110482_Name",
+              "raw": "将苏之森",
+              "text": "将苏之森",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110482_AttributesDescription",
+              "raw": "元林再生舱的背景音乐。",
+              "text": "元林再生舱的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110482_BgDescription",
+              "raw": "完成危行任务「冰与铁之歌」后解锁。",
+              "text": "完成危行任务「冰与铁之歌」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110482_ObtainedShowDescription",
+              "raw": "元林再生舱的背景音乐，完成危行任务「冰与铁之歌」后解锁。",
+              "text": "元林再生舱的背景音乐，完成危行任务「冰与铁之歌」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

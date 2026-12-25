@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002706,
+      "title": "佩洛，来帮忙",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002706
+      },
+      "metadata": {
+        "SkillGroupId": 1606
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002706
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002706_SkillName",
+              "raw": "佩洛，来帮忙",
+              "text": "佩洛，来帮忙",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002706_SkillDescribe",
+              "raw": "攻击目标，造成<color=Dark>湮灭伤害</color>。施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻第4段</color>。",
+              "text": "攻击目标，造成湮灭伤害。施放该技能后在一定时间内短按普攻，将会施放普攻第4段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002706_SkillResume",
+              "raw": "攻击目标，造成<color=Dark>湮灭伤害</color>。施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻第4段</color>。",
+              "text": "攻击目标，造成湮灭伤害。施放该技能后在一定时间内短按普攻，将会施放普攻第4段。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002706_SkillDescribe",
+              "raw": "攻击目标，造成<color=Dark>湮灭伤害</color>。施放该技能后在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻第4段</color>。",
+              "text": "攻击目标，造成湮灭伤害。施放该技能后在一定时间内短按普攻，将会施放普攻第4段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

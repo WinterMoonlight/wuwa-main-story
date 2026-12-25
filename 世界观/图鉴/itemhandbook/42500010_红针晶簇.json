@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42500010,
+      "title": "红针晶簇",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42500010
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42500010
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42500010_Title",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42500010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42500010_Name",
+              "raw": "红针晶簇",
+              "text": "红针晶簇",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42500010_AttributesDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42500010_BgDescription",
+              "raw": "针簇状的特色矿物，质地锋利而坚硬。红针晶簇的造物常用于切割金属与其它晶体，或用作武器的生产。",
+              "text": "针簇状的特色矿物，质地锋利而坚硬。红针晶簇的造物常用于切割金属与其它晶体，或用作武器的生产。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42500010_ObtainedShowDescription",
+              "raw": "用于印造的材料。",
+              "text": "用于印造的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

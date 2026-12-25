@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003601,
+      "title": "燃星",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003601
+      },
+      "metadata": {
+        "SkillGroupId": 1207
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003601
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003601_SkillName",
+              "raw": "燃星",
+              "text": "燃星",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003601_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n·在普攻第3段后，恰当时机短按普攻，将会施放<color=Highlight>空中攻击第1段</color>\n·施放<color=Highlight>闪避反击</color>、<color=Highlight>星灭</color>、共鸣技能<color=Highlight>围猎</color>或共鸣技能<color=Highlight>凶噬</color>后一定时间内短按<color=Highlight>普攻</color>，可施放<color=Highlight>普攻第2段</color>。\n\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n\n<size=40><color=Title>重击·狼咬</color></size>\n露帕【<te href=850174>狼焰</te>】达到{0}点时，施放的<color=Highlight>重击</color>将替换为<color=Highlight>狼咬</color>，消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n·无法回复【<te href=850174>狼焰</te>】，施放时消耗{1}点【<te href=850174>狼焰</te>】，获得{2}点【<te href=850175>狼魂</te>】。\n\n<size=40><color=Title>重击·锐爪</color></size>\n露帕【<te href=850174>狼焰</te>】达到{3}点时且持有{4}点【<te href=850175>狼魂</te>】，施放的<color=Highlight>重击</color>将替换为<color=Highlight>锐爪</color>，消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n·施放<color=Highlight>空中攻击·焰袭</color>、<color=Highlight>重击·狼咬</color>后，若露帕【<te href=850174>狼焰</te>】达到{5}点时且持有{6}点【<te href=850175>狼魂</te>】，一定时间内可以短按<color=Highlight>普攻</color>施放<color=Highlight>重击·锐爪</color>。\n·无法回复【<te href=850174>狼焰</te>】，施放时消耗{7}点【<te href=850174>狼焰</te>】，获得{8}点【<te href=850175>狼魂</te>】。\n\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行最多3段空中攻击，造成<color=Fire>热熔伤害</color>。<color=Highlight>空中攻击</color>的连击段数不会被重置。\n\n<size=40><color=Title>空中攻击·焰袭</color></size>\n露帕【<te href=850174>狼焰</te>】达到{9}时，施放的<color=Highlight>空中攻击第3段</color>将替换为<color=Highlight>空中攻击·焰袭</color>，消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>，此次伤害为重击伤害。\n·无法回复【<te href=850174>狼焰</te>】，施放时消耗{10}点【<te href=850174>狼焰</te>】，获得{11}点【<te href=850175>狼魂</te>】。\n\n<size=40><color=Title>空中下落攻击</color></size>\n在空中长按普攻，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。施放<color=Highlight>空中下落攻击</color>后一定时间内，可以短按普攻施放<color=Highlight>星灭</color>。\n·施放<color=Highlight>空中攻击第3段</color>或<color=Highlight>空中攻击·焰袭</color>期间，若施放<color=Highlight>闪避</color>，则在一定时间内可以短按<color=Highlight>普攻</color>消耗耐力施放<color=Highlight>空中下落攻击</color>。\n\n<size=40><color=Title>普攻·星灭</color></size>\n攻击目标，造成<color=Fire>热熔伤害</color>。\n\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后一定时间内短按普攻，将会攻击目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成热熔伤害。\n·在普攻第3段后，恰当时机短按普攻，将会施放空中攻击第1段\n·施放闪避反击、星灭、共鸣技能围猎或共鸣技能凶噬后一定时间内短按普攻，可施放普攻第2段。\n\n重击\n消耗耐力攻击目标，造成热熔伤害。\n\n重击·狼咬\n露帕【狼焰】达到{0}点时，施放的重击将替换为狼咬，消耗耐力攻击目标，造成热熔伤害。\n·无法回复【狼焰】，施放时消耗{1}点【狼焰】，获得{2}点【狼魂】。\n\n重击·锐爪\n露帕【狼焰】达到{3}点时且持有{4}点【狼魂】，施放的重击将替换为锐爪，消耗耐力攻击目标，造成热熔伤害。\n·施放空中攻击·焰袭、重击·狼咬后，若露帕【狼焰】达到{5}点时且持有{6}点【狼魂】，一定时间内可以短按普攻施放重击·锐爪。\n·无法回复【狼焰】，施放时消耗{7}点【狼焰】，获得{8}点【狼魂】。\n\n空中攻击\n消耗耐力进行最多3段空中攻击，造成热熔伤害。空中攻击的连击段数不会被重置。\n\n空中攻击·焰袭\n露帕【狼焰】达到{9}时，施放的空中攻击第3段将替换为空中攻击·焰袭，消耗耐力攻击目标，造成热熔伤害，此次伤害为重击伤害。\n·无法回复【狼焰】，施放时消耗{10}点【狼焰】，获得{11}点【狼魂】。\n\n空中下落攻击\n在空中长按普攻，消耗耐力进行空中下落攻击，造成热熔伤害。施放空中下落攻击后一定时间内，可以短按普攻施放星灭。\n·施放空中攻击第3段或空中攻击·焰袭期间，若施放闪避，则在一定时间内可以短按普攻消耗耐力施放空中下落攻击。\n\n普攻·星灭\n攻击目标，造成热熔伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成热熔伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003601_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>强化重击</color></size>\n<color=Highlight>【狼焰】</color>达到一定值时，可施放<color=Highlight>强化重击</color>，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>强化空中攻击</color></size>\n<color=Highlight>【狼焰】</color>达到一定值时，可施放<color=Highlight>强化空中攻击</color>，造成<color=Fire>热熔伤害</color>，此次伤害为<color=Highlight>重击伤害</color>。\n<size=10></size>\n<size=40><color=Title>派生普攻</color></size>\n造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n造成<color=Fire>热熔伤害</color>。",
+              "text": "普攻\n造成热熔伤害。\n\n重击\n造成热熔伤害。\n\n强化重击\n【狼焰】达到一定值时，可施放强化重击，造成热熔伤害。\n\n空中攻击\n造成热熔伤害。\n\n强化空中攻击\n【狼焰】达到一定值时，可施放强化空中攻击，造成热熔伤害，此次伤害为重击伤害。\n\n派生普攻\n造成热熔伤害。\n\n闪避反击\n造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003601_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n·在普攻第3段后，恰当时机短按普攻，将会施放<color=Highlight>空中攻击第1段</color>\n·施放<color=Highlight>闪避反击</color>、<color=Highlight>星灭</color>、共鸣技能<color=Highlight>围猎</color>或共鸣技能<color=Highlight>凶噬</color>后一定时间内短按<color=Highlight>普攻</color>，可施放<color=Highlight>普攻第2段</color>。\n\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n\n<size=40><color=Title>重击·狼咬</color></size>\n露帕【<te href=850174>狼焰</te>】达到{0}点时，施放的<color=Highlight>重击</color>将替换为<color=Highlight>狼咬</color>，消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n·无法回复【<te href=850174>狼焰</te>】，施放时消耗{1}点【<te href=850174>狼焰</te>】，获得{2}点【<te href=850175>狼魂</te>】。\n\n<size=40><color=Title>重击·锐爪</color></size>\n露帕【<te href=850174>狼焰</te>】达到{3}点时且持有{4}点【<te href=850175>狼魂</te>】，施放的<color=Highlight>重击</color>将替换为<color=Highlight>锐爪</color>，消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n·施放<color=Highlight>空中攻击·焰袭</color>、<color=Highlight>重击·狼咬</color>后，若露帕【<te href=850174>狼焰</te>】达到{5}点时且持有{6}点【<te href=850175>狼魂</te>】，一定时间内可以短按<color=Highlight>普攻</color>施放<color=Highlight>重击·锐爪</color>。\n·无法回复【<te href=850174>狼焰</te>】，施放时消耗{7}点【<te href=850174>狼焰</te>】，获得{8}点【<te href=850175>狼魂</te>】。\n\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行最多3段空中攻击，造成<color=Fire>热熔伤害</color>。<color=Highlight>空中攻击</color>的连击段数不会被重置。\n\n<size=40><color=Title>空中攻击·焰袭</color></size>\n露帕【<te href=850174>狼焰</te>】达到{9}时，施放的<color=Highlight>空中攻击第3段</color>将替换为<color=Highlight>空中攻击·焰袭</color>，消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>，此次伤害为重击伤害。\n·无法回复【<te href=850174>狼焰</te>】，施放时消耗{10}点【<te href=850174>狼焰</te>】，获得{11}点【<te href=850175>狼魂</te>】。\n\n<size=40><color=Title>空中下落攻击</color></size>\n在空中长按普攻，消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。施放<color=Highlight>空中下落攻击</color>后一定时间内，可以短按普攻施放<color=Highlight>星灭</color>。\n·施放<color=Highlight>空中攻击第3段</color>或<color=Highlight>空中攻击·焰袭</color>期间，若施放<color=Highlight>闪避</color>，则在一定时间内可以短按<color=Highlight>普攻</color>消耗耐力施放<color=Highlight>空中下落攻击</color>。\n\n<size=40><color=Title>普攻·星灭</color></size>\n攻击目标，造成<color=Fire>热熔伤害</color>。\n\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后一定时间内短按普攻，将会攻击目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成热熔伤害。\n·在普攻第3段后，恰当时机短按普攻，将会施放空中攻击第1段\n·施放闪避反击、星灭、共鸣技能围猎或共鸣技能凶噬后一定时间内短按普攻，可施放普攻第2段。\n\n重击\n消耗耐力攻击目标，造成热熔伤害。\n\n重击·狼咬\n露帕【狼焰】达到{0}点时，施放的重击将替换为狼咬，消耗耐力攻击目标，造成热熔伤害。\n·无法回复【狼焰】，施放时消耗{1}点【狼焰】，获得{2}点【狼魂】。\n\n重击·锐爪\n露帕【狼焰】达到{3}点时且持有{4}点【狼魂】，施放的重击将替换为锐爪，消耗耐力攻击目标，造成热熔伤害。\n·施放空中攻击·焰袭、重击·狼咬后，若露帕【狼焰】达到{5}点时且持有{6}点【狼魂】，一定时间内可以短按普攻施放重击·锐爪。\n·无法回复【狼焰】，施放时消耗{7}点【狼焰】，获得{8}点【狼魂】。\n\n空中攻击\n消耗耐力进行最多3段空中攻击，造成热熔伤害。空中攻击的连击段数不会被重置。\n\n空中攻击·焰袭\n露帕【狼焰】达到{9}时，施放的空中攻击第3段将替换为空中攻击·焰袭，消耗耐力攻击目标，造成热熔伤害，此次伤害为重击伤害。\n·无法回复【狼焰】，施放时消耗{10}点【狼焰】，获得{11}点【狼魂】。\n\n空中下落攻击\n在空中长按普攻，消耗耐力进行空中下落攻击，造成热熔伤害。施放空中下落攻击后一定时间内，可以短按普攻施放星灭。\n·施放空中攻击第3段或空中攻击·焰袭期间，若施放闪避，则在一定时间内可以短按普攻消耗耐力施放空中下落攻击。\n\n普攻·星灭\n攻击目标，造成热熔伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 28,
+      "title": "被追溯的本源",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 28
+      },
+      "metadata": {
+        "GroupId": 1103,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 28
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_28_NodeName",
+              "raw": "被追溯的本源",
+              "text": "被追溯的本源",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_28_AttributesDescription",
+              "raw": "施放共鸣解放<color=Highlight>刹那合弥</color>时，共鸣解放<color=Highlight>频隙回响</color>获得强化：\n·<color=Highlight>频隙回响</color>增加{0}段；\n·<color=Highlight>频隙回响</color>治疗倍率提升{1}；\n·<color=Highlight>频隙回响</color>额外造成白芷{2}生命值上限的<color=Ice>冷凝伤害</color>。",
+              "text": "施放共鸣解放刹那合弥时，共鸣解放频隙回响获得强化：\n·频隙回响增加{0}段；\n·频隙回响治疗倍率提升{1}；\n·频隙回响额外造成白芷{2}生命值上限的冷凝伤害。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

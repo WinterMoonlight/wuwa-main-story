@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000803,
+      "title": "绯红绽放",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000803
+      },
+      "metadata": {
+        "SkillGroupId": 1602
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000803
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000803_SkillName",
+              "raw": "绯红绽放",
+              "text": "绯红绽放",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000803_SkillDescribe",
+              "raw": "对目标的敌意激增，狂乱中对目标挥舞双刃，进行多段快速连续攻击，及{0}段绯刹爆发攻击，造成<color=Dark>湮灭伤害</color>。",
+              "text": "对目标的敌意激增，狂乱中对目标挥舞双刃，进行多段快速连续攻击，及{0}段绯刹爆发攻击，造成湮灭伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000803_SkillResume",
+              "raw": "进行多段快速连续攻击，及{0}段绯刹爆发攻击，造成<color=Dark>湮灭伤害</color>。",
+              "text": "进行多段快速连续攻击，及{0}段绯刹爆发攻击，造成湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000803_SkillDescribe",
+              "raw": "对目标的敌意激增，狂乱中对目标挥舞双刃，进行多段快速连续攻击，及{0}段绯刹爆发攻击，造成<color=Dark>湮灭伤害</color>。",
+              "text": "对目标的敌意激增，狂乱中对目标挥舞双刃，进行多段快速连续攻击，及{0}段绯刹爆发攻击，造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

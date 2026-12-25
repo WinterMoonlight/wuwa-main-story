@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71210004,
+      "title": "猫眼石胸针",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71210004
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71210004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71210004_Name",
+              "raw": "猫眼石胸针",
+              "text": "猫眼石胸针",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71210004_AttributesDescription",
+              "raw": "珂莱塔送你的猫眼石胸针，是与你的双眼相衬的指代物，也是她的一份心意。",
+              "text": "珂莱塔送你的猫眼石胸针，是与你的双眼相衬的指代物，也是她的一份心意。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71210004_BgDescription",
+              "raw": "在莫塔里家，每个成员都会有与代号匹配的指代物。或许在第一次注意到你的双眼、为你编造名为“猫眼石”的代号时，珂莱塔就已经在筹备这份礼物。尽管你还未打算真正成为莫塔里家的一员，但你知道她会为你永远保留着这个代号——被欧泊引荐的猫眼石。",
+              "text": "在莫塔里家，每个成员都会有与代号匹配的指代物。或许在第一次注意到你的双眼、为你编造名为“猫眼石”的代号时，珂莱塔就已经在筹备这份礼物。尽管你还未打算真正成为莫塔里家的一员，但你知道她会为你永远保留着这个代号——被欧泊引荐的猫眼石。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71210004_ObtainedShowDescription",
+              "raw": "珂莱塔送你的猫眼石胸针。",
+              "text": "珂莱塔送你的猫眼石胸针。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

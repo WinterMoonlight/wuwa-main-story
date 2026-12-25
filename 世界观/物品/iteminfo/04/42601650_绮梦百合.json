@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601650,
+      "title": "绮梦百合",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601650
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601650
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601650_Name",
+              "raw": "绮梦百合",
+              "text": "绮梦百合",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601650_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601650_BgDescription",
+              "raw": "绮梦百合的花瓣宛若月光洁白无瑕。每当微风拂过，它便摇曳着孱弱的身姿，送出缕缕幽香，那香气算不上甜，略略有些苦，像是被夜露浸透的旧梦，梦中有千言万语，但花终究保持着沉默。\n它始终扎根在泥土里，把所有的洁白都举向高处。那份无瑕之白仿佛带着一种温柔的悲悯，仿佛看尽了世间的不完满，却仍愿意在黑夜里，为迷路的灵魂，亮一枚小小的“月亮”。",
+              "text": "绮梦百合的花瓣宛若月光洁白无瑕。每当微风拂过，它便摇曳着孱弱的身姿，送出缕缕幽香，那香气算不上甜，略略有些苦，像是被夜露浸透的旧梦，梦中有千言万语，但花终究保持着沉默。\n它始终扎根在泥土里，把所有的洁白都举向高处。那份无瑕之白仿佛带着一种温柔的悲悯，仿佛看尽了世间的不完满，却仍愿意在黑夜里，为迷路的灵魂，亮一枚小小的“月亮”。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601650_ObtainedShowDescription",
+              "raw": "如梦似幻的百合花，在昼夜变换中始终摇曳着孱弱的身姿，像一枚小小的“月亮”，为迷路的灵魂指引方向。",
+              "text": "如梦似幻的百合花，在昼夜变换中始终摇曳着孱弱的身姿，像一枚小小的“月亮”，为迷路的灵魂指引方向。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

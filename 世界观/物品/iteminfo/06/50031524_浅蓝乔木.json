@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50031524,
+      "title": "浅蓝乔木",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50031524
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50031524
+          },
+          "fields": {
+            "名称": {
+              "key": "DIY_FurnitureDic_Name_129",
+              "raw": "浅蓝乔木",
+              "text": "浅蓝乔木",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "DIY_FurnitureDic_Desc_126",
+              "raw": "浅蓝色的乔木，令人联想起澄澈的天空。",
+              "text": "浅蓝色的乔木，令人联想起澄澈的天空。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "DIY_FurnitureDic_Desc_126",
+              "raw": "浅蓝色的乔木，令人联想起澄澈的天空。",
+              "text": "浅蓝色的乔木，令人联想起澄澈的天空。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

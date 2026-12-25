@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010015,
+      "title": "金属钥匙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010015
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010015_Name",
+              "raw": "金属钥匙",
+              "text": "金属钥匙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010015_AttributesDescription",
+              "raw": "从捣蛋猿群中获得的钥匙。",
+              "text": "从捣蛋猿群中获得的钥匙。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010015_BgDescription",
+              "raw": "一把设计上有些年头的钥匙，从捣蛋猿群落中获得。",
+              "text": "一把设计上有些年头的钥匙，从捣蛋猿群落中获得。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010015_ObtainedShowDescription",
+              "raw": "从捣蛋猿群中获得的钥匙。",
+              "text": "从捣蛋猿群中获得的钥匙。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

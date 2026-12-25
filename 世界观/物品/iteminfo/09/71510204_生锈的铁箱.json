@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71510204,
+      "title": "生锈的铁箱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71510204
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71510204
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71510204_Name",
+              "raw": "生锈的铁箱",
+              "text": "生锈的铁箱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71510204_AttributesDescription",
+              "raw": "在黎乔利群岛海底沉船中发现的铁皮箱子，打开后可以获得神秘奖励。",
+              "text": "在黎乔利群岛海底沉船中发现的铁皮箱子，打开后可以获得神秘奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71510204_BgDescription",
+              "raw": "生锈的铁皮箱子不要扔，也许里面会有什么宝贝也说不定。实在不行的话，拿来当做近战武器的杀伤力也很强。",
+              "text": "生锈的铁皮箱子不要扔，也许里面会有什么宝贝也说不定。实在不行的话，拿来当做近战武器的杀伤力也很强。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71510204_ObtainedShowDescription",
+              "raw": "在黎乔利群岛海底沉船中发现的铁皮箱子，打开后可以获得神秘奖励。",
+              "text": "在黎乔利群岛海底沉船中发现的铁皮箱子，打开后可以获得神秘奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131004,
+      "title": "沐浴幻痛",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131004
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131004
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_3.0HuanTong",
+              "raw": "沐浴幻痛",
+              "text": "沐浴幻痛",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80131004_AttributesDescription",
+              "raw": "在「全息战略·幻痛」中完成全部挑战后获得的奖励。",
+              "text": "在「全息战略·幻痛」中完成全部挑战后获得的奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_3.0HuanTong",
+              "raw": "以无数幻影堆叠而成的痛楚，亦是淬炼你手中锋刃的磨刀石。",
+              "text": "以无数幻影堆叠而成的痛楚，亦是淬炼你手中锋刃的磨刀石。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_3.0HuanTong",
+              "raw": "在「全息战略·幻痛」中完成全部挑战",
+              "text": "在「全息战略·幻痛」中完成全部挑战",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

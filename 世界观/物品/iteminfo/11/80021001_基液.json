@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80021001,
+      "title": "基液",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80021001
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80021001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80021001_Name",
+              "raw": "基液",
+              "text": "基液",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80021001_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80021001_BgDescription",
+              "raw": "广泛应用于各种制剂中的基液。",
+              "text": "广泛应用于各种制剂中的基液。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80021001_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 25
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_25_Name",
+              "raw": "加工品",
+              "text": "加工品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

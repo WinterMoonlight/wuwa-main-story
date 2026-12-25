@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050028,
+      "title": "黑海岸员工论坛的数据日志",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050028
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050028
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050028_Name",
+              "raw": "黑海岸员工论坛的数据日志",
+              "text": "黑海岸员工论坛的数据日志",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050028_AttributesDescription",
+              "raw": "打开可以查看文档内容。",
+              "text": "打开可以查看文档内容。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050028_BgDescription",
+              "raw": "记录了某段员工论坛上关于便捷门的聊天记录。",
+              "text": "记录了某段员工论坛上关于便捷门的聊天记录。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050028_ObtainedShowDescription",
+              "raw": "黑海岸员工论坛的数据日志",
+              "text": "黑海岸员工论坛的数据日志",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

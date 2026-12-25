@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003906,
+      "title": "灼金的巡行",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003906
+      },
+      "metadata": {
+        "SkillGroupId": 1306
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003906
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003906_SkillName",
+              "raw": "灼金的巡行",
+              "text": "灼金的巡行",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003906_SkillDescribe",
+              "raw": "造成<color=Thunder>导电伤害</color>。",
+              "text": "造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003906_SkillResume",
+              "raw": "造成<color=Thunder>导电伤害</color>。",
+              "text": "造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003906_SkillDescribe",
+              "raw": "造成<color=Thunder>导电伤害</color>。",
+              "text": "造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

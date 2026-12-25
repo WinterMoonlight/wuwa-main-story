@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 177,
+      "title": "被时间丢下的我们",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 177
+      },
+      "metadata": {
+        "Type": 146
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 177
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_177_Name",
+              "raw": "被时间丢下的我们",
+              "text": "被时间丢下的我们",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_177_Descrtption",
+              "raw": "她幻想过回家的路会十分艰难，后来才发现“家”已经不在了。归途的路成了一场没有终点的放逐。",
+              "text": "她幻想过回家的路会十分艰难，后来才发现“家”已经不在了。归途的路成了一场没有终点的放逐。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 146
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_146_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 予以明日的花束",
+              "text": "梦州·玄方地界 第四章 予以明日的花束",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

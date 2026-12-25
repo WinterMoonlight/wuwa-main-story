@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000086,
+      "title": "梦魇·飞廉之猩",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000086
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000086
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000862
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_330000140_Name",
+              "raw": "梦魇·飞廉之猩",
+              "text": "梦魇·飞廉之猩",
+              "status": "ok"
+            }
+          },
+          "skill_id": 280018
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 280018
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_280018_DescriptionEx",
+              "raw": "使用声骸技能，召唤梦魇·飞廉之猩攻击敌人，造成{0}的气动伤害；留存的「风旋榕木」将持续攻击周围敌人，造成最多5段，每段{1}的气动伤害。\n在首位装配该声骸技能时，自身气动伤害加成提升{2}，重击伤害加成提升{3}。\n技能冷却：{4}秒",
+              "text": "使用声骸技能，召唤梦魇·飞廉之猩攻击敌人，造成{0}的气动伤害；留存的「风旋榕木」将持续攻击周围敌人，造成最多5段，每段{1}的气动伤害。\n在首位装配该声骸技能时，自身气动伤害加成提升{2}，重击伤害加成提升{3}。\n技能冷却：{4}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_280018_SimplyDescription",
+              "raw": "召唤梦魇·飞廉之猩，攻击敌人造成气动伤害。留存的「风旋榕木」也将对周围敌人持续造成气动伤害。在首位装配时提高自身的气动和重击伤害。",
+              "text": "召唤梦魇·飞廉之猩，攻击敌人造成气动伤害。留存的「风旋榕木」也将对周围敌人持续造成气动伤害。在首位装配时提高自身的气动和重击伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71510201,
+      "title": "神秘经文的断章·第一章",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71510201
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71510201
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71510201_Name",
+              "raw": "神秘经文的断章·第一章",
+              "text": "神秘经文的断章·第一章",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71510201_AttributesDescription",
+              "raw": "偶然获得的经文断章，可以提升菲比的捕捞技巧，增加委托栏位并降低委托消耗。",
+              "text": "偶然获得的经文断章，可以提升菲比的捕捞技巧，增加委托栏位并降低委托消耗。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71510201_BgDescription",
+              "raw": "“马蹄搅动大海，鱼尾却翻腾水沫。”",
+              "text": "“马蹄搅动大海，鱼尾却翻腾水沫。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71510201_ObtainedShowDescription",
+              "raw": "偶然获得的经文断章，可以提升菲比的捕捞技巧，增加委托栏位并降低委托消耗。",
+              "text": "偶然获得的经文断章，可以提升菲比的捕捞技巧，增加委托栏位并降低委托消耗。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

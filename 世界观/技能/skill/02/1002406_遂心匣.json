@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002406,
+      "title": "遂心匣",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002406
+      },
+      "metadata": {
+        "SkillGroupId": 1106
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002406
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002406_SkillName",
+              "raw": "遂心匣",
+              "text": "遂心匣",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002406_SkillDescribe",
+              "raw": "釉瑚掷出匣子，并进行一次<color=Highlight><te href=850045>问祯</te></color>。",
+              "text": "釉瑚掷出匣子，并进行一次问祯。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002406_SkillResume",
+              "raw": "进行一次<color=Highlight>问祯</color>。",
+              "text": "进行一次问祯。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002406_SkillDescribe",
+              "raw": "釉瑚掷出匣子，并进行一次<color=Highlight><te href=850045>问祯</te></color>。",
+              "text": "釉瑚掷出匣子，并进行一次问祯。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

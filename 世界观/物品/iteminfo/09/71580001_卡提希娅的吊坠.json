@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71580001,
+      "title": "卡提希娅的吊坠",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71580001
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71580001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71580001_Name",
+              "raw": "卡提希娅的吊坠",
+              "text": "卡提希娅的吊坠",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71580001_AttributesDescription",
+              "raw": "卡提希娅佩戴于身的吊坠。卡提希娅似乎在其中留下了某些信息，你的体内存有她的频率，使用共鸣能力感知即可获知其中内容。",
+              "text": "卡提希娅佩戴于身的吊坠。卡提希娅似乎在其中留下了某些信息，你的体内存有她的频率，使用共鸣能力感知即可获知其中内容。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71580001_BgDescription",
+              "raw": "“{PlayerName}，相信她，也相信我……我们所做的一切……都是为了……击败……利维亚坦……”",
+              "text": "“{PlayerName}，相信她，也相信我……我们所做的一切……都是为了……击败……利维亚坦……”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71580001_ObtainedShowDescription",
+              "raw": "卡提希娅佩戴于身的吊坠，不知为何落入了“猎魔人”手中……",
+              "text": "卡提希娅佩戴于身的吊坠，不知为何落入了“猎魔人”手中……",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

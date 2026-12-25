@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42400150,
+      "title": "青竹蜥",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42400150
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42400150
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42400150_Title",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400150
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400150_Name",
+              "raw": "青竹蜥",
+              "text": "青竹蜥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400150_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400150_BgDescription",
+              "raw": "肉食性的爬行动物，是绿地中常见的蜥蜴，却不时误入城镇，只能隐匿于花坛或爬藤架上。但因其无毒、不挑食且性情温顺，这类特殊的来客也会被热心的居民收留为家宠。",
+              "text": "肉食性的爬行动物，是绿地中常见的蜥蜴，却不时误入城镇，只能隐匿于花坛或爬藤架上。但因其无毒、不挑食且性情温顺，这类特殊的来客也会被热心的居民收留为家宠。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400150_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

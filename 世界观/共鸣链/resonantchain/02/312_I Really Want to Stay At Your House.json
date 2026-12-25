@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 312,
+      "title": "I Really Want to Stay At Your House",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 312
+      },
+      "metadata": {
+        "GroupId": 1511,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 312
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_312_NodeName",
+              "raw": "I Really Want to Stay At Your House",
+              "text": "I Really Want to Stay At Your House",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_312_AttributesDescription",
+              "raw": "拥有<color=Highlight><te href=151101>【骇破·偏移】</te></color>效果或处于<color=Highlight><te href=151104>【骇破·干涉】</te></color>状态的目标受到露西的重击伤害提升{0}%。\n拥有<color=Highlight><te href=151101>【骇破·偏移】</te></color>效果或处于<color=Highlight><te href=151104>【骇破·干涉】</te></color>状态的目标受到露西的骇破伤害提升{1}%。\n<color=Highlight>骇破响应·数据崩解</color>触发的停滞效果延长至{2}秒。",
+              "text": "拥有【骇破·偏移】效果或处于【骇破·干涉】状态的目标受到露西的重击伤害提升{0}%。\n拥有【骇破·偏移】效果或处于【骇破·干涉】状态的目标受到露西的骇破伤害提升{1}%。\n骇破响应·数据崩解触发的停滞效果延长至{2}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005104,
+      "title": "语义复现",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005104
+      },
+      "metadata": {
+        "SkillGroupId": 1412
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005104
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005104_SkillName",
+              "raw": "语义复现",
+              "text": "语义复现",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005104_SkillDescribe",
+              "raw": "施放<color=Highlight>变奏技能·昭日的语源</color>后，西格莉卡获得<color=Highlight>回声</color>，持续{0}秒。\n<size=10></size>\n<size=40><color=Title>回声</color></size>\n西格莉卡下一次获取<color=Highlight>【<te href=141201>符文</te>】</color>时，可额外获取一枚相同的<color=Highlight>【<te href=141201>符文</te>】</color>，并移除<color=Highlight>回声</color>。\n西格莉卡同时拥有<color=Highlight><te href=141204>专注</te></color>和<color=Highlight>回声</color>时，<color=Highlight>回声</color>优先生效。\n西格莉卡<color=Highlight>【<te href=141202>句点</te>】</color>为{1}点时，<color=Highlight>回声</color>不生效。",
+              "text": "施放变奏技能·昭日的语源后，西格莉卡获得回声，持续{0}秒。\n\n回声\n西格莉卡下一次获取【符文】时，可额外获取一枚相同的【符文】，并移除回声。\n西格莉卡同时拥有专注和回声时，回声优先生效。\n西格莉卡【句点】为{1}点时，回声不生效。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005104_SkillResume",
+              "raw": "施放<color=Highlight>变奏技能·昭日的语源</color>后，西格莉卡获得<color=Highlight>回声</color>。",
+              "text": "施放变奏技能·昭日的语源后，西格莉卡获得回声。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005104_SkillDescribe",
+              "raw": "施放<color=Highlight>变奏技能·昭日的语源</color>后，西格莉卡获得<color=Highlight>回声</color>，持续{0}秒。\n<size=10></size>\n<size=40><color=Title>回声</color></size>\n西格莉卡下一次获取<color=Highlight>【<te href=141201>符文</te>】</color>时，可额外获取一枚相同的<color=Highlight>【<te href=141201>符文</te>】</color>，并移除<color=Highlight>回声</color>。\n西格莉卡同时拥有<color=Highlight><te href=141204>专注</te></color>和<color=Highlight>回声</color>时，<color=Highlight>回声</color>优先生效。\n西格莉卡<color=Highlight>【<te href=141202>句点</te>】</color>为{1}点时，<color=Highlight>回声</color>不生效。",
+              "text": "施放变奏技能·昭日的语源后，西格莉卡获得回声，持续{0}秒。\n\n回声\n西格莉卡下一次获取【符文】时，可额外获取一枚相同的【符文】，并移除回声。\n西格莉卡同时拥有专注和回声时，回声优先生效。\n西格莉卡【句点】为{1}点时，回声不生效。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

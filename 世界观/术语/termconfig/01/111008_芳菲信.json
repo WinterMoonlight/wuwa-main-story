@@ -1,0 +1,48 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 111008,
+      "title": "芳菲信",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 111008
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 111008
+          },
+          "fields": {
+            "名称": {
+              "key": "Term111008_Title",
+              "raw": "芳菲信",
+              "text": "芳菲信",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term111008_Desc",
+              "raw": "上限{0}点。\n<color=Highlight>濯雨时</color>期间：\n·<color=Highlight>普攻·濯雨时</color>、<color=Highlight>重击·濯雨时</color>命中目标时，回复<color=Highlight>【芳菲信】</color>。\n·施放<color=Highlight>共鸣技能·濯雨时</color>期间为队伍中登场角色时，回复{1}点<color=Highlight>【芳菲信】</color>。\n·施放<color=Highlight>闪避·拨云雾见</color>触发成功闪避时，回复{2}点<color=Highlight>【芳菲信】</color>。\n进入或退出<color=Highlight>濯雨时</color>时，清除所有<color=Highlight>【芳菲信】</color>。",
+              "text": "上限{0}点。\n濯雨时期间：\n·普攻·濯雨时、重击·濯雨时命中目标时，回复【芳菲信】。\n·施放共鸣技能·濯雨时期间为队伍中登场角色时，回复{1}点【芳菲信】。\n·施放闪避·拨云雾见触发成功闪避时，回复{2}点【芳菲信】。\n进入或退出濯雨时时，清除所有【芳菲信】。",
+              "status": "ok"
+            }
+          },
+          "term": "芳菲信",
+          "arguments": [
+            "600",
+            "100",
+            "102"
+          ],
+          "rendered": "上限600点。\n濯雨时期间：\n·普攻·濯雨时、重击·濯雨时命中目标时，回复【芳菲信】。\n·施放共鸣技能·濯雨时期间为队伍中登场角色时，回复100点【芳菲信】。\n·施放闪避·拨云雾见触发成功闪避时，回复102点【芳菲信】。\n进入或退出濯雨时时，清除所有【芳菲信】。"
+        }
+      ]
+    }
+  ]
+}

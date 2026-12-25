@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1035,
+      "title": "逾冬的羽翼",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1035
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1035
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1035_Name",
+              "raw": "逾冬的羽翼",
+              "text": "逾冬的羽翼",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1035_Descrtption",
+              "raw": "「它舒展羽翼，迎接千年后的晨曦。」",
+              "text": "「它舒展羽翼，迎接千年后的晨曦。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

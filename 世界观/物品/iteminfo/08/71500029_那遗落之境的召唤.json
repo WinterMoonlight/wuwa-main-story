@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500029,
+      "title": "那遗落之境的召唤",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500029
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500029
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500029_Name",
+              "raw": "那遗落之境的召唤",
+              "text": "那遗落之境的召唤",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500029_AttributesDescription",
+              "raw": "队伍中的角色每次施放共鸣解放时，使全队角色共鸣技能伤害提升62.5%，最多叠加2层，持续30秒\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "队伍中的角色每次施放共鸣解放时，使全队角色共鸣技能伤害提升62.5%，最多叠加2层，持续30秒\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500029_BgDescription",
+              "raw": "旅人偏执地相信自己的体内流着来自早已被黎那汐塔所遗忘之地的血脉。关于酷寒和峡湾的想象不断折磨着他。他最终用自己的全部家当买下了航船，从此一去不返。",
+              "text": "旅人偏执地相信自己的体内流着来自早已被黎那汐塔所遗忘之地的血脉。关于酷寒和峡湾的想象不断折磨着他。他最终用自己的全部家当买下了航船，从此一去不返。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500029_ObtainedShowDescription",
+              "raw": "队伍中的角色每次施放共鸣解放时，使全队角色共鸣技能伤害提升62.5%，最多叠加2层，持续30秒",
+              "text": "队伍中的角色每次施放共鸣解放时，使全队角色共鸣技能伤害提升62.5%，最多叠加2层，持续30秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

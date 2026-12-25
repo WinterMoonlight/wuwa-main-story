@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 130701,
+      "title": "卦象",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 130701
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 130701
+          },
+          "fields": {
+            "名称": {
+              "key": "Term130701_Title",
+              "raw": "卦象",
+              "text": "卦象",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term130701_Desc",
+              "raw": "【卦象】上限{0}枚，达上限时，再次获取【卦象】，所有【卦象】将左移{1}格，最左侧【卦象】将被移除。\n·<color=Highlight>普攻第2段</color>造成伤害时获得【卦象·艮】。\n·<color=Highlight>普攻第4段</color>、<color=Highlight>空中攻击</color>造成伤害时获得【卦象·震】。\n·施放<color=Highlight>共鸣技能·遁影牵雷</color>时获得【卦象·震】。",
+              "text": "【卦象】上限{0}枚，达上限时，再次获取【卦象】，所有【卦象】将左移{1}格，最左侧【卦象】将被移除。\n·普攻第2段造成伤害时获得【卦象·艮】。\n·普攻第4段、空中攻击造成伤害时获得【卦象·震】。\n·施放共鸣技能·遁影牵雷时获得【卦象·震】。",
+              "status": "ok"
+            }
+          },
+          "term": "卦象",
+          "arguments": [
+            "4",
+            "1"
+          ],
+          "rendered": "【卦象】上限4枚，达上限时，再次获取【卦象】，所有【卦象】将左移1格，最左侧【卦象】将被移除。\n·普攻第2段造成伤害时获得【卦象·艮】。\n·普攻第4段、空中攻击造成伤害时获得【卦象·震】。\n·施放共鸣技能·遁影牵雷时获得【卦象·震】。"
+        }
+      ]
+    }
+  ]
+}

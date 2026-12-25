@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 154,
+      "title": "灯灯正为您派送",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 154
+      },
+      "metadata": {
+        "GroupId": 1504,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 154
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_154_NodeName",
+              "raw": "灯灯正为您派送",
+              "text": "灯灯正为您派送",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_154_AttributesDescription",
+              "raw": "灯灯普攻伤害加成提升{0}。",
+              "text": "灯灯普攻伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

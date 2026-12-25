@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001704,
+      "title": "变格",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001704
+      },
+      "metadata": {
+        "SkillGroupId": 1604
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001704
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001704_SkillName",
+              "raw": "变格",
+              "text": "变格",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001704_SkillDescribe",
+              "raw": "处于<color=Highlight><te href=850034>暗涌</te></color>状态时，湮灭伤害加成提升{0}。",
+              "text": "处于暗涌状态时，湮灭伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001704_SkillResume",
+              "raw": "处于<color=Highlight>暗涌</color>状态时，湮灭伤害加成提升{0}。",
+              "text": "处于暗涌状态时，湮灭伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001704_SkillDescribe",
+              "raw": "处于<color=Highlight><te href=850034>暗涌</te></color>状态时，湮灭伤害加成提升{0}。",
+              "text": "处于暗涌状态时，湮灭伤害加成提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001005,
+      "title": "中场休息时间",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001005
+      },
+      "metadata": {
+        "SkillGroupId": 1403
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001005
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001005_SkillName",
+              "raw": "中场休息时间",
+              "text": "中场休息时间",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001005_SkillDescribe",
+              "raw": "秋水进入共鸣回路<color=Highlight>迷雾潜行</color>时会持续回复耐力。",
+              "text": "秋水进入共鸣回路迷雾潜行时会持续回复耐力。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001005_SkillResume",
+              "raw": "秋水进入共鸣回路<color=Highlight>迷雾潜行</color>时会持续回复耐力。",
+              "text": "秋水进入共鸣回路迷雾潜行时会持续回复耐力。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001005_SkillDescribe",
+              "raw": "秋水进入共鸣回路<color=Highlight>迷雾潜行</color>时会持续回复耐力。",
+              "text": "秋水进入共鸣回路迷雾潜行时会持续回复耐力。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

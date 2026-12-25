@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006605,
+      "title": "共鸣破限",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006605
+      },
+      "metadata": {
+        "SkillGroupId": 7101
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006605
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006605_SkillName",
+              "raw": "共鸣破限",
+              "text": "共鸣破限",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006605_SkillDescribe",
+              "raw": "长按<color=Highlight>共鸣解放</color>施放<color=Thunder>共鸣歼击</color>，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>超频共鸣解放</color></size>\n<color=Highlight>【超频能量】</color>满时，施放<color=Thunder>共鸣歼击</color>时消耗所有<color=Highlight>【超频能量】</color>，先锋者伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。同时先锋者进入<color=Highlight>异频超驱</color>，持续{2}秒。\n<size=10></size>\n<size=40><color=Title>异频超驱</color></size>\n<color=Highlight>异频超驱</color>期间，先锋者部分技能伤害倍率提升。\n<size=10></size>\n<size=40><color=Title>制能复位</color></size>\n先锋者处于<color=Highlight>爆裂模式</color>时，短按<color=Highlight>共鸣解放</color>，发射{3}枚<color=Highlight>追猎飞弹</color>，命中目标造成<color=Thunder>导电伤害</color>，此次伤害为<color=Highlight>共鸣技能伤害</color>。先锋者切换为<color=Highlight>探索模式</color>。\n<size=10></size>\n<size=40><color=Title>共鸣部署</color></size>\n先锋者处于<color=Highlight>探索模式</color>时，短按<color=Highlight>共鸣解放</color>，下落攻击目标造成<color=Thunder>导电伤害</color>，并切换为<color=Highlight>爆裂模式</color>。",
+              "text": "长按共鸣解放施放共鸣歼击，造成导电伤害。\n\n超频共鸣解放\n【超频能量】满时，施放共鸣歼击时消耗所有【超频能量】，先锋者伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。同时先锋者进入异频超驱，持续{2}秒。\n\n异频超驱\n异频超驱期间，先锋者部分技能伤害倍率提升。\n\n制能复位\n先锋者处于爆裂模式时，短按共鸣解放，发射{3}枚追猎飞弹，命中目标造成导电伤害，此次伤害为共鸣技能伤害。先锋者切换为探索模式。\n\n共鸣部署\n先锋者处于探索模式时，短按共鸣解放，下落攻击目标造成导电伤害，并切换为爆裂模式。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006605_SkillResume",
+              "raw": "长按<color=Highlight>共鸣解放</color>造成<color=Thunder>导电伤害</color>，先锋者伤害加深，切换至其他角色该效果提前结束。\n<size=10></size>\n<size=40><color=Title>爆发共鸣解放</color></size>\n<color=Highlight>特殊能量·白</color>充满时，消耗所有<color=Highlight>特殊能量·白</color>，进入<color=Highlight>爆发状态</color>。<color=Highlight>爆发状态</color>期间，先锋者部分技能伤害倍率提升。\n<size=10></size>\n<size=40><color=Title>切换探索模式</color></size>\n处于<color=Highlight>爆裂模式</color>时，短按<color=Highlight>共鸣解放</color>，造成<color=Thunder>导电伤害</color>并切换为<color=Highlight>探索模式</color>。\n<size=10></size>\n<size=40><color=Title>切换爆裂模式</color></size>\n处于<color=Highlight>探索模式</color>时，短按<color=Highlight>共鸣解放</color>，造成<color=Thunder>导电伤害</color>并切换为<color=Highlight>爆裂模式</color>。",
+              "text": "长按共鸣解放造成导电伤害，先锋者伤害加深，切换至其他角色该效果提前结束。\n\n爆发共鸣解放\n特殊能量·白充满时，消耗所有特殊能量·白，进入爆发状态。爆发状态期间，先锋者部分技能伤害倍率提升。\n\n切换探索模式\n处于爆裂模式时，短按共鸣解放，造成导电伤害并切换为探索模式。\n\n切换爆裂模式\n处于探索模式时，短按共鸣解放，造成导电伤害并切换为爆裂模式。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006605_SkillDescribe",
+              "raw": "长按<color=Highlight>共鸣解放</color>施放<color=Thunder>共鸣歼击</color>，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>超频共鸣解放</color></size>\n<color=Highlight>【超频能量】</color>满时，施放<color=Thunder>共鸣歼击</color>时消耗所有<color=Highlight>【超频能量】</color>，先锋者伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。同时先锋者进入<color=Highlight>异频超驱</color>，持续{2}秒。\n<size=10></size>\n<size=40><color=Title>异频超驱</color></size>\n<color=Highlight>异频超驱</color>期间，先锋者部分技能伤害倍率提升。\n<size=10></size>\n<size=40><color=Title>制能复位</color></size>\n先锋者处于<color=Highlight>爆裂模式</color>时，短按<color=Highlight>共鸣解放</color>，发射{3}枚<color=Highlight>追猎飞弹</color>，命中目标造成<color=Thunder>导电伤害</color>，此次伤害为<color=Highlight>共鸣技能伤害</color>。先锋者切换为<color=Highlight>探索模式</color>。\n<size=10></size>\n<size=40><color=Title>共鸣部署</color></size>\n先锋者处于<color=Highlight>探索模式</color>时，短按<color=Highlight>共鸣解放</color>，下落攻击目标造成<color=Thunder>导电伤害</color>，并切换为<color=Highlight>爆裂模式</color>。",
+              "text": "长按共鸣解放施放共鸣歼击，造成导电伤害。\n\n超频共鸣解放\n【超频能量】满时，施放共鸣歼击时消耗所有【超频能量】，先锋者伤害加深{0}，持续{1}秒。若切换至其他角色则该效果提前结束。同时先锋者进入异频超驱，持续{2}秒。\n\n异频超驱\n异频超驱期间，先锋者部分技能伤害倍率提升。\n\n制能复位\n先锋者处于爆裂模式时，短按共鸣解放，发射{3}枚追猎飞弹，命中目标造成导电伤害，此次伤害为共鸣技能伤害。先锋者切换为探索模式。\n\n共鸣部署\n先锋者处于探索模式时，短按共鸣解放，下落攻击目标造成导电伤害，并切换为爆裂模式。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

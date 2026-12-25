@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42400120,
+      "title": "鱼肉",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42400120
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42400120
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42400120_Title",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400120
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400120_Name",
+              "raw": "鱼肉",
+              "text": "鱼肉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400120_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400120_BgDescription",
+              "raw": "从鱼类身上取得的肉，肉质细嫩，滋味清鲜，在擅长烹饪者的手中能变成理想的佳肴。",
+              "text": "从鱼类身上取得的肉，肉质细嫩，滋味清鲜，在擅长烹饪者的手中能变成理想的佳肴。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400120_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

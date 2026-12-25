@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 10816,
+      "title": "集结的信念",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 10816
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 10816
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_10816_Name",
+              "raw": "集结的信念",
+              "text": "集结的信念",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_10816_AttributesDescription",
+              "raw": "「拉结号」使用的船篷，可增加获得高品质渔获的概率。",
+              "text": "「拉结号」使用的船篷，可增加获得高品质渔获的概率。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_10816_BgDescription",
+              "raw": "风暴中集结。风暴不能将我们战胜，因为我们生来就要征服。",
+              "text": "风暴中集结。风暴不能将我们战胜，因为我们生来就要征服。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_10816_ObtainedShowDescription",
+              "raw": "渔船使用的船篷，可以提供出海捕捞时的便利。",
+              "text": "渔船使用的船篷，可以提供出海捕捞时的便利。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

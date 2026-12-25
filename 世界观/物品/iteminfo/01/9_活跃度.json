@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 9,
+      "title": "活跃度",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 9
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 9
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_9_Name",
+              "raw": "活跃度",
+              "text": "活跃度",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_9_AttributesDescription",
+              "raw": "完成每日任务时获得的道具，收集后可领取每日奖励。",
+              "text": "完成每日任务时获得的道具，收集后可领取每日奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_9_BgDescription",
+              "raw": "沿着指针的方向，你游历在索拉里斯的大地上，这些历程永远不会被遗忘。",
+              "text": "沿着指针的方向，你游历在索拉里斯的大地上，这些历程永远不会被遗忘。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 40
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_40_Name",
+              "raw": "活跃度",
+              "text": "活跃度",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

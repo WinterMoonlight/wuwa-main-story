@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70060015,
+      "title": "云海乐章·沃土篇",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70060015
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70060015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70060015_Name",
+              "raw": "云海乐章·沃土篇",
+              "text": "云海乐章·沃土篇",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70060015_AttributesDescription",
+              "raw": "在氤柔水境中寻得的乐谱残章，这乐曲早在修会建立前就为黎那汐塔的人们传唱。",
+              "text": "在氤柔水境中寻得的乐谱残章，这乐曲早在修会建立前就为黎那汐塔的人们传唱。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70060015_BgDescription",
+              "raw": "「感谢黎那汐塔，她以沃土拥抱了海风中漂泊的我们，从此居有定所，落地生根。」",
+              "text": "「感谢黎那汐塔，她以沃土拥抱了海风中漂泊的我们，从此居有定所，落地生根。」",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70060015_ObtainedShowDescription",
+              "raw": "在氤柔水境中寻得的乐谱残章，这乐曲早在修会建立前就为黎那汐塔的人们传唱。",
+              "text": "在氤柔水境中寻得的乐谱残章，这乐曲早在修会建立前就为黎那汐塔的人们传唱。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

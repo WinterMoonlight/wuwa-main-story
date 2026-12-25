@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500119,
+      "title": "那枝繁叶茂的束缚",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500119
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500119
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500119_Name",
+              "raw": "那枝繁叶茂的束缚",
+              "text": "那枝繁叶茂的束缚",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500119_AttributesDescription",
+              "raw": "角色附加恒谐·偏移时，伤害最终提升30%，并使全队伤害最终提升30%，持续15秒。\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次。",
+              "text": "角色附加恒谐·偏移时，伤害最终提升30%，并使全队伤害最终提升30%，持续15秒。\n\n该信物在冥歌海墟中最多使用2次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500119_BgDescription",
+              "raw": "山匪于劫掠中得到一枚五彩斑斓的奇异种子。匪首认为此物蕴含定能延年益寿，不顾劝告将其服下。一夜之间，众匪连同山寨化作一棵通天巨木。",
+              "text": "山匪于劫掠中得到一枚五彩斑斓的奇异种子。匪首认为此物蕴含定能延年益寿，不顾劝告将其服下。一夜之间，众匪连同山寨化作一棵通天巨木。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500119_ObtainedShowDescription",
+              "raw": "角色附加恒谐·偏移时，伤害最终提升30%，并使全队伤害最终提升30%，持续15秒。",
+              "text": "角色附加恒谐·偏移时，伤害最终提升30%，并使全队伤害最终提升30%，持续15秒。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42300080,
+      "title": "云芝",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42300080
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42300080
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42300080_Title",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42300080
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42300080_Name",
+              "raw": "云芝",
+              "text": "云芝",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42300080_AttributesDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42300080_BgDescription",
+              "raw": "与古木伴生的特殊菌类，在今州的各种医典中都有记载其药性和疗效。\n华胥研究院里保存着一株云芝标本，其历史获悉可以追溯到无光之森的中央巨榕还未长成的时候。",
+              "text": "与古木伴生的特殊菌类，在今州的各种医典中都有记载其药性和疗效。\n华胥研究院里保存着一株云芝标本，其历史获悉可以追溯到无光之森的中央巨榕还未长成的时候。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42300080_ObtainedShowDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

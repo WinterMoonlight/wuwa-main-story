@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 118,
+      "title": "自甘佑凡尘",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 118
+      },
+      "metadata": {
+        "GroupId": 1304,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 118
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_118_NodeName",
+              "raw": "自甘佑凡尘",
+              "text": "自甘佑凡尘",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_118_AttributesDescription",
+              "raw": "今汐施放共鸣解放<color=Highlight>移岁诛邪</color>或共鸣技能<color=Highlight>惊龙破空</color>时，附近队伍中所有角色全属性伤害加成提升{0}，持续{1}秒。",
+              "text": "今汐施放共鸣解放移岁诛邪或共鸣技能惊龙破空时，附近队伍中所有角色全属性伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

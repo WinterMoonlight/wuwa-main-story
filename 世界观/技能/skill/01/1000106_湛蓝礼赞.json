@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000106,
+      "title": "湛蓝礼赞",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000106
+      },
+      "metadata": {
+        "SkillGroupId": 1402
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000106
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000106_SkillName",
+              "raw": "湛蓝礼赞",
+              "text": "湛蓝礼赞",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000106_SkillDescribe",
+              "raw": "使用迅刀击飞目标，造成<color=Wind>气动伤害</color>。",
+              "text": "使用迅刀击飞目标，造成气动伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000106_SkillResume",
+              "raw": "造成<color=Wind>气动伤害</color>。",
+              "text": "造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000106_SkillDescribe",
+              "raw": "使用迅刀击飞目标，造成<color=Wind>气动伤害</color>。",
+              "text": "使用迅刀击飞目标，造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

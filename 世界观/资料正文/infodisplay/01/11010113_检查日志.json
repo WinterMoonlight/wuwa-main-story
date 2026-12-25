@@ -1,0 +1,43 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "records",
+      "kind": "资料正文",
+      "id": 11010113,
+      "title": "检查日志",
+      "source": {
+        "file": "db_infodisplay.db",
+        "table": "infodisplay",
+        "id": 11010113
+      },
+      "metadata": {
+        "ItemId": 0
+      },
+      "sections": [
+        {
+          "label": "资料正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11010113
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11010113_Title",
+              "raw": "检查日志",
+              "text": "检查日志",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11010113_Text",
+              "raw": "石头负责批次10200至10299：已过检，已完成运输及配装。\n连珂负责批次10300至10399：已过检，运输中。\n谢伯负责批次10400至10449：<s>无检测信息，状态未知。</s>人工过检，相关事宜联系本人处理。",
+              "text": "石头负责批次10200至10299：已过检，已完成运输及配装。\n连珂负责批次10300至10399：已过检，运输中。\n谢伯负责批次10400至10449：无检测信息，状态未知。人工过检，相关事宜联系本人处理。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

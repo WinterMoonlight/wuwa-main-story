@@ -1,0 +1,179 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21010013,
+      "title": "暗夜长刃·玄明",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21010013
+      },
+      "metadata": {
+        "ItemId": 21010013,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21010013
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21010013_WeaponName",
+              "raw": "暗夜长刃·玄明",
+              "text": "暗夜长刃·玄明",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21010013_BgDescription",
+              "raw": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "text": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21010013_AttributesDescription",
+              "raw": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "text": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21010013_ObtainedShowDescription",
+              "raw": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "text": "夜归常用长刃，经过历代军士改进，如今是战场上最常见的武器。“穿越长夜，胜利归来”不仅是必胜的决心，更是守护的誓言。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21010013_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21010013_Desc",
+              "raw": "施放变奏技能时，攻击提升{0}，持续{1}秒。",
+              "text": "施放变奏技能时，攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 86
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_86_Name",
+              "raw": "无归",
+              "text": "无归",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "8%",
+            "10"
+          ],
+          "rendered": "施放变奏技能时，攻击提升8%，持续10秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 87
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_87_Name",
+              "raw": "无归",
+              "text": "无归",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "10%",
+            "10"
+          ],
+          "rendered": "施放变奏技能时，攻击提升10%，持续10秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 88
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_88_Name",
+              "raw": "无归",
+              "text": "无归",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "12%",
+            "10"
+          ],
+          "rendered": "施放变奏技能时，攻击提升12%，持续10秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 89
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_89_Name",
+              "raw": "无归",
+              "text": "无归",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "14%",
+            "10"
+          ],
+          "rendered": "施放变奏技能时，攻击提升14%，持续10秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 90
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_90_Name",
+              "raw": "无归",
+              "text": "无归",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "16%",
+            "10"
+          ],
+          "rendered": "施放变奏技能时，攻击提升16%，持续10秒。"
+        }
+      ]
+    }
+  ]
+}

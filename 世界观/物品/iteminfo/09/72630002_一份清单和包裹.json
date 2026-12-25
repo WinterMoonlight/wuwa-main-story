@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72630002,
+      "title": "一份清单和包裹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72630002
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72630002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72630002_Name",
+              "raw": "一份清单和包裹",
+              "text": "一份清单和包裹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72630002_AttributesDescription",
+              "raw": "一份清单和包裹。",
+              "text": "一份清单和包裹。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72630002_BgDescription",
+              "raw": "一份写着阵亡定玄卫遗物的清单，以及一份包裹——内里装着刚才被你捡起来的九连环和信件。",
+              "text": "一份写着阵亡定玄卫遗物的清单，以及一份包裹——内里装着刚才被你捡起来的九连环和信件。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72630002_ObtainedShowDescription",
+              "raw": "一份清单和包裹。",
+              "text": "一份清单和包裹。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

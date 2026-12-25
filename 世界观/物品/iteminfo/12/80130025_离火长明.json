@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130025,
+      "title": "离火长明",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130025
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130025
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_19",
+              "raw": "离火长明",
+              "text": "离火长明",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_19",
+              "raw": "盛世太平，是长离的夙愿。\n这是她下得最久的一盘棋，落子之中，她自己亦成为了棋局中的一环。燃烛引路，离火长明。",
+              "text": "盛世太平，是长离的夙愿。\n这是她下得最久的一盘棋，落子之中，她自己亦成为了棋局中的一环。燃烛引路，离火长明。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_19",
+              "raw": "激活长离的全部共鸣链",
+              "text": "激活长离的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_19",
+              "raw": "激活长离的全部共鸣链",
+              "text": "激活长离的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

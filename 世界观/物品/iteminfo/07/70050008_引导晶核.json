@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050008,
+      "title": "引导晶核",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050008
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050008_Name",
+              "raw": "引导晶核",
+              "text": "引导晶核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050008_AttributesDescription",
+              "raw": "精密的实验装置",
+              "text": "精密的实验装置",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050008_BgDescription",
+              "raw": "精密的实验装置，内部存储着极其复杂的频率信息，归属于稷廷废止已久的搭桥计划，是激活检测台的关键物品。",
+              "text": "精密的实验装置，内部存储着极其复杂的频率信息，归属于稷廷废止已久的搭桥计划，是激活检测台的关键物品。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050008_ObtainedShowDescription",
+              "raw": "精密的实验装置",
+              "text": "精密的实验装置",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 33
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_33_Name",
+              "raw": "关卡道具",
+              "text": "关卡道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

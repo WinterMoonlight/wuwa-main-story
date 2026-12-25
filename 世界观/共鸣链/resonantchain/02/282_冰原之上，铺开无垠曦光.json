@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 282,
+      "title": "冰原之上，铺开无垠曦光",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 282
+      },
+      "metadata": {
+        "GroupId": 1510,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 282
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_282_NodeName",
+              "raw": "冰原之上，铺开无垠曦光",
+              "text": "冰原之上，铺开无垠曦光",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_282_AttributesDescription",
+              "raw": "附近队伍中所有角色造成<color=Highlight><te href=100001>【谐度破坏】</te></color>伤害时，使目标受到陆·赫斯所有形态的共鸣技能<color=Highlight>斩杀日冕</color>、<color=Highlight><te href=151005>日髓阵列</te></color>和<color=Highlight>空中攻击·判决大地裂响</color>的伤害提升{0}，持续{1}秒。\n陆·赫斯每层【<te href=151001>终局之释义</te>】额外使共鸣解放<color=Highlight>于永冻中释义</color>伤害加成提升{2}，最高{3}。\n陆·赫斯对有<color=Highlight><te href=100005>【集谐·干涉】</te></color>的目标造成伤害时，视为将目标当前的<color=Highlight><te href=100005>【集谐·干涉】</te></color>提升{4}层，且此效果无视层数上限。",
+              "text": "附近队伍中所有角色造成【谐度破坏】伤害时，使目标受到陆·赫斯所有形态的共鸣技能斩杀日冕、日髓阵列和空中攻击·判决大地裂响的伤害提升{0}，持续{1}秒。\n陆·赫斯每层【终局之释义】额外使共鸣解放于永冻中释义伤害加成提升{2}，最高{3}。\n陆·赫斯对有【集谐·干涉】的目标造成伤害时，视为将目标当前的【集谐·干涉】提升{4}层，且此效果无视层数上限。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 130902,
+      "title": "霆怒",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 130902
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 130902
+          },
+          "fields": {
+            "名称": {
+              "key": "Term130902_Title",
+              "raw": "霆怒",
+              "text": "霆怒",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term130902_Desc",
+              "raw": "上限{0}点\n进入<color=Highlight>临界共鸣</color>状态时，获得<color=Highlight>【霆怒】</color>至上限，<color=Highlight>千声翻涌</color>造成伤害时，回复<color=Highlight>【霆怒】</color>。",
+              "text": "上限{0}点\n进入临界共鸣状态时，获得【霆怒】至上限，千声翻涌造成伤害时，回复【霆怒】。",
+              "status": "ok"
+            }
+          },
+          "term": "霆怒",
+          "arguments": [
+            "100"
+          ],
+          "rendered": "上限100点\n进入临界共鸣状态时，获得【霆怒】至上限，千声翻涌造成伤害时，回复【霆怒】。"
+        }
+      ]
+    }
+  ]
+}

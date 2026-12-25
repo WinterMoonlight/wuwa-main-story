@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000460,
+      "title": "【名称待核】",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000460
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000460
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000460_Name",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            },
+            "用途": {
+              "key": "ItemInfo_50000460_AttributesDescription",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            },
+            "背景": {
+              "key": "ItemInfo_50000460_BgDescription",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000460_ObtainedShowDescription",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

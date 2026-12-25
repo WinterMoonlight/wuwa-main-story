@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71270002,
+      "title": "纯净的黑潮频率",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71270002
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71270002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71270002_Name",
+              "raw": "纯净的黑潮频率",
+              "text": "纯净的黑潮频率",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71270002_AttributesDescription",
+              "raw": "来自往昔的黑潮纯净残响。",
+              "text": "来自往昔的黑潮纯净残响。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71270002_BgDescription",
+              "raw": "纯净且静谧的黑潮频率，一段沉眠已久的无波回响。它诞自黑潮的第一个子嗣，遗传着母体久远的意志。无可否认，这是一股强悍却乖离的力量，它背叛了深渊中的慈母，独自深眠于无光之域。\n唯有那甘美的共鸣，方能扰动它死寂般的甜梦，勾起它久违的食欲。",
+              "text": "纯净且静谧的黑潮频率，一段沉眠已久的无波回响。它诞自黑潮的第一个子嗣，遗传着母体久远的意志。无可否认，这是一股强悍却乖离的力量，它背叛了深渊中的慈母，独自深眠于无光之域。\n唯有那甘美的共鸣，方能扰动它死寂般的甜梦，勾起它久违的食欲。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71270002_ObtainedShowDescription",
+              "raw": "来自往昔的黑潮纯净残响。若将这段频率的数据回传至黑海岸，泰缇斯系统或可据此锁定伪作的神王的藏匿之所。",
+              "text": "来自往昔的黑潮纯净残响。若将这段频率的数据回传至黑海岸，泰缇斯系统或可据此锁定伪作的神王的藏匿之所。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71550010,
+      "title": "营养面粉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71550010
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71550010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71550010_Name",
+              "raw": "营养面粉",
+              "text": "营养面粉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71550010_AttributesDescription",
+              "raw": "呜呜代购采购材料",
+              "text": "呜呜代购采购材料",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71550010_BgDescription",
+              "raw": "贡多拉水市新进的特制营养面粉，能够为身体提供能量，减缓饥饿。",
+              "text": "贡多拉水市新进的特制营养面粉，能够为身体提供能量，减缓饥饿。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71550010_ObtainedShowDescription",
+              "raw": "呜呜代购采购材料",
+              "text": "呜呜代购采购材料",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

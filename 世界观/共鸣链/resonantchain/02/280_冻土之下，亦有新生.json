@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 280,
+      "title": "冻土之下，亦有新生",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 280
+      },
+      "metadata": {
+        "GroupId": 1510,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 280
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_280_NodeName",
+              "raw": "冻土之下，亦有新生",
+              "text": "冻土之下，亦有新生",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_280_AttributesDescription",
+              "raw": "队伍中的角色造成<color=Highlight><te href=100001>【谐度破坏】</te></color>伤害后，使队伍中所有角色造成的伤害提升{0}，持续{1}秒，无法叠加。",
+              "text": "队伍中的角色造成【谐度破坏】伤害后，使队伍中所有角色造成的伤害提升{0}，持续{1}秒，无法叠加。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

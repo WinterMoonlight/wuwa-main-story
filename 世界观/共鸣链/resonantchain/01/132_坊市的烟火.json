@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 132,
+      "title": "坊市的烟火",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 132
+      },
+      "metadata": {
+        "GroupId": 1305,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 132
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_132_NodeName",
+              "raw": "坊市的烟火",
+              "text": "坊市的烟火",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_132_AttributesDescription",
+              "raw": "强化施放共鸣解放<color=Highlight>思维矩阵</color>时获得的幻方，使共鸣技能<color=Highlight>万方法则</color>伤害倍率提升{0}。",
+              "text": "强化施放共鸣解放思维矩阵时获得的幻方，使共鸣技能万方法则伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

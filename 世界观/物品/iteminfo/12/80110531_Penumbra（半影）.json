@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110531,
+      "title": "Penumbra（半影）",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110531
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110531
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110531_Name",
+              "raw": "Penumbra（半影）",
+              "text": "Penumbra（半影）",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110531_AttributesDescription",
+              "raw": "直面千傀重楼时的背景音乐。",
+              "text": "直面千傀重楼时的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110531_BgDescription",
+              "raw": "在潮汐任务「玄翎振壑定澜音」中击败千傀重楼后解锁。",
+              "text": "在潮汐任务「玄翎振壑定澜音」中击败千傀重楼后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110531_ObtainedShowDescription",
+              "raw": "直面千傀重楼时的背景音乐，在潮汐任务「玄翎振壑定澜音」中击败千傀重楼后解锁。",
+              "text": "直面千傀重楼时的背景音乐，在潮汐任务「玄翎振壑定澜音」中击败千傀重楼后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

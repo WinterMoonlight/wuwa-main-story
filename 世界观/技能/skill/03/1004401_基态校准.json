@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004401,
+      "title": "基态校准",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004401
+      },
+      "metadata": {
+        "SkillGroupId": 1209
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004401
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004401_SkillName",
+              "raw": "基态校准",
+              "text": "基态校准",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004401_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>普攻·广域观测模式</color></size>\n处于<color=Highlight><te href=120902>广域观测模式</te></color>时，<color=Highlight>普攻</color>替换为<color=Highlight>普攻·广域观测模式</color>。\n进行最多3段的连续攻击，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第3段</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·广域观测模式</color></size>\n处于<color=Highlight><te href=120902>广域观测模式</te></color>时，<color=Highlight>闪避反击</color>替换为<color=Highlight>闪避反击·广域观测模式</color>。\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻·广域观测模式第3段</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成热熔伤害。\n\n重击\n消耗耐力攻击目标，造成热熔伤害。\n\n普攻·广域观测模式\n处于广域观测模式时，普攻替换为普攻·广域观测模式。\n进行最多3段的连续攻击，造成热熔伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成热熔伤害。一定时间内短按普攻将会施放普攻第3段。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成热熔伤害。\n施放该技能后一定时间内短按普攻将会施放普攻第2段。\n\n闪避反击·广域观测模式\n处于广域观测模式时，闪避反击替换为闪避反击·广域观测模式。\n成功闪避后一定时间内短按普攻，将会攻击目标，造成热熔伤害。\n施放该技能后一定时间内短按普攻将会施放普攻·广域观测模式第3段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004401_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后短按<color=Highlight>普攻</color>，造成<color=Fire>热熔伤害</color>。",
+              "text": "普攻\n造成热熔伤害。\n\n重击\n消耗耐力，造成热熔伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成热熔伤害。\n\n闪避反击\n成功闪避后短按普攻，造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004401_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>普攻·广域观测模式</color></size>\n处于<color=Highlight><te href=120902>广域观测模式</te></color>时，<color=Highlight>普攻</color>替换为<color=Highlight>普攻·广域观测模式</color>。\n进行最多3段的连续攻击，造成<color=Fire>热熔伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Fire>热熔伤害</color>。一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第3段</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击·广域观测模式</color></size>\n处于<color=Highlight><te href=120902>广域观测模式</te></color>时，<color=Highlight>闪避反击</color>替换为<color=Highlight>闪避反击·广域观测模式</color>。\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Fire>热熔伤害</color>。\n施放该技能后一定时间内短按<color=Highlight>普攻</color>将会施放<color=Highlight>普攻·广域观测模式第3段</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成热熔伤害。\n\n重击\n消耗耐力攻击目标，造成热熔伤害。\n\n普攻·广域观测模式\n处于广域观测模式时，普攻替换为普攻·广域观测模式。\n进行最多3段的连续攻击，造成热熔伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成热熔伤害。一定时间内短按普攻将会施放普攻第3段。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成热熔伤害。\n施放该技能后一定时间内短按普攻将会施放普攻第2段。\n\n闪避反击·广域观测模式\n处于广域观测模式时，闪避反击替换为闪避反击·广域观测模式。\n成功闪避后一定时间内短按普攻，将会攻击目标，造成热熔伤害。\n施放该技能后一定时间内短按普攻将会施放普攻·广域观测模式第3段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

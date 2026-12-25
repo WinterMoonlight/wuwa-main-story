@@ -1,0 +1,189 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21020056,
+      "title": "不屈命定之冠",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21020056
+      },
+      "metadata": {
+        "ItemId": 21020056,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21020056
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21020056_WeaponName",
+              "raw": "不屈命定之冠",
+              "text": "不屈命定之冠",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21020056_BgDescription",
+              "raw": "浪海欲让骑士戴上命定的冠冕，而骑士只将冠冕收入剑中。\n那冠冕不会成为骑士的束缚，那浪海也无法停下骑士的脚步。",
+              "text": "浪海欲让骑士戴上命定的冠冕，而骑士只将冠冕收入剑中。\n那冠冕不会成为骑士的束缚，那浪海也无法停下骑士的脚步。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21020056_AttributesDescription",
+              "raw": "浪海欲让骑士戴上命定的冠冕，而骑士只将冠冕收入剑中。\n那冠冕不会成为骑士的束缚，那浪海也无法停下骑士的脚步。",
+              "text": "浪海欲让骑士戴上命定的冠冕，而骑士只将冠冕收入剑中。\n那冠冕不会成为骑士的束缚，那浪海也无法停下骑士的脚步。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21020056_ObtainedShowDescription",
+              "raw": "浪海欲让骑士戴上命定的冠冕，而骑士只将冠冕收入剑中。\n那冠冕不会成为骑士的束缚，那浪海也无法停下骑士的脚步。",
+              "text": "浪海欲让骑士戴上命定的冠冕，而骑士只将冠冕收入剑中。\n那冠冕不会成为骑士的束缚，那浪海也无法停下骑士的脚步。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21020056_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21020056_Desc",
+              "raw": "生命提升{0}。施放变奏技能或普攻后{3}秒内，自身造成伤害无视目标{1}防御，当目标的风蚀效应不少于1层时，对目标造成的伤害加深{2}。",
+              "text": "生命提升{0}。施放变奏技能或普攻后{3}秒内，自身造成伤害无视目标{1}防御，当目标的风蚀效应不少于1层时，对目标造成的伤害加深{2}。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 536
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020056_Name",
+              "raw": "自由骑士之舞",
+              "text": "自由骑士之舞",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "8%",
+            "20%",
+            "15"
+          ],
+          "rendered": "生命提升12%。施放变奏技能或普攻后15秒内，自身造成伤害无视目标8%防御，当目标的风蚀效应不少于1层时，对目标造成的伤害加深20%。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 537
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020056_Name",
+              "raw": "自由骑士之舞",
+              "text": "自由骑士之舞",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "10%",
+            "25%",
+            "15"
+          ],
+          "rendered": "生命提升15%。施放变奏技能或普攻后15秒内，自身造成伤害无视目标10%防御，当目标的风蚀效应不少于1层时，对目标造成的伤害加深25%。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 538
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020056_Name",
+              "raw": "自由骑士之舞",
+              "text": "自由骑士之舞",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "12%",
+            "30%",
+            "15"
+          ],
+          "rendered": "生命提升18%。施放变奏技能或普攻后15秒内，自身造成伤害无视目标12%防御，当目标的风蚀效应不少于1层时，对目标造成的伤害加深30%。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 539
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020056_Name",
+              "raw": "自由骑士之舞",
+              "text": "自由骑士之舞",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "14%",
+            "35%",
+            "15"
+          ],
+          "rendered": "生命提升21%。施放变奏技能或普攻后15秒内，自身造成伤害无视目标14%防御，当目标的风蚀效应不少于1层时，对目标造成的伤害加深35%。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 540
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020056_Name",
+              "raw": "自由骑士之舞",
+              "text": "自由骑士之舞",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "16%",
+            "40%",
+            "15"
+          ],
+          "rendered": "生命提升24%。施放变奏技能或普攻后15秒内，自身造成伤害无视目标16%防御，当目标的风蚀效应不少于1层时，对目标造成的伤害加深40%。"
+        }
+      ]
+    }
+  ]
+}

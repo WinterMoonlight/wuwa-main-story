@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 40,
+      "title": "“小家伙”",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 40
+      },
+      "metadata": {
+        "Type": 106
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 40
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_22_Name",
+              "raw": "“小家伙”",
+              "text": "“小家伙”",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_22_Descrtption",
+              "raw": "啊——吃饱了。",
+              "text": "啊——吃饱了。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 106
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_106_TypeDescription",
+              "raw": "瑝珑 第一章 千里卷戎旌",
+              "text": "瑝珑 第一章 千里卷戎旌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

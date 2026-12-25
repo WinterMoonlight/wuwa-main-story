@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 161,
+      "title": "天傀劫煞",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 161
+      },
+      "metadata": {
+        "Type": 143
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 161
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_161_Name",
+              "raw": "天傀劫煞",
+              "text": "天傀劫煞",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_161_Descrtption",
+              "raw": "它行至末途，此身已化作灾劫。",
+              "text": "它行至末途，此身已化作灾劫。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 143
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_143_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 烟云幽远心剑鸣",
+              "text": "梦州·玄方地界 第四章 烟云幽远心剑鸣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003009,
+      "title": "倾听之心",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003009
+      },
+      "metadata": {
+        "SkillGroupId": 1506
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003009
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003009_SkillName",
+              "raw": "倾听之心",
+              "text": "倾听之心",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003009_SkillDescribe",
+              "raw": "对周围的目标造成总计菲比攻击{0}的<color=Light>衍射伤害</color>。\n·<color=Highlight>赦罪</color>状态：伤害倍率提升{1}。\n·<color=Highlight>告解</color>状态：队伍中登场角色获得<color=Highlight>默祷</color>效果：使一定范围内的目标衍射伤害抗性减少{2}，<color=Highlight>【<te href=850008>光噪效应</te>】</color>伤害加深{3}。目标身上的<color=Highlight>【<te href=850008>光噪效应</te>】</color>触发伤害后，<color=Highlight>【<te href=850008>光噪效应</te>】</color>下一次造成伤害的周期延长{4}。效果持续{5}秒，若菲比进入<color=Highlight>赦罪</color>状态则该效果提前结束。",
+              "text": "对周围的目标造成总计菲比攻击{0}的衍射伤害。\n·赦罪状态：伤害倍率提升{1}。\n·告解状态：队伍中登场角色获得默祷效果：使一定范围内的目标衍射伤害抗性减少{2}，【光噪效应】伤害加深{3}。目标身上的【光噪效应】触发伤害后，【光噪效应】下一次造成伤害的周期延长{4}。效果持续{5}秒，若菲比进入赦罪状态则该效果提前结束。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003009_SkillResume",
+              "raw": "造成总计菲比攻击{0}的<color=Light>衍射伤害</color>。\n·<color=Highlight>赦罪</color>状态：伤害倍率提升。\n·<color=Highlight>告解</color>状态：使一定范围内的目标衍射伤害抗性减少{2}，<color=Highlight>【光噪效应】</color>伤害加深{3}。目标身上的<color=Highlight>【光噪效应】</color>触发伤害后，<color=Highlight>【光噪效应】</color>下一次造成伤害的周期延长{4}。效果持续{5}秒，若菲比进入<color=Highlight>赦罪</color>状态则该效果提前结束。",
+              "text": "造成总计菲比攻击{0}的衍射伤害。\n·赦罪状态：伤害倍率提升。\n·告解状态：使一定范围内的目标衍射伤害抗性减少{2}，【光噪效应】伤害加深{3}。目标身上的【光噪效应】触发伤害后，【光噪效应】下一次造成伤害的周期延长{4}。效果持续{5}秒，若菲比进入赦罪状态则该效果提前结束。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003009_MultiSkillDescribe",
+              "raw": "<color=Highlight>告解</color>状态下，若触发延奏技能的角色不处于<color=Highlight>赦罪</color>状态，则获得<color=Highlight>默祷</color>效果：使一定范围内的目标衍射伤害抗性减少{2}，<color=Highlight>【光噪效应】</color>伤害加深{3}。目标身上的<color=Highlight>【光噪效应】</color>触发伤害后，<color=Highlight>【光噪效应】</color>下一次造成伤害的周期延长{4}。效果持续{5}秒，若菲比进入<color=Highlight>赦罪</color>状态则该效果提前结束。",
+              "text": "告解状态下，若触发延奏技能的角色不处于赦罪状态，则获得默祷效果：使一定范围内的目标衍射伤害抗性减少{2}，【光噪效应】伤害加深{3}。目标身上的【光噪效应】触发伤害后，【光噪效应】下一次造成伤害的周期延长{4}。效果持续{5}秒，若菲比进入赦罪状态则该效果提前结束。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

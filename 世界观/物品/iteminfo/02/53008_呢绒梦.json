@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 53008,
+      "title": "呢绒梦",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 53008
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 53008
+          },
+          "fields": {
+            "名称": {
+              "key": "RoleSkin_81011209_TitleName",
+              "raw": "呢绒梦",
+              "text": "呢绒梦",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "RoleSkin_AttributesDescription",
+              "raw": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "text": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "RoleSkin_81011209_BgDescription",
+              "raw": "窗外的雪于初春姗姗来迟，少女在等待的间隙沉入柔软的梦境。\n梦中有渺远的星空，掌间的温度，还有约定之人如期而来的身影。",
+              "text": "窗外的雪于初春姗姗来迟，少女在等待的间隙沉入柔软的梦境。\n梦中有渺远的星空，掌间的温度，还有约定之人如期而来的身影。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

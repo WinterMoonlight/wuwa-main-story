@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1023,
+      "title": "停歇的巨影",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1023
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1023
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1023_Name",
+              "raw": "停歇的巨影",
+              "text": "停歇的巨影",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1023_Descrtption",
+              "raw": "「它的铁蹄曾引领无数隧群回归于隧者，如今风雪却埋去了它自己的归程。」",
+              "text": "「它的铁蹄曾引领无数隧群回归于隧者，如今风雪却埋去了它自己的归程。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

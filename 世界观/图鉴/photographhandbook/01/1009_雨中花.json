@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1009,
+      "title": "雨中花",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1009
+      },
+      "metadata": {
+        "Type": 1009
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1009
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1009_Name",
+              "raw": "雨中花",
+              "text": "雨中花",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1009_Descrtption",
+              "raw": "暴雨坠入水洼，忘却坠入记忆。",
+              "text": "暴雨坠入水洼，忘却坠入记忆。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1009
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1009_TypeDescription",
+              "raw": "伴星任务 小径分岔的星海",
+              "text": "伴星任务 小径分岔的星海",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

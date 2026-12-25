@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400254,
+      "title": "深洋的咒诅",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400254
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400254
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400254_Name",
+              "raw": "深洋的咒诅",
+              "text": "深洋的咒诅",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400254_AttributesDescription",
+              "raw": "鸣式·利维亚坦的掉落物，用于技能的升级。",
+              "text": "鸣式·利维亚坦的掉落物，用于技能的升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400254_BgDescription",
+              "raw": "曾是“利维亚坦”权柄的示现，如今其尾部白钙化的痕迹，正昭示着古老神明的消弭破碎。 受缚于神明的昨日已成过往，焚烬永夜之后，将这份“诅咒”化为力量，直至渡越终末的浪潮。",
+              "text": "曾是“利维亚坦”权柄的示现，如今其尾部白钙化的痕迹，正昭示着古老神明的消弭破碎。 受缚于神明的昨日已成过往，焚烬永夜之后，将这份“诅咒”化为力量，直至渡越终末的浪潮。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400254_ObtainedShowDescription",
+              "raw": "鸣式·利维亚坦的掉落物，用于技能的升级。",
+              "text": "鸣式·利维亚坦的掉落物，用于技能的升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 8
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_8_Name",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601240,
+      "title": "暗渊引灯",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601240
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601240
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601240_Name",
+              "raw": "暗渊引灯",
+              "text": "暗渊引灯",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601240_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601240_BgDescription",
+              "raw": "生长于海底的奇异发光生物。\n在黎那汐塔的传说中，岁主将暗渊引灯留在浪潮之下，作为指引那些不幸溺亡于海中灵魂的信标。",
+              "text": "生长于海底的奇异发光生物。\n在黎那汐塔的传说中，岁主将暗渊引灯留在浪潮之下，作为指引那些不幸溺亡于海中灵魂的信标。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601240_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

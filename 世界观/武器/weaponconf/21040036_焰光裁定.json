@@ -1,0 +1,189 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21040036,
+      "title": "焰光裁定",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21040036
+      },
+      "metadata": {
+        "ItemId": 21040036,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21040036
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21040036_WeaponName",
+              "raw": "焰光裁定",
+              "text": "焰光裁定",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21040036_BgDescription",
+              "raw": "它宣告报应终至，如钟表般精确、稳定且毫不留情——一切罪愆终将消弭于焰光，如同晨曦逐散夜幕。",
+              "text": "它宣告报应终至，如钟表般精确、稳定且毫不留情——一切罪愆终将消弭于焰光，如同晨曦逐散夜幕。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21040036_AttributesDescription",
+              "raw": "它宣告报应终至，如钟表般精确、稳定且毫不留情——一切罪愆终将消弭于焰光，如同晨曦逐散夜幕。",
+              "text": "它宣告报应终至，如钟表般精确、稳定且毫不留情——一切罪愆终将消弭于焰光，如同晨曦逐散夜幕。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21040036_ObtainedShowDescription",
+              "raw": "它宣告报应终至，如钟表般精确、稳定且毫不留情——一切罪愆终将消弭于焰光，如同晨曦逐散夜幕。",
+              "text": "它宣告报应终至，如钟表般精确、稳定且毫不留情——一切罪愆终将消弭于焰光，如同晨曦逐散夜幕。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21040036_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21040036_Desc",
+              "raw": "攻击提升{0}。施放普攻时，获得以下效果：自身造成伤害无视目标{1}防御，同时自身直接造成的【光噪效应】伤害加深{2}，持续{3}秒。重复获得时刷新持续时间。",
+              "text": "攻击提升{0}。施放普攻时，获得以下效果：自身造成伤害无视目标{1}防御，同时自身直接造成的【光噪效应】伤害加深{2}，持续{3}秒。重复获得时刷新持续时间。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 526
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040036_Name",
+              "raw": "破暗者",
+              "text": "破暗者",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "8%",
+            "50%",
+            "6"
+          ],
+          "rendered": "攻击提升12%。施放普攻时，获得以下效果：自身造成伤害无视目标8%防御，同时自身直接造成的【光噪效应】伤害加深50%，持续6秒。重复获得时刷新持续时间。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 527
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040036_Name",
+              "raw": "破暗者",
+              "text": "破暗者",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "10%",
+            "62.5%",
+            "6"
+          ],
+          "rendered": "攻击提升15%。施放普攻时，获得以下效果：自身造成伤害无视目标10%防御，同时自身直接造成的【光噪效应】伤害加深62.5%，持续6秒。重复获得时刷新持续时间。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 528
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040036_Name",
+              "raw": "破暗者",
+              "text": "破暗者",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "12%",
+            "75%",
+            "6"
+          ],
+          "rendered": "攻击提升18%。施放普攻时，获得以下效果：自身造成伤害无视目标12%防御，同时自身直接造成的【光噪效应】伤害加深75%，持续6秒。重复获得时刷新持续时间。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 529
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040036_Name",
+              "raw": "破暗者",
+              "text": "破暗者",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "14%",
+            "87.5%",
+            "6"
+          ],
+          "rendered": "攻击提升21%。施放普攻时，获得以下效果：自身造成伤害无视目标14%防御，同时自身直接造成的【光噪效应】伤害加深87.5%，持续6秒。重复获得时刷新持续时间。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 530
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040036_Name",
+              "raw": "破暗者",
+              "text": "破暗者",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "16%",
+            "100%",
+            "6"
+          ],
+          "rendered": "攻击提升24%。施放普攻时，获得以下效果：自身造成伤害无视目标16%防御，同时自身直接造成的【光噪效应】伤害加深100%，持续6秒。重复获得时刷新持续时间。"
+        }
+      ]
+    }
+  ]
+}

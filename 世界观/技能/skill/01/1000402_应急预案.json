@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000402,
+      "title": "应急预案",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000402
+      },
+      "metadata": {
+        "SkillGroupId": 1103
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000402
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000402_SkillName",
+              "raw": "应急预案",
+              "text": "应急预案",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000402_SkillDescribe",
+              "raw": "呼唤忧昙攻击目标，造成<color=Ice>冷凝伤害</color>，并立即为附近队伍中所有角色回复生命值。",
+              "text": "呼唤忧昙攻击目标，造成冷凝伤害，并立即为附近队伍中所有角色回复生命值。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000402_SkillResume",
+              "raw": "造成<color=Ice>冷凝伤害</color>，为附近队伍中所有角色回复生命值。",
+              "text": "造成冷凝伤害，为附近队伍中所有角色回复生命值。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000402_SkillDescribe",
+              "raw": "呼唤忧昙攻击目标，造成<color=Ice>冷凝伤害</color>，并立即为附近队伍中所有角色回复生命值。",
+              "text": "呼唤忧昙攻击目标，造成冷凝伤害，并立即为附近队伍中所有角色回复生命值。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

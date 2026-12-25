@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 158,
+      "title": "寂与亡，衰败亦新生",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 158
+      },
+      "metadata": {
+        "GroupId": 1107,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 158
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_158_NodeName",
+              "raw": "寂与亡，衰败亦新生",
+              "text": "寂与亡，衰败亦新生",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_158_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>致死以终</color>的伤害倍率提升{0}。",
+              "text": "共鸣解放致死以终的伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

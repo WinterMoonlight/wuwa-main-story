@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130068,
+      "title": "此心未央",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130068
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130068
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_60",
+              "raw": "此心未央",
+              "text": "此心未央",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_60",
+              "raw": "祂一路观花、听雨、迎风、踏雪，如同朝月渐盈，与玄方城一同圆满。\n曾亦步亦趋地遵循「岁主」记忆前行的小狐狸，如今已肩负起一州文明之兴衰。",
+              "text": "祂一路观花、听雨、迎风、踏雪，如同朝月渐盈，与玄方城一同圆满。\n曾亦步亦趋地遵循「岁主」记忆前行的小狐狸，如今已肩负起一州文明之兴衰。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_60",
+              "raw": "激活心的全部共鸣链",
+              "text": "激活心的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_60",
+              "raw": "激活心的全部共鸣链",
+              "text": "激活心的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

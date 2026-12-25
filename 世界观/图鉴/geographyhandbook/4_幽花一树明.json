@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 4,
+      "title": "幽花一树明",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 4
+      },
+      "metadata": {
+        "GeographyTabType": 1,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 4
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyHandBook_4_Name",
+              "raw": "幽花一树明",
+              "text": "幽花一树明",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "GeographyHandBook4_TypeDescrtption",
+              "raw": "无光之森",
+              "text": "无光之森",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "GeographyHandBook4_Descrtption",
+              "raw": "「属于无光之森的茜色星河。」",
+              "text": "「属于无光之森的茜色星河。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

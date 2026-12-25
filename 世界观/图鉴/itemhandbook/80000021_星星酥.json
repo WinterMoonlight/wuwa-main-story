@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 80000021,
+      "title": "星星酥",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 80000021
+      },
+      "metadata": {
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 80000021
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_80000021_Title",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000021
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000021_Name",
+              "raw": "星星酥",
+              "text": "星星酥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000021_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者35%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者35%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000021_BgDescription",
+              "raw": "今州的孩子们非常喜欢的小食。将肉切成星星状后炸至金黄，配合特制的料粉食用，据说吃完可以实现一个愿望。 “一个星星、两个星星......不吃进肚子就不能实现愿望！”",
+              "text": "今州的孩子们非常喜欢的小食。将肉切成星星状后炸至金黄，配合特制的料粉食用，据说吃完可以实现一个愿望。 “一个星星、两个星星......不吃进肚子就不能实现愿望！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000021_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者35%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者35%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 2
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_2_Descrtption",
+              "raw": "美食",
+              "text": "美食",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 150802,
+      "title": "虚湮之线",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 150802
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 150802
+          },
+          "fields": {
+            "名称": {
+              "key": "Term150802_Title",
+              "raw": "虚湮之线",
+              "text": "虚湮之线",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term150802_Desc",
+              "raw": "对拥有<color=Highlight>虚无绞痕</color>的目标造成伤害时，可无视其{0}防御。",
+              "text": "对拥有虚无绞痕的目标造成伤害时，可无视其{0}防御。",
+              "status": "ok"
+            }
+          },
+          "term": "虚湮之线",
+          "arguments": [
+            "18%"
+          ],
+          "rendered": "对拥有虚无绞痕的目标造成伤害时，可无视其18%防御。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601730,
+      "title": "风追蓟",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601730
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601730
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601730_Name",
+              "raw": "风追蓟",
+              "text": "风追蓟",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601730_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601730_BgDescription",
+              "raw": "风追蓟，也被称作“风追草”。枯水季时，成片的枯草球随风滚动，追逐它们是淘金客的孩子们常玩的游戏。除了充当孩童的玩伴，淘金客们还发掘出了它的其他妙用：剥去它的枯草外衣，内里的嫩芽甜脆爽口，是当地难得的蔬菜；需要示警时，外层的枯草是绝佳的引火物，点燃后升起的烽烟可以向远处的同伴传递消息。",
+              "text": "风追蓟，也被称作“风追草”。枯水季时，成片的枯草球随风滚动，追逐它们是淘金客的孩子们常玩的游戏。除了充当孩童的玩伴，淘金客们还发掘出了它的其他妙用：剥去它的枯草外衣，内里的嫩芽甜脆爽口，是当地难得的蔬菜；需要示警时，外层的枯草是绝佳的引火物，点燃后升起的烽烟可以向远处的同伴传递消息。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601730_ObtainedShowDescription",
+              "raw": "被层层枯叶包裹的菜蓟嫩芽，口感爽脆，是旧伊甸和普罗维亚餐桌上的常客。",
+              "text": "被层层枯叶包裹的菜蓟嫩芽，口感爽脆，是旧伊甸和普罗维亚餐桌上的常客。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

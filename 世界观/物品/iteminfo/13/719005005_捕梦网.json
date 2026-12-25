@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 719005005,
+      "title": "捕梦网",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 719005005
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 719005005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_719005005_Name",
+              "raw": "捕梦网",
+              "text": "捕梦网",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_719005005_AttributesDescription",
+              "raw": "捕梦者赠与你的捕梦网，能帮你一夜好梦。",
+              "text": "捕梦者赠与你的捕梦网，能帮你一夜好梦。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_719005005_BgDescription",
+              "raw": "由捕梦者制作的捕梦网。在捕梦者营地中使用的话，可以借由梦路的影响，看见一些东西……",
+              "text": "由捕梦者制作的捕梦网。在捕梦者营地中使用的话，可以借由梦路的影响，看见一些东西……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

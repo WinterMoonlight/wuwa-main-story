@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70290001,
+      "title": "录取通知书",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70290001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70290001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70290001_Name",
+              "raw": "录取通知书",
+              "text": "录取通知书",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70290001_AttributesDescription",
+              "raw": "拉海洛星炬学院的录取通知书，亦是用以通行拉海洛的重要凭证。",
+              "text": "拉海洛星炬学院的录取通知书，亦是用以通行拉海洛的重要凭证。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70290001_BgDescription",
+              "raw": "守岸人为你准备的录取通知书，一切认证与入学资格始终有效。\n上面写着“已通过适格者测试，拉贝尔曲线拟合，具备隧者适应性”。",
+              "text": "守岸人为你准备的录取通知书，一切认证与入学资格始终有效。\n上面写着“已通过适格者测试，拉贝尔曲线拟合，具备隧者适应性”。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70290001_ObtainedShowDescription",
+              "raw": "拉海洛星炬学院的录取通知书，亦是用以通行拉海洛的重要凭证。",
+              "text": "拉海洛星炬学院的录取通知书，亦是用以通行拉海洛的重要凭证。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

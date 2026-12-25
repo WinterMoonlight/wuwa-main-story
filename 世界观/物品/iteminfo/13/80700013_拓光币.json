@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80700013,
+      "title": "拓光币",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80700013
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80700013
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80700013_Name",
+              "raw": "拓光币",
+              "text": "拓光币",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80700013_AttributesDescription",
+              "raw": "活动奖励的额外积分，用于兑换额外奖励。",
+              "text": "活动奖励的额外积分，用于兑换额外奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80700013_BgDescription",
+              "raw": "星炬学院向勘探基站建设活动、周边地区科考活动参与者发放的纪念币，累积指定数量后可兑换学院准备的丰厚奖励。",
+              "text": "星炬学院向勘探基站建设活动、周边地区科考活动参与者发放的纪念币，累积指定数量后可兑换学院准备的丰厚奖励。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80700013_ObtainedShowDescription",
+              "raw": "恭喜获得「拓光币」，开拓地理疆域，点亮认知边界，感谢您的贡献！",
+              "text": "恭喜获得「拓光币」，开拓地理疆域，点亮认知边界，感谢您的贡献！",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

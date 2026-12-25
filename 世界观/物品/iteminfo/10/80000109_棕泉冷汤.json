@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000109,
+      "title": "棕泉冷汤",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000109
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000109
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000109_Name",
+              "raw": "棕泉冷汤",
+              "text": "棕泉冷汤",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000109_AttributesDescription",
+              "raw": "使用后30分钟内，击杀敌人时，提高当前共鸣者100%的普攻伤害加成5秒，重复触发刷新时间，在多人游戏中仅对自己的角色生效。",
+              "text": "使用后30分钟内，击杀敌人时，提高当前共鸣者100%的普攻伤害加成5秒，重复触发刷新时间，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000109_BgDescription",
+              "raw": "因旧伊甸的棕泉酒店免费供应该小食而得名。\n以酒杯盛装的冷汤刚好能一口饮尽，酸辣的味觉又能令人提振精神。完美的宴会食品。",
+              "text": "因旧伊甸的棕泉酒店免费供应该小食而得名。\n以酒杯盛装的冷汤刚好能一口饮尽，酸辣的味觉又能令人提振精神。完美的宴会食品。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000109_ObtainedShowDescription",
+              "raw": "使用后30分钟内，击杀敌人时，提高当前共鸣者100%的普攻伤害加成5秒，重复触发刷新时间，在多人游戏中仅对自己的角色生效。",
+              "text": "使用后30分钟内，击杀敌人时，提高当前共鸣者100%的普攻伤害加成5秒，重复触发刷新时间，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

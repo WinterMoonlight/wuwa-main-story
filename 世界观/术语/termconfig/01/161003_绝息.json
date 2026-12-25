@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 161003,
+      "title": "绝息",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 161003
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 161003
+          },
+          "fields": {
+            "名称": {
+              "key": "Term161003_Title",
+              "raw": "绝息",
+              "text": "绝息",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term161003_Desc",
+              "raw": "施放<color=Highlight>重击·苍剑式</color>时，获得<color=Highlight>绝息</color>，秧秧·玄翎为队伍中登场角色时，此次<color=Highlight>重击·苍剑式</color>暴击伤害提升{0}；<color=Highlight>重击·苍剑式</color>结束时移除<color=Highlight>绝息</color>，每{1}秒仅可获得1次<color=Highlight>绝息</color>。",
+              "text": "施放重击·苍剑式时，获得绝息，秧秧·玄翎为队伍中登场角色时，此次重击·苍剑式暴击伤害提升{0}；重击·苍剑式结束时移除绝息，每{1}秒仅可获得1次绝息。",
+              "status": "ok"
+            }
+          },
+          "term": "绝息",
+          "arguments": [
+            "160%",
+            "25"
+          ],
+          "rendered": "施放重击·苍剑式时，获得绝息，秧秧·玄翎为队伍中登场角色时，此次重击·苍剑式暴击伤害提升160%；重击·苍剑式结束时移除绝息，每25秒仅可获得1次绝息。"
+        }
+      ]
+    }
+  ]
+}

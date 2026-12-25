@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131003,
+      "title": "强袭终结者",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131003
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131003
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_3.0QiangXi",
+              "raw": "强袭终结者",
+              "text": "强袭终结者",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80131003_AttributesDescription",
+              "raw": "在「全息战略·强袭」中完成全部挑战后获得的奖励。",
+              "text": "在「全息战略·强袭」中完成全部挑战后获得的奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_3.0QiangXi",
+              "raw": "此为于虚境中战胜无数强敌的证明。杀不死你的，只会让你更加强大。",
+              "text": "此为于虚境中战胜无数强敌的证明。杀不死你的，只会让你更加强大。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_3.0QiangXi",
+              "raw": "在「全息战略·强袭」中完成全部挑战",
+              "text": "在「全息战略·强袭」中完成全部挑战",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

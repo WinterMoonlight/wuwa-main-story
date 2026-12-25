@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010058,
+      "title": "掉落的钥匙",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010058
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010058
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010058_Name",
+              "raw": "掉落的钥匙",
+              "text": "掉落的钥匙",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010058_AttributesDescription",
+              "raw": "飞猎手掉落的钥匙。",
+              "text": "飞猎手掉落的钥匙。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010058_BgDescription",
+              "raw": "击落盘旋在开觅旧址的飞猎手掉落的钥匙。不管是样式还是外表，看起来都有些年头。",
+              "text": "击落盘旋在开觅旧址的飞猎手掉落的钥匙。不管是样式还是外表，看起来都有些年头。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010058_ObtainedShowDescription",
+              "raw": "飞猎手掉落的钥匙。",
+              "text": "飞猎手掉落的钥匙。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

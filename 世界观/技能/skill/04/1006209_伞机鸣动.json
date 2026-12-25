@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006209,
+      "title": "伞机鸣动",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006209
+      },
+      "metadata": {
+        "SkillGroupId": 1312
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006209
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006209_SkillName",
+              "raw": "伞机鸣动",
+              "text": "伞机鸣动",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006209_SkillDescribe",
+              "raw": "下一位登场角色导电伤害加深{0}，拥有<color=Highlight>【<te href=131111>同奏增益</te>】</color>时，共鸣技能伤害加深{1}，效果持续{2}秒。若切换至其他角色则该效果提前结束。",
+              "text": "下一位登场角色导电伤害加深{0}，拥有【同奏增益】时，共鸣技能伤害加深{1}，效果持续{2}秒。若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006209_SkillResume",
+              "raw": "下一位登场角色导电伤害加深，拥有<color=Highlight>【同奏增益】</color>时，共鸣技能伤害加深。",
+              "text": "下一位登场角色导电伤害加深，拥有【同奏增益】时，共鸣技能伤害加深。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006209_MultiSkillDescribe",
+              "raw": "附近队伍中激活延奏技能的角色导电伤害加深{0}，效果持续{1}秒。若切换至其他角色则该效果提前结束。",
+              "text": "附近队伍中激活延奏技能的角色导电伤害加深{0}，效果持续{1}秒。若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

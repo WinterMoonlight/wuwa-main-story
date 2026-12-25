@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 51,
+      "title": "庆典热度",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 51
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 51
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_51_Name",
+              "raw": "庆典热度",
+              "text": "庆典热度",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_51_AttributesDescription",
+              "raw": "索拉新旅庆典上积攒的人气值，可凭此在庆典赠礼中积攒进度。",
+              "text": "索拉新旅庆典上积攒的人气值，可凭此在庆典赠礼中积攒进度。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_51_BgDescription",
+              "raw": "庆典当然是越热闹越好！叫上更多的朋友，体验更多的乐趣，让气氛也再热烈一些！",
+              "text": "庆典当然是越热闹越好！叫上更多的朋友，体验更多的乐趣，让气氛也再热烈一些！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_51._ObtainedShowDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

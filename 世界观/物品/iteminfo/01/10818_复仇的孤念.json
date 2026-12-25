@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 10818,
+      "title": "复仇的孤念",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 10818
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 10818
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_10818_Name",
+              "raw": "复仇的孤念",
+              "text": "复仇的孤念",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_10818_AttributesDescription",
+              "raw": "「拉结号」使用的船篷，可提高捕捉到极端尺寸个体的概率",
+              "text": "「拉结号」使用的船篷，可提高捕捉到极端尺寸个体的概率",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_10818_BgDescription",
+              "raw": "最后是平静。到最后，只有我报信与你。",
+              "text": "最后是平静。到最后，只有我报信与你。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_10818_ObtainedShowDescription",
+              "raw": "渔船使用的船篷，可以提供出海捕捞时的便利。",
+              "text": "渔船使用的船篷，可以提供出海捕捞时的便利。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

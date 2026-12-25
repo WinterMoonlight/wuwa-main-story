@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 53009,
+      "title": "蜜桃冰",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 53009
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 53009
+          },
+          "fields": {
+            "名称": {
+              "key": "RoleSkin_81011508_TitleName",
+              "raw": "蜜桃冰",
+              "text": "蜜桃冰",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "RoleSkin_AttributesDescription",
+              "raw": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "text": "获得后可以解锁对应角色的服饰，使角色获得不同的外观。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "RoleSkin_81011508_BgDescription",
+              "raw": "天空的颜色映入夏日的海，浪花轻盈，骄阳灿烂。一只飞鸟，一片西瓜，再加上一杯冰得恰到好处的蜜桃芭菲，这是属于她的最普通的夏天。",
+              "text": "天空的颜色映入夏日的海，浪花轻盈，骄阳灿烂。一只飞鸟，一片西瓜，再加上一杯冰得恰到好处的蜜桃芭菲，这是属于她的最普通的夏天。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

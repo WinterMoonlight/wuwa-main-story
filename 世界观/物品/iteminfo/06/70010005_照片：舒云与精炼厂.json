@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010005,
+      "title": "照片：舒云与精炼厂",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010005
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010005_Name",
+              "raw": "照片：舒云与精炼厂",
+              "text": "照片：舒云与精炼厂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010005_AttributesDescription",
+              "raw": "使用终端拍摄的电子影像。",
+              "text": "使用终端拍摄的电子影像。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010005_BgDescription",
+              "raw": "使用终端拍摄的电子影像，记录下了舒云在精炼厂的画面。",
+              "text": "使用终端拍摄的电子影像，记录下了舒云在精炼厂的画面。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010005_ObtainedShowDescription",
+              "raw": "使用终端拍摄的电子影像。",
+              "text": "使用终端拍摄的电子影像。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601660,
+      "title": "“血与髓”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601660
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601660
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601660_Name",
+              "raw": "“血与髓”",
+              "text": "“血与髓”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601660_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601660_BgDescription",
+              "raw": "状若玫瑰的沙海玉髓，血色纹理沿着晶体层层蔓延，既像玉髓生长时留下的脉络，又仿若困于花中的荆棘。\n旧伊甸的鉴定师称其为“血与髓”。层叠的血纹，记录着它漫长而隐秘的形成，岁月赋予了“血与髓”繁复的脉理，与愈加深邃妖冶的色泽。有人视它为沙海下孕育的奇珍，也有人将其视作受诅的岁主之血。",
+              "text": "状若玫瑰的沙海玉髓，血色纹理沿着晶体层层蔓延，既像玉髓生长时留下的脉络，又仿若困于花中的荆棘。\n旧伊甸的鉴定师称其为“血与髓”。层叠的血纹，记录着它漫长而隐秘的形成，岁月赋予了“血与髓”繁复的脉理，与愈加深邃妖冶的色泽。有人视它为沙海下孕育的奇珍，也有人将其视作受诅的岁主之血。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601660_ObtainedShowDescription",
+              "raw": "状若玫瑰的沙海玉髓，血色纹理沿着晶体层层蔓延。",
+              "text": "状若玫瑰的沙海玉髓，血色纹理沿着晶体层层蔓延。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

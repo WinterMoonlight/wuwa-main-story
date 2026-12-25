@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000177,
+      "title": "深空耀变武器箱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000177
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000177
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000177_Name",
+              "raw": "深空耀变武器箱",
+              "text": "深空耀变武器箱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000177_AttributesDescription",
+              "raw": "开启后可自选获得一把深空耀变系列武器：\n<color=Rare4>凋亡频移*1</color>\n<color=Rare4>永续坍缩*1</color>\n<color=Rare4>悖论喷流*1</color>\n<color=Rare4>尘云旋臂*1</color>\n<color=Rare4>核熔星盘*1</color>",
+              "text": "开启后可自选获得一把深空耀变系列武器：\n凋亡频移*1\n永续坍缩*1\n悖论喷流*1\n尘云旋臂*1\n核熔星盘*1",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000177_BgDescription",
+              "raw": "黑海岸为资深战斗人员研发的实验型武器，冠以遥远宇宙中闪耀的类星体之名。\n无论你身在何方，海岸的星光都将永远指引方向。",
+              "text": "黑海岸为资深战斗人员研发的实验型武器，冠以遥远宇宙中闪耀的类星体之名。\n无论你身在何方，海岸的星光都将永远指引方向。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000177_ObtainedShowDescription",
+              "raw": "开启后可自选获得一把深空耀变系列武器。",
+              "text": "开启后可自选获得一把深空耀变系列武器。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

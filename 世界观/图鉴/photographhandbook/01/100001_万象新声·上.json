@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100001,
+      "title": "万象新声·上",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100001
+      },
+      "metadata": {
+        "Type": 10000
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100001
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100001_Name",
+              "raw": "万象新声·上",
+              "text": "万象新声·上",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100001_Descrtption",
+              "raw": "序章",
+              "text": "序章",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10000
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10012_TypeDescription",
+              "raw": "序章",
+              "text": "序章",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

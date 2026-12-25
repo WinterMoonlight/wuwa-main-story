@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310001100,
+      "title": "雷迪欧LDR600",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310001100
+      },
+      "metadata": {
+        "MonsterId": 6000230,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310001100
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310001100
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310001100_Name",
+              "raw": "雷迪欧LDR600",
+              "text": "雷迪欧LDR600",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310001100_UndiscoveredDes",
+              "raw": "犬类外形的播音用人造残象，靠近时能听到广告播送声。",
+              "text": "犬类外形的播音用人造残象，靠近时能听到广告播送声。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310001100_DiscoveredDes",
+              "raw": "该敌人<color=Thunder>导电伤害</color><color=HighlightB>抗性提高</color>。\n柯林奇联合广播公司制造的播音用人造残象，曾被大批量制造，用于重建战后一度崩溃的通信体系。后随着黑石网络在新联邦境内铺设完成，雷迪欧LDR600逐渐失去原有职能，被弃置而游荡于野外。",
+              "text": "该敌人导电伤害抗性提高。\n柯林奇联合广播公司制造的播音用人造残象，曾被大批量制造，用于重建战后一度崩溃的通信体系。后随着黑石网络在新联邦境内铺设完成，雷迪欧LDR600逐渐失去原有职能，被弃置而游荡于野外。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050052,
+      "title": "波蒂维诺之徽",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050052
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050052
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050052_Name",
+              "raw": "波蒂维诺之徽",
+              "text": "波蒂维诺之徽",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050052_AttributesDescription",
+              "raw": "刻有翡萨烈家族纹样的徽章。",
+              "text": "刻有翡萨烈家族纹样的徽章。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050052_BgDescription",
+              "raw": "在波蒂维诺堡周围有着四项特殊的试炼，试炼的通过者将被翡萨烈家族授予这枚徽章。",
+              "text": "在波蒂维诺堡周围有着四项特殊的试炼，试炼的通过者将被翡萨烈家族授予这枚徽章。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050052_ObtainedShowDescription",
+              "raw": "刻有翡萨烈家族纹样的徽章。",
+              "text": "刻有翡萨烈家族纹样的徽章。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

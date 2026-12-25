@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130028,
+      "title": "漫步于星海",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130028
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130028
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_22",
+              "raw": "漫步于星海",
+              "text": "漫步于星海",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_22",
+              "raw": "群星的影子坠入深海，填补了她所有的等候与空白。漫长地、寂寥地，守望着这片因{TA}而存在的海岸……这是她与生俱来的使命，是过去也是未来。",
+              "text": "群星的影子坠入深海，填补了她所有的等候与空白。漫长地、寂寥地，守望着这片因{TA}而存在的海岸……这是她与生俱来的使命，是过去也是未来。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_22",
+              "raw": "激活守岸人的全部共鸣链",
+              "text": "激活守岸人的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_22",
+              "raw": "激活守岸人的全部共鸣链",
+              "text": "激活守岸人的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

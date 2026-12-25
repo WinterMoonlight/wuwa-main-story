@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500032,
+      "title": "那未能传达的终局",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500032
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500032
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500032_Name",
+              "raw": "那未能传达的终局",
+              "text": "那未能传达的终局",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500032_AttributesDescription",
+              "raw": "每次击杀敌方单位，使队伍中所有角色攻击提升9%，最多叠加10层\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "每次击杀敌方单位，使队伍中所有角色攻击提升9%，最多叠加10层\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500032_BgDescription",
+              "raw": "“玛丽，当你收到这封信时，一切应该早已尘埃落定。不要为我悲伤，因为我是和同袍一起，为了捍卫岁主之荣光而自愿牺牲。我们必会升入高天之上，与祂并肩。”",
+              "text": "“玛丽，当你收到这封信时，一切应该早已尘埃落定。不要为我悲伤，因为我是和同袍一起，为了捍卫岁主之荣光而自愿牺牲。我们必会升入高天之上，与祂并肩。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500032_ObtainedShowDescription",
+              "raw": "每次击杀敌方单位，使队伍中所有角色攻击提升9%，最多叠加10层",
+              "text": "每次击杀敌方单位，使队伍中所有角色攻击提升9%，最多叠加10层",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

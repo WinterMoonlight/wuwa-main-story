@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003203,
+      "title": "万象归墟",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003203
+      },
+      "metadata": {
+        "SkillGroupId": 1406
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003203
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003203_SkillName",
+              "raw": "万象归墟",
+              "text": "万象归墟",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003203_SkillDescribe",
+              "raw": "解放风瞳，造成<color=Wind>气动伤害</color>，并回复附近队伍中所有角色的生命值。\n可以在低空中施放。",
+              "text": "解放风瞳，造成气动伤害，并回复附近队伍中所有角色的生命值。\n可以在低空中施放。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003203_SkillResume",
+              "raw": "造成<color=Wind>气动伤害</color>，并回复附近队伍中所有角色的生命值。\n可以在低空中施放。",
+              "text": "造成气动伤害，并回复附近队伍中所有角色的生命值。\n可以在低空中施放。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003203_SkillDescribe",
+              "raw": "解放风瞳，造成<color=Wind>气动伤害</color>，并回复附近队伍中所有角色的生命值。\n可以在低空中施放。",
+              "text": "解放风瞳，造成气动伤害，并回复附近队伍中所有角色的生命值。\n可以在低空中施放。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

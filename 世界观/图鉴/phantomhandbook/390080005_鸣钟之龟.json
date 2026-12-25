@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390080005,
+      "title": "鸣钟之龟",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390080005
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390080005
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390080005_Name",
+              "raw": "鸣钟之龟",
+              "text": "鸣钟之龟",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390080005_TypeDescrtption",
+              "raw": "异变动物",
+              "text": "异变动物",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390080005_Intensity",
+              "raw": "海啸级",
+              "text": "海啸级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390080005_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390080005_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390080005_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【治疗效果加成】\n【冷凝伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【治疗效果加成】\n【冷凝伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390080005_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390080005_Descrtption2",
+              "raw": "召唤鸣钟之龟的加护，震开附近的敌人并造成冷凝伤害。加护效果持续期间获得无敌，编队中其他角色可继承效果。",
+              "text": "召唤鸣钟之龟的加护，震开附近的敌人并造成冷凝伤害。加护效果持续期间获得无敌，编队中其他角色可继承效果。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000372
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000020_Name",
+              "raw": "鸣钟之龟",
+              "text": "鸣钟之龟",
+              "status": "ok"
+            }
+          },
+          "skill_id": 280003
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 722
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_280003_DescriptionEx",
+              "raw": "使用声骸技能，发动鸣钟之龟的加护，对附近敌人造成基于自身防御力{0}的冷凝伤害，并获得鸣钟之盾，持续{1}秒。\n鸣钟之盾能为队伍中登场角色提供{2}的减伤和{3}的伤害提升，受到{4}次攻击后消失。\n技能冷却：{5}秒",
+              "text": "使用声骸技能，发动鸣钟之龟的加护，对附近敌人造成基于自身防御力{0}的冷凝伤害，并获得鸣钟之盾，持续{1}秒。\n鸣钟之盾能为队伍中登场角色提供{2}的减伤和{3}的伤害提升，受到{4}次攻击后消失。\n技能冷却：{5}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_280003_SimplyDescription",
+              "raw": "召唤鸣钟之龟的护盾，对附近敌人造成基于角色防御的冷凝伤害，使角色受到的伤害减少，造成的伤害增加。",
+              "text": "召唤鸣钟之龟的护盾，对附近敌人造成基于角色防御的冷凝伤害，使角色受到的伤害减少，造成的伤害增加。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

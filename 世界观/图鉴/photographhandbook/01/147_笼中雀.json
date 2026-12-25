@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 147,
+      "title": "笼中雀",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 147
+      },
+      "metadata": {
+        "Type": 141
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 147
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_147_Name",
+              "raw": "笼中雀",
+              "text": "笼中雀",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_147_Descrtption",
+              "raw": "玄方既开，雀入笼中。",
+              "text": "玄方既开，雀入笼中。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 141
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_141_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 山雨欲来风满楼",
+              "text": "梦州·玄方地界 第四章 山雨欲来风满楼",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

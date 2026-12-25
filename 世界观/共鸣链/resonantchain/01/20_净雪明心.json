@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 20,
+      "title": "净雪明心",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 20
+      },
+      "metadata": {
+        "GroupId": 1102,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 20
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_20_NodeName",
+              "raw": "净雪明心",
+              "text": "净雪明心",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_20_AttributesDescription",
+              "raw": "重击<color=Highlight>爆裂</color>消耗的耐力降低{0}点，施放共鸣技能<color=Highlight>朔雪永冻</color>时散华抗打断能力提升，持续{1}秒。",
+              "text": "重击爆裂消耗的耐力降低{0}点，施放共鸣技能朔雪永冻时散华抗打断能力提升，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

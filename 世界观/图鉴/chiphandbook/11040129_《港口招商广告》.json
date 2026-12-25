@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040129,
+      "title": "《港口招商广告》",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040129
+      },
+      "metadata": {
+        "Type": 5040
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040129
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040129
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040129_Title",
+              "raw": "《港口招商广告》",
+              "text": "《港口招商广告》",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040129_Text",
+              "raw": "今州是瑝珑东南边境的要塞关城，也是外海进入瑝珑的第一道陆上口岸，外来人员与货品需经鲧巢港检验、上陆。鲧巢港拥有完善的集装箱管理体系及大型船舶停靠设施，是瑝珑地区吞吐量名列前茅的综合性主枢纽港与集装箱干线港口。目前，鲧巢港已与呜呜物流、先行公约达成了长期战略合作，欢迎各界人士进行商务洽谈。\n\n                                                                                                                                     鲧巢港商务办",
+              "text": "今州是瑝珑东南边境的要塞关城，也是外海进入瑝珑的第一道陆上口岸，外来人员与货品需经鲧巢港检验、上陆。鲧巢港拥有完善的集装箱管理体系及大型船舶停靠设施，是瑝珑地区吞吐量名列前茅的综合性主枢纽港与集装箱干线港口。目前，鲧巢港已与呜呜物流、先行公约达成了长期战略合作，欢迎各界人士进行商务洽谈。\n\n                                                                                                                                     鲧巢港商务办",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5040
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040129_Title",
+              "raw": "《港口招商广告》",
+              "text": "《港口招商广告》",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

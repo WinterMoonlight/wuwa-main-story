@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 86,
+      "title": "牵绊的俘虏",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 86
+      },
+      "metadata": {
+        "GroupId": 1302,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 86
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_86_NodeName",
+              "raw": "牵绊的俘虏",
+              "text": "牵绊的俘虏",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_86_AttributesDescription",
+              "raw": "共鸣技能<color=Highlight>磁殛爆发</color>命中时额外恢复{1}点【<te href=850030>审判值</te>】和{2}点共鸣能量。",
+              "text": "共鸣技能磁殛爆发命中时额外恢复{1}点【审判值】和{2}点共鸣能量。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80010083,
+      "title": "外酥里嫩炸猪排便当食谱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80010083
+      },
+      "metadata": {
+        "ItemType": 60000
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80010083
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80010083_Name",
+              "raw": "外酥里嫩炸猪排便当食谱",
+              "text": "外酥里嫩炸猪排便当食谱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80010083_AttributesDescription",
+              "raw": "使用后会习得外酥里嫩炸猪排便当的制作方法",
+              "text": "使用后会习得外酥里嫩炸猪排便当的制作方法",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80010083_BgDescription",
+              "raw": "详细记录着外酥里嫩炸猪排便当制作方法的食谱",
+              "text": "详细记录着外酥里嫩炸猪排便当制作方法的食谱",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80010083_ObtainedShowDescription",
+              "raw": "使用后会习得外酥里嫩炸猪排便当的制作方法",
+              "text": "使用后会习得外酥里嫩炸猪排便当的制作方法",
+              "status": "ok"
+            }
+          },
+          "item_type": 60000
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 24
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_24_Name",
+              "raw": "食谱",
+              "text": "食谱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

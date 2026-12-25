@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80700014,
+      "title": "巡方令",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80700014
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80700014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80700014_Name",
+              "raw": "巡方令",
+              "text": "巡方令",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80700014_AttributesDescription",
+              "raw": "外表类似钱币的小型令牌，可在「井栈易物」中兑换物资。",
+              "text": "外表类似钱币的小型令牌，可在「井栈易物」中兑换物资。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80700014_BgDescription",
+              "raw": "巡方使所使用的信物，在井栈可以当作货币兑换物资，但无法在城中流通。一般会作为案件完成时的津贴进行发放。",
+              "text": "巡方使所使用的信物，在井栈可以当作货币兑换物资，但无法在城中流通。一般会作为案件完成时的津贴进行发放。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80700014ObtainedShowDescription",
+              "raw": "巡方使所使用的信物，可在「井栈易物」中兑换物资。",
+              "text": "巡方使所使用的信物，可在「井栈易物」中兑换物资。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

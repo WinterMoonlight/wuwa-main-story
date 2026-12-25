@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000806,
+      "title": "击雠",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000806
+      },
+      "metadata": {
+        "SkillGroupId": 1602
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000806
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000806_SkillName",
+              "raw": "击雠",
+              "text": "击雠",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000806_SkillDescribe",
+              "raw": "将战意托于刃上，发动攻击，造成<color=Dark>湮灭伤害</color>。",
+              "text": "将战意托于刃上，发动攻击，造成湮灭伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000806_SkillResume",
+              "raw": "造成<color=Dark>湮灭伤害</color>。",
+              "text": "造成湮灭伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000806_SkillDescribe",
+              "raw": "将战意托于刃上，发动攻击，造成<color=Dark>湮灭伤害</color>。",
+              "text": "将战意托于刃上，发动攻击，造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

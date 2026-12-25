@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003901,
+      "title": "逐狩",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003901
+      },
+      "metadata": {
+        "SkillGroupId": 1306
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003901
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003901_SkillName",
+              "raw": "逐狩",
+              "text": "逐狩",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003901_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击·鸣铁</color></size>\n消耗耐力攻击目标，造成<color=Thunder>导电伤害</color>。施放后短时间内<color=Highlight>短按普攻</color>，可以施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中闪避反击</color></size>\n空中成功闪避后一定时间内<color=Highlight>短按普攻</color>，消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击·烁雷·后撤</color></size>\n【<te href=130602>战势</te>】满时，<color=Highlight>重击·鸣铁</color>替换为<color=Highlight>重击·烁雷·后撤</color>，造成<color=Thunder>导电伤害</color>，施放时消耗全部的【战势】。\n·技能施放时，一定时间后<color=Highlight>松开普攻</color>，或者再次<color=Highlight>短按普攻</color>，可以施放<color=Highlight>重击·烁雷·旋切</color>。\n·技能被打断后一定时间内若没有离开地面，亦可施放<color=Highlight>重击·烁雷·旋切</color>。\n<size=10></size>\n<size=40><color=Title>重击·烁雷·旋切</color></size>\n奥古斯塔舞剑旋转，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击·烁雷·升拳</color></size>\n【<te href=130602>战势</te>】满时，<color=Highlight>短按跳跃</color>可以施放<color=Highlight>重击·烁雷·升拳</color>，造成<color=Thunder>导电伤害</color>，施放时消耗全部的【战势】。\n当施放<color=Highlight>共鸣技能·斩锋</color>时，若【战势】满，<color=Highlight>短按共鸣技能</color>或<color=Highlight>跳跃</color>可以施放<color=Highlight>重击·烁雷·升拳</color>，造成<color=Thunder>导电伤害</color>，施放时消耗全部的【战势】。\n当施放<color=Highlight>重击·鸣铁</color>或<color=Highlight>闪避反击·重击·鸣铁</color>时，若【战势】满，一定时间后<color=Highlight>松开普攻</color>，或者再次<color=Highlight>短按普攻</color>或<color=Highlight>跳跃</color>可以施放<color=Highlight>重击·烁雷·升拳</color>，造成<color=Thunder>导电伤害</color>，施放时消耗全部的【战势】。\n<size=10></size>\n<size=40><color=Title>闪避反击·重击·鸣铁</color></size>\n【<te href=130602>战势</te>】满时，<color=Highlight>闪避反击</color>替换为<color=Highlight>闪避反击·重击·鸣铁</color>，造成<color=Thunder>导电伤害</color>，此次伤害为重击伤害。\n<size=10></size>\n<size=40><color=Title>闪避反击·烁雷·后撤</color></size>\n【<te href=130603>权炳</te>】满时，地面闪避成功后<color=Highlight>短按普攻</color>，<color=Highlight>闪避反击</color>与<color=Highlight>闪避反击·重击·鸣铁</color>替换为<color=Highlight>闪避反击·烁雷·后撤</color>，施放时造成<color=Thunder>导电伤害</color>，此次伤害为重击伤害。\n·技能施放时，一定时间后<color=Highlight>松开普攻</color>，或者再次<color=Highlight>短按普攻</color>，可以施放<color=Highlight>重击·烁雷·旋切</color>。\n·技能被打断后一定时间内若没有离开地面，亦可施放<color=Highlight>重击·烁雷·旋切</color>。\n<size=10></size>\n<size=40><color=Title>【战势】获取规则</color></size>\n【战势】上限为{0}点。\n·<color=Highlight>普攻</color>、<color=Highlight>重击·鸣铁</color>、<color=Highlight>空中攻击</color>、<color=Highlight>空中闪避反击</color>、<color=Highlight>共鸣技能·斩锋</color>、<color=Highlight>闪避反击</color>、<color=Highlight>闪避反击·重击·鸣铁</color>造成伤害时可以获得【战势】。\n·施放<color=Highlight>变奏技能·灼金的巡行</color>时，回满【战势】。",
+              "text": "普攻\n进行最多4段的连续攻击，造成导电伤害。\n\n重击·鸣铁\n消耗耐力攻击目标，造成导电伤害。施放后短时间内短按普攻，可以施放普攻第2段。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n\n空中闪避反击\n空中成功闪避后一定时间内短按普攻，消耗耐力进行空中下落攻击，造成导电伤害。\n\n重击·烁雷·后撤\n【战势】满时，重击·鸣铁替换为重击·烁雷·后撤，造成导电伤害，施放时消耗全部的【战势】。\n·技能施放时，一定时间后松开普攻，或者再次短按普攻，可以施放重击·烁雷·旋切。\n·技能被打断后一定时间内若没有离开地面，亦可施放重击·烁雷·旋切。\n\n重击·烁雷·旋切\n奥古斯塔舞剑旋转，造成导电伤害。\n\n重击·烁雷·升拳\n【战势】满时，短按跳跃可以施放重击·烁雷·升拳，造成导电伤害，施放时消耗全部的【战势】。\n当施放共鸣技能·斩锋时，若【战势】满，短按共鸣技能或跳跃可以施放重击·烁雷·升拳，造成导电伤害，施放时消耗全部的【战势】。\n当施放重击·鸣铁或闪避反击·重击·鸣铁时，若【战势】满，一定时间后松开普攻，或者再次短按普攻或跳跃可以施放重击·烁雷·升拳，造成导电伤害，施放时消耗全部的【战势】。\n\n闪避反击·重击·鸣铁\n【战势】满时，闪避反击替换为闪避反击·重击·鸣铁，造成导电伤害，此次伤害为重击伤害。\n\n闪避反击·烁雷·后撤\n【权炳】满时，地面闪避成功后短按普攻，闪避反击与闪避反击·重击·鸣铁替换为闪避反击·烁雷·后撤，施放时造成导电伤害，此次伤害为重击伤害。\n·技能施放时，一定时间后松开普攻，或者再次短按普攻，可以施放重击·烁雷·旋切。\n·技能被打断后一定时间内若没有离开地面，亦可施放重击·烁雷·旋切。\n\n【战势】获取规则\n【战势】上限为{0}点。\n·普攻、重击·鸣铁、空中攻击、空中闪避反击、共鸣技能·斩锋、闪避反击、闪避反击·重击·鸣铁造成伤害时可以获得【战势】。\n·施放变奏技能·灼金的巡行时，回满【战势】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003901_SkillResume",
+              "raw": "<size=40><color=Title>重击·烁雷·后撤</color></size>\n【战势】满时，<color=Highlight>长按普攻</color>可施放该技能，之后<color=Highlight>松开普攻</color>可施放<color=Highlight>重击·烁雷·旋切</color>。\n<size=10></size>\n<size=40><color=Title>重击·烁雷·升拳</color></size>\n【战势】满时，<color=Highlight>短按跳跃</color>可施放该技能。\n<size=10></size>\n<size=40><color=Title>【战势】获取规则</color></size>\n<color=Highlight>普攻</color>、<color=Highlight>重击·鸣铁</color>、<color=Highlight>空中攻击</color>、<color=Highlight>空中闪避反击</color>、<color=Highlight>共鸣技能·斩锋</color>、<color=Highlight>闪避反击</color>、<color=Highlight>闪避反击·重击</color>、<color=Highlight>变奏技能·灼金的巡行</color>可以获得【战势】。",
+              "text": "重击·烁雷·后撤\n【战势】满时，长按普攻可施放该技能，之后松开普攻可施放重击·烁雷·旋切。\n\n重击·烁雷·升拳\n【战势】满时，短按跳跃可施放该技能。\n\n【战势】获取规则\n普攻、重击·鸣铁、空中攻击、空中闪避反击、共鸣技能·斩锋、闪避反击、闪避反击·重击、变奏技能·灼金的巡行可以获得【战势】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003901_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击·鸣铁</color></size>\n消耗耐力攻击目标，造成<color=Thunder>导电伤害</color>。施放后短时间内<color=Highlight>短按普攻</color>，可以施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中闪避反击</color></size>\n空中成功闪避后一定时间内<color=Highlight>短按普攻</color>，消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击·烁雷·后撤</color></size>\n【<te href=130602>战势</te>】满时，<color=Highlight>重击·鸣铁</color>替换为<color=Highlight>重击·烁雷·后撤</color>，造成<color=Thunder>导电伤害</color>，施放时消耗全部的【战势】。\n·技能施放时，一定时间后<color=Highlight>松开普攻</color>，或者再次<color=Highlight>短按普攻</color>，可以施放<color=Highlight>重击·烁雷·旋切</color>。\n·技能被打断后一定时间内若没有离开地面，亦可施放<color=Highlight>重击·烁雷·旋切</color>。\n<size=10></size>\n<size=40><color=Title>重击·烁雷·旋切</color></size>\n奥古斯塔舞剑旋转，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击·烁雷·升拳</color></size>\n【<te href=130602>战势</te>】满时，<color=Highlight>短按跳跃</color>可以施放<color=Highlight>重击·烁雷·升拳</color>，造成<color=Thunder>导电伤害</color>，施放时消耗全部的【战势】。\n当施放<color=Highlight>共鸣技能·斩锋</color>时，若【战势】满，<color=Highlight>短按共鸣技能</color>或<color=Highlight>跳跃</color>可以施放<color=Highlight>重击·烁雷·升拳</color>，造成<color=Thunder>导电伤害</color>，施放时消耗全部的【战势】。\n当施放<color=Highlight>重击·鸣铁</color>或<color=Highlight>闪避反击·重击·鸣铁</color>时，若【战势】满，一定时间后<color=Highlight>松开普攻</color>，或者再次<color=Highlight>短按普攻</color>或<color=Highlight>跳跃</color>可以施放<color=Highlight>重击·烁雷·升拳</color>，造成<color=Thunder>导电伤害</color>，施放时消耗全部的【战势】。\n<size=10></size>\n<size=40><color=Title>闪避反击·重击·鸣铁</color></size>\n【<te href=130602>战势</te>】满时，<color=Highlight>闪避反击</color>替换为<color=Highlight>闪避反击·重击·鸣铁</color>，造成<color=Thunder>导电伤害</color>，此次伤害为重击伤害。\n<size=10></size>\n<size=40><color=Title>闪避反击·烁雷·后撤</color></size>\n【<te href=130603>权炳</te>】满时，地面闪避成功后<color=Highlight>短按普攻</color>，<color=Highlight>闪避反击</color>与<color=Highlight>闪避反击·重击·鸣铁</color>替换为<color=Highlight>闪避反击·烁雷·后撤</color>，施放时造成<color=Thunder>导电伤害</color>，此次伤害为重击伤害。\n·技能施放时，一定时间后<color=Highlight>松开普攻</color>，或者再次<color=Highlight>短按普攻</color>，可以施放<color=Highlight>重击·烁雷·旋切</color>。\n·技能被打断后一定时间内若没有离开地面，亦可施放<color=Highlight>重击·烁雷·旋切</color>。\n<size=10></size>\n<size=40><color=Title>【战势】获取规则</color></size>\n【战势】上限为{0}点。\n·<color=Highlight>普攻</color>、<color=Highlight>重击·鸣铁</color>、<color=Highlight>空中攻击</color>、<color=Highlight>空中闪避反击</color>、<color=Highlight>共鸣技能·斩锋</color>、<color=Highlight>闪避反击</color>、<color=Highlight>闪避反击·重击·鸣铁</color>造成伤害时可以获得【战势】。\n·施放<color=Highlight>变奏技能·灼金的巡行</color>时，回满【战势】。",
+              "text": "普攻\n进行最多4段的连续攻击，造成导电伤害。\n\n重击·鸣铁\n消耗耐力攻击目标，造成导电伤害。施放后短时间内短按普攻，可以施放普攻第2段。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n\n空中闪避反击\n空中成功闪避后一定时间内短按普攻，消耗耐力进行空中下落攻击，造成导电伤害。\n\n重击·烁雷·后撤\n【战势】满时，重击·鸣铁替换为重击·烁雷·后撤，造成导电伤害，施放时消耗全部的【战势】。\n·技能施放时，一定时间后松开普攻，或者再次短按普攻，可以施放重击·烁雷·旋切。\n·技能被打断后一定时间内若没有离开地面，亦可施放重击·烁雷·旋切。\n\n重击·烁雷·旋切\n奥古斯塔舞剑旋转，造成导电伤害。\n\n重击·烁雷·升拳\n【战势】满时，短按跳跃可以施放重击·烁雷·升拳，造成导电伤害，施放时消耗全部的【战势】。\n当施放共鸣技能·斩锋时，若【战势】满，短按共鸣技能或跳跃可以施放重击·烁雷·升拳，造成导电伤害，施放时消耗全部的【战势】。\n当施放重击·鸣铁或闪避反击·重击·鸣铁时，若【战势】满，一定时间后松开普攻，或者再次短按普攻或跳跃可以施放重击·烁雷·升拳，造成导电伤害，施放时消耗全部的【战势】。\n\n闪避反击·重击·鸣铁\n【战势】满时，闪避反击替换为闪避反击·重击·鸣铁，造成导电伤害，此次伤害为重击伤害。\n\n闪避反击·烁雷·后撤\n【权炳】满时，地面闪避成功后短按普攻，闪避反击与闪避反击·重击·鸣铁替换为闪避反击·烁雷·后撤，施放时造成导电伤害，此次伤害为重击伤害。\n·技能施放时，一定时间后松开普攻，或者再次短按普攻，可以施放重击·烁雷·旋切。\n·技能被打断后一定时间内若没有离开地面，亦可施放重击·烁雷·旋切。\n\n【战势】获取规则\n【战势】上限为{0}点。\n·普攻、重击·鸣铁、空中攻击、空中闪避反击、共鸣技能·斩锋、闪避反击、闪避反击·重击·鸣铁造成伤害时可以获得【战势】。\n·施放变奏技能·灼金的巡行时，回满【战势】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

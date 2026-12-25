@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040169,
+      "title": "迷雾深坑勘探队记录3",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040169
+      },
+      "metadata": {
+        "Type": 5080
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040169
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040169
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040169_Title",
+              "raw": "迷雾深坑勘探队记录3",
+              "text": "迷雾深坑勘探队记录3",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040169_Text",
+              "raw": "嗯……我想，那是驰速的声音……他就像一直以来安慰我时那样，平静地说着“没事了”……\n我的心情意外地随着他的声音而平静了下来，可我的手却无法控制地颤抖着。\n\n分贝计数器没有变化，我知道那并不是他，而是残象拙劣的把戏。",
+              "text": "嗯……我想，那是驰速的声音……他就像一直以来安慰我时那样，平静地说着“没事了”……\n我的心情意外地随着他的声音而平静了下来，可我的手却无法控制地颤抖着。\n\n分贝计数器没有变化，我知道那并不是他，而是残象拙劣的把戏。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5080
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040169_Title",
+              "raw": "迷雾深坑勘探队记录3",
+              "text": "迷雾深坑勘探队记录3",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

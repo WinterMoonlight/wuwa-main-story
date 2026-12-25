@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 89,
+      "title": "终末启示",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 89
+      },
+      "metadata": {
+        "Type": 125
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 89
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_89_Name",
+              "raw": "终末启示",
+              "text": "终末启示",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_89_Descrtption",
+              "raw": "“黑羊揭开帷幕之时，天上寂静约有二刻。我听见末日的号角响起，那天国的门扉也随之洞开……”",
+              "text": "“黑羊揭开帷幕之时，天上寂静约有二刻。我听见末日的号角响起，那天国的门扉也随之洞开……”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 125
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_125_TypeDescription",
+              "raw": "黎那汐塔 第二章 暗潮将映的黎明",
+              "text": "黎那汐塔 第二章 暗潮将映的黎明",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

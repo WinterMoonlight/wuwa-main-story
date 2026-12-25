@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1019,
+      "title": "甦生的林野",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1019
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1019
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1019_Name",
+              "raw": "甦生的林野",
+              "text": "甦生的林野",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1019_Descrtption",
+              "raw": "「为地底带来光与热，为冻土唤回生机。」",
+              "text": "「为地底带来光与热，为冻土唤回生机。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

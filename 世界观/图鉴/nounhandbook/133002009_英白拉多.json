@@ -1,0 +1,68 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "名词图鉴",
+      "id": 133002009,
+      "title": "英白拉多",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "nounhandbook",
+        "id": 133002009
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "名词图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nounhandbook",
+            "id": 133002009
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 133002009
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_133002009_Title",
+              "raw": "英白拉多",
+              "text": "英白拉多",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_133002009_Text",
+              "raw": "黎那汐塔的岁主。在隐海修会的信仰中，一般表现为上半身类似于马，下半身类似于鱼的奇异形象。\n在拉古那的传说中，英白拉多引导先民来到这片祂所应许的乐土，从而避开了悲鸣的威胁。\n英白拉多几乎从不在世人面前现身，但通过狂欢节上所选出的桂冠获得者，英白拉多一直以神谕的形式与拉古那人保持联系。",
+              "text": "黎那汐塔的岁主。在隐海修会的信仰中，一般表现为上半身类似于马，下半身类似于鱼的奇异形象。\n在拉古那的传说中，英白拉多引导先民来到这片祂所应许的乐土，从而避开了悲鸣的威胁。\n英白拉多几乎从不在世人面前现身，但通过狂欢节上所选出的桂冠获得者，英白拉多一直以神谕的形式与拉古那人保持联系。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "nountype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ChipType_104_TypeDescription",
+              "raw": "黎那汐塔",
+              "text": "黎那汐塔",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

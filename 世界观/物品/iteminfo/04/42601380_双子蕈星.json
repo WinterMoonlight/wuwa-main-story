@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601380,
+      "title": "双子蕈星",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601380
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601380
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601380_Name",
+              "raw": "双子蕈星",
+              "text": "双子蕈星",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601380_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601380_BgDescription",
+              "raw": "陨石之上生长的奇异孢子，真菌蔓延成网，彼此交织，仿若构筑出的一片微观宇宙。\n双子蕈星既脆弱又坚韧：它们轻若尘埃，只需一阵微风便会化作孢子粉末飘散，流迹如同一束微缩的银河；它们又格外顽强，或许因体内潜藏着微量“旧宇宙”的频率，成为拉海洛唯一能够在磁暴区内生存的生命体。\n星群的频率赋予了双子蕈星近似星辰的色泽。罗伊人常以其孢子为天然颜料，用来记录观测到的星河，或绘制对银河结构的推算壁画。",
+              "text": "陨石之上生长的奇异孢子，真菌蔓延成网，彼此交织，仿若构筑出的一片微观宇宙。\n双子蕈星既脆弱又坚韧：它们轻若尘埃，只需一阵微风便会化作孢子粉末飘散，流迹如同一束微缩的银河；它们又格外顽强，或许因体内潜藏着微量“旧宇宙”的频率，成为拉海洛唯一能够在磁暴区内生存的生命体。\n星群的频率赋予了双子蕈星近似星辰的色泽。罗伊人常以其孢子为天然颜料，用来记录观测到的星河，或绘制对银河结构的推算壁画。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601380_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

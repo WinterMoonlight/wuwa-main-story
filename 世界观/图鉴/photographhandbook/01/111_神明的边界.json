@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 111,
+      "title": "神明的边界",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 111
+      },
+      "metadata": {
+        "Type": 131
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 111
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_111_Name",
+              "raw": "神明的边界",
+              "text": "神明的边界",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_111_Descrtption",
+              "raw": "如此，罗伊族方可行于拉海洛，无惧灾厄。",
+              "text": "如此，罗伊族方可行于拉海洛，无惧灾厄。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 131
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_131_TypeDescription",
+              "raw": "拉海洛 第三章 致第二次日出",
+              "text": "拉海洛 第三章 致第二次日出",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003207,
+      "title": "风息流转",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003207
+      },
+      "metadata": {
+        "SkillGroupId": 1406
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003207
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003207_SkillName",
+              "raw": "风息流转",
+              "text": "风息流转",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003207_SkillDescribe",
+              "raw": "<size=40><color=Title>空中攻击·抃风儛润</color></size>\n进行下述3种操作时，可施放该技能攻击目标，最多进行2段的连续攻击，造成<color=Wind>气动伤害</color>，回复附近队伍中所有角色的生命值。此次伤害为共鸣技能伤害。\n·施放共鸣技能<color=Highlight>苍息破象</color>后一定时间内短按<color=Highlight>普攻</color>。\n·施放<color=Highlight>变奏技能</color>后一定时间内短按<color=Highlight>普攻</color>。\n·施放重击<color=Highlight>绞息</color>后一定时间内短按<color=Highlight>普攻</color>。\n施放空中攻击<color=Highlight>抃风儛润</color>期间，可长按<color=Highlight>普攻</color>施放常态攻击<color=Highlight>空中攻击</color>。\n<size=10></size>\n<size=40><color=Title>共鸣技能·缥缈无相</color></size>\n【弦风息】达到上限时，共鸣技能<color=Highlight>苍息破象</color>替换为共鸣技能<color=Highlight>缥缈无相</color>，最多进行2段的连续攻击，每段消耗60点特殊能量，造成<color=Wind>气动伤害</color>，此次伤害为共鸣技能伤害。\n施放第1段攻击后一定时间内，若切换至其他角色，将自动施放第2段攻击。\n<size=10></size>\n<size=40><color=Title>【弦风息】获取规则</color></size>\n【弦风息】上限120点。\n空中攻击<color=Highlight>抃风儛润</color>每段命中时，获得25点【弦风息】。\n施放<color=Highlight>变奏技能</color>时，获得20点【弦风息】。\n<color=Highlight>普攻第3段</color>、<color=Highlight>普攻第4段</color>、<color=Highlight>闪避反击</color>命中时，获得10点【弦风息】。",
+              "text": "空中攻击·抃风儛润\n进行下述3种操作时，可施放该技能攻击目标，最多进行2段的连续攻击，造成气动伤害，回复附近队伍中所有角色的生命值。此次伤害为共鸣技能伤害。\n·施放共鸣技能苍息破象后一定时间内短按普攻。\n·施放变奏技能后一定时间内短按普攻。\n·施放重击绞息后一定时间内短按普攻。\n施放空中攻击抃风儛润期间，可长按普攻施放常态攻击空中攻击。\n\n共鸣技能·缥缈无相\n【弦风息】达到上限时，共鸣技能苍息破象替换为共鸣技能缥缈无相，最多进行2段的连续攻击，每段消耗60点特殊能量，造成气动伤害，此次伤害为共鸣技能伤害。\n施放第1段攻击后一定时间内，若切换至其他角色，将自动施放第2段攻击。\n\n【弦风息】获取规则\n【弦风息】上限120点。\n空中攻击抃风儛润每段命中时，获得25点【弦风息】。\n施放变奏技能时，获得20点【弦风息】。\n普攻第3段、普攻第4段、闪避反击命中时，获得10点【弦风息】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003207_SkillResume",
+              "raw": "<size=40><color=Title>空中攻击·抃风儛润</color></size>\n施放共鸣技能<color=Highlight>苍息破象</color>、<color=Highlight>变奏技能</color>、重击<color=Highlight>绞息</color>后，可施放空中攻击<color=Highlight>抃风儛润</color>，造成<color=Wind>气动伤害</color>，回复附近队伍中所有角色的生命值。\n<size=10></size>\n<size=40><color=Title>共鸣技能·缥缈无相</color></size>\n空中攻击<color=Highlight>抃风儛润</color>、<color=Highlight>变奏技能</color>、<color=Highlight>普攻</color>、<color=Highlight>闪避反击</color>可获得【弦风息】。\n【弦风息】达到上限时，可施放共鸣技能<color=Highlight>缥缈无相</color>，造成<color=Wind>气动伤害</color>。\n<size=10></size>",
+              "text": "空中攻击·抃风儛润\n施放共鸣技能苍息破象、变奏技能、重击绞息后，可施放空中攻击抃风儛润，造成气动伤害，回复附近队伍中所有角色的生命值。\n\n共鸣技能·缥缈无相\n空中攻击抃风儛润、变奏技能、普攻、闪避反击可获得【弦风息】。\n【弦风息】达到上限时，可施放共鸣技能缥缈无相，造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003207_SkillDescribe",
+              "raw": "<size=40><color=Title>空中攻击·抃风儛润</color></size>\n进行下述3种操作时，可施放该技能攻击目标，最多进行2段的连续攻击，造成<color=Wind>气动伤害</color>，回复附近队伍中所有角色的生命值。此次伤害为共鸣技能伤害。\n·施放共鸣技能<color=Highlight>苍息破象</color>后一定时间内短按<color=Highlight>普攻</color>。\n·施放<color=Highlight>变奏技能</color>后一定时间内短按<color=Highlight>普攻</color>。\n·施放重击<color=Highlight>绞息</color>后一定时间内短按<color=Highlight>普攻</color>。\n施放空中攻击<color=Highlight>抃风儛润</color>期间，可长按<color=Highlight>普攻</color>施放常态攻击<color=Highlight>空中攻击</color>。\n<size=10></size>\n<size=40><color=Title>共鸣技能·缥缈无相</color></size>\n【弦风息】达到上限时，共鸣技能<color=Highlight>苍息破象</color>替换为共鸣技能<color=Highlight>缥缈无相</color>，最多进行2段的连续攻击，每段消耗60点特殊能量，造成<color=Wind>气动伤害</color>，此次伤害为共鸣技能伤害。\n施放第1段攻击后一定时间内，若切换至其他角色，将自动施放第2段攻击。\n<size=10></size>\n<size=40><color=Title>【弦风息】获取规则</color></size>\n【弦风息】上限120点。\n空中攻击<color=Highlight>抃风儛润</color>每段命中时，获得25点【弦风息】。\n施放<color=Highlight>变奏技能</color>时，获得20点【弦风息】。\n<color=Highlight>普攻第3段</color>、<color=Highlight>普攻第4段</color>、<color=Highlight>闪避反击</color>命中时，获得10点【弦风息】。",
+              "text": "空中攻击·抃风儛润\n进行下述3种操作时，可施放该技能攻击目标，最多进行2段的连续攻击，造成气动伤害，回复附近队伍中所有角色的生命值。此次伤害为共鸣技能伤害。\n·施放共鸣技能苍息破象后一定时间内短按普攻。\n·施放变奏技能后一定时间内短按普攻。\n·施放重击绞息后一定时间内短按普攻。\n施放空中攻击抃风儛润期间，可长按普攻施放常态攻击空中攻击。\n\n共鸣技能·缥缈无相\n【弦风息】达到上限时，共鸣技能苍息破象替换为共鸣技能缥缈无相，最多进行2段的连续攻击，每段消耗60点特殊能量，造成气动伤害，此次伤害为共鸣技能伤害。\n施放第1段攻击后一定时间内，若切换至其他角色，将自动施放第2段攻击。\n\n【弦风息】获取规则\n【弦风息】上限120点。\n空中攻击抃风儛润每段命中时，获得25点【弦风息】。\n施放变奏技能时，获得20点【弦风息】。\n普攻第3段、普攻第4段、闪避反击命中时，获得10点【弦风息】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

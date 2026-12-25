@@ -1,0 +1,48 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 121001,
+      "title": "即刻响应",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 121001
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 121001
+          },
+          "fields": {
+            "名称": {
+              "key": "Term121001_Title",
+              "raw": "即刻响应",
+              "text": "即刻响应",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term121001_Desc",
+              "raw": "·处于<color=Highlight>即刻响应</color>状态时，<color=Highlight>重击·爱弥斯</color>、<color=Highlight>重击·机兵</color>可快速完成二段蓄力。\n·同时处于<color=Highlight>即刻响应</color>状态与<color=Highlight>星辉破界而来·于此释放</color>状态，施放<color=Highlight>重击·爱弥斯·二段蓄力</color>或<color=Highlight>重击·机兵·二段蓄力</color>时，可获得{0}点<color=Highlight>【同步率】</color>。\n·解锁固有技能<color=Highlight>于万籁之前</color>，处于<color=Highlight>即刻响应</color>状态时，<color=Highlight>重击·爱弥斯</color>、<color=Highlight>重击·机兵</color>造成的伤害加深{2}。",
+              "text": "·处于即刻响应状态时，重击·爱弥斯、重击·机兵可快速完成二段蓄力。\n·同时处于即刻响应状态与星辉破界而来·于此释放状态，施放重击·爱弥斯·二段蓄力或重击·机兵·二段蓄力时，可获得{0}点【同步率】。\n·解锁固有技能于万籁之前，处于即刻响应状态时，重击·爱弥斯、重击·机兵造成的伤害加深{2}。",
+              "status": "ok"
+            }
+          },
+          "term": "即刻响应",
+          "arguments": [
+            "200",
+            "100",
+            "200%"
+          ],
+          "rendered": "·处于即刻响应状态时，重击·爱弥斯、重击·机兵可快速完成二段蓄力。\n·同时处于即刻响应状态与星辉破界而来·于此释放状态，施放重击·爱弥斯·二段蓄力或重击·机兵·二段蓄力时，可获得200点【同步率】。\n·解锁固有技能于万籁之前，处于即刻响应状态时，重击·爱弥斯、重击·机兵造成的伤害加深200%。"
+        }
+      ]
+    }
+  ]
+}

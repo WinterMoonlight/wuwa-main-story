@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500016,
+      "title": "赦免者—船长印章",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500016
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500016
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500016_Name",
+              "raw": "赦免者—船长印章",
+              "text": "赦免者—船长印章",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500016_AttributesDescription",
+              "raw": "角色施放共鸣解放后，使全队普攻暴击伤害提升40%，持续15秒，全队共鸣技能冷却时间减少10秒\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "角色施放共鸣解放后，使全队普攻暴击伤害提升40%，持续15秒，全队共鸣技能冷却时间减少10秒\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500016_BgDescription",
+              "raw": "巡游在大海上的赦免院船只，总能及时赶到冲突处给予“调停”。也许他“赦免”了有罪者，但很明显有些人不会放过他。",
+              "text": "巡游在大海上的赦免院船只，总能及时赶到冲突处给予“调停”。也许他“赦免”了有罪者，但很明显有些人不会放过他。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500016_ObtainedShowDescription",
+              "raw": "角色施放共鸣解放后，使全队普攻暴击伤害提升40%，持续15秒，全队共鸣技能冷却时间减少10秒",
+              "text": "角色施放共鸣解放后，使全队普攻暴击伤害提升40%，持续15秒，全队共鸣技能冷却时间减少10秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

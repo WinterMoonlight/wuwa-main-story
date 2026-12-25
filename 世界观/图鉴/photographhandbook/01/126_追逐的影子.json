@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 126,
+      "title": "追逐的影子",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 126
+      },
+      "metadata": {
+        "Type": 135
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 126
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_126_Name",
+              "raw": "追逐的影子",
+              "text": "追逐的影子",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_126_Descrtption",
+              "raw": "电影结束，所谓的演员褪去虚假的皮囊，再度躲藏于阴影之地。",
+              "text": "电影结束，所谓的演员褪去虚假的皮囊，再度躲藏于阴影之地。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 135
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_135_TypeDescription",
+              "raw": "拉海洛 第三章 影面颠倒的兔影",
+              "text": "拉海洛 第三章 影面颠倒的兔影",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

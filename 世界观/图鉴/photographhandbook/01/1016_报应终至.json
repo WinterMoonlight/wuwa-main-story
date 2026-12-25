@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1016,
+      "title": "报应终至",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1016
+      },
+      "metadata": {
+        "Type": 1014
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1016
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1016_Name",
+              "raw": "报应终至",
+              "text": "报应终至",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1016_Descrtption",
+              "raw": "一个因暴行而诞生的故事，往往也将以暴行作结。",
+              "text": "一个因暴行而诞生的故事，往往也将以暴行作结。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1014
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1014_TypeDescription",
+              "raw": "伴星任务 夜行的焰光",
+              "text": "伴星任务 夜行的焰光",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010070,
+      "title": "马和特供食材包",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010070
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010070
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010070_Name",
+              "raw": "马和特供食材包",
+              "text": "马和特供食材包",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010070_AttributesDescription",
+              "raw": "用于烹饪玉珍荟萃汤的特供食材包。",
+              "text": "用于烹饪玉珍荟萃汤的特供食材包。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010070_BgDescription",
+              "raw": "杂货商人马和走街串巷、见多识广，分辨完配方上记载的名词，他按照配方逐一对照，配好了这样一份食材包，包内含有制作玉珍荟萃汤所需的全部食材。",
+              "text": "杂货商人马和走街串巷、见多识广，分辨完配方上记载的名词，他按照配方逐一对照，配好了这样一份食材包，包内含有制作玉珍荟萃汤所需的全部食材。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010070_ObtainedShowDescription",
+              "raw": "用于烹饪玉珍荟萃汤的特供食材包。",
+              "text": "用于烹饪玉珍荟萃汤的特供食材包。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80700001,
+      "title": "械晶石",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80700001
+      },
+      "metadata": {
+        "ItemType": 60016
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80700001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80700001_Name",
+              "raw": "械晶石",
+              "text": "械晶石",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80700001_AttributesDescription",
+              "raw": "通过采集获得的材料，用于深空测界台的建造和道路建造。",
+              "text": "通过采集获得的材料，用于深空测界台的建造和道路建造。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80700001_BgDescription",
+              "raw": "原先是广泛分布于拉海洛的原生矿石，受隧者影响出现了覆有机械纹路的结晶，且用其制作的电子设备在运算能力上会有些许提升，是广受欢迎的原材料。",
+              "text": "原先是广泛分布于拉海洛的原生矿石，受隧者影响出现了覆有机械纹路的结晶，且用其制作的电子设备在运算能力上会有些许提升，是广受欢迎的原材料。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80700001_ObtainedShowDescription",
+              "raw": "通过采集获得的材料，用于深空测界台的建造和道路建造。",
+              "text": "通过采集获得的材料，用于深空测界台的建造和道路建造。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60016
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

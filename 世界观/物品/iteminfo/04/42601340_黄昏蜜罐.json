@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601340,
+      "title": "黄昏蜜罐",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601340
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601340
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601340_Name",
+              "raw": "黄昏蜜罐",
+              "text": "黄昏蜜罐",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601340_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601340_BgDescription",
+              "raw": "吸收了炉芯日光而长成的巨大莓果，果实晶莹剔透，呈现为黄昏一般的琥珀色。黄昏蜜罐甜酸可口，富于水分与糖分，常为放牧隧者的牧者们收集、饮用，以补充体力。 \n食用过于成熟的黄昏蜜罐，不论是人还是隧群，都会进入微醺的状态。若是发现外出的牧者久久未归，则极有可能是误食了过熟的黄昏蜜罐。",
+              "text": "吸收了炉芯日光而长成的巨大莓果，果实晶莹剔透，呈现为黄昏一般的琥珀色。黄昏蜜罐甜酸可口，富于水分与糖分，常为放牧隧者的牧者们收集、饮用，以补充体力。 \n食用过于成熟的黄昏蜜罐，不论是人还是隧群，都会进入微醺的状态。若是发现外出的牧者久久未归，则极有可能是误食了过熟的黄昏蜜罐。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601340_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

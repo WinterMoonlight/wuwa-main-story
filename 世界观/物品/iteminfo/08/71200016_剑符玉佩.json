@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200016,
+      "title": "剑符玉佩",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200016
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200016
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200016_Name",
+              "raw": "剑符玉佩",
+              "text": "剑符玉佩",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200016_AttributesDescription",
+              "raw": "清宵赠予你的专属信物，状如玉剑，翠意流转，荧芒内敛。",
+              "text": "清宵赠予你的专属信物，状如玉剑，翠意流转，荧芒内敛。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200016_BgDescription",
+              "raw": "玉佩内蕴着几缕清澄精纯的剑意。若将其握于掌心，便会有柔和的频率如风拂过，轻抚身心。\n多年前，静微真人曾将一枚代表其传承的玉佩交予清宵。如今，清宵也将她亲手雕琢的玉佩交给了你。这既是你们师徒关系的象征，也是相知相识的纪念。",
+              "text": "玉佩内蕴着几缕清澄精纯的剑意。若将其握于掌心，便会有柔和的频率如风拂过，轻抚身心。\n多年前，静微真人曾将一枚代表其传承的玉佩交予清宵。如今，清宵也将她亲手雕琢的玉佩交给了你。这既是你们师徒关系的象征，也是相知相识的纪念。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200016_ObtainedShowDescription",
+              "raw": "清宵赠予你的专属信物。",
+              "text": "清宵赠予你的专属信物。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

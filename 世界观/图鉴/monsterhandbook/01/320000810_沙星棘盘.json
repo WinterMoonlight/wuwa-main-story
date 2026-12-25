@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000810,
+      "title": "沙星棘盘",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000810
+      },
+      "metadata": {
+        "MonsterId": 0,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000810
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000810
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000810_Name",
+              "raw": "沙星棘盘",
+              "text": "沙星棘盘",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000810_UndiscoveredDes",
+              "raw": "布法罗山脉中的残象掠食者，向荒原投下一束束汲取频率的致命“死光”。",
+              "text": "布法罗山脉中的残象掠食者，向荒原投下一束束汲取频率的致命“死光”。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000810_DiscoveredDes",
+              "raw": "该敌人<color=Light>衍射伤害</color><color=HighlightB>抗性提高</color>。\n该敌人防御提高。\n沙星棘盘受到的恒谐伤害最终提升60%。\n隧铠处于沙星棘盘附近一定范围内不消耗动能且沙星棘盘受到隧铠的伤害大幅提升。\n在布法罗天幕之下逡巡的静默种残象。会如不明飞行物般掠过荒原，并在行进轨迹下投射反重力光区。凡落入光区者的频率会被其汲取，用以孕育棘种播于沙地，在暴雨季时诞下新的个体。",
+              "text": "该敌人衍射伤害抗性提高。\n该敌人防御提高。\n沙星棘盘受到的恒谐伤害最终提升60%。\n隧铠处于沙星棘盘附近一定范围内不消耗动能且沙星棘盘受到隧铠的伤害大幅提升。\n在布法罗天幕之下逡巡的静默种残象。会如不明飞行物般掠过荒原，并在行进轨迹下投射反重力光区。凡落入光区者的频率会被其汲取，用以孕育棘种播于沙地，在暴雨季时诞下新的个体。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

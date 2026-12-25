@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 156,
+      "title": "剑心传功",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 156
+      },
+      "metadata": {
+        "Type": 143
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 156
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_156_Name",
+              "raw": "剑心传功",
+              "text": "剑心传功",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_156_Descrtption",
+              "raw": "天高地阔，不妨携剑同游。",
+              "text": "天高地阔，不妨携剑同游。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 143
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_143_TypeDescription",
+              "raw": "梦州·玄方地界 第四章 烟云幽远心剑鸣",
+              "text": "梦州·玄方地界 第四章 烟云幽远心剑鸣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

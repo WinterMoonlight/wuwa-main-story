@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 160,
+      "title": "以旧雨，为颂赞的苦酒",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 160
+      },
+      "metadata": {
+        "GroupId": 1107,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 160
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_160_NodeName",
+              "raw": "以旧雨，为颂赞的苦酒",
+              "text": "以旧雨，为颂赞的苦酒",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_160_AttributesDescription",
+              "raw": "珂莱塔施放重击、重击<color=Highlight>限制性策略</color>、重击<color=Highlight>末路见行</color>时，队伍中的角色共鸣技能伤害加成提升{0}，持续{1}秒。",
+              "text": "珂莱塔施放重击、重击限制性策略、重击末路见行时，队伍中的角色共鸣技能伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

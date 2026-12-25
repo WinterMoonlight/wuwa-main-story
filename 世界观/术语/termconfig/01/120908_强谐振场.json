@@ -1,0 +1,54 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 120908,
+      "title": "强谐振场",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 120908
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 120908
+          },
+          "fields": {
+            "名称": {
+              "key": "Term120908_Title",
+              "raw": "强谐振场",
+              "text": "强谐振场",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term120908_Desc",
+              "raw": "·<color=Highlight>强谐振场</color>持续{6}秒。\n·<color=Highlight>强谐振场</color>生效范围内附近队伍中所有角色防御提升{8}。\n·继承<color=Highlight>谐振场</color>的抗打断提升效果和<color=Highlight>偏谐值累积效率</color>提升效果。\n·继承<color=Highlight>谐振场</color>的治疗效果，且治疗倍率提升{7}。",
+              "text": "·强谐振场持续{6}秒。\n·强谐振场生效范围内附近队伍中所有角色防御提升{8}。\n·继承谐振场的抗打断提升效果和偏谐值累积效率提升效果。\n·继承谐振场的治疗效果，且治疗倍率提升{7}。",
+              "status": "ok"
+            }
+          },
+          "term": "强谐振场",
+          "arguments": [
+            "100%",
+            "1%",
+            "0.5%",
+            "80%",
+            "1%",
+            "160%",
+            "25",
+            "40%",
+            "20%"
+          ],
+          "rendered": "·强谐振场持续25秒。\n·强谐振场生效范围内附近队伍中所有角色防御提升20%。\n·继承谐振场的抗打断提升效果和偏谐值累积效率提升效果。\n·继承谐振场的治疗效果，且治疗倍率提升40%。"
+        }
+      ]
+    }
+  ]
+}

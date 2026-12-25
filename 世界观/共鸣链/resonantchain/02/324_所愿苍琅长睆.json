@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 324,
+      "title": "所愿苍琅长睆",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 324
+      },
+      "metadata": {
+        "GroupId": 1610,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 324
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_342_NodeName",
+              "raw": "所愿苍琅长睆",
+              "text": "所愿苍琅长睆",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_342_AttributesDescription",
+              "raw": "秧秧·玄翎为目标附加<color=Highlight>【<te href=850012>虚湮效应</te>】</color>后，获得<color=Highlight>万声皆流</color>，持续{0}秒。<color=Highlight>万声皆流</color>持续期间，目标受到秧秧·玄翎的重击伤害提升{1}。\n<size=10></size>\n施放<color=Highlight>共鸣技能·剑式流转·苍</color>、<color=Highlight>共鸣技能·剑式流转·羽</color>时，获得<color=Highlight>止如槁木</color>，持续{2}秒。<color=Highlight>止如槁木</color>持续期间，若秧秧·玄翎为队伍中登场角色，则附近队伍中的角色为目标附加<color=Highlight>【<te href=850010>霜渐效应</te>】</color>、<color=Highlight>【<te href=850011>聚爆效应</te>】</color>、<color=Highlight>【<te href=850013>电磁效应</te>】</color>、<color=Highlight>【<te href=850009>风蚀效应</te>】</color>、<color=Highlight>【<te href=850008>光噪效应</te>】</color>、<color=Highlight>【<te href=850012>虚湮效应</te>】</color>后，秧秧·玄翎召唤<color=Highlight>玄翎之影·止如槁木</color>攻击目标，造成秧秧·玄翎攻击{3}的<color=Dark>湮灭伤害</color>。<color=Highlight>玄翎之影·止如槁木</color>的伤害为<color=Highlight>重击伤害</color>，且必定暴击。\n<size=10></size>\n<color=Highlight>玄翎之影·止如槁木</color>召唤间隔{4}秒，召唤{5}次后移除<color=Highlight>止如槁木</color>，<color=Highlight>止如槁木</color>持续时间结束或被移除后，重置<color=Highlight>玄翎之影·止如槁木</color>的召唤次数，<color=Highlight>止如槁木</color>的获取冷却时间{6}秒。",
+              "text": "秧秧·玄翎为目标附加【虚湮效应】后，获得万声皆流，持续{0}秒。万声皆流持续期间，目标受到秧秧·玄翎的重击伤害提升{1}。\n\n施放共鸣技能·剑式流转·苍、共鸣技能·剑式流转·羽时，获得止如槁木，持续{2}秒。止如槁木持续期间，若秧秧·玄翎为队伍中登场角色，则附近队伍中的角色为目标附加【霜渐效应】、【聚爆效应】、【电磁效应】、【风蚀效应】、【光噪效应】、【虚湮效应】后，秧秧·玄翎召唤玄翎之影·止如槁木攻击目标，造成秧秧·玄翎攻击{3}的湮灭伤害。玄翎之影·止如槁木的伤害为重击伤害，且必定暴击。\n\n玄翎之影·止如槁木召唤间隔{4}秒，召唤{5}次后移除止如槁木，止如槁木持续时间结束或被移除后，重置玄翎之影·止如槁木的召唤次数，止如槁木的获取冷却时间{6}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

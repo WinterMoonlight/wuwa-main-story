@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200008,
+      "title": "通行证",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200008
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemName_3_4_001",
+              "raw": "通行证",
+              "text": "通行证",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemDes_3_4_001",
+              "raw": "通往广场的大门通行证，上面的图案中记述了一段关于崇拜与误会的往事",
+              "text": "通往广场的大门通行证，上面的图案中记述了一段关于崇拜与误会的往事",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemDes_3_4_001",
+              "raw": "通往广场的大门通行证，上面的图案中记述了一段关于崇拜与误会的往事",
+              "text": "通往广场的大门通行证，上面的图案中记述了一段关于崇拜与误会的往事",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemDes_3_4_001",
+              "raw": "通往广场的大门通行证，上面的图案中记述了一段关于崇拜与误会的往事",
+              "text": "通往广场的大门通行证，上面的图案中记述了一段关于崇拜与误会的往事",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

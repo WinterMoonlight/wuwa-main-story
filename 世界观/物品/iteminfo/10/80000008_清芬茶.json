@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000008,
+      "title": "清芬茶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000008
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000008_Name",
+              "raw": "清芬茶",
+              "text": "清芬茶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000008_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者25%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000008_BgDescription",
+              "raw": "清芬草在物资匮乏的时期代被瑝珑民间作为抵抗风寒的重要药材。合成类药物恢复生产后，使用清芬草泡水增强抵抗力的习惯得以保留，并逐渐发展形成了现今的清芬茶。",
+              "text": "清芬草在物资匮乏的时期代被瑝珑民间作为抵抗风寒的重要药材。合成类药物恢复生产后，使用清芬草泡水增强抵抗力的习惯得以保留，并逐渐发展形成了现今的清芬茶。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000008_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者25%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者25%生命上限，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

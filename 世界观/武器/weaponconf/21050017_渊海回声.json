@@ -1,0 +1,179 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21050017,
+      "title": "渊海回声",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21050017
+      },
+      "metadata": {
+        "ItemId": 21050017,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21050017
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21050017_WeaponName",
+              "raw": "渊海回声",
+              "text": "渊海回声",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21050017_BgDescription",
+              "raw": "用于奴役宏伟造物的权柄，而看护它的人也曾手捧王冠，指点星河。\n在黎那汐塔洋溢着管风琴声的漫长时光中，它早已遗失了原本的形貌。",
+              "text": "用于奴役宏伟造物的权柄，而看护它的人也曾手捧王冠，指点星河。\n在黎那汐塔洋溢着管风琴声的漫长时光中，它早已遗失了原本的形貌。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21050017_AttributesDescription",
+              "raw": "用于奴役宏伟造物的权柄，而看护它的人也曾手捧王冠，指点星河。\n在黎那汐塔洋溢着管风琴声的漫长时光中，它早已遗失了原本的形貌。",
+              "text": "用于奴役宏伟造物的权柄，而看护它的人也曾手捧王冠，指点星河。\n在黎那汐塔洋溢着管风琴声的漫长时光中，它早已遗失了原本的形貌。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21050017_ObtainedShowDescription",
+              "raw": "用于奴役宏伟造物的权柄，而看护它的人也曾手捧王冠，指点星河。\n在黎那汐塔洋溢着管风琴声的漫长时光中，它早已遗失了原本的形貌。",
+              "text": "用于奴役宏伟造物的权柄，而看护它的人也曾手捧王冠，指点星河。\n在黎那汐塔洋溢着管风琴声的漫长时光中，它早已遗失了原本的形貌。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21050017_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21050017_Desc",
+              "raw": "施放共鸣解放时，自身治疗效果加成提升{0}，持续{1}秒。",
+              "text": "施放共鸣解放时，自身治疗效果加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 471
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050017_Name",
+              "raw": "天星瞭望",
+              "text": "天星瞭望",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "16%",
+            "15"
+          ],
+          "rendered": "施放共鸣解放时，自身治疗效果加成提升16%，持续15秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 472
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050017_Name",
+              "raw": "天星瞭望",
+              "text": "天星瞭望",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "20%",
+            "15"
+          ],
+          "rendered": "施放共鸣解放时，自身治疗效果加成提升20%，持续15秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 473
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050017_Name",
+              "raw": "天星瞭望",
+              "text": "天星瞭望",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "24%",
+            "15"
+          ],
+          "rendered": "施放共鸣解放时，自身治疗效果加成提升24%，持续15秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 474
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050017_Name",
+              "raw": "天星瞭望",
+              "text": "天星瞭望",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "28%",
+            "15"
+          ],
+          "rendered": "施放共鸣解放时，自身治疗效果加成提升28%，持续15秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 475
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050017_Name",
+              "raw": "天星瞭望",
+              "text": "天星瞭望",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "32%",
+            "15"
+          ],
+          "rendered": "施放共鸣解放时，自身治疗效果加成提升32%，持续15秒。"
+        }
+      ]
+    }
+  ]
+}

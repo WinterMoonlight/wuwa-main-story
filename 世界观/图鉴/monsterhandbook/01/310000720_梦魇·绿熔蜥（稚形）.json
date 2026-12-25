@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000720,
+      "title": "梦魇·绿熔蜥（稚形）",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000720
+      },
+      "metadata": {
+        "MonsterId": 6000169,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000720
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000720
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000720_Name",
+              "raw": "梦魇·绿熔蜥（稚形）",
+              "text": "梦魇·绿熔蜥（稚形）",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000720_UndiscoveredDes",
+              "raw": "隐藏在梦境节点所构建的网络中的特殊残象。",
+              "text": "隐藏在梦境节点所构建的网络中的特殊残象。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000720_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n隐藏在梦境节点所构建的网络中的特殊残象，汇聚了某种负面情感的频率。",
+              "text": "该敌人热熔伤害抗性提高。\n隐藏在梦境节点所构建的网络中的特殊残象，汇聚了某种负面情感的频率。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

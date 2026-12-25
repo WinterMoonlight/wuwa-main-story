@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 36000015,
+      "title": "调频仪",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 36000015
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 36000015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_36000015_Name",
+              "raw": "调频仪",
+              "text": "调频仪",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_36000015_AttributesDescription",
+              "raw": "可消耗该材料对未强化过的五星声骸主音属性进行数据重构。",
+              "text": "可消耗该材料对未强化过的五星声骸主音属性进行数据重构。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_36000015_BgDescription",
+              "raw": "重构声骸的频率，可以获得声骸中不同属性的力量。",
+              "text": "重构声骸的频率，可以获得声骸中不同属性的力量。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_36000015_ObtainedShowDescription",
+              "raw": "可重构声骸属性的调频仪",
+              "text": "可重构声骸属性的调频仪",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 22
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_22_Name",
+              "raw": "声骸养成材料",
+              "text": "声骸养成材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 54
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_4_Name",
+              "raw": "存在异常，如有疑问请联系官方客服",
+              "text": "存在异常，如有疑问请联系官方客服",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

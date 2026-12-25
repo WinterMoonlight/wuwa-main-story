@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 230,
+      "title": "于血戮中涤尘",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 230
+      },
+      "metadata": {
+        "GroupId": 1306,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 230
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_230_NodeName",
+              "raw": "于血戮中涤尘",
+              "text": "于血戮中涤尘",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_230_AttributesDescription",
+              "raw": "·【<te href=130601>以众愿为冕</te>】获得额外效果：每层使暴击提升{0}。 \n·奥古斯塔暴击高于{1}时，每多出{2}暴击，奥古斯塔暴击伤害提升{3}，最高可提升{4}暴击伤害。",
+              "text": "·【以众愿为冕】获得额外效果：每层使暴击提升{0}。 \n·奥古斯塔暴击高于{1}时，每多出{2}暴击，奥古斯塔暴击伤害提升{3}，最高可提升{4}暴击伤害。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

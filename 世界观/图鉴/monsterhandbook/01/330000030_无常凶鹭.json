@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 330000030,
+      "title": "无常凶鹭",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 330000030
+      },
+      "metadata": {
+        "MonsterId": 6000052,
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 330000030
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_330000030_Name",
+              "raw": "无常凶鹭",
+              "text": "无常凶鹭",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_330000030_Descrtption",
+              "raw": "<color=#7e1f57>【湮灭】</color>\n该敌人<color=#7e1f57>湮灭伤害</color><color=#b49f50>抗性较高</color>。\n\n“无常凶鹭有三个头”的说法并不准确。虽然神经系统互相独立，但左右两侧的“头”类似于保护主脑的异变器官。情况危急时主脑会吞食它们强化自身作战能力。考虑到羽鹭吞食雏鸟的习性，推测此举为生物本能与变异的双重影响所致。",
+              "text": "【湮灭】\n该敌人湮灭伤害抗性较高。\n\n“无常凶鹭有三个头”的说法并不准确。虽然神经系统互相独立，但左右两侧的“头”类似于保护主脑的异变器官。情况危急时主脑会吞食它们强化自身作战能力。考虑到羽鹭吞食雏鸟的习性，推测此举为生物本能与变异的双重影响所致。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 330000030
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_330000030_Name",
+              "raw": "无常凶鹭",
+              "text": "无常凶鹭",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_330000030_UndiscoveredDes",
+              "raw": "出现于荒石高地的啸叫种残象，性情凶残而具有强烈的攻击性，危险度隶属于怒涛级。",
+              "text": "出现于荒石高地的啸叫种残象，性情凶残而具有强烈的攻击性，危险度隶属于怒涛级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_330000030_DiscoveredDes",
+              "raw": "该敌人<color=Dark>湮灭伤害</color><color=HighlightB>抗性提高</color>。\n盘踞于荒石高地的拟态巨鸟，其三首分别承担着摄食、进攻与戒备的职责。\n“三个脑袋左边呆，右边坏，领头脑袋最祸害。”今州的童谣如是唱道。",
+              "text": "该敌人湮灭伤害抗性提高。\n盘踞于荒石高地的拟态巨鸟，其三首分别承担着摄食、进攻与戒备的职责。\n“三个脑袋左边呆，右边坏，领头脑袋最祸害。”今州的童谣如是唱道。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

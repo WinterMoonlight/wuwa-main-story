@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140030,
+      "title": "散发着不详气息的彼岸花",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140030
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140030
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140030_Name",
+              "raw": "散发着不详气息的彼岸花",
+              "text": "散发着不详气息的彼岸花",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140030_AttributesDescription",
+              "raw": "一朵凋落的彼岸花，花瓣上隐约散发出不详的气息。",
+              "text": "一朵凋落的彼岸花，花瓣上隐约散发出不详的气息。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140030_BgDescription",
+              "raw": "一朵凋落的彼岸花，花瓣上隐约散发出不详的气息。你似乎在哪里见到过类似的彼岸花……",
+              "text": "一朵凋落的彼岸花，花瓣上隐约散发出不详的气息。你似乎在哪里见到过类似的彼岸花……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140030_ObtainedShowDescription",
+              "raw": "一朵凋落的彼岸花",
+              "text": "一朵凋落的彼岸花",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

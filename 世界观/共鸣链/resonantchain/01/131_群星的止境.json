@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 131,
+      "title": "群星的止境",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 131
+      },
+      "metadata": {
+        "GroupId": 1305,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 131
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_131_NodeName",
+              "raw": "群星的止境",
+              "text": "群星的止境",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_131_AttributesDescription",
+              "raw": "延奏技能<color=Highlight>链式</color>伤害倍率增加{0}，共鸣解放<color=Highlight>思维矩阵</color>伤害倍率提升{1}。",
+              "text": "延奏技能链式伤害倍率增加{0}，共鸣解放思维矩阵伤害倍率提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

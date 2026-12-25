@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 357,
+      "title": "溪山深处留归梦",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 357
+      },
+      "metadata": {
+        "GroupId": 1311,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 357
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_357_NodeName",
+              "raw": "溪山深处留归梦",
+              "text": "溪山深处留归梦",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_357_AttributesDescription",
+              "raw": "<color=Highlight>共鸣解放·万阙垂天</color>的伤害倍率提升{0}。\n\n处于<color=Highlight>共鸣模态·同奏</color>时：\n<color=Highlight>共鸣解放·万阙垂天</color>的暴击伤害提升{1}。且每有1层<color=Highlight>【<te href=131111>同奏增益</te>】</color>额外使其暴击伤害提升{2}，至多叠加{3}层。\n\n处于<color=Highlight>共鸣模态·电磁</color>时：\n<color=Highlight>共鸣解放·万阙垂天</color>最后一段命中具有<color=Highlight>【<te href=850013>电磁效应</te>】</color>的目标时，主动触发一次<color=Highlight>【<te href=850013>电磁效应</te>】</color>伤害，伤害倍率为{4}*目标当前<color=Highlight>【<te href=850013>电磁效应</te>】</color>的层数对应的<color=Highlight>【<te href=850013>电磁效应</te>】</color>伤害倍率。",
+              "text": "共鸣解放·万阙垂天的伤害倍率提升{0}。\n\n处于共鸣模态·同奏时：\n共鸣解放·万阙垂天的暴击伤害提升{1}。且每有1层【同奏增益】额外使其暴击伤害提升{2}，至多叠加{3}层。\n\n处于共鸣模态·电磁时：\n共鸣解放·万阙垂天最后一段命中具有【电磁效应】的目标时，主动触发一次【电磁效应】伤害，伤害倍率为{4}*目标当前【电磁效应】的层数对应的【电磁效应】伤害倍率。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

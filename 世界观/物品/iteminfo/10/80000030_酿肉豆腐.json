@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000030,
+      "title": "酿肉豆腐",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000030
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000030
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000030_Name",
+              "raw": "酿肉豆腐",
+              "text": "酿肉豆腐",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000030_AttributesDescription",
+              "raw": "在野外击败敌人时获得的素材增加50%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "在野外击败敌人时获得的素材增加50%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000030_BgDescription",
+              "raw": "将豆腐中间挖洞后填以特制肉糜烹制而成的私家菜。挖出的豆腐不要浪费，可以制成其他的豆腐小食。",
+              "text": "将豆腐中间挖洞后填以特制肉糜烹制而成的私家菜。挖出的豆腐不要浪费，可以制成其他的豆腐小食。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000030_ObtainedShowDescription",
+              "raw": "在野外击败敌人时获得的素材增加50%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "在野外击败敌人时获得的素材增加50%，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

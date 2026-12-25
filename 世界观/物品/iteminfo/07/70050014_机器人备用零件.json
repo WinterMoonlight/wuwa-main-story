@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050014,
+      "title": "机器人备用零件",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050014
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050014_Name",
+              "raw": "机器人备用零件",
+              "text": "机器人备用零件",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050014_AttributesDescription",
+              "raw": "为瑝珑军用机器人配备的备用零件，便于驾驶员在机器人出现故障时进行维修作业。",
+              "text": "为瑝珑军用机器人配备的备用零件，便于驾驶员在机器人出现故障时进行维修作业。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050014_BgDescription",
+              "raw": "零件总该待在适合它们的地方，毕竟总有人会需要它。",
+              "text": "零件总该待在适合它们的地方，毕竟总有人会需要它。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050014_ObtainedShowDescription",
+              "raw": "为瑝珑军用机器人配备的备用零件，便于驾驶员在机器人出现故障时进行维修作业。",
+              "text": "为瑝珑军用机器人配备的备用零件，便于驾驶员在机器人出现故障时进行维修作业。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

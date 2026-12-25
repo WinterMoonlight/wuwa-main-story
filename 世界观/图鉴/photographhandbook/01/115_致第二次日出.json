@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 115,
+      "title": "致第二次日出",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 115
+      },
+      "metadata": {
+        "Type": 131
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 115
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_115_Name",
+              "raw": "致第二次日出",
+              "text": "致第二次日出",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_115_Descrtption",
+              "raw": "新日的光芒如同司空见惯倾泻在大地，万古的冰原与渺小的人类沐浴同一片光辉。",
+              "text": "新日的光芒如同司空见惯倾泻在大地，万古的冰原与渺小的人类沐浴同一片光辉。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 131
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_131_TypeDescription",
+              "raw": "拉海洛 第三章 致第二次日出",
+              "text": "拉海洛 第三章 致第二次日出",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

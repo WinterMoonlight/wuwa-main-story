@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 88,
+      "title": "模块更新协议",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 88
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 88
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_88_Name",
+              "raw": "模块更新协议",
+              "text": "模块更新协议",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_88_AttributesDescription",
+              "raw": "深空研究院为隧铠准备的更新协议，可用以对隧铠技能进行升级。",
+              "text": "深空研究院为隧铠准备的更新协议，可用以对隧铠技能进行升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_88_BgDescription",
+              "raw": "不用看说明书也能直接进行隧铠技能提升。",
+              "text": "不用看说明书也能直接进行隧铠技能提升。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_88_ObtainedShowDescription",
+              "raw": "获得可用以对隧铠技能进行升级的「模块更新协议」。",
+              "text": "获得可用以对隧铠技能进行升级的「模块更新协议」。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

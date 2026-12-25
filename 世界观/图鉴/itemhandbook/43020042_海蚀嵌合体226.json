@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 43020042,
+      "title": "海蚀嵌合体226",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 43020042
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 43020042
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_43020042_Title",
+              "raw": "武器突破材料",
+              "text": "武器突破材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43020042
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43020042_Name",
+              "raw": "海蚀嵌合体226",
+              "text": "海蚀嵌合体226",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020042_AttributesDescription",
+              "raw": "用于使用长刃的角色的武器突破与技能升级的中级材料。",
+              "text": "用于使用长刃的角色的武器突破与技能升级的中级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43020042_BgDescription",
+              "raw": "呈现双层球壳嵌套结构的海蚀遗留物，尚未处于衰退态。如果选择合适的吸收剂，或许还能从中提取回音能量。",
+              "text": "呈现双层球壳嵌套结构的海蚀遗留物，尚未处于衰退态。如果选择合适的吸收剂，或许还能从中提取回音能量。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020042_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

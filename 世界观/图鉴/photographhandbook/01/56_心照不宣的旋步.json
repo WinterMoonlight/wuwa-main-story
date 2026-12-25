@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 56,
+      "title": "心照不宣的旋步",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 56
+      },
+      "metadata": {
+        "Type": 114
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 56
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_57_Name",
+              "raw": "心照不宣的旋步",
+              "text": "心照不宣的旋步",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_57_Descrtption",
+              "raw": "演出没有那么多条条框框，不用紧张，在舞台上大胆发挥就好。",
+              "text": "演出没有那么多条条框框，不用紧张，在舞台上大胆发挥就好。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 114
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_114_TypeDescription",
+              "raw": "黎那汐塔 第二章 昔我悲伤，今却歌唱",
+              "text": "黎那汐塔 第二章 昔我悲伤，今却歌唱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

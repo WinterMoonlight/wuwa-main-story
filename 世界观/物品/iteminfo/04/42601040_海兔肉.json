@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601040,
+      "title": "海兔肉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601040
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601040
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601040_Name",
+              "raw": "海兔肉",
+              "text": "海兔肉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601040_AttributesDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601040_BgDescription",
+              "raw": "蛋白质含量极高的海兔肉，肉质鲜美弹嫩。\n想要品尝海兔肉的鲜美，先要经过专业而仔细的清理工序——剜去背上的毒莴裙藻、剔除毒腺与黏液，用恰当好处的火候破坏残余的毒素。是好吃得要命，还是好吃得「要命」，这就取决于庖丁的手艺了。",
+              "text": "蛋白质含量极高的海兔肉，肉质鲜美弹嫩。\n想要品尝海兔肉的鲜美，先要经过专业而仔细的清理工序——剜去背上的毒莴裙藻、剔除毒腺与黏液，用恰当好处的火候破坏残余的毒素。是好吃得要命，还是好吃得「要命」，这就取决于庖丁的手艺了。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601040_ObtainedShowDescription",
+              "raw": "用于烹饪的材料。",
+              "text": "用于烹饪的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

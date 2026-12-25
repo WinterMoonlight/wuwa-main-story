@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601610,
+      "title": "游霞惊梦",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601610
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601610
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601610_Name",
+              "raw": "游霞惊梦",
+              "text": "游霞惊梦",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601610_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601610_BgDescription",
+              "raw": "“挽朝夕之余晖，汇明光于鳞羽。”\n游霞惊梦对环境变化极其敏感，其鳞光变化与游动轨迹，能比任何其他机巧更快地发现特定区域环境的失衡。因此梦州人多将其饲养在壁间琉璃缸中，外侧覆以薄绢画卷，除装饰外，也作为示警的天然仪器使用。",
+              "text": "“挽朝夕之余晖，汇明光于鳞羽。”\n游霞惊梦对环境变化极其敏感，其鳞光变化与游动轨迹，能比任何其他机巧更快地发现特定区域环境的失衡。因此梦州人多将其饲养在壁间琉璃缸中，外侧覆以薄绢画卷，除装饰外，也作为示警的天然仪器使用。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601610_ObtainedShowDescription",
+              "raw": "被视为吉祥之物的锦鲤，原产梦州。它身形玲珑，鳞片多彩，宛如活生生的金绿山水画卷。",
+              "text": "被视为吉祥之物的锦鲤，原产梦州。它身形玲珑，鳞片多彩，宛如活生生的金绿山水画卷。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

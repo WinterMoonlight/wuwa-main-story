@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 389,
+      "title": "伙伴的默契",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 389
+      },
+      "metadata": {
+        "GroupId": 1513,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 389
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_389_NodeName",
+              "raw": "伙伴的默契",
+              "text": "伙伴的默契",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_389_AttributesDescription",
+              "raw": "露希尔自身共鸣效率大于{0}时，每超过1%的共鸣效率使<color=Highlight>普攻·逐浪同行</color>造成伤害的暴击提升{1}，上限{2}，并使造成的衍射伤害提升{3}，上限{4}。",
+              "text": "露希尔自身共鸣效率大于{0}时，每超过1%的共鸣效率使普攻·逐浪同行造成伤害的暴击提升{1}，上限{2}，并使造成的衍射伤害提升{3}，上限{4}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

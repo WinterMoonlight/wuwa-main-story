@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 44010043,
+      "title": "叙别的罗曼史的印造配方",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 44010043
+      },
+      "metadata": {
+        "ItemType": 60002
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 44010043
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_44010043_Name",
+              "raw": "叙别的罗曼史的印造配方",
+              "text": "叙别的罗曼史的印造配方",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_44010043_AttributesDescription",
+              "raw": "使用后会习得叙别的罗曼史的印造方法",
+              "text": "使用后会习得叙别的罗曼史的印造方法",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_44010043_BgDescription",
+              "raw": "详尽记录着叙别的罗曼史印造方法的配方",
+              "text": "详尽记录着叙别的罗曼史印造方法的配方",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_44010043_ObtainedShowDescription",
+              "raw": "使用后会习得叙别的罗曼史的印造方法",
+              "text": "使用后会习得叙别的罗曼史的印造方法",
+              "status": "ok"
+            }
+          },
+          "item_type": 60002
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 34
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_34_Name",
+              "raw": "印造配方",
+              "text": "印造配方",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

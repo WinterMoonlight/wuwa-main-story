@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1006405,
+      "title": "小莫比的庇佑",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1006405
+      },
+      "metadata": {
+        "SkillGroupId": 1513
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1006405
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1006405_SkillName",
+              "raw": "小莫比的庇佑",
+              "text": "小莫比的庇佑",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1006405_SkillDescribe",
+              "raw": "露希尔拥有<color=Highlight>【<te href=151305>小莫比的守望</te>】</color>时，自身受到的伤害降低{0}，且自身的抗打断等级提高。",
+              "text": "露希尔拥有【小莫比的守望】时，自身受到的伤害降低{0}，且自身的抗打断等级提高。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1006405_SkillResume",
+              "raw": "露希尔拥有<color=Highlight>【小莫比的守望】</color>时，受到伤害降低，抗打断等级提高。",
+              "text": "露希尔拥有【小莫比的守望】时，受到伤害降低，抗打断等级提高。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1006405_SkillDescribe",
+              "raw": "露希尔拥有<color=Highlight>【<te href=151305>小莫比的守望</te>】</color>时，自身受到的伤害降低{0}，且自身的抗打断等级提高。",
+              "text": "露希尔拥有【小莫比的守望】时，自身受到的伤害降低{0}，且自身的抗打断等级提高。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

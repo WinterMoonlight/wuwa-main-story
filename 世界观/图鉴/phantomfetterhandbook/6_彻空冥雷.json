@@ -1,0 +1,62 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "合鸣图鉴",
+      "id": 6,
+      "title": "彻空冥雷",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomfetterhandbook",
+        "id": 6
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "合鸣图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomfetterhandbook",
+            "id": 6
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomfetter",
+            "id": 6
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomFetter_3_Name",
+              "raw": "彻空冥雷",
+              "text": "彻空冥雷",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PhantomFetter_6_EffectDefineDescription",
+              "raw": "嘈杂野性，但生机勃勃的和鸣，属于繁衍不息的生灵。自诩高雅不凡的人很难耐心倾听来自荒野的呼唤，直到那声音已近在耳畔。",
+              "text": "嘈杂野性，但生机勃勃的和鸣，属于繁衍不息的生灵。自诩高雅不凡的人很难耐心倾听来自荒野的呼唤，直到那声音已近在耳畔。",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "PhantomFetter_6_EffectDescription",
+              "raw": "使用重击或共鸣技能时，各获得一层导电伤害提升15%的效果，该效果可叠加两层，每层各持续15秒",
+              "text": "使用重击或共鸣技能时，各获得一层导电伤害提升15%的效果，该效果可叠加两层，每层各持续15秒",
+              "status": "ok"
+            },
+            "效果简述": {
+              "key": "PhantomFetter_6_SimplyEffectDesc",
+              "raw": "使用重击或共鸣技能时，导电伤害提升",
+              "text": "使用重击或共鸣技能时，导电伤害提升",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

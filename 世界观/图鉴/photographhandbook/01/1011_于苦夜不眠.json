@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1011,
+      "title": "于苦夜不眠",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1011
+      },
+      "metadata": {
+        "Type": 1010
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1011
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1011_Name",
+              "raw": "于苦夜不眠",
+              "text": "于苦夜不眠",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1011_Descrtption",
+              "raw": "”那么，一起坠入吧……决意生死相随的你和我。”",
+              "text": "”那么，一起坠入吧……决意生死相随的你和我。”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1010
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1010_TypeDescription",
+              "raw": "伴星任务 如果在雨夜，一个家族",
+              "text": "伴星任务 如果在雨夜，一个家族",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

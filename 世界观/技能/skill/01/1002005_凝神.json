@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002005,
+      "title": "凝神",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002005
+      },
+      "metadata": {
+        "SkillGroupId": 1304
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002005
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002005_SkillName",
+              "raw": "凝神",
+              "text": "凝神",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002005_SkillDescribe",
+              "raw": "变奏技能<color=Highlight>蟠龙清辉</color>伤害倍率提升{0}。",
+              "text": "变奏技能蟠龙清辉伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002005_SkillResume",
+              "raw": "变奏技能<color=Highlight>蟠龙清辉</color>伤害倍率提升{0}。",
+              "text": "变奏技能蟠龙清辉伤害倍率提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002005_SkillDescribe",
+              "raw": "变奏技能<color=Highlight>蟠龙清辉</color>伤害倍率提升{0}。",
+              "text": "变奏技能蟠龙清辉伤害倍率提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

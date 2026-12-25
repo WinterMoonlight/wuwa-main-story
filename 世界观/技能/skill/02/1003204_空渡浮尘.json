@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003204,
+      "title": "空渡浮尘",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003204
+      },
+      "metadata": {
+        "SkillGroupId": 1406
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003204
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003204_SkillName",
+              "raw": "空渡浮尘",
+              "text": "空渡浮尘",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003204_SkillDescribe",
+              "raw": "施放变奏技能<color=Highlight>狂岚未尽</color>时，攻击提升{0}，持续{1}秒。",
+              "text": "施放变奏技能狂岚未尽时，攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003204_SkillResume",
+              "raw": "施放变奏技能时，攻击提升{0}，持续{1}秒。",
+              "text": "施放变奏技能时，攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003204_SkillDescribe",
+              "raw": "施放变奏技能<color=Highlight>狂岚未尽</color>时，攻击提升{0}，持续{1}秒。",
+              "text": "施放变奏技能狂岚未尽时，攻击提升{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70120005,
+      "title": "存在异常，如有疑问请联系官方客服",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70120005
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70120005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70120005_Name",
+              "raw": "存在异常，如有疑问请联系官方客服",
+              "text": "存在异常，如有疑问请联系官方客服",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70120005_AttributesDescription",
+              "raw": "存在异常，如有疑问请联系官方客服",
+              "text": "存在异常，如有疑问请联系官方客服",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70120005_BgDescription",
+              "raw": "存在异常，如有疑问请联系官方客服",
+              "text": "存在异常，如有疑问请联系官方客服",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70120005_ObtainedShowDescription",
+              "raw": "存在异常，如有疑问请联系官方客服",
+              "text": "存在异常，如有疑问请联系官方客服",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 101120105
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_101120105_Title",
+              "raw": "存在异常，如有疑问请联系官方客服",
+              "text": "存在异常，如有疑问请联系官方客服",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_101120105_Text",
+              "raw": "存在异常，如有疑问请联系官方客服",
+              "text": "存在异常，如有疑问请联系官方客服",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

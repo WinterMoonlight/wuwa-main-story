@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005501,
+      "title": "止戈",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005501
+      },
+      "metadata": {
+        "SkillGroupId": 1309
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005501
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005501_SkillName",
+              "raw": "止戈",
+              "text": "止戈",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005501_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多{0}段的连续攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>格挡架势</color></size>\n长按<color=Highlight>普攻</color>，消耗耐力进入<color=Highlight>格挡架势</color>。\n<color=Highlight>格挡架势</color>下免疫打断，受到的伤害降低{1}%，持续消耗耐力；松开<color=Highlight>普攻</color>键时，结束<color=Highlight>格挡架势</color>，并施放<color=Highlight>普攻·逆转一击</color>，造成<color=Thunder>导电伤害</color>。\n若施放<color=Highlight>普攻·逆转一击</color>的一定时间内受到敌方目标攻击,免疫此次伤害并短暂停滞目标,随后会施放<color=Highlight>普攻·逆转一击·崩解</color>，造成<color=Thunder>导电伤害</color>。\n施放<color=Highlight>普攻·逆转一击</color>后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻</color>第{3}段。\n施放<color=Highlight>普攻·逆转一击·崩解</color>后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>空中攻击·湮灭</color>。\n<color=Highlight>格挡架势</color>下可消耗耐力向对应方向进行<color=Highlight>闪避·瞬身</color>，施放该技能一定时间内可以触发成功<color=Highlight>闪避</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·湮灭</color></size>\n进行最多{4}段的连续攻击，造成<color=Dark>湮灭伤害</color>，施放该技能第{5}段后，在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·克敌</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n施放该技能后在一段时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻</color>第{6}段。\n<size=10></size>\n<size=40><color=Title>空中闪避反击</color></size>\n空中成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻\n进行最多{0}段的连续攻击，造成导电伤害。\n\n格挡架势\n长按普攻，消耗耐力进入格挡架势。\n格挡架势下免疫打断，受到的伤害降低{1}%，持续消耗耐力；松开普攻键时，结束格挡架势，并施放普攻·逆转一击，造成导电伤害。\n若施放普攻·逆转一击的一定时间内受到敌方目标攻击,免疫此次伤害并短暂停滞目标,随后会施放普攻·逆转一击·崩解，造成导电伤害。\n施放普攻·逆转一击后一定时间内短按普攻，将会施放普攻第{3}段。\n施放普攻·逆转一击·崩解后一定时间内短按普攻，将会施放空中攻击·湮灭。\n格挡架势下可消耗耐力向对应方向进行闪避·瞬身，施放该技能一定时间内可以触发成功闪避。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n空中攻击·湮灭\n进行最多{4}段的连续攻击，造成湮灭伤害，施放该技能第{5}段后，在一定时间内短按普攻，将会施放普攻·克敌。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n施放该技能后在一段时间内短按普攻，将会施放普攻第{6}段。\n\n空中闪避反击\n空中成功闪避后一定时间内短按普攻，消耗耐力进行空中下落攻击，造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005501_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>格挡架势</color></size>\n长按<color=Highlight>普攻</color>，消耗耐力进入<color=Highlight>格挡架势</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻\n造成导电伤害。\n\n格挡架势\n长按普攻，消耗耐力进入格挡架势。\n\n空中攻击\n消耗耐力，造成导电伤害。\n\n闪避反击\n造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005501_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多{0}段的连续攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>格挡架势</color></size>\n长按<color=Highlight>普攻</color>，消耗耐力进入<color=Highlight>格挡架势</color>。\n<color=Highlight>格挡架势</color>下免疫打断，受到的伤害降低{1}%，持续消耗耐力；松开<color=Highlight>普攻</color>键时，结束<color=Highlight>格挡架势</color>，并施放<color=Highlight>普攻·逆转一击</color>，造成<color=Thunder>导电伤害</color>。\n若施放<color=Highlight>普攻·逆转一击</color>的一定时间内受到敌方目标攻击,免疫此次伤害并短暂停滞目标,随后会施放<color=Highlight>普攻·逆转一击·崩解</color>，造成<color=Thunder>导电伤害</color>。\n施放<color=Highlight>普攻·逆转一击</color>后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻</color>第{3}段。\n施放<color=Highlight>普攻·逆转一击·崩解</color>后一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>空中攻击·湮灭</color>。\n<color=Highlight>格挡架势</color>下可消耗耐力向对应方向进行<color=Highlight>闪避·瞬身</color>，施放该技能一定时间内可以触发成功<color=Highlight>闪避</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击·湮灭</color></size>\n进行最多{4}段的连续攻击，造成<color=Dark>湮灭伤害</color>，施放该技能第{5}段后，在一定时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻·克敌</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。\n施放该技能后在一段时间内短按<color=Highlight>普攻</color>，将会施放<color=Highlight>普攻</color>第{6}段。\n<size=10></size>\n<size=40><color=Title>空中闪避反击</color></size>\n空中成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻\n进行最多{0}段的连续攻击，造成导电伤害。\n\n格挡架势\n长按普攻，消耗耐力进入格挡架势。\n格挡架势下免疫打断，受到的伤害降低{1}%，持续消耗耐力；松开普攻键时，结束格挡架势，并施放普攻·逆转一击，造成导电伤害。\n若施放普攻·逆转一击的一定时间内受到敌方目标攻击,免疫此次伤害并短暂停滞目标,随后会施放普攻·逆转一击·崩解，造成导电伤害。\n施放普攻·逆转一击后一定时间内短按普攻，将会施放普攻第{3}段。\n施放普攻·逆转一击·崩解后一定时间内短按普攻，将会施放空中攻击·湮灭。\n格挡架势下可消耗耐力向对应方向进行闪避·瞬身，施放该技能一定时间内可以触发成功闪避。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n空中攻击·湮灭\n进行最多{4}段的连续攻击，造成湮灭伤害，施放该技能第{5}段后，在一定时间内短按普攻，将会施放普攻·克敌。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。\n施放该技能后在一段时间内短按普攻，将会施放普攻第{6}段。\n\n空中闪避反击\n空中成功闪避后一定时间内短按普攻，消耗耐力进行空中下落攻击，造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

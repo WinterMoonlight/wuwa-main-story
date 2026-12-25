@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500112,
+      "title": "那灵感涌现的巧技",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500112
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500112
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500108_Name",
+              "raw": "那灵感涌现的巧技",
+              "text": "那灵感涌现的巧技",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500108_AttributesDescription",
+              "raw": "角色附加电磁效应时，自身造成伤害最终提升65%，持续20秒。\n角色响应同奏时，自身造成导电伤害最终提升60%，持续20秒。\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次。",
+              "text": "角色附加电磁效应时，自身造成伤害最终提升65%，持续20秒。\n角色响应同奏时，自身造成导电伤害最终提升60%，持续20秒。\n\n该信物在冥歌海墟中最多使用2次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500108_BgDescription",
+              "raw": "匠人对天外飞石观想三日，随后将自己锁在屋中闭门不出。数日后缇骑飞马而来，带走了天外飞石，并将匠人连同房屋焚烧殆尽。",
+              "text": "匠人对天外飞石观想三日，随后将自己锁在屋中闭门不出。数日后缇骑飞马而来，带走了天外飞石，并将匠人连同房屋焚烧殆尽。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500108_ObtainedShowDescription",
+              "raw": "角色附加电磁效应时，自身造成伤害最终提升65%，持续20秒。\n角色响应同奏时，自身造成导电伤害最终提升60%，持续20秒。",
+              "text": "角色附加电磁效应时，自身造成伤害最终提升65%，持续20秒。\n角色响应同奏时，自身造成导电伤害最终提升60%，持续20秒。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

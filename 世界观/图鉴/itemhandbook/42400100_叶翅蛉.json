@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42400100,
+      "title": "叶翅蛉",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42400100
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42400100
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42400100_Title",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400100
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400100_Name",
+              "raw": "叶翅蛉",
+              "text": "叶翅蛉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400100_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400100_BgDescription",
+              "raw": "叶翅蛉有翅两对，膜质透明，脉纹细而多呈网状，犹如树叶，故名叶翅。\n叶翅蛉主要以小虫为食，是害虫生物防治中极具应用价值的天敌昆虫。",
+              "text": "叶翅蛉有翅两对，膜质透明，脉纹细而多呈网状，犹如树叶，故名叶翅。\n叶翅蛉主要以小虫为食，是害虫生物防治中极具应用价值的天敌昆虫。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400100_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

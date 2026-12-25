@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 35,
+      "title": "捕鱼声誉",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 35
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 35
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_35_Name",
+              "raw": "捕鱼声誉",
+              "text": "捕鱼声誉",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_35_AttributesDescription",
+              "raw": "用于提升黎乔利群岛的捕鱼声誉等级。",
+              "text": "用于提升黎乔利群岛的捕鱼声誉等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_35_BgDescription",
+              "raw": "道理很简单，捕到的鱼越多，作为捕鱼人的经验也就越多，声誉也就越多——请注意，不要把鱼当做勋章挂在胸前。",
+              "text": "道理很简单，捕到的鱼越多，作为捕鱼人的经验也就越多，声誉也就越多——请注意，不要把鱼当做勋章挂在胸前。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_35_ObtainedShowDescription",
+              "raw": "用于提升黎乔利群岛的捕鱼声誉等级。",
+              "text": "用于提升黎乔利群岛的捕鱼声誉等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

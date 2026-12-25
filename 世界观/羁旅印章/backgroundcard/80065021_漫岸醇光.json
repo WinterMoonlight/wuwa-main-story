@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "cards",
+      "kind": "羁旅印章",
+      "id": 80065021,
+      "title": "漫岸醇光",
+      "source": {
+        "file": "db_personal_card.db",
+        "table": "backgroundcard",
+        "id": 80065021
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "羁旅印章",
+          "source": {
+            "file": "db_personal_card.db",
+            "table": "backgroundcard",
+            "id": 80065021
+          },
+          "fields": {
+            "名称": {
+              "key": "BackgroundCard_80065021_Title",
+              "raw": "漫岸醇光",
+              "text": "漫岸醇光",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "BackgroundCard_80065021_AttributesDescription",
+              "raw": "潮声悠悠，夏日漫漫，享受当下闲适的一刻吧。",
+              "text": "潮声悠悠，夏日漫漫，享受当下闲适的一刻吧。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "BackgroundCard_80060000_TypeDescription",
+              "raw": "羁旅印章",
+              "text": "羁旅印章",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "BackgroundCard_80070001_BgDescription",
+              "raw": "见证漂泊者旅途的印章，可展示给其他旅者。\n在漂泊者信息中可更换羁旅印章。",
+              "text": "见证漂泊者旅途的印章，可展示给其他旅者。\n在漂泊者信息中可更换羁旅印章。",
+              "status": "ok"
+            },
+            "获取提示": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

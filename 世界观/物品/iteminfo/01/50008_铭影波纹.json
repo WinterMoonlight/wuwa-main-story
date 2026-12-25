@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50008,
+      "title": "铭影波纹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50008
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50008_Name",
+              "raw": "铭影波纹",
+              "text": "铭影波纹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50008_AttributesDescription",
+              "raw": "使用后可在以下唤取中进行一次武器联动唤取：\n<color=#ffd12f>「蜃影」、「碎骨」。</color>",
+              "text": "使用后可在以下唤取中进行一次武器联动唤取：\n「蜃影」、「碎骨」。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50008_BgDescription",
+              "raw": "“我于浪潮之上高声呼唤，耀眼的波纹给予我回应，铭刻往日之影。”",
+              "text": "“我于浪潮之上高声呼唤，耀眼的波纹给予我回应，铭刻往日之影。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50008_ObtainedShowDescription",
+              "raw": "使用后可在以下唤取中进行一次武器联动唤取：\n<color=#ffd12f>「蜃影」、「碎骨」。</color>",
+              "text": "使用后可在以下唤取中进行一次武器联动唤取：\n「蜃影」、「碎骨」。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 17
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_17_Name",
+              "raw": "唤取凭证",
+              "text": "唤取凭证",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

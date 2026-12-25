@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310001120,
+      "title": "爆爆飞弹犬",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310001120
+      },
+      "metadata": {
+        "MonsterId": 6000232,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310001120
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310001120
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310001120_Name",
+              "raw": "爆爆飞弹犬",
+              "text": "爆爆飞弹犬",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310001120_UndiscoveredDes",
+              "raw": "犬形残象，由共鸣者战争时废弃的弹药融合异化而成，其躯体呈飞弹一般的流线型结构，有群聚的习性。",
+              "text": "犬形残象，由共鸣者战争时废弃的弹药融合异化而成，其躯体呈飞弹一般的流线型结构，有群聚的习性。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310001120_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n新联邦特有种，由废弃的弹药融合异化而成。\n飞弹犬喜爱群体生活，社会性较高，可通过逆相黑石控制栓等手段加以驯养。但请务必先检查它体内残余的火药储备，并拆下引线，以避免其在与饲主玩闹时，因情绪激动导致的爆炸风险。",
+              "text": "该敌人热熔伤害抗性提高。\n新联邦特有种，由废弃的弹药融合异化而成。\n飞弹犬喜爱群体生活，社会性较高，可通过逆相黑石控制栓等手段加以驯养。但请务必先检查它体内残余的火药储备，并拆下引线，以避免其在与饲主玩闹时，因情绪激动导致的爆炸风险。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

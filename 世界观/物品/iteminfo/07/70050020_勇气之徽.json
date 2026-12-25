@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050020,
+      "title": "勇气之徽",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050020
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050020
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050020_Name",
+              "raw": "勇气之徽",
+              "text": "勇气之徽",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050020_AttributesDescription",
+              "raw": "获取海场角斗门票所需的挑战证明。",
+              "text": "获取海场角斗门票所需的挑战证明。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050020_BgDescription",
+              "raw": "一枚金属瓶盖，上面喷涂着向高处进发的图案，代表着勇气，是参加海场角斗前的试炼象征，因为营地内没有工业生产能力，徽章由金属瓶盖改造而来。",
+              "text": "一枚金属瓶盖，上面喷涂着向高处进发的图案，代表着勇气，是参加海场角斗前的试炼象征，因为营地内没有工业生产能力，徽章由金属瓶盖改造而来。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050020_ObtainedShowDescription",
+              "raw": "完成勇气试炼获得的徽章。",
+              "text": "完成勇气试炼获得的徽章。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

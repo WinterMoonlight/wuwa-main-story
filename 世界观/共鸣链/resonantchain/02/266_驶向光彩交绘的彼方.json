@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 266,
+      "title": "驶向光彩交绘的彼方",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 266
+      },
+      "metadata": {
+        "GroupId": 1509,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 266
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_266_NodeName",
+              "raw": "驶向光彩交绘的彼方",
+              "text": "驶向光彩交绘的彼方",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_266_AttributesDescription",
+              "raw": "全伤害加深{0}。\n延奏技能额外获得以下效果：\n施放延奏技能时，使下一个登场的角色全伤害加深{1}，持续{2}秒，若切换至其他角色则该效果提前结束。",
+              "text": "全伤害加深{0}。\n延奏技能额外获得以下效果：\n施放延奏技能时，使下一个登场的角色全伤害加深{1}，持续{2}秒，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

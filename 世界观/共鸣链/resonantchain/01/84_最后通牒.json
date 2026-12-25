@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 84,
+      "title": "最后通牒",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 84
+      },
+      "metadata": {
+        "GroupId": 1301,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 84
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_84_NodeName",
+              "raw": "最后通牒",
+              "text": "最后通牒",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_84_AttributesDescription",
+              "raw": "施放重击<color=Highlight>「死告」</color>时，卡卡罗将会召唤{0}个<color=Highlight>猎杀影</color>进行协同攻击，每个<color=Highlight>猎杀影</color>可造成卡卡罗{1}攻击的<color=Thunder>导电伤害</color>，此次伤害为共鸣解放伤害。",
+              "text": "施放重击「死告」时，卡卡罗将会召唤{0}个猎杀影进行协同攻击，每个猎杀影可造成卡卡罗{1}攻击的导电伤害，此次伤害为共鸣解放伤害。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

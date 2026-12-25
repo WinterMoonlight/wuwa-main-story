@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390080003,
+      "title": "云闪之鳞",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390080003
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390080003
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390080003_Name",
+              "raw": "云闪之鳞",
+              "text": "云闪之鳞",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390080003_TypeDescrtption",
+              "raw": "残象-失序种",
+              "text": "残象-失序种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390080003_Intensity",
+              "raw": "怒涛级",
+              "text": "怒涛级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390080003_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390080003_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390080003_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【暴击伤害】\n【导电伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【暴击伤害】\n【导电伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390080003_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390080003_Descrtption2",
+              "raw": "变身云闪之鳞突进刺击，每段造成导电伤害，再释放终结一击造成导电伤害，落雷造成导电伤害。",
+              "text": "变身云闪之鳞突进刺击，每段造成导电伤害，再释放终结一击造成导电伤害，落雷造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000222
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000080_Name",
+              "raw": "云闪之鳞",
+              "text": "云闪之鳞",
+              "status": "ok"
+            }
+          },
+          "skill_id": 280001
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 142
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_280001_DescriptionEx",
+              "raw": "使用声骸技能，幻形为云闪之鳞，穿梭攻击，可连续使用最多6次，前5次每次造成{0}导电伤害，终结一击造成{1}导电伤害，落雷造成{2}导电伤害。\n终结一击命中后，自身导电伤害加成提升{3}，共鸣解放伤害加成提升{4}，持续{5}秒。\n技能冷却：{6}秒",
+              "text": "使用声骸技能，幻形为云闪之鳞，穿梭攻击，可连续使用最多6次，前5次每次造成{0}导电伤害，终结一击造成{1}导电伤害，落雷造成{2}导电伤害。\n终结一击命中后，自身导电伤害加成提升{3}，共鸣解放伤害加成提升{4}，持续{5}秒。\n技能冷却：{6}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_280001_SimplyDescription",
+              "raw": "幻形为云闪之鳞，连续攻击敌人造成导电伤害，提高自身的导电和共鸣解放伤害。",
+              "text": "幻形为云闪之鳞，连续攻击敌人造成导电伤害，提高自身的导电和共鸣解放伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

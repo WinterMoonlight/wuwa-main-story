@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000009,
+      "title": "舒云秘制凉茶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000009
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000009
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000009_Name",
+              "raw": "舒云秘制凉茶",
+              "text": "舒云秘制凉茶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000009_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者12%攻击力和10%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者12%攻击力和10%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000009_BgDescription",
+              "raw": "舒云的祖传秘制凉茶，最适夏天饮用。但口味特殊，适口性两极分化严重。配方绝不外传，千金难买，通常只有拜托舒云本人熬制。",
+              "text": "舒云的祖传秘制凉茶，最适夏天饮用。但口味特殊，适口性两极分化严重。配方绝不外传，千金难买，通常只有拜托舒云本人熬制。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000009_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者12%攻击力和10%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者12%攻击力和10%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

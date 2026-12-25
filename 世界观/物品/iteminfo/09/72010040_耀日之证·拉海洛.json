@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72010040,
+      "title": "耀日之证·拉海洛",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72010040
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72010040
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72010040_Name",
+              "raw": "耀日之证·拉海洛",
+              "text": "耀日之证·拉海洛",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72010040_AttributesDescription",
+              "raw": "通过参与《荣耀之丘》拉海洛地区赛挑战获得的徽章。可用于兑换奖励。",
+              "text": "通过参与《荣耀之丘》拉海洛地区赛挑战获得的徽章。可用于兑换奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72010040_BgDescription",
+              "raw": "通过参与《荣耀之丘》拉海洛地区赛挑战获得的徽章。可用于兑换奖励。",
+              "text": "通过参与《荣耀之丘》拉海洛地区赛挑战获得的徽章。可用于兑换奖励。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72010040_ObtainedShowDescription",
+              "raw": "通过参与《荣耀之丘》拉海洛地区赛挑战获得的徽章。可用于兑换奖励。",
+              "text": "通过参与《荣耀之丘》拉海洛地区赛挑战获得的徽章。可用于兑换奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

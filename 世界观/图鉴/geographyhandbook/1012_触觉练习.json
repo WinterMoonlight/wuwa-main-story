@@ -1,0 +1,50 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "地理图鉴",
+      "id": 1012,
+      "title": "触觉练习",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "geographyhandbook",
+        "id": 1012
+      },
+      "metadata": {
+        "GeographyTabType": 2,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "地理图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "geographyhandbook",
+            "id": 1012
+          },
+          "fields": {
+            "名称": {
+              "key": "GeographyRound_1012_Name",
+              "raw": "触觉练习",
+              "text": "触觉练习",
+              "status": "ok"
+            },
+            "地区": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "GeographyRound_1012_Descrtption",
+              "raw": "「利角伸向树，修剪触觉。」",
+              "text": "「利角伸向树，修剪触觉。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

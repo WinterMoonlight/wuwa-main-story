@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139326,
+      "title": "长离的信笺",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139326
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139326
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139326_Name",
+              "raw": "长离的信笺",
+              "text": "长离的信笺",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139326_AttributesDescription",
+              "raw": "长离留下的信笺，其中写着想要传达给你的信息。",
+              "text": "长离留下的信笺，其中写着想要传达给你的信息。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139326_BgDescription",
+              "raw": "散发着隐约的清香，内容写着「纵览虹景，环迹望飞檐处，雪影成溪时，静候君归。」\n这似乎是一个邀请。",
+              "text": "散发着隐约的清香，内容写着「纵览虹景，环迹望飞檐处，雪影成溪时，静候君归。」\n这似乎是一个邀请。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139326_ObtainedShowDescription",
+              "raw": "长离留下的信笺，其中写着想要传达给你的信息。",
+              "text": "长离留下的信笺，其中写着想要传达给你的信息。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

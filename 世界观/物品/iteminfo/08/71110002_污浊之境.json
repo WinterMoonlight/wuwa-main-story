@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71110002,
+      "title": "污浊之境",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71110002
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71110002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71110002_Name",
+              "raw": "污浊之境",
+              "text": "污浊之境",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71110002_AttributesDescription",
+              "raw": "<color=#c19f51>【牵引】</color>制造漩涡，每秒牵引附近的目标并造成伤害，持续8秒，期间每命中1个目标，全队造成的最终伤害提升20%，可叠加4层，持续8秒，冷却10秒。\n可使用次数：3",
+              "text": "【牵引】制造漩涡，每秒牵引附近的目标并造成伤害，持续8秒，期间每命中1个目标，全队造成的最终伤害提升20%，可叠加4层，持续8秒，冷却10秒。\n可使用次数：3",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71110002_BgDescription",
+              "raw": "其上映照着诸般光辉的余韵。",
+              "text": "其上映照着诸般光辉的余韵。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 74
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_74_Name",
+              "raw": "沉淀物",
+              "text": "沉淀物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

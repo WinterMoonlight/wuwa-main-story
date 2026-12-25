@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70163901,
+      "title": "洛可可的礼物：海萤石",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70163901
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70163901
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70163901_Name",
+              "raw": "洛可可的礼物：海萤石",
+              "text": "洛可可的礼物：海萤石",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70163901_AttributesDescription",
+              "raw": "洛可可赠予你的礼物，金色的流光纹路在黑色的石头上熠熠生辉，像你的眼眸一般温润闪耀。",
+              "text": "洛可可赠予你的礼物，金色的流光纹路在黑色的石头上熠熠生辉，像你的眼眸一般温润闪耀。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70163901_BgDescription",
+              "raw": "一颗不知何时被潮水冲上岸，在漫长的时间中沉睡的海萤石。这颗海萤石很特殊，即便经过万载风吹雨打、日月磋磨，也没有失去光芒，依然闪亮如初。洛可可将它小心翼翼地拾起、擦拭、收藏，踌躇很久，终于鼓起勇气，送给了你。",
+              "text": "一颗不知何时被潮水冲上岸，在漫长的时间中沉睡的海萤石。这颗海萤石很特殊，即便经过万载风吹雨打、日月磋磨，也没有失去光芒，依然闪亮如初。洛可可将它小心翼翼地拾起、擦拭、收藏，踌躇很久，终于鼓起勇气，送给了你。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70163901_ObtainedShowDescription",
+              "raw": "洛可可赠予你的礼物，金色的流光纹路在黑色的石头上熠熠生辉。",
+              "text": "洛可可赠予你的礼物，金色的流光纹路在黑色的石头上熠熠生辉。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

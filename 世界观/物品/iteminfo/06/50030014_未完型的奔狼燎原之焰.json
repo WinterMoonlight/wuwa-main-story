@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50030014,
+      "title": "未完型的奔狼燎原之焰",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50030014
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50030014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50010003_Name",
+              "raw": "未完型的奔狼燎原之焰",
+              "text": "未完型的奔狼燎原之焰",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50010003_AttributesDescription",
+              "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为奔狼燎原之焰。\n2件套：热熔伤害提升10%。\n5件套：施放共鸣解放时，队伍中角色热熔伤害提升15%，自身共鸣解放伤害提升20%，持续35秒。",
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为奔狼燎原之焰。\n2件套：热熔伤害提升10%。\n5件套：施放共鸣解放时，队伍中角色热熔伤害提升15%，自身共鸣解放伤害提升20%，持续35秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50010003_BgDescription",
+              "raw": "裂隙中的星火终将燎原……",
+              "text": "裂隙中的星火终将燎原……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50010003_ObtainedShowDescription",
+              "raw": "开启后可获得声骸。\n获得的声骸其合鸣效果为奔狼燎原之焰。\n2件套：热熔伤害提升10%。\n5件套：施放共鸣解放时，队伍中角色热熔伤害提升15%，自身共鸣解放伤害提升20%，持续35秒。",
+              "text": "开启后可获得声骸。\n获得的声骸其合鸣效果为奔狼燎原之焰。\n2件套：热熔伤害提升10%。\n5件套：施放共鸣解放时，队伍中角色热熔伤害提升15%，自身共鸣解放伤害提升20%，持续35秒。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 41
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_41_Name",
+              "raw": "随机声骸道具",
+              "text": "随机声骸道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

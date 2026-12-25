@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 151,
+      "title": "包裹正等待揽收",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 151
+      },
+      "metadata": {
+        "GroupId": 1504,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 151
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_151_NodeName",
+              "raw": "包裹正等待揽收",
+              "text": "包裹正等待揽收",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_151_AttributesDescription",
+              "raw": "施放<color=Highlight>强化·后撤</color>后{0}秒内，逐渐回复{1}点耐力。",
+              "text": "施放强化·后撤后{0}秒内，逐渐回复{1}点耐力。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

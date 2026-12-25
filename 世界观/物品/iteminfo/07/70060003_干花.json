@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70060003,
+      "title": "干花",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70060003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70060003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70060003_Name",
+              "raw": "干花",
+              "text": "干花",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70060003_AttributesDescription",
+              "raw": "放在陈旧的储物盒中，被保存得很好的干花。",
+              "text": "放在陈旧的储物盒中，被保存得很好的干花。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70060003_BgDescription",
+              "raw": "代表着这片废墟的曾经，是送给未来的珍贵礼物。",
+              "text": "代表着这片废墟的曾经，是送给未来的珍贵礼物。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70060003_ObtainedShowDescription",
+              "raw": "放在陈旧的储物盒中，被保存得很好的干花。",
+              "text": "放在陈旧的储物盒中，被保存得很好的干花。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

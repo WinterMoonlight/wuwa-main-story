@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 43020033,
+      "title": "行板涡流",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 43020033
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 43020033
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_43020033_Title",
+              "raw": "武器突破材料",
+              "text": "武器突破材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43020033
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43020033_Name",
+              "raw": "行板涡流",
+              "text": "行板涡流",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43020033_AttributesDescription",
+              "raw": "用于使用音感仪的角色的武器突破与技能升级的高级材料。",
+              "text": "用于使用音感仪的角色的武器突破与技能升级的高级材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43020033_BgDescription",
+              "raw": "具有优美波形的螺旋体，无人谱写的歌。比起科学，或许它更应该被归属于美学研究的对象。",
+              "text": "具有优美波形的螺旋体，无人谱写的歌。比起科学，或许它更应该被归属于美学研究的对象。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43020033_ObtainedShowDescription",
+              "raw": "用于武器突破的材料。",
+              "text": "用于武器突破的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

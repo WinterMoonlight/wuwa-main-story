@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 81,
+      "title": "铁腕外交",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 81
+      },
+      "metadata": {
+        "GroupId": 1301,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 81
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_81_NodeName",
+              "raw": "铁腕外交",
+              "text": "铁腕外交",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_81_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>杀戮武装</color>状态持续期间，卡卡罗的导电伤害加成提升{0}。",
+              "text": "共鸣解放杀戮武装状态持续期间，卡卡罗的导电伤害加成提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

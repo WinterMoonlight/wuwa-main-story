@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390077024,
+      "title": "磐石守卫",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390077024
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390077024
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390077024_Name",
+              "raw": "磐石守卫",
+              "text": "磐石守卫",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390077024_TypeDescrtption",
+              "raw": "残象-失序种",
+              "text": "残象-失序种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390077024_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390077024_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390077024_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390077024_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【衍射伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【衍射伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390077024_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390077024_Descrtption2",
+              "raw": "变身磐石守卫，进行两次砸击，造成衍射伤害，砸击产生的冲击波每次造成衍射伤害。",
+              "text": "变身磐石守卫，进行两次砸击，造成衍射伤害，砸击产生的冲击波每次造成衍射伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000242
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000060_Name",
+              "raw": "磐石守卫",
+              "text": "磐石守卫",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200022
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 421
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200022_DescriptionEx",
+              "raw": "使用声骸技能，幻形为磐石守卫。可在一段时间内进行防御，受到攻击后会对敌人直接造成一次基于自身生命上限{0}的衍射伤害，并进行一次追击造成生命上限{0}的衍射伤害。\n幻形期间可以再次使用声骸技能退出幻形。\n若受到的为<color=Highlight>特殊技</color>攻击，则会击破敌人的<color=Highlight>特殊技</color>，获得自身生命上限30%的护盾，并进行两段追击，每段造成基于自身生命上限{1}的衍射伤害，同时发射三道地裂波，每道造成生命上限{2}衍射伤害。\n 技能冷却：{3}秒",
+              "text": "使用声骸技能，幻形为磐石守卫。可在一段时间内进行防御，受到攻击后会对敌人直接造成一次基于自身生命上限{0}的衍射伤害，并进行一次追击造成生命上限{0}的衍射伤害。\n幻形期间可以再次使用声骸技能退出幻形。\n若受到的为特殊技攻击，则会击破敌人的特殊技，获得自身生命上限30%的护盾，并进行两段追击，每段造成基于自身生命上限{1}的衍射伤害，同时发射三道地裂波，每道造成生命上限{2}衍射伤害。\n 技能冷却：{3}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200022_SimplyDescription",
+              "raw": "幻形为磐石守卫，进入防御状态，受到<color=Highlight>特殊技</color>攻击时进行防御反击，击破敌人的<color=Highlight>特殊技</color>，造成基于角色生命上限的衍射伤害。",
+              "text": "幻形为磐石守卫，进入防御状态，受到特殊技攻击时进行防御反击，击破敌人的特殊技，造成基于角色生命上限的衍射伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

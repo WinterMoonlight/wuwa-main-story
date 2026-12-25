@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000087,
+      "title": "煎玉翡翠汤",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000087
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000087
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000087_Name",
+              "raw": "煎玉翡翠汤",
+              "text": "煎玉翡翠汤",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000087_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者40%共鸣解放伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者40%共鸣解放伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000087_BgDescription",
+              "raw": "将未琢玉蛋汁与白玉美人倾入高汤中，文火烧制而成。此汤丰俭由人，用高汤则味厚，用泉水则清鲜，只需静待片刻，便能自然绽放美味。\n为防心急的孩子们不等菇熟便想偷食，父母们只好取走他们的碗筷，直至白玉美人彻底熟透。在玄方地界，这是无人不晓的家常汤品。",
+              "text": "将未琢玉蛋汁与白玉美人倾入高汤中，文火烧制而成。此汤丰俭由人，用高汤则味厚，用泉水则清鲜，只需静待片刻，便能自然绽放美味。\n为防心急的孩子们不等菇熟便想偷食，父母们只好取走他们的碗筷，直至白玉美人彻底熟透。在玄方地界，这是无人不晓的家常汤品。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000087_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者40%共鸣解放伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者40%共鸣解放伤害加成，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

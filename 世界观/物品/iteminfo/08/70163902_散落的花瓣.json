@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70163902,
+      "title": "散落的花瓣",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70163902
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70163902
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70163902_Name",
+              "raw": "散落的花瓣",
+              "text": "散落的花瓣",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70163902_AttributesDescription",
+              "raw": "一些散落的花瓣，有手工编织的痕迹，可惜已被海风腐蚀。",
+              "text": "一些散落的花瓣，有手工编织的痕迹，可惜已被海风腐蚀。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70163902_BgDescription",
+              "raw": "在朝圣船附近发现的一些花瓣，有手工编织的痕迹，可惜已被海风腐蚀。从腐蚀程度来看，应该在海上漂流了很久……",
+              "text": "在朝圣船附近发现的一些花瓣，有手工编织的痕迹，可惜已被海风腐蚀。从腐蚀程度来看，应该在海上漂流了很久……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70163902_ObtainedShowDescription",
+              "raw": "一些散落的花瓣，有手工编织的痕迹，可惜已被海风腐蚀。",
+              "text": "一些散落的花瓣，有手工编织的痕迹，可惜已被海风腐蚀。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

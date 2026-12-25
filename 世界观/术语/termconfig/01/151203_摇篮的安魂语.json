@@ -1,0 +1,48 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 151203,
+      "title": "摇篮的安魂语",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 151203
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 151203
+          },
+          "fields": {
+            "名称": {
+              "key": "Term151203_Title",
+              "raw": "摇篮的安魂语",
+              "text": "摇篮的安魂语",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term151203_Desc",
+              "raw": "持续{0}秒。 持续期间，当队伍中除莉莉以外的角色施放<color=Highlight>变奏技能</color>时，获取1层<color=Highlight>【梦芳】</color>，莉莉登场时移除<color=Highlight>摇篮的安魂语</color>。",
+              "text": "持续{0}秒。 持续期间，当队伍中除莉莉以外的角色施放变奏技能时，获取1层【梦芳】，莉莉登场时移除摇篮的安魂语。",
+              "status": "ok"
+            }
+          },
+          "term": "摇篮的安魂语",
+          "arguments": [
+            "25",
+            "7",
+            "28"
+          ],
+          "rendered": "持续25秒。 持续期间，当队伍中除莉莉以外的角色施放变奏技能时，获取1层【梦芳】，莉莉登场时移除摇篮的安魂语。"
+        }
+      ]
+    }
+  ]
+}

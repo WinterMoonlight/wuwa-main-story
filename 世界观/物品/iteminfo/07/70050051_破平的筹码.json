@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050051,
+      "title": "破平的筹码",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050051
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050051
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050051_Name",
+              "raw": "破平的筹码",
+              "text": "破平的筹码",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050051_AttributesDescription",
+              "raw": "可用于清除「深囚者」增幅的道具。",
+              "text": "可用于清除「深囚者」增幅的道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050051_BgDescription",
+              "raw": "曾用于谈判桌的筹码，其上的纹路仿佛记录着曾经桌上修会曾与各方势力互相的猜忌、斡旋、强硬与妥协。",
+              "text": "曾用于谈判桌的筹码，其上的纹路仿佛记录着曾经桌上修会曾与各方势力互相的猜忌、斡旋、强硬与妥协。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050051_ObtainedShowDescription",
+              "raw": "可用于清除「深囚者」增幅的道具。",
+              "text": "可用于清除「深囚者」增幅的道具。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

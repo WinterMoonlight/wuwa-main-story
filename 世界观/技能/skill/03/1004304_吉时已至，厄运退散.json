@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004304,
+      "title": "吉时已至，厄运退散",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004304
+      },
+      "metadata": {
+        "SkillGroupId": 1307
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004304
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004304_SkillName",
+              "raw": "吉时已至，厄运退散",
+              "text": "吉时已至，厄运退散",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004304_SkillDescribe",
+              "raw": "治疗生命值低于{0}的角色时，卜灵的治疗效果加成提升{1}。",
+              "text": "治疗生命值低于{0}的角色时，卜灵的治疗效果加成提升{1}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004304_SkillResume",
+              "raw": "治疗生命值较低的角色时，卜灵的治疗效果提升。",
+              "text": "治疗生命值较低的角色时，卜灵的治疗效果提升。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004304_SkillDescribe",
+              "raw": "治疗生命值低于{0}的角色时，卜灵的治疗效果加成提升{1}。",
+              "text": "治疗生命值低于{0}的角色时，卜灵的治疗效果加成提升{1}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 90,
+      "title": "再生之茧",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 90
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 90
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_90_Name",
+              "raw": "再生之茧",
+              "text": "再生之茧",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_90_AttributesDescription",
+              "raw": "通过将数据输入拟合再生台，可合成以下素材：\n战源声核、暴雨声核、人造声核、机傀枢芯、隧花声核、锐棱声核、隧体绳链.......",
+              "text": "通过将数据输入拟合再生台，可合成以下素材：\n战源声核、暴雨声核、人造声核、机傀枢芯、隧花声核、锐棱声核、隧体绳链.......",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_90_BgDescription",
+              "raw": "经过深空联合的努力，位于罗伊冰原的元林再生舱已经正式启用。\n只需要输入符合规范的样本数据，元林再生舱便能够“打印”出与原版别无二致的素材。",
+              "text": "经过深空联合的努力，位于罗伊冰原的元林再生舱已经正式启用。\n只需要输入符合规范的样本数据，元林再生舱便能够“打印”出与原版别无二致的素材。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_90_ObtainedShowDescription",
+              "raw": "通过将数据输入拟合再生台，可合成以下素材：\n战源声核、暴雨声核、人造声核、机傀枢芯、隧花声核、锐棱声核、隧体绳链.......",
+              "text": "通过将数据输入拟合再生台，可合成以下素材：\n战源声核、暴雨声核、人造声核、机傀枢芯、隧花声核、锐棱声核、隧体绳链.......",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

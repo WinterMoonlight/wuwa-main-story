@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000306,
+      "title": "蔓延",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000306
+      },
+      "metadata": {
+        "SkillGroupId": 1503
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000306
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000306_SkillName",
+              "raw": "蔓延",
+              "text": "蔓延",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000306_SkillDescribe",
+              "raw": "攻击目标，造成<color=Light>衍射伤害</color>。",
+              "text": "攻击目标，造成衍射伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000306_SkillResume",
+              "raw": "造成<color=Light>衍射伤害</color>。",
+              "text": "造成衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000306_SkillDescribe",
+              "raw": "攻击目标，造成<color=Light>衍射伤害</color>。",
+              "text": "攻击目标，造成衍射伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400354,
+      "title": "演轮残蜕",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400354
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400354
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400354_Name",
+              "raw": "演轮残蜕",
+              "text": "演轮残蜕",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400354_AttributesDescription",
+              "raw": "天演溯心·衍律化形的掉落物，用于技能升级。",
+              "text": "天演溯心·衍律化形的掉落物，用于技能升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400354_BgDescription",
+              "raw": "“心”为束缚天演溯心所设的限制器，名唤天演轮。\n在两者长达百年的权能争夺中，天演轮渐遭蚕食侵染，由封禁之器转为干涉文明之匣的媒介。如今，“心”已收回天演轮，仅余些许被剥离后的残蜕，其内仍残留着天演溯心解析、侵蚀「岁主」权能的痕迹……。",
+              "text": "“心”为束缚天演溯心所设的限制器，名唤天演轮。\n在两者长达百年的权能争夺中，天演轮渐遭蚕食侵染，由封禁之器转为干涉文明之匣的媒介。如今，“心”已收回天演轮，仅余些许被剥离后的残蜕，其内仍残留着天演溯心解析、侵蚀「岁主」权能的痕迹……。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400354_ObtainedShowDescription",
+              "raw": "天演溯心·衍律化形的掉落物，用于技能升级。",
+              "text": "天演溯心·衍律化形的掉落物，用于技能升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 8
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_8_Name",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

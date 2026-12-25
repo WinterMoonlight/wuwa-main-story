@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 41300005,
+      "title": "神秘密码",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 41300005
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 41300005
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_41300005_Title",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41300005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41300005_Name",
+              "raw": "神秘密码",
+              "text": "神秘密码",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41300005_AttributesDescription",
+              "raw": "用于漂泊者突破。",
+              "text": "用于漂泊者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41300005_BgDescription",
+              "raw": "记载着神秘符号的金属卷轴，似乎与漂泊者能产生某种联系。",
+              "text": "记载着神秘符号的金属卷轴，似乎与漂泊者能产生某种联系。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41300005_ObtainedShowDescription",
+              "raw": "用于漂泊者突破。",
+              "text": "用于漂泊者突破。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

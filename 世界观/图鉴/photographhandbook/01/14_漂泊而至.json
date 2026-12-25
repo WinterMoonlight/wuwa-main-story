@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 14,
+      "title": "漂泊而至",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 14
+      },
+      "metadata": {
+        "Type": 100
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 14
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_12_Name",
+              "raw": "漂泊而至",
+              "text": "漂泊而至",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_12_Descrtption",
+              "raw": "你好！我们的新朋友。",
+              "text": "你好！我们的新朋友。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 100
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_100_TypeDescription",
+              "raw": "序幕 万象新声",
+              "text": "序幕 万象新声",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

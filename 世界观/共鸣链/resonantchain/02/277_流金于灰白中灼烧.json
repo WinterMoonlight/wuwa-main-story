@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 277,
+      "title": "流金于灰白中灼烧",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 277
+      },
+      "metadata": {
+        "GroupId": 1510,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 277
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_277_NodeName",
+              "raw": "流金于灰白中灼烧",
+              "text": "流金于灰白中灼烧",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_277_AttributesDescription",
+              "raw": "<color=Highlight>空中攻击</color>伤害加成提升{0}。\n【<te href=151003>日辉庇覆</te>】层数上限提升{1}层。\n处于<color=Highlight>黄金的裁量</color>状态时，施放共鸣技能<color=Highlight>斩杀日冕</color>可获得{2}层【<te href=151003>日辉庇覆</te>】。",
+              "text": "空中攻击伤害加成提升{0}。\n【日辉庇覆】层数上限提升{1}层。\n处于黄金的裁量状态时，施放共鸣技能斩杀日冕可获得{2}层【日辉庇覆】。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

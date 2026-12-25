@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000360,
+      "title": "侏侏鸵",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000360
+      },
+      "metadata": {
+        "MonsterId": 6000055,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000360
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000360
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000360_Name",
+              "raw": "侏侏鸵",
+              "text": "侏侏鸵",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000360_UndiscoveredDes",
+              "raw": "陆行啸叫种残象，生有双翼却无法飞行，且不耐寒冷，危险度隶属于轻波级。",
+              "text": "陆行啸叫种残象，生有双翼却无法飞行，且不耐寒冷，危险度隶属于轻波级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000360_DiscoveredDes",
+              "raw": "乘霄山特有的拟态愚雉残象，无法飞行且不耐寒冷，只能生活在乘霄山龙脊及以下的区域。\n侏侏鸵一名的来源目前在瑝珑语系中有两种解释，一说虹镇镇志，有云「痴痴腴雉，其鸣鸠鸠」，指的便是这种残象。\n另一说为“侏侏”取自乘霄方言，意为“看上去不太聪明”。",
+              "text": "乘霄山特有的拟态愚雉残象，无法飞行且不耐寒冷，只能生活在乘霄山龙脊及以下的区域。\n侏侏鸵一名的来源目前在瑝珑语系中有两种解释，一说虹镇镇志，有云「痴痴腴雉，其鸣鸠鸠」，指的便是这种残象。\n另一说为“侏侏”取自乘霄方言，意为“看上去不太聪明”。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130049,
+      "title": "永火恒燃",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130049
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130049
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_40",
+              "raw": "永火恒燃",
+              "text": "永火恒燃",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_40",
+              "raw": "我是灰烬，亦是烈火；我是黑暗，亦是拯救。\n纵使光明远去，厄难焚身，我仍将恪守誓言，以我不熄的火，猎尽世间一切邪魔。",
+              "text": "我是灰烬，亦是烈火；我是黑暗，亦是拯救。\n纵使光明远去，厄难焚身，我仍将恪守誓言，以我不熄的火，猎尽世间一切邪魔。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_40",
+              "raw": "激活嘉贝莉娜的全部共鸣链",
+              "text": "激活嘉贝莉娜的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_40",
+              "raw": "激活嘉贝莉娜的全部共鸣链",
+              "text": "激活嘉贝莉娜的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

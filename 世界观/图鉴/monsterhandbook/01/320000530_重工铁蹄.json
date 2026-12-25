@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000530,
+      "title": "重工铁蹄",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000530
+      },
+      "metadata": {
+        "MonsterId": 6000183,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000530
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000530
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000530_Name",
+              "raw": "重工铁蹄",
+              "text": "重工铁蹄",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000530_UndiscoveredDes",
+              "raw": "由隧者零件生长成的机械拟态麝牛，常帮助罗伊人运输货物。",
+              "text": "由隧者零件生长成的机械拟态麝牛，常帮助罗伊人运输货物。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000530_DiscoveredDes",
+              "raw": "该敌人<color=Fire>热熔伤害</color><color=HighlightB>抗性提高</color>。\n重工铁蹄的机械牛角可通过逆势回击进行破坏，成功破坏该位置后，可使重工铁蹄的攻击下降，同时使其攻击范围下降。\n重工铁蹄处于集谐·偏移状态下，被谐度破坏命中时，受到的伤害最终提升30%，持续15秒。\n隧者通过扫描拉海洛地区过往生态动物的数据，以自身的机械零件增殖、分化、生长成了独特的机械拟态麝牛。因其外壳坚硬，能在长距离的旅途中抵御严寒，罗伊人常将货物装载在它身上，作为部族的运输工具。",
+              "text": "该敌人热熔伤害抗性提高。\n重工铁蹄的机械牛角可通过逆势回击进行破坏，成功破坏该位置后，可使重工铁蹄的攻击下降，同时使其攻击范围下降。\n重工铁蹄处于集谐·偏移状态下，被谐度破坏命中时，受到的伤害最终提升30%，持续15秒。\n隧者通过扫描拉海洛地区过往生态动物的数据，以自身的机械零件增殖、分化、生长成了独特的机械拟态麝牛。因其外壳坚硬，能在长距离的旅途中抵御严寒，罗伊人常将货物装载在它身上，作为部族的运输工具。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

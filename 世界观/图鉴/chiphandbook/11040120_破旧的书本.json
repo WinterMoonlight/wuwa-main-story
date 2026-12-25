@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040120,
+      "title": "破旧的书本",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040120
+      },
+      "metadata": {
+        "Type": 5030
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040120
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040120
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040120_Title",
+              "raw": "破旧的书本",
+              "text": "破旧的书本",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040120_Text",
+              "raw": "这里的捣蛋猿似乎分成了两拨，新旧两个首领正对这个洞穴的领地展开争夺！左边的捣蛋猿对右边发起了激烈的进攻！上勾拳，成功，漂亮！好极了！现在右边的捣蛋猿身形踉跄了一下，让我们看看它——好！稳住、稳住！右边的捣蛋猿凭借着强大的意志力稳住了自己的身形！太棒了！一记扫腿——大失败！对面躲开了，右边这只反而自己摔在了地上，唉！让我们看看接下来他们……",
+              "text": "这里的捣蛋猿似乎分成了两拨，新旧两个首领正对这个洞穴的领地展开争夺！左边的捣蛋猿对右边发起了激烈的进攻！上勾拳，成功，漂亮！好极了！现在右边的捣蛋猿身形踉跄了一下，让我们看看它——好！稳住、稳住！右边的捣蛋猿凭借着强大的意志力稳住了自己的身形！太棒了！一记扫腿——大失败！对面躲开了，右边这只反而自己摔在了地上，唉！让我们看看接下来他们……",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5030
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040120_Title",
+              "raw": "破旧的书本",
+              "text": "破旧的书本",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

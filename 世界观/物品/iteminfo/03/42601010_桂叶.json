@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601010,
+      "title": "桂叶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601010
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601010_Name",
+              "raw": "桂叶",
+              "text": "桂叶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601010_AttributesDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601010_BgDescription",
+              "raw": "黎那汐塔运用历史最为悠久的香药。\n作为香料，桂叶独特的芬芳勾勒了佳肴中百转千回的馥郁滋味，而桂实入药则能安定精神，驱避虫孓，黎那汐塔人故而将桂叶与桂实视作「香药之长」。",
+              "text": "黎那汐塔运用历史最为悠久的香药。\n作为香料，桂叶独特的芬芳勾勒了佳肴中百转千回的馥郁滋味，而桂实入药则能安定精神，驱避虫孓，黎那汐塔人故而将桂叶与桂实视作「香药之长」。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601010_ObtainedShowDescription",
+              "raw": "用于烹饪的材料，也用于合成。",
+              "text": "用于烹饪的材料，也用于合成。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 26
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_26_Name",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

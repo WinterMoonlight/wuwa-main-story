@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42400070,
+      "title": "霄凤蝶",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42400070
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42400070
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42400070_Title",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42400070
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42400070_Name",
+              "raw": "霄凤蝶",
+              "text": "霄凤蝶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42400070_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42400070_BgDescription",
+              "raw": "一种大型凤蝶，常在植被茂盛的林地或者其他环境中的植被密集区活动，成对飞行在高空，以花蜜为食，不易被捕获。\n因为繁殖能力较高，且对生存环境的适应性较强，是最为常见的蝴蝶。",
+              "text": "一种大型凤蝶，常在植被茂盛的林地或者其他环境中的植被密集区活动，成对飞行在高空，以花蜜为食，不易被捕获。\n因为繁殖能力较高，且对生存环境的适应性较强，是最为常见的蝴蝶。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42400070_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

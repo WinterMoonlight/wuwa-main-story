@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390077023,
+      "title": "振铎乐师",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390077023
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390077023
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390077023_Name",
+              "raw": "振铎乐师",
+              "text": "振铎乐师",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390077023_TypeDescrtption",
+              "raw": "残象-失序种",
+              "text": "残象-失序种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390077023_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390077023_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390077023_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390077023_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【湮灭伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【湮灭伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390077023_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390077023_Descrtption2",
+              "raw": "变身振铎乐师，召唤出能量球环绕在自身，每颗能量球触碰敌方后可造成湮灭伤害。",
+              "text": "变身振铎乐师，召唤出能量球环绕在自身，每颗能量球触碰敌方后可造成湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000202
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000050_Name",
+              "raw": "振铎乐师",
+              "text": "振铎乐师",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200020
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 282
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200020_DescriptionEx",
+              "raw": "使用声骸技能，召唤振铎乐师。队伍中的角色拾取湮灭回响时获得持续10秒的强化效果：攻击命中目标时，振铎乐师造成{0}湮灭伤害，最多10次。\n技能冷却：{1}秒",
+              "text": "使用声骸技能，召唤振铎乐师。队伍中的角色拾取湮灭回响时获得持续10秒的强化效果：攻击命中目标时，振铎乐师造成{0}湮灭伤害，最多10次。\n技能冷却：{1}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200020_SimplyDescription",
+              "raw": "召唤振铎乐师，使队伍中的角色攻击附加湮灭伤害。",
+              "text": "召唤振铎乐师，使队伍中的角色攻击附加湮灭伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

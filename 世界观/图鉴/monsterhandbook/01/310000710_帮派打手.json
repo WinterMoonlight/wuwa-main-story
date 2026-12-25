@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000710,
+      "title": "帮派打手",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000710
+      },
+      "metadata": {
+        "MonsterId": 0,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000710
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000710
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000710_Name",
+              "raw": "帮派打手",
+              "text": "帮派打手",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000710_UndiscoveredDes",
+              "raw": "拉古那地下帮派的成员。",
+              "text": "拉古那地下帮派的成员。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000710_DiscoveredDes",
+              "raw": "拉古那地下帮派的成员。\n在历史上那段相对混乱的时期，许多拉古那人迫于生计，或是出于自保考虑而加入了帮派，曾经象征狂欢的假面成为了他们在施暴时掩盖身份的工具。\n时至今日，残存的帮派成员仍然保留着佩戴假面的传统。也许这能让某些人回忆起过去——对他们而言，那是可以肆意妄为，而不用付出任何代价的“好时代”。",
+              "text": "拉古那地下帮派的成员。\n在历史上那段相对混乱的时期，许多拉古那人迫于生计，或是出于自保考虑而加入了帮派，曾经象征狂欢的假面成为了他们在施暴时掩盖身份的工具。\n时至今日，残存的帮派成员仍然保留着佩戴假面的传统。也许这能让某些人回忆起过去——对他们而言，那是可以肆意妄为，而不用付出任何代价的“好时代”。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

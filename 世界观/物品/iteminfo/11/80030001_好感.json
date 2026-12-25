@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80030001,
+      "title": "好感",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80030001
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80030001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80030001_Name",
+              "raw": "好感",
+              "text": "好感",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "背景": {
+              "key": "ItemInfo_80030001_BgDescription",
+              "raw": "漂泊者与同伴们坚实友谊的美好见证，提升好感的同时，说不定会有意想不到的事情发生？",
+              "text": "漂泊者与同伴们坚实友谊的美好见证，提升好感的同时，说不定会有意想不到的事情发生？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 27
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_27_Name",
+              "raw": "好感度",
+              "text": "好感度",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

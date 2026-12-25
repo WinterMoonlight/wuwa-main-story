@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000050,
+      "title": "怪味铛铛蟹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000050
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000050
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000050_Name",
+              "raw": "怪味铛铛蟹",
+              "text": "怪味铛铛蟹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000050_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者22%攻击和12%暴击，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者22%攻击和12%暴击，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000050_BgDescription",
+              "raw": "剧团成员最爱的海鲜，铛铛蟹是其中的精华。每只铛铛蟹都会寻找最适合自己的家，于是每只铛铛蟹的味道都不同。剧团的成员们每次吃这道菜前都要打赌：下一口究竟是个什么味道？",
+              "text": "剧团成员最爱的海鲜，铛铛蟹是其中的精华。每只铛铛蟹都会寻找最适合自己的家，于是每只铛铛蟹的味道都不同。剧团的成员们每次吃这道菜前都要打赌：下一口究竟是个什么味道？",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000050_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者22%攻击和12%暴击，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者22%攻击和12%暴击，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

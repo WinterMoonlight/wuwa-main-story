@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400104,
+      "title": "辟海牙戟",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400104
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400104
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400104_Name",
+              "raw": "辟海牙戟",
+              "text": "辟海牙戟",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400104_AttributesDescription",
+              "raw": "溯海之鲸掉落物，用于技能的升级。",
+              "text": "溯海之鲸掉落物，用于技能的升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400104_BgDescription",
+              "raw": "溯海之鲸的蓝色螺旋状的异生尖齿，有劈波斩浪之能。传说，辟海牙戟划过的水面会留下久不消弭的波痕。",
+              "text": "溯海之鲸的蓝色螺旋状的异生尖齿，有劈波斩浪之能。传说，辟海牙戟划过的水面会留下久不消弭的波痕。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400104_ObtainedShowDescription",
+              "raw": "溯海之鲸掉落物，用于技能的升级。",
+              "text": "溯海之鲸掉落物，用于技能的升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 8
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_8_Name",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

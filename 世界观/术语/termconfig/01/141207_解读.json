@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 141207,
+      "title": "解读",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 141207
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 141207
+          },
+          "fields": {
+            "名称": {
+              "key": "Term141207_Title",
+              "raw": "解读",
+              "text": "解读",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term141207_Desc",
+              "raw": "施放<color=Highlight>普攻第4段</color>后进入<color=Highlight>解读</color>状态，持续{0}秒，若切换至其他角色则该效果提前结束。",
+              "text": "施放普攻第4段后进入解读状态，持续{0}秒，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            }
+          },
+          "term": "解读",
+          "arguments": [
+            "5"
+          ],
+          "rendered": "施放普攻第4段后进入解读状态，持续5秒，若切换至其他角色则该效果提前结束。"
+        }
+      ]
+    }
+  ]
+}

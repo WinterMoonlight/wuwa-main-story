@@ -1,0 +1,74 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "武器图鉴",
+      "id": 21040015,
+      "title": "擎渊怒涛",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "weaponhandbook",
+        "id": 21040015
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "武器图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "weaponhandbook",
+            "id": 21040015
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21040015
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21040015_WeaponName",
+              "raw": "擎渊怒涛",
+              "text": "擎渊怒涛",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21040015_BgDescription",
+              "raw": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "text": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21040015_AttributesDescription",
+              "raw": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "text": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21040015_ObtainedShowDescription",
+              "raw": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "text": "感受它——在暴烈的臂铠之上，仿佛能感受到来自湖底未知深潭的翻涌怒涛，不可名状，不可消解。咆哮着戴上此臂铠，向敌人宣泄无处可去的愤怒。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21040015_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21040015_Desc",
+              "raw": "共鸣效率提升{0}。造成共鸣技能伤害时，普攻伤害加成提升{1}，持续{2}秒。造成普攻伤害时，共鸣技能伤害加成提升{3}，持续{4}秒。",
+              "text": "共鸣效率提升{0}。造成共鸣技能伤害时，普攻伤害加成提升{1}，持续{2}秒。造成普攻伤害时，共鸣技能伤害加成提升{3}，持续{4}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

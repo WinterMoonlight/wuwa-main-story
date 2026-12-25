@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000104,
+      "title": "荣光节使",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000104
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000104
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60001042
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000330_Name",
+              "raw": "荣光节使",
+              "text": "荣光节使",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200088
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 200088
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200088_DescriptionEx",
+              "raw": "使用声骸技能，召唤荣光节使，向目标跳砸，造成{0}的衍射伤害，并生成额外的4道【凛冽裁决】，每道造成{1}的衍射伤害。\n在首位装配该声骸技能时，自身衍射伤害加成提升{2}，重击伤害加成提升{3}。\n技能冷却：{4}秒",
+              "text": "使用声骸技能，召唤荣光节使，向目标跳砸，造成{0}的衍射伤害，并生成额外的4道【凛冽裁决】，每道造成{1}的衍射伤害。\n在首位装配该声骸技能时，自身衍射伤害加成提升{2}，重击伤害加成提升{3}。\n技能冷却：{4}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200088_SimplyDescription",
+              "raw": "召唤荣光节使，对敌人造成衍射伤害。在首位装配时提高自身的衍射伤害和重击伤害。",
+              "text": "召唤荣光节使，对敌人造成衍射伤害。在首位装配时提高自身的衍射伤害和重击伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

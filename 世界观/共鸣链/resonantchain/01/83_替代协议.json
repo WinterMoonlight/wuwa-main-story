@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 83,
+      "title": "替代协议",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 83
+      },
+      "metadata": {
+        "GroupId": 1301,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 83
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_83_NodeName",
+              "raw": "替代协议",
+              "text": "替代协议",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_83_AttributesDescription",
+              "raw": "变奏技能<color=Highlight>全境通缉</color>及变奏技能<color=Highlight>「必要的手段」</color>的伤害提升{0}。",
+              "text": "变奏技能全境通缉及变奏技能「必要的手段」的伤害提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

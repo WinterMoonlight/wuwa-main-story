@@ -1,0 +1,2015 @@
+{
+  "schema_version": "4.0-lore-1",
+  "counts": {
+    "roles": 67,
+    "weapons": 138,
+    "items": 2548,
+    "handbook": 1105,
+    "records": 832,
+    "terms": 700,
+    "cards": 88,
+    "chains": 378,
+    "skills": 642
+  },
+  "tables": {
+    "favorroleinfo": 67,
+    "weaponconf": 128,
+    "weaponskin": 10,
+    "iteminfo": 2548,
+    "animalhandbook": 20,
+    "geographyhandbook": 48,
+    "photographhandbook": 251,
+    "chiphandbook": 124,
+    "nounhandbook": 23,
+    "itemhandbook": 139,
+    "weaponhandbook": 40,
+    "monsterhandbook": 296,
+    "monsterinfo": 44,
+    "phantomhandbook": 112,
+    "phantomfetterhandbook": 8,
+    "infodisplay": 832,
+    "termconfig": 700,
+    "backgroundcard": 88,
+    "resonantchain": 378,
+    "skill": 642
+  },
+  "categories": {
+    "roles": {
+      "field_counts": {
+        "ok": 11084
+      },
+      "issues": []
+    },
+    "weapons": {
+      "field_counts": {
+        "ok": 1440,
+        "missing": 8
+      },
+      "issues": [
+        {
+          "file": "db_weapon.db",
+          "table": "weaponconf",
+          "id": 21010066,
+          "issue": "missing",
+          "entry_id": 21010066,
+          "field": "类型",
+          "key": "WeaponConf_21010066_TypeDescription"
+        },
+        {
+          "file": "db_weapon.db",
+          "table": "weaponconf",
+          "id": 21020086,
+          "issue": "missing",
+          "entry_id": 21020086,
+          "field": "类型",
+          "key": "WeaponConf_21020086_TypeDescription"
+        },
+        {
+          "file": "db_weapon.db",
+          "table": "weaponconf",
+          "id": 21020096,
+          "issue": "missing",
+          "entry_id": 21020096,
+          "field": "类型",
+          "key": "WeaponConf_21020096_TypeDescription"
+        },
+        {
+          "file": "db_weapon.db",
+          "table": "weaponconf",
+          "id": 21030043,
+          "issue": "missing",
+          "entry_id": 21030043,
+          "field": "类型",
+          "key": "WeaponConf_21030043_TypeDescription"
+        },
+        {
+          "file": "db_weapon.db",
+          "table": "weaponreson",
+          "id": 585,
+          "issue": "unresolved_parameters",
+          "entry_id": 21030104,
+          "section": "谐振 5 阶",
+          "tokens": [
+            "{1}"
+          ]
+        },
+        {
+          "file": "db_weapon.db",
+          "table": "weaponconf",
+          "id": 21040043,
+          "issue": "missing",
+          "entry_id": 21040043,
+          "field": "类型",
+          "key": "WeaponConf_21040043_TypeDescription"
+        },
+        {
+          "file": "db_weapon.db",
+          "table": "weaponconf",
+          "id": 21040066,
+          "issue": "missing",
+          "entry_id": 21040066,
+          "field": "类型",
+          "key": "WeaponConf_21040066_TypeDescription"
+        },
+        {
+          "file": "db_weapon.db",
+          "table": "weaponconf",
+          "id": 21050076,
+          "issue": "missing",
+          "entry_id": 21050076,
+          "field": "类型",
+          "key": "WeaponConf_21050076_TypeDescription"
+        },
+        {
+          "file": "db_weapon.db",
+          "table": "weaponconf",
+          "id": 21050116,
+          "issue": "missing",
+          "entry_id": 21050116,
+          "field": "类型",
+          "key": "WeaponConf_21050116_TypeDescription"
+        }
+      ]
+    },
+    "items": {
+      "field_counts": {
+        "ok": 12661,
+        "unconfigured": 213,
+        "missing": 134,
+        "empty": 125
+      },
+      "issues": [
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 51,
+          "issue": "missing",
+          "entry_id": 51,
+          "field": "获得说明",
+          "key": "ItemInfo_51._ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 78,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 78,
+          "issue": "missing",
+          "entry_id": 78,
+          "field": "名称",
+          "key": "ItemInfo_78Name"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 203,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 203,
+          "issue": "missing",
+          "entry_id": 203,
+          "field": "名称",
+          "key": "ItemInfo_202_Name"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 204,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 204,
+          "issue": "missing",
+          "entry_id": 204,
+          "field": "名称",
+          "key": "ItemInfo_202_Name"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000051,
+          "issue": "missing",
+          "entry_id": 50000051,
+          "field": "用途",
+          "key": "ItemInfo_50000051_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000051,
+          "issue": "missing",
+          "entry_id": 50000051,
+          "field": "背景",
+          "key": "ItemInfo_50000051_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000051,
+          "issue": "missing",
+          "entry_id": 50000051,
+          "field": "获得说明",
+          "key": "ItemInfo_50000051_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000052,
+          "issue": "missing",
+          "entry_id": 50000052,
+          "field": "用途",
+          "key": "ItemInfo_50000052_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000052,
+          "issue": "missing",
+          "entry_id": 50000052,
+          "field": "背景",
+          "key": "ItemInfo_50000052_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000052,
+          "issue": "missing",
+          "entry_id": 50000052,
+          "field": "获得说明",
+          "key": "ItemInfo_50000052_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000053,
+          "issue": "missing",
+          "entry_id": 50000053,
+          "field": "用途",
+          "key": "ItemInfo_50000053_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000053,
+          "issue": "missing",
+          "entry_id": 50000053,
+          "field": "背景",
+          "key": "ItemInfo_50000053_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000053,
+          "issue": "missing",
+          "entry_id": 50000053,
+          "field": "获得说明",
+          "key": "ItemInfo_50000053_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000054,
+          "issue": "missing",
+          "entry_id": 50000054,
+          "field": "用途",
+          "key": "ItemInfo_50000054_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000054,
+          "issue": "missing",
+          "entry_id": 50000054,
+          "field": "背景",
+          "key": "ItemInfo_50000054_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000054,
+          "issue": "missing",
+          "entry_id": 50000054,
+          "field": "获得说明",
+          "key": "ItemInfo_50000054_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000055,
+          "issue": "missing",
+          "entry_id": 50000055,
+          "field": "用途",
+          "key": "ItemInfo_50000055_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000055,
+          "issue": "missing",
+          "entry_id": 50000055,
+          "field": "背景",
+          "key": "ItemInfo_50000055_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000055,
+          "issue": "missing",
+          "entry_id": 50000055,
+          "field": "获得说明",
+          "key": "ItemInfo_50000055_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000056,
+          "issue": "missing",
+          "entry_id": 50000056,
+          "field": "用途",
+          "key": "ItemInfo_50000056_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000056,
+          "issue": "missing",
+          "entry_id": 50000056,
+          "field": "背景",
+          "key": "ItemInfo_50000056_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000056,
+          "issue": "missing",
+          "entry_id": 50000056,
+          "field": "获得说明",
+          "key": "ItemInfo_50000056_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000057,
+          "issue": "missing",
+          "entry_id": 50000057,
+          "field": "用途",
+          "key": "ItemInfo_50000057_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000057,
+          "issue": "missing",
+          "entry_id": 50000057,
+          "field": "背景",
+          "key": "ItemInfo_50000057_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000057,
+          "issue": "missing",
+          "entry_id": 50000057,
+          "field": "获得说明",
+          "key": "ItemInfo_50000057_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000058,
+          "issue": "missing",
+          "entry_id": 50000058,
+          "field": "用途",
+          "key": "ItemInfo_50000058_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000058,
+          "issue": "missing",
+          "entry_id": 50000058,
+          "field": "背景",
+          "key": "ItemInfo_50000058_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000058,
+          "issue": "missing",
+          "entry_id": 50000058,
+          "field": "获得说明",
+          "key": "ItemInfo_50000058_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000059,
+          "issue": "missing",
+          "entry_id": 50000059,
+          "field": "用途",
+          "key": "ItemInfo_50000059_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000064,
+          "issue": "missing",
+          "entry_id": 50000064,
+          "field": "获得说明",
+          "key": "ItemInfo_50000051_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000065,
+          "issue": "missing",
+          "entry_id": 50000065,
+          "field": "获得说明",
+          "key": "ItemInfo_50000052_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000066,
+          "issue": "missing",
+          "entry_id": 50000066,
+          "field": "获得说明",
+          "key": "ItemInfo_50000053_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000067,
+          "issue": "missing",
+          "entry_id": 50000067,
+          "field": "获得说明",
+          "key": "ItemInfo_50000054_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000068,
+          "issue": "missing",
+          "entry_id": 50000068,
+          "field": "获得说明",
+          "key": "ItemInfo_50000055_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000069,
+          "issue": "missing",
+          "entry_id": 50000069,
+          "field": "获得说明",
+          "key": "ItemInfo_50000056_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000070,
+          "issue": "missing",
+          "entry_id": 50000070,
+          "field": "获得说明",
+          "key": "ItemInfo_50000057_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000071,
+          "issue": "missing",
+          "entry_id": 50000071,
+          "field": "获得说明",
+          "key": "ItemInfo_50000058_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000073,
+          "issue": "missing",
+          "entry_id": 50000073,
+          "field": "获得说明",
+          "key": "ItemInfo_50000051_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000074,
+          "issue": "missing",
+          "entry_id": 50000074,
+          "field": "获得说明",
+          "key": "ItemInfo_50000052_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000075,
+          "issue": "missing",
+          "entry_id": 50000075,
+          "field": "获得说明",
+          "key": "ItemInfo_50000053_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000076,
+          "issue": "missing",
+          "entry_id": 50000076,
+          "field": "获得说明",
+          "key": "ItemInfo_50000054_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000077,
+          "issue": "missing",
+          "entry_id": 50000077,
+          "field": "获得说明",
+          "key": "ItemInfo_50000055_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000078,
+          "issue": "missing",
+          "entry_id": 50000078,
+          "field": "获得说明",
+          "key": "ItemInfo_50000056_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000079,
+          "issue": "missing",
+          "entry_id": 50000079,
+          "field": "获得说明",
+          "key": "ItemInfo_50000057_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000080,
+          "issue": "missing",
+          "entry_id": 50000080,
+          "field": "获得说明",
+          "key": "ItemInfo_50000058_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000460,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50000461,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50001501,
+          "issue": "missing",
+          "entry_id": 50001501,
+          "field": "获得说明",
+          "key": "ItemInfo_50000311_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50001502,
+          "issue": "missing",
+          "entry_id": 50001502,
+          "field": "获得说明",
+          "key": "ItemInfo_50000321_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50001503,
+          "issue": "missing",
+          "entry_id": 50001503,
+          "field": "获得说明",
+          "key": "ItemInfo_50000331_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50001504,
+          "issue": "missing",
+          "entry_id": 50001504,
+          "field": "获得说明",
+          "key": "ItemInfo_50000341_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50001505,
+          "issue": "missing",
+          "entry_id": 50001505,
+          "field": "获得说明",
+          "key": "ItemInfo_50000351_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50001506,
+          "issue": "missing",
+          "entry_id": 50001506,
+          "field": "获得说明",
+          "key": "ItemInfo_50000361_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50001507,
+          "issue": "missing",
+          "entry_id": 50001507,
+          "field": "获得说明",
+          "key": "ItemInfo_50000371_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50001508,
+          "issue": "missing",
+          "entry_id": 50001508,
+          "field": "获得说明",
+          "key": "ItemInfo_50000381_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50001509,
+          "issue": "missing",
+          "entry_id": 50001509,
+          "field": "获得说明",
+          "key": "ItemInfo_50000391_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50010004,
+          "issue": "missing",
+          "entry_id": 50010004,
+          "field": "获得说明",
+          "key": "ItemInfo_50010004_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50010005,
+          "issue": "missing",
+          "entry_id": 50010005,
+          "field": "获得说明",
+          "key": "ItemInfo_50010005_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50010006,
+          "issue": "missing",
+          "entry_id": 50010006,
+          "field": "获得说明",
+          "key": "ItemInfo_50010006_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50020004,
+          "issue": "missing",
+          "entry_id": 50020004,
+          "field": "获得说明",
+          "key": "ItemInfo_50020004_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50020005,
+          "issue": "missing",
+          "entry_id": 50020005,
+          "field": "获得说明",
+          "key": "ItemInfo_50020005_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50020006,
+          "issue": "missing",
+          "entry_id": 50020006,
+          "field": "获得说明",
+          "key": "ItemInfo_50020006_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50020015,
+          "issue": "missing",
+          "entry_id": 50020015,
+          "field": "背景",
+          "key": "ItemInfo_50020002_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50020016,
+          "issue": "missing",
+          "entry_id": 50020016,
+          "field": "背景",
+          "key": "ItemInfo_50020002_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50032007,
+          "issue": "missing",
+          "entry_id": 50032007,
+          "field": "获得说明",
+          "key": "ItemInfo_50032007_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 50032008,
+          "issue": "missing",
+          "entry_id": 50032008,
+          "field": "获得说明",
+          "key": "ItemInfo_50032008_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70010066,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70010066,
+          "issue": "missing",
+          "entry_id": 70010066,
+          "field": "名称",
+          "key": "ItemInfo_70010066_Name"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70010066,
+          "issue": "missing",
+          "entry_id": 70010066,
+          "field": "用途",
+          "key": "ItemInfo_70010066_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70010066,
+          "issue": "missing",
+          "entry_id": 70010066,
+          "field": "背景",
+          "key": "ItemInfo_70010066_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70010067,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70010067,
+          "issue": "missing",
+          "entry_id": 70010067,
+          "field": "名称",
+          "key": "ItemInfo_70010067_Name"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70010067,
+          "issue": "missing",
+          "entry_id": 70010067,
+          "field": "用途",
+          "key": "ItemInfo_70010067_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70010067,
+          "issue": "missing",
+          "entry_id": 70010067,
+          "field": "背景",
+          "key": "ItemInfo_70010067_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050009,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050009,
+          "issue": "missing",
+          "entry_id": 70050009,
+          "field": "名称",
+          "key": "ItemInfo_70050009_Name"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050009,
+          "issue": "missing",
+          "entry_id": 70050009,
+          "field": "用途",
+          "key": "ItemInfo_70050009_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050009,
+          "issue": "missing",
+          "entry_id": 70050009,
+          "field": "背景",
+          "key": "ItemInfo_70050009_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050009,
+          "issue": "missing",
+          "entry_id": 70050009,
+          "field": "获得说明",
+          "key": "ItemInfo_70050009_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050026,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050050,
+          "issue": "missing",
+          "entry_id": 70050050,
+          "field": "背景",
+          "key": "ItemInfo_70050050_BgDescription"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050063,
+          "issue": "missing",
+          "entry_id": 70050063,
+          "field": "标题",
+          "key": "InfoDisplay_70050063_Title"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050065,
+          "issue": "missing",
+          "entry_id": 70050065,
+          "field": "标题",
+          "key": "InfoDisplay_70050065_Title"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050066,
+          "issue": "missing",
+          "entry_id": 70050066,
+          "field": "标题",
+          "key": "InfoDisplay_70050063_Title"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050078,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050078,
+          "issue": "missing",
+          "entry_id": 70050078,
+          "field": "名称",
+          "key": "ItemInfo_70050078_Name"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050078,
+          "issue": "missing",
+          "entry_id": 70050078,
+          "field": "用途",
+          "key": "ItemInfo_70050078_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050078,
+          "issue": "missing",
+          "entry_id": 70050078,
+          "field": "背景",
+          "key": "ItemInfo_70050078_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70050078,
+          "issue": "missing",
+          "entry_id": 70050078,
+          "field": "获得说明",
+          "key": "ItemInfo_70050078_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70051234,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70051234,
+          "issue": "missing",
+          "entry_id": 70051234,
+          "field": "名称",
+          "key": "ItemInfo_70051234_Name"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70051234,
+          "issue": "missing",
+          "entry_id": 70051234,
+          "field": "用途",
+          "key": "ItemInfo_70051234_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70051234,
+          "issue": "missing",
+          "entry_id": 70051234,
+          "field": "背景",
+          "key": "ItemInfo_70051234_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 70051234,
+          "issue": "missing",
+          "entry_id": 70051234,
+          "field": "获得说明",
+          "key": "ItemInfo_70051234_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71260004,
+          "issue": "missing",
+          "entry_id": 71260004,
+          "field": "获得说明",
+          "key": "ItemInfo_71260004_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71300514,
+          "issue": "missing",
+          "entry_id": 71300514,
+          "field": "获得说明",
+          "key": "ItemInfo_71300514_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71300515,
+          "issue": "missing",
+          "entry_id": 71300515,
+          "field": "获得说明",
+          "key": "ItemInfo_71300515_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71500009,
+          "issue": "missing",
+          "entry_id": 71500009,
+          "field": "用途",
+          "key": "ItemInfo_71500009_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71500009,
+          "issue": "missing",
+          "entry_id": 71500009,
+          "field": "获得说明",
+          "key": "ItemInfo_71500009_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71500012,
+          "issue": "missing",
+          "entry_id": 71500012,
+          "field": "用途",
+          "key": "ItemInfo_71500012_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71500012,
+          "issue": "missing",
+          "entry_id": 71500012,
+          "field": "获得说明",
+          "key": "ItemInfo_71500012_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71500013,
+          "issue": "missing",
+          "entry_id": 71500013,
+          "field": "用途",
+          "key": "ItemInfo_71500013_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71500013,
+          "issue": "missing",
+          "entry_id": 71500013,
+          "field": "获得说明",
+          "key": "ItemInfo_71500013_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71500015,
+          "issue": "missing",
+          "entry_id": 71500015,
+          "field": "用途",
+          "key": "ItemInfo_71500015_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71500015,
+          "issue": "missing",
+          "entry_id": 71500015,
+          "field": "获得说明",
+          "key": "ItemInfo_71500015_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71600001,
+          "issue": "missing",
+          "entry_id": 71600001,
+          "field": "获得说明",
+          "key": "ItemInfo_71600001_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71600002,
+          "issue": "missing",
+          "entry_id": 71600002,
+          "field": "获得说明",
+          "key": "ItemInfo_71600002_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 71600003,
+          "issue": "missing",
+          "entry_id": 71600003,
+          "field": "获得说明",
+          "key": "ItemInfo_71600003_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80110417,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80110417,
+          "issue": "missing",
+          "entry_id": 80110417,
+          "field": "名称",
+          "key": "ItemInfo_80110417_Name"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80300010,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80300010,
+          "issue": "missing",
+          "entry_id": 80300010,
+          "field": "名称",
+          "key": "ItemInfo_80300010_Name"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80300010,
+          "issue": "missing",
+          "entry_id": 80300010,
+          "field": "用途",
+          "key": "ItemInfo_80300010_AttributesDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80300010,
+          "issue": "missing",
+          "entry_id": 80300010,
+          "field": "背景",
+          "key": "ItemInfo_80300010_BgDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601002,
+          "issue": "missing",
+          "entry_id": 80601002,
+          "field": "获得说明",
+          "key": "ItemInfo_80601002_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601003,
+          "issue": "missing",
+          "entry_id": 80601003,
+          "field": "获得说明",
+          "key": "ItemInfo_80601003_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601004,
+          "issue": "missing",
+          "entry_id": 80601004,
+          "field": "获得说明",
+          "key": "ItemInfo_80601004_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601005,
+          "issue": "missing",
+          "entry_id": 80601005,
+          "field": "获得说明",
+          "key": "ItemInfo_80601005_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601006,
+          "issue": "missing",
+          "entry_id": 80601006,
+          "field": "获得说明",
+          "key": "ItemInfo_80601006_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601007,
+          "issue": "missing",
+          "entry_id": 80601007,
+          "field": "获得说明",
+          "key": "ItemInfo_80601007_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601008,
+          "issue": "missing",
+          "entry_id": 80601008,
+          "field": "获得说明",
+          "key": "ItemInfo_80601008_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601009,
+          "issue": "missing",
+          "entry_id": 80601009,
+          "field": "获得说明",
+          "key": "ItemInfo_80601009_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601010,
+          "issue": "missing",
+          "entry_id": 80601010,
+          "field": "获得说明",
+          "key": "ItemInfo_80601010_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601011,
+          "issue": "missing",
+          "entry_id": 80601011,
+          "field": "获得说明",
+          "key": "ItemInfo_80601011_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601012,
+          "issue": "missing",
+          "entry_id": 80601012,
+          "field": "获得说明",
+          "key": "ItemInfo_80601012_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601013,
+          "issue": "missing",
+          "entry_id": 80601013,
+          "field": "获得说明",
+          "key": "ItemInfo_80601002_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601014,
+          "issue": "missing",
+          "entry_id": 80601014,
+          "field": "获得说明",
+          "key": "ItemInfo_80601003_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601015,
+          "issue": "missing",
+          "entry_id": 80601015,
+          "field": "获得说明",
+          "key": "ItemInfo_80601004_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601016,
+          "issue": "missing",
+          "entry_id": 80601016,
+          "field": "获得说明",
+          "key": "ItemInfo_80601005_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601017,
+          "issue": "missing",
+          "entry_id": 80601017,
+          "field": "获得说明",
+          "key": "ItemInfo_80601006_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601018,
+          "issue": "missing",
+          "entry_id": 80601018,
+          "field": "获得说明",
+          "key": "ItemInfo_80601007_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601019,
+          "issue": "missing",
+          "entry_id": 80601019,
+          "field": "获得说明",
+          "key": "ItemInfo_80601008_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601020,
+          "issue": "missing",
+          "entry_id": 80601020,
+          "field": "获得说明",
+          "key": "ItemInfo_80601009_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601021,
+          "issue": "missing",
+          "entry_id": 80601021,
+          "field": "获得说明",
+          "key": "ItemInfo_80601010_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601022,
+          "issue": "missing",
+          "entry_id": 80601022,
+          "field": "获得说明",
+          "key": "ItemInfo_80601011_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80601023,
+          "issue": "missing",
+          "entry_id": 80601023,
+          "field": "获得说明",
+          "key": "ItemInfo_80601012_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80900004,
+          "issue": "missing",
+          "entry_id": 80900004,
+          "field": "获得说明",
+          "key": "ItemInfo_80900004_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80900005,
+          "issue": "missing",
+          "entry_id": 80900005,
+          "field": "获得说明",
+          "key": "ItemInfo_80900005_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80900006,
+          "issue": "missing",
+          "entry_id": 80900006,
+          "field": "获得说明",
+          "key": "ItemInfo_80900006_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80900007,
+          "issue": "missing",
+          "entry_id": 80900007,
+          "field": "获得说明",
+          "key": "ItemInfo_80900007_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80900008,
+          "issue": "missing",
+          "entry_id": 80900008,
+          "field": "获得说明",
+          "key": "ItemInfo_80900008_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80900009,
+          "issue": "missing",
+          "entry_id": 80900009,
+          "field": "获得说明",
+          "key": "ItemInfo_80900009_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80900010,
+          "issue": "missing",
+          "entry_id": 80900010,
+          "field": "获得说明",
+          "key": "ItemInfo_80900010_ObtainedShowDescription"
+        },
+        {
+          "file": "db_item.db",
+          "table": "iteminfo",
+          "id": 80900011,
+          "issue": "missing",
+          "entry_id": 80900011,
+          "field": "获得说明",
+          "key": "ItemInfo_80900011_ObtainedShowDescription"
+        }
+      ]
+    },
+    "handbook": {
+      "field_counts": {
+        "ok": 4380,
+        "unconfigured": 1111,
+        "missing": 1
+      },
+      "issues": [
+        {
+          "file": "db_monster_Info.db",
+          "table": "monsterinfo",
+          "id": 340000111,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_monster_Info.db",
+          "table": "monsterinfo",
+          "id": 340000111,
+          "issue": "missing",
+          "entry_id": 340000111,
+          "field": "名称",
+          "key": "MonsterInfo_340000111_Name"
+        }
+      ]
+    },
+    "records": {
+      "field_counts": {
+        "empty": 19,
+        "ok": 1630,
+        "missing": 7,
+        "unconfigured": 8
+      },
+      "issues": [
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 250201,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 250202,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 250203,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 250204,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 250205,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 250206,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 21010008,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 21010009,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 28050001,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 28050002,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 28050003,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 31000011,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 31000011,
+          "issue": "missing",
+          "entry_id": 31000011,
+          "field": "名称",
+          "key": "InfoDisplay_31000011_Title"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 31000011,
+          "issue": "missing",
+          "entry_id": 31000011,
+          "field": "正文",
+          "key": "InfoDisplay_31000011_Text"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 40000001,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050063,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050063,
+          "issue": "missing",
+          "entry_id": 70050063,
+          "field": "名称",
+          "key": "InfoDisplay_70050063_Title"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050065,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050065,
+          "issue": "missing",
+          "entry_id": 70050065,
+          "field": "名称",
+          "key": "InfoDisplay_70050065_Title"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050066,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 70050066,
+          "issue": "missing",
+          "entry_id": 70050066,
+          "field": "名称",
+          "key": "InfoDisplay_70050063_Title"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 101400013,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 120101036,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 120101048,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 186700015,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 186700016,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 186700017,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 201001005,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 201001005,
+          "issue": "missing",
+          "entry_id": 201001005,
+          "field": "名称",
+          "key": "InfoDisplay_201001005_Title"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 201001005,
+          "issue": "missing",
+          "entry_id": 201001005,
+          "field": "正文",
+          "key": "InfoDisplay_201001005_Text"
+        },
+        {
+          "file": "db_infodisplay.db",
+          "table": "infodisplay",
+          "id": 311000002,
+          "issue": "untitled"
+        }
+      ]
+    },
+    "terms": {
+      "field_counts": {
+        "ok": 1376,
+        "missing": 24
+      },
+      "issues": [
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853717,
+          "issue": "missing",
+          "entry_id": 853717,
+          "field": "释义",
+          "key": "Term853717_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853718,
+          "issue": "missing",
+          "entry_id": 853718,
+          "field": "释义",
+          "key": "Term853718_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853719,
+          "issue": "missing",
+          "entry_id": 853719,
+          "field": "释义",
+          "key": "Term853719_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853720,
+          "issue": "missing",
+          "entry_id": 853720,
+          "field": "释义",
+          "key": "Term853720_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853721,
+          "issue": "missing",
+          "entry_id": 853721,
+          "field": "释义",
+          "key": "Term853721_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853722,
+          "issue": "missing",
+          "entry_id": 853722,
+          "field": "释义",
+          "key": "Term853722_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853723,
+          "issue": "missing",
+          "entry_id": 853723,
+          "field": "释义",
+          "key": "Term853723_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853724,
+          "issue": "missing",
+          "entry_id": 853724,
+          "field": "释义",
+          "key": "Term853724_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853725,
+          "issue": "missing",
+          "entry_id": 853725,
+          "field": "释义",
+          "key": "Term853725_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853726,
+          "issue": "missing",
+          "entry_id": 853726,
+          "field": "释义",
+          "key": "Term853726_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853727,
+          "issue": "missing",
+          "entry_id": 853727,
+          "field": "释义",
+          "key": "Term853727_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853728,
+          "issue": "missing",
+          "entry_id": 853728,
+          "field": "释义",
+          "key": "Term853728_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853729,
+          "issue": "missing",
+          "entry_id": 853729,
+          "field": "释义",
+          "key": "Term853729_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853730,
+          "issue": "missing",
+          "entry_id": 853730,
+          "field": "释义",
+          "key": "Term853730_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853731,
+          "issue": "missing",
+          "entry_id": 853731,
+          "field": "释义",
+          "key": "Term853731_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853732,
+          "issue": "missing",
+          "entry_id": 853732,
+          "field": "释义",
+          "key": "Term853732_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853733,
+          "issue": "missing",
+          "entry_id": 853733,
+          "field": "释义",
+          "key": "Term853733_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853734,
+          "issue": "missing",
+          "entry_id": 853734,
+          "field": "释义",
+          "key": "Term853734_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853735,
+          "issue": "missing",
+          "entry_id": 853735,
+          "field": "释义",
+          "key": "Term853735_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853736,
+          "issue": "missing",
+          "entry_id": 853736,
+          "field": "释义",
+          "key": "Term853736_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853737,
+          "issue": "missing",
+          "entry_id": 853737,
+          "field": "释义",
+          "key": "Term853737_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853738,
+          "issue": "missing",
+          "entry_id": 853738,
+          "field": "释义",
+          "key": "Term853738_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853739,
+          "issue": "missing",
+          "entry_id": 853739,
+          "field": "释义",
+          "key": "Term853739_Desc"
+        },
+        {
+          "file": "db_Term.db",
+          "table": "termconfig",
+          "id": 853740,
+          "issue": "missing",
+          "entry_id": 853740,
+          "field": "释义",
+          "key": "Term853740_Desc"
+        }
+      ]
+    },
+    "cards": {
+      "field_counts": {
+        "ok": 408,
+        "unconfigured": 17,
+        "empty": 15
+      },
+      "issues": []
+    },
+    "chains": {
+      "field_counts": {
+        "ok": 756,
+        "empty": 378
+      },
+      "issues": []
+    },
+    "skills": {
+      "field_counts": {
+        "ok": 2561,
+        "missing": 7
+      },
+      "issues": [
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1000608,
+          "issue": "missing",
+          "entry_id": 1000608,
+          "field": "技能描述",
+          "key": "Skill_1000608_SkillDescribe"
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1000608,
+          "issue": "missing",
+          "entry_id": 1000608,
+          "field": "补充描述",
+          "key": "Skill_1000608_SkillDescribe"
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1002308,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1002308,
+          "issue": "missing",
+          "entry_id": 1002308,
+          "field": "名称",
+          "key": "Skill_1002308_SkillName"
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1003108,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1003108,
+          "issue": "missing",
+          "entry_id": 1003108,
+          "field": "名称",
+          "key": "Skill_1003108_SkillName"
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1003308,
+          "issue": "missing",
+          "entry_id": 1003308,
+          "field": "技能简述",
+          "key": "Skill_1003308_SkillResume"
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1005108,
+          "issue": "untitled"
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1005108,
+          "issue": "missing",
+          "entry_id": 1005108,
+          "field": "名称",
+          "key": "Skill_1005108_SkillName"
+        },
+        {
+          "file": "db_skill.db",
+          "table": "skill",
+          "id": 1006208,
+          "issue": "missing",
+          "entry_id": 1006208,
+          "field": "技能简述",
+          "key": "Skill_1006208_SkillResume"
+        }
+      ]
+    }
+  },
+  "sources": {
+    "zh-Hans/lang_multi_text.db": "3369fcd611d191059a0f303ce7e5086edeaa8db3bf0d2bb7e895c2961340f016",
+    "zh-Hans/lang_multi_text_1sthalf.db": "2e420c4eaa5f42901e5fc68710e11306c065d08cfae73e0b1183ff03208b8270",
+    "zh-Hans/lang_multi_text_2ndhalf.db": "f96e1cfbeb96d2ac95d2385ff572f0e6106b64b79041f181667409da7e0601ba",
+    "db_infodisplay.db": "ceab3cf2707f9a145afeab11641eb1fd597e86cff170472e8d47e7f4ff3dc917",
+    "db_favor.db": "95937007f57e0c0134d93e0881523e5697f9d306869375b0d4c57a1ed1cfe68d",
+    "db_role.db": "e5afd09182da8440221d33cdc691a7ad2941e873b5691f1d4276c4d190978428",
+    "db_weapon.db": "2a37575d7eec4a271ae63a4cc83036f1069e4c695b4bcc5cb8e668150b3c10ae",
+    "db_item.db": "ed920736155b5774320696d75c4c4c76b5273e556c651a5e79ab9186017318da",
+    "db_handbook.db": "571569f70283b634052dff6de7746cc5738a830fe211efbe857d4e5f499f6a09",
+    "db_monster_Info.db": "8cd3580717c21d0fa7192a002ada5668e28a98a8322cf49e7f47105b4e3f07ed",
+    "db_phantom.db": "d1540fbcf392b5a88ebeefafc3c617a39219b0aa552b0abecc50cf7239e6b3f0",
+    "db_Term.db": "db5f24d5394d6ea1d2009fb40d91b02badfd99d6a1397c3b2da268ff2f411e9e",
+    "db_personal_card.db": "4c2ae11431b74ef01268de34a13b628749f5c2208b9c3f1638591bd3692e5124",
+    "db_resonate_chain.db": "d5a161b1c507fa19f6c21b6b68ddffb55868607059d31e239bffe1f414572b0c",
+    "db_skill.db": "815c29bd35ff41deb540409fe0e7f3415ae7a3cb3fb28ac011c5c3639040f745"
+  }
+}

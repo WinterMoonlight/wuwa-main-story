@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500017,
+      "title": "朝圣者—船长印章",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500017
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500017
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500017_Name",
+              "raw": "朝圣者—船长印章",
+              "text": "朝圣者—船长印章",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500017_AttributesDescription",
+              "raw": "每次施放共鸣技能时，使共鸣解放冷却时间降低20%，共鸣能量提升20%，该效果冷却时间3秒\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "每次施放共鸣技能时，使共鸣解放冷却时间降低20%，共鸣能量提升20%，该效果冷却时间3秒\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500017_BgDescription",
+              "raw": "所有人都期待它离港，没有人期待它返航。",
+              "text": "所有人都期待它离港，没有人期待它返航。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500017_ObtainedShowDescription",
+              "raw": "每次施放共鸣技能时，使共鸣解放冷却时间降低20%，共鸣能量提升20%，该效果冷却时间3秒",
+              "text": "每次施放共鸣技能时，使共鸣解放冷却时间降低20%，共鸣能量提升20%，该效果冷却时间3秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

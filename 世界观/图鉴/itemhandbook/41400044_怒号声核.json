@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 41400044,
+      "title": "怒号声核",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 41400044
+      },
+      "metadata": {
+        "Type": 4
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 41400044
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_41400044_Title",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400044
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400044_Name",
+              "raw": "怒号声核",
+              "text": "怒号声核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400044_AttributesDescription",
+              "raw": "燎照之骑的掉落物，用于共鸣者突破。",
+              "text": "燎照之骑的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400044_BgDescription",
+              "raw": "燎照之骑的声核，被永不止息的盛怒之火包围。狂暴的烈焰以无上的喧嚣为燃料，誓要焚尽一切。",
+              "text": "燎照之骑的声核，被永不止息的盛怒之火包围。狂暴的烈焰以无上的喧嚣为燃料，誓要焚尽一切。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400044_ObtainedShowDescription",
+              "raw": "燎照之骑的掉落物，用于共鸣者突破。",
+              "text": "燎照之骑的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 4
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_4_Descrtption",
+              "raw": "养成材料",
+              "text": "养成材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 1,
+      "title": "底色湛蓝如洗",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 1
+      },
+      "metadata": {
+        "GroupId": 1402,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 1
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_1_NodeName",
+              "raw": "底色湛蓝如洗",
+              "text": "底色湛蓝如洗",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_1_AttributesDescription",
+              "raw": "施放变奏技能<color=Highlight>湛蓝礼赞</color>后，秧秧的气动伤害加成额外提升{0}，效果持续{1}秒。",
+              "text": "施放变奏技能湛蓝礼赞后，秧秧的气动伤害加成额外提升{0}，效果持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

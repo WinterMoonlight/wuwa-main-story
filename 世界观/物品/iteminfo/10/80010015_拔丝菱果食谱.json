@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80010015,
+      "title": "拔丝菱果食谱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80010015
+      },
+      "metadata": {
+        "ItemType": 60000
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80010015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80010015_Name",
+              "raw": "拔丝菱果食谱",
+              "text": "拔丝菱果食谱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80010015_AttributesDescription",
+              "raw": "使用后会习得拔丝菱果的制作方法。",
+              "text": "使用后会习得拔丝菱果的制作方法。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80010015_BgDescription",
+              "raw": "详尽记录着拔丝菱果制作方法的食谱。",
+              "text": "详尽记录着拔丝菱果制作方法的食谱。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80010015_ObtainedShowDescription",
+              "raw": "使用后会习得拔丝菱果的制作方法。",
+              "text": "使用后会习得拔丝菱果的制作方法。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60000
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 24
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_24_Name",
+              "raw": "食谱",
+              "text": "食谱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

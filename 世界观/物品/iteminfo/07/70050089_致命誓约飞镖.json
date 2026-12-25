@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050089,
+      "title": "致命誓约飞镖",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050089
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050089
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050089_Name",
+              "raw": "致命誓约飞镖",
+              "text": "致命誓约飞镖",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050089_AttributesDescription",
+              "raw": "旧伊甸的臻选藏品，据说红色花朵和子弹的设计暗示着某起已被遗忘的悲剧。",
+              "text": "旧伊甸的臻选藏品，据说红色花朵和子弹的设计暗示着某起已被遗忘的悲剧。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050089_BgDescription",
+              "raw": "dnt/废弃删除",
+              "text": "dnt/废弃删除",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050089_ObtainedShowDescription",
+              "raw": "旧伊甸的臻选藏品，以红色花朵和子弹为主题进行设计。",
+              "text": "旧伊甸的臻选藏品，以红色花朵和子弹为主题进行设计。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 33
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_33_Name",
+              "raw": "关卡道具",
+              "text": "关卡道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

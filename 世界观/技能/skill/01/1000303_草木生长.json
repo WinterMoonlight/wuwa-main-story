@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000303,
+      "title": "草木生长",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000303
+      },
+      "metadata": {
+        "SkillGroupId": 1503
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000303
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000303_SkillName",
+              "raw": "草木生长",
+              "text": "草木生长",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000303_SkillDescribe",
+              "raw": "促使周围的草木急速生长，造成<color=Light>衍射伤害</color>，回复附近队伍中所有角色的生命值，命中目标时给目标附加<color=Highlight>光合标记</color>。\n<size=10> </size>\n<size=40><color=Title>光合标记</color></size>\n附近队伍中所有角色攻击命中携带<color=Highlight>光合标记</color>的目标时，维里奈都会进行协同攻击，造成<color=Light>衍射伤害</color>，并为造成伤害的附近队伍登场角色回复生命值，每秒可触发1次。",
+              "text": "促使周围的草木急速生长，造成衍射伤害，回复附近队伍中所有角色的生命值，命中目标时给目标附加光合标记。\n \n光合标记\n附近队伍中所有角色攻击命中携带光合标记的目标时，维里奈都会进行协同攻击，造成衍射伤害，并为造成伤害的附近队伍登场角色回复生命值，每秒可触发1次。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000303_SkillResume",
+              "raw": "造成<color=Light>衍射伤害</color>，回复附近队伍中所有角色的生命值，给命中目标附加<color=Highlight>光合标记</color>。\n<size=10></size>\n<size=40><color=Title>光合标记</color></size>\n队伍中所有角色攻击命中携带光合标记的目标时，进行协同攻击，造成<color=Light>衍射伤害</color>，为造成伤害的附近队伍登场角色回复生命值。",
+              "text": "造成衍射伤害，回复附近队伍中所有角色的生命值，给命中目标附加光合标记。\n\n光合标记\n队伍中所有角色攻击命中携带光合标记的目标时，进行协同攻击，造成衍射伤害，为造成伤害的附近队伍登场角色回复生命值。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000303_SkillDescribe",
+              "raw": "促使周围的草木急速生长，造成<color=Light>衍射伤害</color>，回复附近队伍中所有角色的生命值，命中目标时给目标附加<color=Highlight>光合标记</color>。\n<size=10> </size>\n<size=40><color=Title>光合标记</color></size>\n附近队伍中所有角色攻击命中携带<color=Highlight>光合标记</color>的目标时，维里奈都会进行协同攻击，造成<color=Light>衍射伤害</color>，并为造成伤害的附近队伍登场角色回复生命值，每秒可触发1次。",
+              "text": "促使周围的草木急速生长，造成衍射伤害，回复附近队伍中所有角色的生命值，命中目标时给目标附加光合标记。\n \n光合标记\n附近队伍中所有角色攻击命中携带光合标记的目标时，维里奈都会进行协同攻击，造成衍射伤害，并为造成伤害的附近队伍登场角色回复生命值，每秒可触发1次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

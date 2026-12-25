@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050101,
+      "title": "“大寻宝”积点卡",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050101
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050101
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050101_Name",
+              "raw": "“大寻宝”积点卡",
+              "text": "“大寻宝”积点卡",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050101_AttributesDescription",
+              "raw": "由柯林奇联合广播公司特别赞助播出的“柯林奇大寻宝”广播栏目的奖品兑换凭证。",
+              "text": "由柯林奇联合广播公司特别赞助播出的“柯林奇大寻宝”广播栏目的奖品兑换凭证。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050101_BgDescription",
+              "raw": "“在柯林奇缤纷问答环节中正确回答问题，即可盖上一枚印章，而只要集齐七枚印章，即可获得一份‘惊喜大奖’！”",
+              "text": "“在柯林奇缤纷问答环节中正确回答问题，即可盖上一枚印章，而只要集齐七枚印章，即可获得一份‘惊喜大奖’！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050101_ObtainedShowDescription",
+              "raw": "“柯林奇大寻宝”广播栏目的奖品兑换凭证。",
+              "text": "“柯林奇大寻宝”广播栏目的奖品兑换凭证。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

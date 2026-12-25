@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 350000200,
+      "title": "异相·无冠者",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 350000200
+      },
+      "metadata": {
+        "MonsterId": 6010042,
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 350000200
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 350000200
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000200_Name",
+              "raw": "异相·无冠者",
+              "text": "异相·无冠者",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_340000010_UndiscoveredDes",
+              "raw": "出现于云陵谷外的呓语种残象，性情凶狠好斗且具有强烈的攻击性，更多信息有待进一步补充，已知危险度隶属于怒涛级。",
+              "text": "出现于云陵谷外的呓语种残象，性情凶狠好斗且具有强烈的攻击性，更多信息有待进一步补充，已知危险度隶属于怒涛级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_340000010_DiscoveredDes",
+              "raw": "该敌人<color=Dark>湮灭伤害</color><color=HighlightB>抗性提高</color>。\n与突现的神秘无音区一起，降生在云陵谷外的呓语种残象。检测到其体内融合了大量的人类频率，对胜利的兴奋和渴望、对战死的恐惧和怨恨……人类压抑在骨血中的斗狠之心具化成对自身的试炼。\n它是蛰伏于暗处的敌人派遣的兵卒，亦是无尽战祸降临的先兆。",
+              "text": "该敌人湮灭伤害抗性提高。\n与突现的神秘无音区一起，降生在云陵谷外的呓语种残象。检测到其体内融合了大量的人类频率，对胜利的兴奋和渴望、对战死的恐惧和怨恨……人类压抑在骨血中的斗狠之心具化成对自身的试炼。\n它是蛰伏于暗处的敌人派遣的兵卒，亦是无尽战祸降临的先兆。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

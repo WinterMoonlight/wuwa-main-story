@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80500002,
+      "title": "樱花盆景",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80500002
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80500002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80500002_Name",
+              "raw": "樱花盆景",
+              "text": "樱花盆景",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80500002_AttributesDescription",
+              "raw": "由千咲制作的樱花盆景，樱花花枝来自你们曾一同散步的樱漫町。",
+              "text": "由千咲制作的樱花盆景，樱花花枝来自你们曾一同散步的樱漫町。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80500002_BgDescription",
+              "raw": "为列车长咖啡厅的首日开业献上祝福。",
+              "text": "为列车长咖啡厅的首日开业献上祝福。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80500002_ObtainedShowDescription",
+              "raw": "由千咲制作的樱花盆景",
+              "text": "由千咲制作的樱花盆景",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

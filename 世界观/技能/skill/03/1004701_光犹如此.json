@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004701,
+      "title": "光犹如此",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004701
+      },
+      "metadata": {
+        "SkillGroupId": 1510
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004701
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004701_SkillName",
+              "raw": "光犹如此",
+              "text": "光犹如此",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004701_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Light>衍射伤害</color>。\n第3段攻击会发出飞刃，施放其他可造成伤害的技能或陆·赫斯处于后台时，飞刃会消失。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力跳至空中，造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n在空中进行最多4段的连续攻击，造成<color=Light>衍射伤害</color>，第4段为消耗耐力进行空中下落攻击。\n空中的第{0}、3段<color=Highlight>普攻</color>，可以通过<color=Highlight>短按普攻</color>或<color=Highlight>短按跳跃</color>施放。\n通过<color=Highlight>短按普攻</color>施放时，使用<color=Highlight>镰刀·剖解</color>进行攻击。\n通过<color=Highlight>短按跳跃</color>施放时，使用<color=Highlight>镰刀·裁断</color>进行攻击，对命中目标附加<color=Highlight><te href=100003>【集谐·偏移】</te></color>，持续{1}秒，并使自己在{2}秒内受到的伤害降低{3}。\n作为登场角色在空中时，该技能连击段数不会被重置。\n在空中时，<color=Highlight>长按普攻</color>，消耗耐力进行空中下落攻击。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n在地面成功闪避后一定时间内<color=Highlight>短按普攻</color>，将造成<color=Light>衍射伤害</color>。施放该技能后一定时间内<color=Highlight>短按普攻</color>，将施放<color=Highlight>普攻第3段</color>。\n在空中成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会高速位移至目标位置，造成<color=Light>衍射伤害</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成衍射伤害。\n第3段攻击会发出飞刃，施放其他可造成伤害的技能或陆·赫斯处于后台时，飞刃会消失。\n\n重击\n消耗耐力跳至空中，造成衍射伤害。\n\n空中攻击\n在空中进行最多4段的连续攻击，造成衍射伤害，第4段为消耗耐力进行空中下落攻击。\n空中的第{0}、3段普攻，可以通过短按普攻或短按跳跃施放。\n通过短按普攻施放时，使用镰刀·剖解进行攻击。\n通过短按跳跃施放时，使用镰刀·裁断进行攻击，对命中目标附加【集谐·偏移】，持续{1}秒，并使自己在{2}秒内受到的伤害降低{3}。\n作为登场角色在空中时，该技能连击段数不会被重置。\n在空中时，长按普攻，消耗耐力进行空中下落攻击。\n\n闪避反击\n在地面成功闪避后一定时间内短按普攻，将造成衍射伤害。施放该技能后一定时间内短按普攻，将施放普攻第3段。\n在空中成功闪避后一定时间内短按普攻，将会高速位移至目标位置，造成衍射伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004701_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力，造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n造成<color=Light>衍射伤害</color>。\n<color=Highlight>长按普攻</color>，消耗耐力进行空中下落攻击，造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n成功闪避后<color=Highlight>短按普攻</color>，将造成<color=Light>衍射伤害</color>。",
+              "text": "普攻\n造成衍射伤害。\n\n重击\n消耗耐力，造成衍射伤害。\n\n空中攻击\n造成衍射伤害。\n长按普攻，消耗耐力进行空中下落攻击，造成衍射伤害。\n\n闪避反击\n成功闪避后短按普攻，将造成衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004701_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n进行最多4段的连续攻击，造成<color=Light>衍射伤害</color>。\n第3段攻击会发出飞刃，施放其他可造成伤害的技能或陆·赫斯处于后台时，飞刃会消失。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力跳至空中，造成<color=Light>衍射伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n在空中进行最多4段的连续攻击，造成<color=Light>衍射伤害</color>，第4段为消耗耐力进行空中下落攻击。\n空中的第{0}、3段<color=Highlight>普攻</color>，可以通过<color=Highlight>短按普攻</color>或<color=Highlight>短按跳跃</color>施放。\n通过<color=Highlight>短按普攻</color>施放时，使用<color=Highlight>镰刀·剖解</color>进行攻击。\n通过<color=Highlight>短按跳跃</color>施放时，使用<color=Highlight>镰刀·裁断</color>进行攻击，对命中目标附加<color=Highlight><te href=100003>【集谐·偏移】</te></color>，持续{1}秒，并使自己在{2}秒内受到的伤害降低{3}。\n作为登场角色在空中时，该技能连击段数不会被重置。\n在空中时，<color=Highlight>长按普攻</color>，消耗耐力进行空中下落攻击。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n在地面成功闪避后一定时间内<color=Highlight>短按普攻</color>，将造成<color=Light>衍射伤害</color>。施放该技能后一定时间内<color=Highlight>短按普攻</color>，将施放<color=Highlight>普攻第3段</color>。\n在空中成功闪避后一定时间内<color=Highlight>短按普攻</color>，将会高速位移至目标位置，造成<color=Light>衍射伤害</color>。",
+              "text": "普攻\n进行最多4段的连续攻击，造成衍射伤害。\n第3段攻击会发出飞刃，施放其他可造成伤害的技能或陆·赫斯处于后台时，飞刃会消失。\n\n重击\n消耗耐力跳至空中，造成衍射伤害。\n\n空中攻击\n在空中进行最多4段的连续攻击，造成衍射伤害，第4段为消耗耐力进行空中下落攻击。\n空中的第{0}、3段普攻，可以通过短按普攻或短按跳跃施放。\n通过短按普攻施放时，使用镰刀·剖解进行攻击。\n通过短按跳跃施放时，使用镰刀·裁断进行攻击，对命中目标附加【集谐·偏移】，持续{1}秒，并使自己在{2}秒内受到的伤害降低{3}。\n作为登场角色在空中时，该技能连击段数不会被重置。\n在空中时，长按普攻，消耗耐力进行空中下落攻击。\n\n闪避反击\n在地面成功闪避后一定时间内短按普攻，将造成衍射伤害。施放该技能后一定时间内短按普攻，将施放普攻第3段。\n在空中成功闪避后一定时间内短按普攻，将会高速位移至目标位置，造成衍射伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

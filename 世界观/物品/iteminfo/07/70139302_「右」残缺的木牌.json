@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139302,
+      "title": "「右」残缺的木牌",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139302
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139302
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139302_Name",
+              "raw": "「右」残缺的木牌",
+              "text": "「右」残缺的木牌",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139302_AttributesDescription",
+              "raw": "似乎是某种古老仪式的祈愿牌",
+              "text": "似乎是某种古老仪式的祈愿牌",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139302_BgDescription",
+              "raw": "一小块残缺的木牌，牌面上篆刻了奇怪的木纹，无法辨认内容，似乎是某种古老仪式的祈愿牌。",
+              "text": "一小块残缺的木牌，牌面上篆刻了奇怪的木纹，无法辨认内容，似乎是某种古老仪式的祈愿牌。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139302_ObtainedShowDescription",
+              "raw": "似乎是某种古老仪式的祈愿牌",
+              "text": "似乎是某种古老仪式的祈愿牌",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

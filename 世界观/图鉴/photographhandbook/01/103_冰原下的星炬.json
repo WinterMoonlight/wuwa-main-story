@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 103,
+      "title": "冰原下的星炬",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 103
+      },
+      "metadata": {
+        "Type": 129
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 103
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_103_Name",
+              "raw": "冰原下的星炬",
+              "text": "冰原下的星炬",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_103_Descrtption",
+              "raw": "那片在冰原之下的地底点亮的炬火，正在等待着你的“归来”。",
+              "text": "那片在冰原之下的地底点亮的炬火，正在等待着你的“归来”。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 129
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_129_TypeDescription",
+              "raw": "拉海洛 第三章 未知的既感",
+              "text": "拉海洛 第三章 未知的既感",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

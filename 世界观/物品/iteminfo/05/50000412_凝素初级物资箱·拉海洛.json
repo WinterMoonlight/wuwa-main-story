@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000412,
+      "title": "凝素初级物资箱·拉海洛",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000412
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000412
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000412_Name",
+              "raw": "凝素初级物资箱·拉海洛",
+              "text": "凝素初级物资箱·拉海洛",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000412_AttributesDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的初级材料：\n<color=Rare2>残翼偏振体*1</color>\n<color=Rare2>低频切削晶块*1</color>\n<color=Rare2>缺损聚燃体*1</color>\n<color=Rare2>低频海蚀碎晶*1</color>\n<color=Rare2>拼凑的弦线*1</color>",
+              "text": "开启后可以自选获得一种武器突破与技能升级的初级材料：\n残翼偏振体*1\n低频切削晶块*1\n缺损聚燃体*1\n低频海蚀碎晶*1\n拼凑的弦线*1",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000173_BgDescription",
+              "raw": "特质的补给箱，其外壳使用了耐高温高压的材质，能够有效保护其中装载的物资。",
+              "text": "特质的补给箱，其外壳使用了耐高温高压的材质，能够有效保护其中装载的物资。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000173_ObtainedShowDescription",
+              "raw": "开启后可以自选获得一种武器突破与技能升级的初级材料。",
+              "text": "开启后可以自选获得一种武器突破与技能升级的初级材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

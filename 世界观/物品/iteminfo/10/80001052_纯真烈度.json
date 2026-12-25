@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001052,
+      "title": "纯真烈度",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001052
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001052
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001052_Name",
+              "raw": "纯真烈度",
+              "text": "纯真烈度",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001052_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者28%重击伤害加成，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者28%重击伤害加成，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001052_BgDescription",
+              "raw": "布兰特亲自酿造的剧团烈度，口感清甜，回味无穷。\n他认真对待自己酿造的每一瓶酒，像他全身心投入的每一场演出。\n他把自己的名字庄重写在瓶身上，为每一个拿到酒的人献上祝福。\n生命应当欢歌、活着就要自由。",
+              "text": "布兰特亲自酿造的剧团烈度，口感清甜，回味无穷。\n他认真对待自己酿造的每一瓶酒，像他全身心投入的每一场演出。\n他把自己的名字庄重写在瓶身上，为每一个拿到酒的人献上祝福。\n生命应当欢歌、活着就要自由。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001052_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者28%重击伤害加成，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者28%重击伤害加成，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

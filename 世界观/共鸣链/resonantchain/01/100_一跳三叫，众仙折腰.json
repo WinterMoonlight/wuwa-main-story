@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 100,
+      "title": "一跳三叫，众仙折腰",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 100
+      },
+      "metadata": {
+        "GroupId": 1104,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 100
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_100_NodeName",
+              "raw": "一跳三叫，众仙折腰",
+              "text": "一跳三叫，众仙折腰",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_100_AttributesDescription",
+              "raw": "凌阳施放延奏技能<color=Highlight>留痕·踏雪点星</color>时，队伍中的角色冷凝伤害加成提升{0}，持续{1}秒。",
+              "text": "凌阳施放延奏技能留痕·踏雪点星时，队伍中的角色冷凝伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001070,
+      "title": "超级豹风雪",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001070
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001070
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001070_Name",
+              "raw": "超级豹风雪",
+              "text": "超级豹风雪",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001070_AttributesDescription",
+              "raw": "恢复100点耐力。",
+              "text": "恢复100点耐力。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001070_BgDescription",
+              "raw": "轻软甜蜜的雪白冰淇淋浮在深色的咖啡上，雪绒豹豹冰雕正安然地泡在其中。在图书馆熬夜苦读时轻轻饮上一口，苦味已被清甜调和，爽口又提神。\n爱弥斯参加星炬学院社团饮品创新大赛的获奖之作，据本人称是表达了作者的思乡之情。\n玩笑话里也有三分真心。在那片冰冷寂静的雪原上，与家人和海豹们玩耍的童年记忆已然相隔遥远，却仍时常停留在她的心头。",
+              "text": "轻软甜蜜的雪白冰淇淋浮在深色的咖啡上，雪绒豹豹冰雕正安然地泡在其中。在图书馆熬夜苦读时轻轻饮上一口，苦味已被清甜调和，爽口又提神。\n爱弥斯参加星炬学院社团饮品创新大赛的获奖之作，据本人称是表达了作者的思乡之情。\n玩笑话里也有三分真心。在那片冰冷寂静的雪原上，与家人和海豹们玩耍的童年记忆已然相隔遥远，却仍时常停留在她的心头。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001070_ObtainedShowDescription",
+              "raw": "恢复100点耐力。",
+              "text": "恢复100点耐力。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

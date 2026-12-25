@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100030,
+      "title": "曙光停摆于荒地之上",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100030
+      },
+      "metadata": {
+        "Type": 10500
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100030
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100030_Name",
+              "raw": "曙光停摆于荒地之上",
+              "text": "曙光停摆于荒地之上",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100030_Descrtption",
+              "raw": "第二章第十二幕",
+              "text": "第二章第十二幕",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10500
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10015_TypeDescription",
+              "raw": "第二章 致缄默以欢歌",
+              "text": "第二章 致缄默以欢歌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000073,
+      "title": "烤蕨团蕨",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000073
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000073
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000073_Name",
+              "raw": "烤蕨团蕨",
+              "text": "烤蕨团蕨",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000073_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者32%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者32%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000073_BgDescription",
+              "raw": "将幼嫩的蕨球采下，穿串烧烤而得，是罗伊人最常见的菜蔬。蕨球有一种独特的苦味，嗜好者觉得回味清甜，称之为“大人的味道”。罗伊的孩子们则避之唯恐不及，谁要能面不改色地吃掉一串蕨球，就足以向伙伴们大声夸耀。",
+              "text": "将幼嫩的蕨球采下，穿串烧烤而得，是罗伊人最常见的菜蔬。蕨球有一种独特的苦味，嗜好者觉得回味清甜，称之为“大人的味道”。罗伊的孩子们则避之唯恐不及，谁要能面不改色地吃掉一串蕨球，就足以向伙伴们大声夸耀。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000073_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者32%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者32%暴击伤害，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

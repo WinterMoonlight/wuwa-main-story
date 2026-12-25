@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 44010038,
+      "title": "异相·巨布偶",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 44010038
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 44010038
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000240_Name",
+              "raw": "异相·巨布偶",
+              "text": "异相·巨布偶",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "PhantomItem_60000020_AttributesDescription",
+              "raw": "获得后可以解锁对应残象的声骸异相，使声骸获得不同的外观。",
+              "text": "获得后可以解锁对应残象的声骸异相，使声骸获得不同的外观。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "InpuBoxText_empty",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            },
+            "获得说明": {
+              "key": "PhantomItem_60000020_ObtainedShowDescription",
+              "raw": "解锁声骸异相。",
+              "text": "解锁声骸异相。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 47
+          },
+          "fields": {
+            "分类": {
+              "key": "PhantomItem_60000020_TypeDescription",
+              "raw": "声骸异相",
+              "text": "声骸异相",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

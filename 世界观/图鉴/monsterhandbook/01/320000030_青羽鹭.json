@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 320000030,
+      "title": "青羽鹭",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 320000030
+      },
+      "metadata": {
+        "MonsterId": 390077005,
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 320000030
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_320000030_Name",
+              "raw": "青羽鹭",
+              "text": "青羽鹭",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_320000030_Descrtption",
+              "raw": "<color=#46c3d4>【气动】</color>\n该敌人<color=#46c3d4>气动伤害</color><color=#b49f50>抗性较高</color>。\n\n学名“复翼青鹭”，瑝珑区域特有羽鹭亚种之一。属群居性鸟类，有极强的群体意识，常将巢穴安在高山上以方便狩猎。青羽鹭掠过天空时是美丽的风景，但同时也意味着一场残酷的狩猎。因此，青羽鹭在瑝珑是“危险而美丽”的代名词。",
+              "text": "【气动】\n该敌人气动伤害抗性较高。\n\n学名“复翼青鹭”，瑝珑区域特有羽鹭亚种之一。属群居性鸟类，有极强的群体意识，常将巢穴安在高山上以方便狩猎。青羽鹭掠过天空时是美丽的风景，但同时也意味着一场残酷的狩猎。因此，青羽鹭在瑝珑是“危险而美丽”的代名词。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000030
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000030_Name",
+              "raw": "青羽鹭",
+              "text": "青羽鹭",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000030_UndiscoveredDes",
+              "raw": "位于山林水岸间的啸叫种残象，疾如风，攻击性极强，危险度隶属于巨浪级。",
+              "text": "位于山林水岸间的啸叫种残象，疾如风，攻击性极强，危险度隶属于巨浪级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000030_DiscoveredDes",
+              "raw": "该敌人<color=Wind>气动伤害</color><color=HighlightB>抗性提高</color>。\n活动于山林以及水岸边的拟态鹭鸟，生有宽阔的青色双翼，强风吹拂时才会展翼飞行。",
+              "text": "该敌人气动伤害抗性提高。\n活动于山林以及水岸边的拟态鹭鸟，生有宽阔的青色双翼，强风吹拂时才会展翼飞行。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

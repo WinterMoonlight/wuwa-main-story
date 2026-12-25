@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001908,
+      "title": "test/巧手烹调",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001908
+      },
+      "metadata": {
+        "SkillGroupId": 1405
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001908
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001908_SkillName",
+              "raw": "test/巧手烹调",
+              "text": "test/巧手烹调",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001908_SkillDescribe",
+              "raw": "当前角色烹饪时有概率产出特色料理",
+              "text": "当前角色烹饪时有概率产出特色料理",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001908_SkillResume",
+              "raw": "当前角色烹饪时有概率产出特色料理",
+              "text": "当前角色烹饪时有概率产出特色料理",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001908_SkillDescribe",
+              "raw": "当前角色烹饪时有概率产出特色料理",
+              "text": "当前角色烹饪时有概率产出特色料理",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

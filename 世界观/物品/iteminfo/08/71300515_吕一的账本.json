@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71300515,
+      "title": "吕一的账本",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71300515
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71300515
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71300515_Name",
+              "raw": "吕一的账本",
+              "text": "吕一的账本",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71300515_AttributesDescription",
+              "raw": "店长吕一的账本，记载了他日常的支出。",
+              "text": "店长吕一的账本，记载了他日常的支出。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71300515_BgDescription",
+              "raw": "其中记录的不止柴米油盐。",
+              "text": "其中记录的不止柴米油盐。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71300515_ObtainedShowDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

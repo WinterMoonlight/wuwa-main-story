@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601170,
+      "title": "海浮棘",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601170
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601170
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601170_Name",
+              "raw": "海浮棘",
+              "text": "海浮棘",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601170_AttributesDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601170_BgDescription",
+              "raw": "神殿内遗迹的夹缝中常见的发光花卉。往昔，翡萨烈新生儿的洗礼、新任家主的上任都会在神殿内、携带此花编织的花环进行，海浮棘也成为了旧贵族的往昔权柄的象征之一。\n神殿发生剧变升空后，它便被当作消失物种，再也没被人看见过。",
+              "text": "神殿内遗迹的夹缝中常见的发光花卉。往昔，翡萨烈新生儿的洗礼、新任家主的上任都会在神殿内、携带此花编织的花环进行，海浮棘也成为了旧贵族的往昔权柄的象征之一。\n神殿发生剧变升空后，它便被当作消失物种，再也没被人看见过。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601170_ObtainedShowDescription",
+              "raw": "用于角色突破的材料。",
+              "text": "用于角色突破的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 45
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_45_Name",
+              "raw": "突破材料",
+              "text": "突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 15,
+      "title": "经营资金",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 15
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 15
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_15_Name",
+              "raw": "经营资金",
+              "text": "经营资金",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_15_AttributesDescription",
+              "raw": "为宵月会准备的资金，用于建造建筑或进行委托。",
+              "text": "为宵月会准备的资金，用于建造建筑或进行委托。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_15_BgDescription",
+              "raw": "要想举办一场盛大的节庆，资金当然多多益善。",
+              "text": "要想举办一场盛大的节庆，资金当然多多益善。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

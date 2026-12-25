@@ -1,0 +1,60 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 130803,
+      "title": "过载",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 130803
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 130803
+          },
+          "fields": {
+            "名称": {
+              "key": "Term130803_Title",
+              "raw": "过载",
+              "text": "过载",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term130803_Desc",
+              "raw": "<color=Highlight>【过载】</color>上限为{6}点。\n<color=Highlight>【{7}型重机枪】</color>未提升威力时：命中获得{8}点。\n<color=Highlight>【{9}型重机枪】</color>威力提升1次后：命中获得{10}点。\n<color=Highlight>【{11}型重机枪】</color>威力提升2次后：命中获得{12}点。",
+              "text": "【过载】上限为{6}点。\n【{7}型重机枪】未提升威力时：命中获得{8}点。\n【{9}型重机枪】威力提升1次后：命中获得{10}点。\n【{11}型重机枪】威力提升2次后：命中获得{12}点。",
+              "status": "ok"
+            }
+          },
+          "term": "过载",
+          "arguments": [
+            "31",
+            "9",
+            "31",
+            "31",
+            "31",
+            "50%",
+            "90",
+            "31",
+            "2",
+            "31",
+            "4",
+            "31",
+            "6",
+            "31",
+            "31"
+          ],
+          "rendered": "【过载】上限为90点。\n【31型重机枪】未提升威力时：命中获得2点。\n【31型重机枪】威力提升1次后：命中获得4点。\n【31型重机枪】威力提升2次后：命中获得6点。"
+        }
+      ]
+    }
+  ]
+}

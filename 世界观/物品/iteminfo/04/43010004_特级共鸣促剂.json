@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 43010004,
+      "title": "特级共鸣促剂",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 43010004
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 43010004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_43010004_Name",
+              "raw": "特级共鸣促剂",
+              "text": "特级共鸣促剂",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_43010004_AttributesDescription",
+              "raw": "可为共鸣者增加20000点经验。",
+              "text": "可为共鸣者增加20000点经验。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_43010004_BgDescription",
+              "raw": "能极大幅度提升频率感知的促剂，其配方被置于最高规格的保险库中。据说，该促剂的发明者本人就是一名实力强大的共鸣者，平生最大的愿望就是培养出能超越自己的继承人。",
+              "text": "能极大幅度提升频率感知的促剂，其配方被置于最高规格的保险库中。据说，该促剂的发明者本人就是一名实力强大的共鸣者，平生最大的愿望就是培养出能超越自己的继承人。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_43010004_ObtainedShowDescription",
+              "raw": "可为共鸣者增加20000点经验。",
+              "text": "可为共鸣者增加20000点经验。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 11
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_11_Name",
+              "raw": "共鸣者经验材料",
+              "text": "共鸣者经验材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

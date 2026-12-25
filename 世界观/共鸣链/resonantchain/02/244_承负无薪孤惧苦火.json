@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 244,
+      "title": "承负无薪孤惧苦火",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 244
+      },
+      "metadata": {
+        "GroupId": 1208,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 244
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_244_NodeName",
+              "raw": "承负无薪孤惧苦火",
+              "text": "承负无薪孤惧苦火",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_244_AttributesDescription",
+              "raw": "队伍中的角色施放声骸技能时，使队伍中所有角色全属性伤害加成提升{0}，持续{1}秒。",
+              "text": "队伍中的角色施放声骸技能时，使队伍中所有角色全属性伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人补充资料",
+      "id": 320000111,
+      "title": "戏猿",
+      "source": {
+        "file": "db_monster_Info.db",
+        "table": "monsterinfo",
+        "id": 320000111
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "敌人补充资料",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 320000111
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000111_Name",
+              "raw": "戏猿",
+              "text": "戏猿",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_320000110_UndiscoveredDes",
+              "raw": "穿梭在无光之森间的啸叫种残象，通常群体聚集，据记录其能驱动少量风力作为攻击手段，危险度隶属于巨浪级。",
+              "text": "穿梭在无光之森间的啸叫种残象，通常群体聚集，据记录其能驱动少量风力作为攻击手段，危险度隶属于巨浪级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_320000110_DiscoveredDes",
+              "raw": "该敌人<color=Wind>气动伤害</color><color=HighlightB>抗性提高</color>。\n出现于密林区域的拟态猿，似乎以盗窃人类的物品作为战利品来彰显地位。\n与其他拟态猿相比，嚣风戏猿可以凝聚气流，其不仅会使用气流发动远程攻击，还懂得利用风场限制目标的移动。",
+              "text": "该敌人气动伤害抗性提高。\n出现于密林区域的拟态猿，似乎以盗窃人类的物品作为战利品来彰显地位。\n与其他拟态猿相比，嚣风戏猿可以凝聚气流，其不仅会使用气流发动远程攻击，还懂得利用风场限制目标的移动。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

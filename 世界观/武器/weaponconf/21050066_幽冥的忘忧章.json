@@ -1,0 +1,194 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21050066,
+      "title": "幽冥的忘忧章",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21050066
+      },
+      "metadata": {
+        "ItemId": 21050066,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21050066
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21050066_WeaponName",
+              "raw": "幽冥的忘忧章",
+              "text": "幽冥的忘忧章",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21050066_BgDescription",
+              "raw": "我不在那里，也没有死去。\n我将追随死亡，用享受掩盖恐惧，以未来换回过去。",
+              "text": "我不在那里，也没有死去。\n我将追随死亡，用享受掩盖恐惧，以未来换回过去。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21050066_AttributesDescription",
+              "raw": "我不在那里，也没有死去。\n我将追随死亡，用享受掩盖恐惧，以未来换回过去。",
+              "text": "我不在那里，也没有死去。\n我将追随死亡，用享受掩盖恐惧，以未来换回过去。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21050066_ObtainedShowDescription",
+              "raw": "我不在那里，也没有死去。\n我将追随死亡，用享受掩盖恐惧，以未来换回过去。",
+              "text": "我不在那里，也没有死去。\n我将追随死亡，用享受掩盖恐惧，以未来换回过去。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21050066_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21050066_Desc",
+              "raw": "攻击提升{0}。造成声骸技能伤害后{1}秒内，共鸣技能伤害加成提升{2}，声骸技能伤害加深{3}，且造成伤害时无视目标{4}防御。",
+              "text": "攻击提升{0}。造成声骸技能伤害后{1}秒内，共鸣技能伤害加成提升{2}，声骸技能伤害加深{3}，且造成伤害时无视目标{4}防御。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 546
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050066_Name",
+              "raw": "安魂曲",
+              "text": "安魂曲",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "12",
+            "32%",
+            "32%",
+            "8%"
+          ],
+          "rendered": "攻击提升12%。造成声骸技能伤害后12秒内，共鸣技能伤害加成提升32%，声骸技能伤害加深32%，且造成伤害时无视目标8%防御。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 547
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050066_Name",
+              "raw": "安魂曲",
+              "text": "安魂曲",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "12",
+            "40%",
+            "40%",
+            "10%"
+          ],
+          "rendered": "攻击提升15%。造成声骸技能伤害后12秒内，共鸣技能伤害加成提升40%，声骸技能伤害加深40%，且造成伤害时无视目标10%防御。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 548
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050066_Name",
+              "raw": "安魂曲",
+              "text": "安魂曲",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "12",
+            "48%",
+            "48%",
+            "12%"
+          ],
+          "rendered": "攻击提升18%。造成声骸技能伤害后12秒内，共鸣技能伤害加成提升48%，声骸技能伤害加深48%，且造成伤害时无视目标12%防御。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 549
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050066_Name",
+              "raw": "安魂曲",
+              "text": "安魂曲",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "12",
+            "56%",
+            "56%",
+            "14%"
+          ],
+          "rendered": "攻击提升21%。造成声骸技能伤害后12秒内，共鸣技能伤害加成提升56%，声骸技能伤害加深56%，且造成伤害时无视目标14%防御。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 550
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21050066_Name",
+              "raw": "安魂曲",
+              "text": "安魂曲",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "12",
+            "64%",
+            "64%",
+            "16%"
+          ],
+          "rendered": "攻击提升24%。造成声骸技能伤害后12秒内，共鸣技能伤害加成提升64%，声骸技能伤害加深64%，且造成伤害时无视目标16%防御。"
+        }
+      ]
+    }
+  ]
+}

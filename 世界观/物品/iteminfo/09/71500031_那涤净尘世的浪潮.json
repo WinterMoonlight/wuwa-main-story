@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500031,
+      "title": "那涤净尘世的浪潮",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500031
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500031
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500031_Name",
+              "raw": "那涤净尘世的浪潮",
+              "text": "那涤净尘世的浪潮",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500031_AttributesDescription",
+              "raw": "角色施放共鸣解放时，自身衍射伤害加成每秒提升36%，最多叠加4层。15秒后移除该加成效果\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "角色施放共鸣解放时，自身衍射伤害加成每秒提升36%，最多叠加4层。15秒后移除该加成效果\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500031_BgDescription",
+              "raw": "某些教士认为，黑潮并不是灾难，而是能够筛选出义人，并清洗无信者的试炼。这些离经叛道的想法很快就湮没在了历史之中，但他们模仿黑潮之力所制造的禁忌武器，依然有一部分失落在海底深处。",
+              "text": "某些教士认为，黑潮并不是灾难，而是能够筛选出义人，并清洗无信者的试炼。这些离经叛道的想法很快就湮没在了历史之中，但他们模仿黑潮之力所制造的禁忌武器，依然有一部分失落在海底深处。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500031_ObtainedShowDescription",
+              "raw": "角色施放共鸣解放时，自身衍射伤害加成每秒提升36%，最多叠加4层。15秒后移除该加成效果",
+              "text": "角色施放共鸣解放时，自身衍射伤害加成每秒提升36%，最多叠加4层。15秒后移除该加成效果",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

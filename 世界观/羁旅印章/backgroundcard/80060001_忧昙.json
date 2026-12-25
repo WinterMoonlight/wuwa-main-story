@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "cards",
+      "kind": "羁旅印章",
+      "id": 80060001,
+      "title": "忧昙",
+      "source": {
+        "file": "db_personal_card.db",
+        "table": "backgroundcard",
+        "id": 80060001
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "羁旅印章",
+          "source": {
+            "file": "db_personal_card.db",
+            "table": "backgroundcard",
+            "id": 80060001
+          },
+          "fields": {
+            "名称": {
+              "key": "BackgroundCard_80060001_Title",
+              "raw": "忧昙",
+              "text": "忧昙",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "BackgroundCard_80060001_AttributesDescription",
+              "raw": "无法实现的愿望，以另一种形式向她回应。",
+              "text": "无法实现的愿望，以另一种形式向她回应。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "BackgroundCard_80060000_TypeDescription",
+              "raw": "羁旅印章",
+              "text": "羁旅印章",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "获取提示": {
+              "key": "BackgroundCard_80060001_Tips",
+              "raw": "敬请期待。",
+              "text": "敬请期待。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

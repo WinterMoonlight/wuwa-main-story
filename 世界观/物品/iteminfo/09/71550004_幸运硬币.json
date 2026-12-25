@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71550004,
+      "title": "幸运硬币",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71550004
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71550004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71550004_Name",
+              "raw": "幸运硬币",
+              "text": "幸运硬币",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71550004_AttributesDescription",
+              "raw": "一枚完整的硬币。在月光下，硬币显现出的地图指向了德雷克的宝藏。",
+              "text": "一枚完整的硬币。在月光下，硬币显现出的地图指向了德雷克的宝藏。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71550004_BgDescription",
+              "raw": "终于完整的硬币，通过硬币可以知道宝藏的信息。如此一来，航向确定，该起航了！",
+              "text": "终于完整的硬币，通过硬币可以知道宝藏的信息。如此一来，航向确定，该起航了！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71550004_ObtainedShowDescription",
+              "raw": "一枚完整的硬币。在月光下，硬币显现出的地图指向了德雷克的宝藏。",
+              "text": "一枚完整的硬币。在月光下，硬币显现出的地图指向了德雷克的宝藏。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

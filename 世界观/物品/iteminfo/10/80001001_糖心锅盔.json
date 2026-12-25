@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001001,
+      "title": "糖心锅盔",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001001
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001001_Name",
+              "raw": "糖心锅盔",
+              "text": "糖心锅盔",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001001_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者220点防御力，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者220点防御力，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001001_BgDescription",
+              "raw": "在锅盔中加入白糖做成的糖心锅盔是折枝最喜欢的食物。这份简单的烤饼香甜可口，短时间内极易补充能量，成本低廉，保质期还长，折枝学会它的做法后，家中常备，外出必备。",
+              "text": "在锅盔中加入白糖做成的糖心锅盔是折枝最喜欢的食物。这份简单的烤饼香甜可口，短时间内极易补充能量，成本低廉，保质期还长，折枝学会它的做法后，家中常备，外出必备。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001001_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者220点防御力，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者220点防御力，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

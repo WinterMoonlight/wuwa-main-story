@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 96,
+      "title": "雨幕，猩红",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 96
+      },
+      "metadata": {
+        "Type": 127
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 96
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_96_Name",
+              "raw": "雨幕，猩红",
+              "text": "雨幕，猩红",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_96_Descrtption",
+              "raw": "雨线倾泻的夜幕中，唯有她能窥见那根震颤的，绯色弦线。",
+              "text": "雨线倾泻的夜幕中，唯有她能窥见那根震颤的，绯色弦线。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 127
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_127_TypeDescription",
+              "raw": "时隙废都 第二章 曙光停摆于荒地之上",
+              "text": "时隙废都 第二章 曙光停摆于荒地之上",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

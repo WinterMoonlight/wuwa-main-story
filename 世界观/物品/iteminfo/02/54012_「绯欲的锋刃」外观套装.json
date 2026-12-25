@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 54012,
+      "title": "「绯欲的锋刃」外观套装",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 54012
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 54012
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_54012_Name",
+              "raw": "「绯欲的锋刃」外观套装",
+              "text": "「绯欲的锋刃」外观套装",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "MechaPart_Anna_Weapon",
+              "raw": "绯欲的锋刃",
+              "text": "绯欲的锋刃",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "MechaPart_Background_Anna_Weapon",
+              "raw": "绯欲的锋刃-主题定制隧铠武器。\n蔷薇绽放，血色蜿蜒。\n这个世界从来就不是非黑即白，维护正义的规则，可以有很多种手段。",
+              "text": "绯欲的锋刃-主题定制隧铠武器。\n蔷薇绽放，血色蜿蜒。\n这个世界从来就不是非黑即白，维护正义的规则，可以有很多种手段。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 76
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_76_Name",
+              "raw": "隧铠涂装模块",
+              "text": "隧铠涂装模块",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

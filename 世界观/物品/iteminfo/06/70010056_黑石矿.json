@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010056,
+      "title": "黑石矿",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010056
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010056
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010056_Name",
+              "raw": "黑石矿",
+              "text": "黑石矿",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010056_AttributesDescription",
+              "raw": "能源矿石。",
+              "text": "能源矿石。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010056_BgDescription",
+              "raw": "逐渐被淘汰的能源矿石，现多数作为精炼原料使用，不知怎么落到了流放者的手里。",
+              "text": "逐渐被淘汰的能源矿石，现多数作为精炼原料使用，不知怎么落到了流放者的手里。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010056_ObtainedShowDescription",
+              "raw": "能源矿石。",
+              "text": "能源矿石。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

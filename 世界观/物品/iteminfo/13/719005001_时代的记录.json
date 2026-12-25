@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 719005001,
+      "title": "时代的记录",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 719005001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 719005001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_719005001_Name",
+              "raw": "时代的记录",
+              "text": "时代的记录",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_719005001_AttributesDescription",
+              "raw": "记录着布法罗山脉的照片被整理成册，静谧地诉说着战争的痕迹。",
+              "text": "记录着布法罗山脉的照片被整理成册，静谧地诉说着战争的痕迹。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_719005001_BgDescription",
+              "raw": "那些由你拍摄的照片被整理成册，记录着布法罗山脉那些被战争破坏、永远无法重现的风景和人文。 \n原谅不等于忘却，驻足不等于悔恨。",
+              "text": "那些由你拍摄的照片被整理成册，记录着布法罗山脉那些被战争破坏、永远无法重现的风景和人文。 \n原谅不等于忘却，驻足不等于悔恨。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

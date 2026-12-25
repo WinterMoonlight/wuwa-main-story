@@ -1,0 +1,52 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 130605,
+      "title": "王之界域",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 130605
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 130605
+          },
+          "fields": {
+            "名称": {
+              "key": "Term130605_Title",
+              "raw": "王之界域",
+              "text": "王之界域",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term130605_Desc",
+              "raw": "·<color=Highlight>王之界域</color>持续{3}秒。\n·<color=Highlight>王之界域</color>存在时：队伍中角色施放<color=Highlight>变奏技能</color>时，获得基于奥古斯塔最大生命{4}+{5}的护盾，不可叠加，持续{6}秒。该护盾在切换至其他角色时不会继承。",
+              "text": "·王之界域持续{3}秒。\n·王之界域存在时：队伍中角色施放变奏技能时，获得基于奥古斯塔最大生命{4}+{5}的护盾，不可叠加，持续{6}秒。该护盾在切换至其他角色时不会继承。",
+              "status": "ok"
+            }
+          },
+          "term": "王之界域",
+          "arguments": [
+            "2",
+            "7",
+            "9",
+            "30",
+            "5%",
+            "650",
+            "10"
+          ],
+          "rendered": "·王之界域持续30秒。\n·王之界域存在时：队伍中角色施放变奏技能时，获得基于奥古斯塔最大生命5%+650的护盾，不可叠加，持续10秒。该护盾在切换至其他角色时不会继承。"
+        }
+      ]
+    }
+  ]
+}

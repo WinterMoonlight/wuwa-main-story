@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 54,
+      "title": "遗落梦镜",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 54
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 54
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_54_Name",
+              "raw": "遗落梦镜",
+              "text": "遗落梦镜",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_54_AttributesDescription",
+              "raw": "倒影着白猫影子的镜片，可凭此解锁梦境演变。",
+              "text": "倒影着白猫影子的镜片，可凭此解锁梦境演变。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_54_BgDescription",
+              "raw": "一块残缺的镜片，倒映着白猫的影子，镜片的两面究竟谁是真，谁是假？就如同踏入梦境一般。",
+              "text": "一块残缺的镜片，倒映着白猫的影子，镜片的两面究竟谁是真，谁是假？就如同踏入梦境一般。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_54_ObtainedShowDescription",
+              "raw": "倒影着白猫影子的镜片，可凭此解锁梦境演变。",
+              "text": "倒影着白猫影子的镜片，可凭此解锁梦境演变。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

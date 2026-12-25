@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003205,
+      "title": "无垠之风",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003205
+      },
+      "metadata": {
+        "SkillGroupId": 1406
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003205
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003205_SkillName",
+              "raw": "无垠之风",
+              "text": "无垠之风",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003205_SkillDescribe",
+              "raw": "共鸣解放<color=Highlight>万象归墟</color>治疗量提升{0}。",
+              "text": "共鸣解放万象归墟治疗量提升{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003205_SkillResume",
+              "raw": "共鸣解放治疗量提升{0}。",
+              "text": "共鸣解放治疗量提升{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003205_SkillDescribe",
+              "raw": "共鸣解放<color=Highlight>万象归墟</color>治疗量提升{0}。",
+              "text": "共鸣解放万象归墟治疗量提升{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

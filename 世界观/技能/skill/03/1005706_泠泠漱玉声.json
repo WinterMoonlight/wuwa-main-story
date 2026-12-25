@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005706,
+      "title": "泠泠漱玉声",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005706
+      },
+      "metadata": {
+        "SkillGroupId": 1110
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005706
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005706_SkillName",
+              "raw": "泠泠漱玉声",
+              "text": "泠泠漱玉声",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005706_SkillDescribe",
+              "raw": "攻击目标，造成<color=Ice>冷凝伤害</color>，为命中的目标附加1次<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n施放时，消耗所有<color=Highlight>【<te href=111007>水云息</te>】</color>，牵引周围的目标，进入<color=Highlight><te href=111006>濯雨时</te></color>。",
+              "text": "攻击目标，造成冷凝伤害，为命中的目标附加1次【霜渐效应】。\n施放时，消耗所有【水云息】，牵引周围的目标，进入濯雨时。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005706_SkillResume",
+              "raw": "攻击目标，造成<color=Ice>冷凝伤害</color>。施放时进入<color=Highlight>水袖形态</color>。",
+              "text": "攻击目标，造成冷凝伤害。施放时进入水袖形态。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005706_SkillDescribe",
+              "raw": "攻击目标，造成<color=Ice>冷凝伤害</color>，为命中的目标附加1次<color=Highlight>【<te href=850010>霜渐效应</te>】</color>。\n施放时，消耗所有<color=Highlight>【<te href=111007>水云息</te>】</color>，牵引周围的目标，进入<color=Highlight><te href=111006>濯雨时</te></color>。",
+              "text": "攻击目标，造成冷凝伤害，为命中的目标附加1次【霜渐效应】。\n施放时，消耗所有【水云息】，牵引周围的目标，进入濯雨时。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

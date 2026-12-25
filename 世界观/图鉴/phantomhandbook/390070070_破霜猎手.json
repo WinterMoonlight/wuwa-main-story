@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390070070,
+      "title": "破霜猎手",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390070070
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390070070
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390070070_Name",
+              "raw": "破霜猎手",
+              "text": "破霜猎手",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390070070_TypeDescrtption",
+              "raw": "残象-失序种",
+              "text": "残象-失序种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390070070_Intensity",
+              "raw": "轻波级",
+              "text": "轻波级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390070070_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390070070_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390070070_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【共鸣效率】\n【冷凝伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【共鸣效率】\n【冷凝伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390070070_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390070070_Descrtption2",
+              "raw": "召唤破霜猎手投掷冰枪，直接命中造成冷凝伤害，聚能过程每段造成伤害，爆炸时造成冷凝伤害。",
+              "text": "召唤破霜猎手投掷冰枪，直接命中造成冷凝伤害，聚能过程每段造成伤害，爆炸时造成冷凝伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000102
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000040_Name",
+              "raw": "破霜猎手",
+              "text": "破霜猎手",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200014
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 222
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200014_DescriptionEx",
+              "raw": "使用声骸技能，召唤破霜猎手投掷冰矛，直接命中时造成{0}冷凝伤害，聚能过程造成10次{1}冷凝伤害，爆炸造成{2}冷凝伤害。\n技能冷却：{3}秒",
+              "text": "使用声骸技能，召唤破霜猎手投掷冰矛，直接命中时造成{0}冷凝伤害，聚能过程造成10次{1}冷凝伤害，爆炸造成{2}冷凝伤害。\n技能冷却：{3}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200014_SimplyDescription",
+              "raw": "召唤破霜猎手投掷冰枪造成冷凝伤害。",
+              "text": "召唤破霜猎手投掷冰枪造成冷凝伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

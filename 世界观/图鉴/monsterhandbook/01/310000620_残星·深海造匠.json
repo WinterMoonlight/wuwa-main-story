@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000620,
+      "title": "残星·深海造匠",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000620
+      },
+      "metadata": {
+        "MonsterId": 0,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000620
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000620
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000620_Name",
+              "raw": "残星·深海造匠",
+              "text": "残星·深海造匠",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000620_UndiscoveredDes",
+              "raw": "残星会的造匠，突如其来的变奏使他们浑身冰冷，经历了海底失控后，他们再也回不去往日的样貌。",
+              "text": "残星会的造匠，突如其来的变奏使他们浑身冰冷，经历了海底失控后，他们再也回不去往日的样貌。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000620_DiscoveredDes",
+              "raw": "该敌人<color=Ice>冷凝伤害</color><color=HighlightB>抗性提高</color>。\n残星会的造匠，扭曲融合的深海频率从他们的肩头喷薄而出。\n变奏的旋律谱写着撕扯的疼痛，异化的频率编织成冻结的囚笼。",
+              "text": "该敌人冷凝伤害抗性提高。\n残星会的造匠，扭曲融合的深海频率从他们的肩头喷薄而出。\n变奏的旋律谱写着撕扯的疼痛，异化的频率编织成冻结的囚笼。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

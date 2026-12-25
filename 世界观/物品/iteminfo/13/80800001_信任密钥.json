@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80800001,
+      "title": "信任密钥",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80800001
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80800001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80800001_Name",
+              "raw": "信任密钥",
+              "text": "信任密钥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80800001_AttributesDescription",
+              "raw": "与汉密斯建立信任关系的证明，可用于解锁和升级骑手训练的各项强化权限。",
+              "text": "与汉密斯建立信任关系的证明，可用于解锁和升级骑手训练的各项强化权限。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80800001_BgDescription",
+              "raw": "汉密斯向你开放底层数据端口时，凝结的数据实体。你竟能从这虚拟的造物中感知到某种“温暖”——它虽是逻辑计算的产物，却也是“心意”的雏形。",
+              "text": "汉密斯向你开放底层数据端口时，凝结的数据实体。你竟能从这虚拟的造物中感知到某种“温暖”——它虽是逻辑计算的产物，却也是“心意”的雏形。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80800001_ObtainedShowDescription",
+              "raw": "dnt/幸存者武器/角色升级代币其他描述",
+              "text": "dnt/幸存者武器/角色升级代币其他描述",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

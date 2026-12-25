@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130037,
+      "title": "命运的独奏者",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130037
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130037
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_31",
+              "raw": "命运的独奏者",
+              "text": "命运的独奏者",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_31",
+              "raw": "星空的前奏在锵鸣，少女的歌谣即使在黑夜中也生出似火的骄阳，与夏日一般生命昌盛，却又比夏日温婉。吹啊吹啊，风将故事带去了黎明升起的远方。",
+              "text": "星空的前奏在锵鸣，少女的歌谣即使在黑夜中也生出似火的骄阳，与夏日一般生命昌盛，却又比夏日温婉。吹啊吹啊，风将故事带去了黎明升起的远方。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_31",
+              "raw": "激活夏空的全部共鸣链",
+              "text": "激活夏空的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_31",
+              "raw": "激活夏空的全部共鸣链",
+              "text": "激活夏空的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

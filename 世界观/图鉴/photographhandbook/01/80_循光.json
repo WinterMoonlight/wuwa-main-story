@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 80,
+      "title": "循光",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 80
+      },
+      "metadata": {
+        "Type": 122
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 80
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_80_Name",
+              "raw": "循光",
+              "text": "循光",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_80_Descrtption",
+              "raw": "“正因为烈阳不吝辉光，人心才会循光而至。”",
+              "text": "“正因为烈阳不吝辉光，人心才会循光而至。”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 122
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_122_TypeDescription",
+              "raw": "黎那汐塔 第二章 灼我以烈阳",
+              "text": "黎那汐塔 第二章 灼我以烈阳",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

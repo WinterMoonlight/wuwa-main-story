@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200017,
+      "title": "《金瞳异人剑法》",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200017
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200017
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200017_Name",
+              "raw": "《金瞳异人剑法》",
+              "text": "《金瞳异人剑法》",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200017_AttributesDescription",
+              "raw": "古朴陈旧的剑法秘籍，里面描绘了不少似曾相识的剑招。",
+              "text": "古朴陈旧的剑法秘籍，里面描绘了不少似曾相识的剑招。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200017_BgDescription",
+              "raw": "秘籍周身浸润着温和的剑气，虽历经漫长岁月，外表却只留下了些许磨损的痕迹。看得出来，持有者很珍视它。",
+              "text": "秘籍周身浸润着温和的剑气，虽历经漫长岁月，外表却只留下了些许磨损的痕迹。看得出来，持有者很珍视它。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200017_ObtainedShowDescription",
+              "raw": "有些似曾相识的剑法秘籍。",
+              "text": "有些似曾相识的剑法秘籍。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

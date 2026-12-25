@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 166,
+      "title": "千万“奇藏”于箱中汇聚",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 166
+      },
+      "metadata": {
+        "GroupId": 1606,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 166
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_166_NodeName",
+              "raw": "千万“奇藏”于箱中汇聚",
+              "text": "千万“奇藏”于箱中汇聚",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_166_AttributesDescription",
+              "raw": "施放共鸣技能<color=Highlight>高难度设计</color>时，普攻<color=Highlight>幻想照进现实</color>伤害倍率提升{0}，持续{1}秒。",
+              "text": "施放共鸣技能高难度设计时，普攻幻想照进现实伤害倍率提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

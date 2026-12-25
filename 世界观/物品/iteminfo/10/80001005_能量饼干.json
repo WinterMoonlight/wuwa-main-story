@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001005,
+      "title": "能量饼干",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001005
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001005
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001005_Name",
+              "raw": "能量饼干",
+              "text": "能量饼干",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001005_AttributesDescription",
+              "raw": "减少队伍中指定共鸣者30%钩索冷却时间，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中指定共鸣者30%钩索冷却时间，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001005_BgDescription",
+              "raw": "卡卡罗一直对瑝珑的戍边粮情有独钟，认为其已经能够满足野外的基本果腹需求，口感也别具特色。\n但为了照顾到一些佣兵团内小朋友的口味，卡卡罗在此基础上又进行了改良，在其中添加了果干，糖豆等调剂，设计了多种口味。",
+              "text": "卡卡罗一直对瑝珑的戍边粮情有独钟，认为其已经能够满足野外的基本果腹需求，口感也别具特色。\n但为了照顾到一些佣兵团内小朋友的口味，卡卡罗在此基础上又进行了改良，在其中添加了果干，糖豆等调剂，设计了多种口味。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001005_ObtainedShowDescription",
+              "raw": "减少队伍中指定共鸣者30%钩索冷却时间，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中指定共鸣者30%钩索冷却时间，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

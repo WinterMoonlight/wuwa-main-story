@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000043,
+      "title": "飞廉之猩",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000043
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000043
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_6000043_Name",
+              "raw": "飞廉之猩",
+              "text": "飞廉之猩",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_6000043_TypeDescrtption",
+              "raw": "异变动物",
+              "text": "异变动物",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_6000043_Intensity",
+              "raw": "怒涛级",
+              "text": "怒涛级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_6000043_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_6000043_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_6000043_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【暴击】\n【气动伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击伤害】\n【暴击】\n【气动伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_6000043_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_6000043_Descrtption2",
+              "raw": "变身飞廉之猩，发动一次挥棍攻击，造成气动伤害。",
+              "text": "变身飞廉之猩，发动一次挥棍攻击，造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000432
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_330000050_Name",
+              "raw": "飞廉之猩",
+              "text": "飞廉之猩",
+              "status": "ok"
+            }
+          },
+          "skill_id": 280006
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 842
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_280006_DescriptionEx",
+              "raw": "使用声骸技能，幻形为飞廉之猩进行踢击。如果踢击命中则会接续一记追击，踢击造成{0}气动伤害，追击造成{1}气动伤害。\n追击命中后，自身气动伤害加成提升{2}，重击伤害加成提升{3}，持续{4}秒。\n技能冷却：{5}秒",
+              "text": "使用声骸技能，幻形为飞廉之猩进行踢击。如果踢击命中则会接续一记追击，踢击造成{0}气动伤害，追击造成{1}气动伤害。\n追击命中后，自身气动伤害加成提升{2}，重击伤害加成提升{3}，持续{4}秒。\n技能冷却：{5}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_280006_SimplyDescription",
+              "raw": "幻形为飞廉之猩，连续攻击敌人造成气动伤害，提高自身的气动和重击伤害。",
+              "text": "幻形为飞廉之猩，连续攻击敌人造成气动伤害，提高自身的气动和重击伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

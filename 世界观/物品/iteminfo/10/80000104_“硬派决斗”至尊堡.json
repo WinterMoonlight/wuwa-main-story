@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000104,
+      "title": "“硬派决斗”至尊堡",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000104
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000104
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000104_Name",
+              "raw": "“硬派决斗”至尊堡",
+              "text": "“硬派决斗”至尊堡",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000104_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者20%偏谐值累积效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者20%偏谐值累积效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000104_BgDescription",
+              "raw": "以铁锨现烤的肉饼、煎蛋、烤章鱼腿，热力滚烫，层层叠叠的馅料垒出堪称恐怖的高度，只能用匕首固定防止食材倾倒。从各方面来说，都绝无可能一口吞下。精力充沛的淘金客们因此发现了新的决斗项目，纷纷开始比赛谁能最快把它吃完。\n\n匕首不是赠送餐具，吃完了汉堡记得还回来。",
+              "text": "以铁锨现烤的肉饼、煎蛋、烤章鱼腿，热力滚烫，层层叠叠的馅料垒出堪称恐怖的高度，只能用匕首固定防止食材倾倒。从各方面来说，都绝无可能一口吞下。精力充沛的淘金客们因此发现了新的决斗项目，纷纷开始比赛谁能最快把它吃完。\n\n匕首不是赠送餐具，吃完了汉堡记得还回来。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000104_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者20%偏谐值累积效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者20%偏谐值累积效率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

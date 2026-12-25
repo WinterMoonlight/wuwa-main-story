@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000216,
+      "title": "拾遗突破补给箱Ⅳ",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000216
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000216
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000216_Name",
+              "raw": "拾遗突破补给箱Ⅳ",
+              "text": "拾遗突破补给箱Ⅳ",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000216_AttributesDescription",
+              "raw": "开启后可以自选获得一种共鸣者突破的采集材料：\n栖云翼*1\n游霞惊梦*1\n白刃繁*1\n赤铃兰*1\n勿忘我*1\n…...",
+              "text": "开启后可以自选获得一种共鸣者突破的采集材料：\n栖云翼*1\n游霞惊梦*1\n白刃繁*1\n赤铃兰*1\n勿忘我*1\n…...",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000210_BgDescription",
+              "raw": "黑海岸的各个执花外出调查采样时获得的生态样本，交由泰缇斯之底的金枝地进行移栽、封箱与收容。必要时，材料舱内的收容物可作为补给，供人员自由调用。",
+              "text": "黑海岸的各个执花外出调查采样时获得的生态样本，交由泰缇斯之底的金枝地进行移栽、封箱与收容。必要时，材料舱内的收容物可作为补给，供人员自由调用。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000216_ObtainedShowDescription",
+              "raw": "开启后可以自选获得一种共鸣者突破的采集材料：\n栖云翼*1\n游霞惊梦*1\n白刃繁*1\n赤铃兰*1\n勿忘我*1\n…...",
+              "text": "开启后可以自选获得一种共鸣者突破的采集材料：\n栖云翼*1\n游霞惊梦*1\n白刃繁*1\n赤铃兰*1\n勿忘我*1\n…...",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

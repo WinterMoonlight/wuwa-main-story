@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100044,
+      "title": "我们选择天空",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100044
+      },
+      "metadata": {
+        "Type": 10700
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100044
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100044_Name",
+              "raw": "我们选择天空",
+              "text": "我们选择天空",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100044_Descrtption",
+              "raw": "幕间",
+              "text": "幕间",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10700
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10017_TypeDescription",
+              "raw": "第三章 驶向尚未点亮之星",
+              "text": "第三章 驶向尚未点亮之星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

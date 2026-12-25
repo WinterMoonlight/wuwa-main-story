@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 28,
+      "title": "海渊珊瑚",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 28
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 28
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_28_Name",
+              "raw": "海渊珊瑚",
+              "text": "海渊珊瑚",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_28_AttributesDescription",
+              "raw": "黎乔利渔民之间珍藏的珊瑚，用于兑换奖励。",
+              "text": "黎乔利渔民之间珍藏的珊瑚，用于兑换奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_28_BgDescription",
+              "raw": "用珍贵的珊瑚换点什么自然也是这里的传统，不过，不是所有珊瑚都是被海浪拍到岸边的。",
+              "text": "用珍贵的珊瑚换点什么自然也是这里的传统，不过，不是所有珊瑚都是被海浪拍到岸边的。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_28_ObtainedShowDescription",
+              "raw": "黎乔利渔民之间珍藏的珊瑚，用于兑换奖励。",
+              "text": "黎乔利渔民之间珍藏的珊瑚，用于兑换奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

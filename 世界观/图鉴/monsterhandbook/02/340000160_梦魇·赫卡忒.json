@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 340000160,
+      "title": "梦魇·赫卡忒",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 340000160
+      },
+      "metadata": {
+        "MonsterId": 6000115,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 340000160
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 340000160
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000160_Name",
+              "raw": "梦魇·赫卡忒",
+              "text": "梦魇·赫卡忒",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_340000160_UndiscoveredDes",
+              "raw": "隐藏在梦境节点所构建的网络中的特殊残象。",
+              "text": "隐藏在梦境节点所构建的网络中的特殊残象。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_340000160_DiscoveredDes",
+              "raw": "该敌人<color=Dark>湮灭伤害</color><color=HighlightB>抗性提高</color>。\n隐藏在梦境节点所构建的网络中的特殊残象，汇聚了某种负面情感的频率。",
+              "text": "该敌人湮灭伤害抗性提高。\n隐藏在梦境节点所构建的网络中的特殊残象，汇聚了某种负面情感的频率。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

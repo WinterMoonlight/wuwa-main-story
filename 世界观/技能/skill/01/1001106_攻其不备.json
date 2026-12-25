@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001106,
+      "title": "攻其不备",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001106
+      },
+      "metadata": {
+        "SkillGroupId": 1404
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001106
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001106_SkillName",
+              "raw": "攻其不备",
+              "text": "攻其不备",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001106_SkillDescribe",
+              "raw": "忌炎手持长枪，自空中刺向目标，造成<color=Wind>气动伤害</color>。",
+              "text": "忌炎手持长枪，自空中刺向目标，造成气动伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001106_SkillResume",
+              "raw": "造成<color=Wind>气动伤害</color>。",
+              "text": "造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001106_SkillDescribe",
+              "raw": "忌炎手持长枪，自空中刺向目标，造成<color=Wind>气动伤害</color>。",
+              "text": "忌炎手持长枪，自空中刺向目标，造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

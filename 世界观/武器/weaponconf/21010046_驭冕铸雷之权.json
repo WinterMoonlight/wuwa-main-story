@@ -1,0 +1,199 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21010046,
+      "title": "驭冕铸雷之权",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21010046
+      },
+      "metadata": {
+        "ItemId": 21010046,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21010046
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21010046_WeaponName",
+              "raw": "驭冕铸雷之权",
+              "text": "驭冕铸雷之权",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21010046_BgDescription",
+              "raw": "雷霆会灼净她的沉疴与软弱，在那由血与砂铸成的熔炉中，她将不再是尘埃，而是辉煌夺目的太阳。",
+              "text": "雷霆会灼净她的沉疴与软弱，在那由血与砂铸成的熔炉中，她将不再是尘埃，而是辉煌夺目的太阳。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21010046_AttributesDescription",
+              "raw": "雷霆会灼净她的沉疴与软弱，在那由血与砂铸成的熔炉中，她将不再是尘埃，而是辉煌夺目的太阳。",
+              "text": "雷霆会灼净她的沉疴与软弱，在那由血与砂铸成的熔炉中，她将不再是尘埃，而是辉煌夺目的太阳。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21010046_ObtainedShowDescription",
+              "raw": "雷霆会灼净她的沉疴与软弱，在那由血与砂铸成的熔炉中，她将不再是尘埃，而是辉煌夺目的太阳。",
+              "text": "雷霆会灼净她的沉疴与软弱，在那由血与砂铸成的熔炉中，她将不再是尘埃，而是辉煌夺目的太阳。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21010046_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21010046_Desc",
+              "raw": "攻击提升{0}。施放变奏技能或共鸣技能时，重击伤害提升{1}，持续{2}秒；自身获得护盾时，重击伤害无视目标{3}防御，每0.5秒可生效1次，可叠加{4}层，持续{5}秒。",
+              "text": "攻击提升{0}。施放变奏技能或共鸣技能时，重击伤害提升{1}，持续{2}秒；自身获得护盾时，重击伤害无视目标{3}防御，每0.5秒可生效1次，可叠加{4}层，持续{5}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 551
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010046_Name",
+              "raw": "炽烈权霆",
+              "text": "炽烈权霆",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "12%",
+            "20%",
+            "15",
+            "7.2%",
+            "5",
+            "7"
+          ],
+          "rendered": "攻击提升12%。施放变奏技能或共鸣技能时，重击伤害提升20%，持续15秒；自身获得护盾时，重击伤害无视目标7.2%防御，每0.5秒可生效1次，可叠加5层，持续7秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 552
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010046_Name",
+              "raw": "炽烈权霆",
+              "text": "炽烈权霆",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "15%",
+            "25%",
+            "15",
+            "8.4%",
+            "5",
+            "7"
+          ],
+          "rendered": "攻击提升15%。施放变奏技能或共鸣技能时，重击伤害提升25%，持续15秒；自身获得护盾时，重击伤害无视目标8.4%防御，每0.5秒可生效1次，可叠加5层，持续7秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 553
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010046_Name",
+              "raw": "炽烈权霆",
+              "text": "炽烈权霆",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "18%",
+            "30%",
+            "15",
+            "9.6%",
+            "5",
+            "7"
+          ],
+          "rendered": "攻击提升18%。施放变奏技能或共鸣技能时，重击伤害提升30%，持续15秒；自身获得护盾时，重击伤害无视目标9.6%防御，每0.5秒可生效1次，可叠加5层，持续7秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 554
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010046_Name",
+              "raw": "炽烈权霆",
+              "text": "炽烈权霆",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "21%",
+            "35%",
+            "15",
+            "10.8%",
+            "5",
+            "7"
+          ],
+          "rendered": "攻击提升21%。施放变奏技能或共鸣技能时，重击伤害提升35%，持续15秒；自身获得护盾时，重击伤害无视目标10.8%防御，每0.5秒可生效1次，可叠加5层，持续7秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 555
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010046_Name",
+              "raw": "炽烈权霆",
+              "text": "炽烈权霆",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "24%",
+            "40%",
+            "15",
+            "12%",
+            "5",
+            "7"
+          ],
+          "rendered": "攻击提升24%。施放变奏技能或共鸣技能时，重击伤害提升40%，持续15秒；自身获得护盾时，重击伤害无视目标12%防御，每0.5秒可生效1次，可叠加5层，持续7秒。"
+        }
+      ]
+    }
+  ]
+}

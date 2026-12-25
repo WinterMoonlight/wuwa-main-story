@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010019,
+      "title": "粗制声料",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010019
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010019
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010019_Name",
+              "raw": "粗制声料",
+              "text": "粗制声料",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010019_AttributesDescription",
+              "raw": "流放者自制的土法声料。",
+              "text": "流放者自制的土法声料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010019_BgDescription",
+              "raw": "以隐火蜕为原料的粗制声料，可以让追求刺激的人看见紧张、恐惧的场面。虽然效果有限，但胜在简单易做。",
+              "text": "以隐火蜕为原料的粗制声料，可以让追求刺激的人看见紧张、恐惧的场面。虽然效果有限，但胜在简单易做。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010019_ObtainedShowDescription",
+              "raw": "流放者自制的土法声料。",
+              "text": "流放者自制的土法声料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

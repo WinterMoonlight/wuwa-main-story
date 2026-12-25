@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71190001,
+      "title": "达妮娅的生日蛋糕",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71190001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71190001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71190001_Name",
+              "raw": "达妮娅的生日蛋糕",
+              "text": "达妮娅的生日蛋糕",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71190001_AttributesDescription",
+              "raw": "深空联合出品的生日蛋糕，绝对不会有任何食品安全问题。",
+              "text": "深空联合出品的生日蛋糕，绝对不会有任何食品安全问题。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71190001_BgDescription",
+              "raw": "橘子口味的蛋糕，做工精致。应达妮娅本人要求，上面还加满了奇怪的硬质糖果和果干……令人不禁怀疑起它的口感。",
+              "text": "橘子口味的蛋糕，做工精致。应达妮娅本人要求，上面还加满了奇怪的硬质糖果和果干……令人不禁怀疑起它的口感。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71190001_ObtainedShowDescription",
+              "raw": "深空联合出品的生日蛋糕，绝对不会有任何食品安全问题。",
+              "text": "深空联合出品的生日蛋糕，绝对不会有任何食品安全问题。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

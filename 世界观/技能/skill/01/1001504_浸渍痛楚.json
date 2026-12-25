@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001504,
+      "title": "浸渍痛楚",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001504
+      },
+      "metadata": {
+        "SkillGroupId": 1302
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001504
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001504_SkillName",
+              "raw": "浸渍痛楚",
+              "text": "浸渍痛楚",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001504_SkillDescribe",
+              "raw": "使用共鸣技能<color=Highlight>磁殛咆哮</color>后，暴击提升{0}，持续{1}秒。",
+              "text": "使用共鸣技能磁殛咆哮后，暴击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001504_SkillResume",
+              "raw": "使用共鸣技能<color=Highlight>磁殛咆哮</color>后，暴击提升{0}，持续{1}秒。",
+              "text": "使用共鸣技能磁殛咆哮后，暴击提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001504_SkillDescribe",
+              "raw": "使用共鸣技能<color=Highlight>磁殛咆哮</color>后，暴击提升{0}，持续{1}秒。",
+              "text": "使用共鸣技能磁殛咆哮后，暴击提升{0}，持续{1}秒。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

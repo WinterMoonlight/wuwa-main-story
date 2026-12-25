@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040153,
+      "title": "瑝珑研究院学术讲座安排",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040153
+      },
+      "metadata": {
+        "Type": 5064
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040153
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040153
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040153_Title",
+              "raw": "瑝珑研究院学术讲座安排",
+              "text": "瑝珑研究院学术讲座安排",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040153_Text",
+              "raw": "学术交流周讲座安排：\n\n讲座题目：黑石武器分类及其能源学研究意义——以瑝珑制式为例\n讲座地点：第一报告厅\n主讲人：莫特斐\n主讲人简介：黑石武器应用领域专家，安全科审核评估专家，华胥研究院特聘研究员。\n\n讲座题目：呜呜物流线路配载前端算法的逻辑\n讲座地点：阶梯报告厅\n主讲人：鲁泊特\n主讲人简介：呜呜物流前端工程师，华胥研究院客座讲师。",
+              "text": "学术交流周讲座安排：\n\n讲座题目：黑石武器分类及其能源学研究意义——以瑝珑制式为例\n讲座地点：第一报告厅\n主讲人：莫特斐\n主讲人简介：黑石武器应用领域专家，安全科审核评估专家，华胥研究院特聘研究员。\n\n讲座题目：呜呜物流线路配载前端算法的逻辑\n讲座地点：阶梯报告厅\n主讲人：鲁泊特\n主讲人简介：呜呜物流前端工程师，华胥研究院客座讲师。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5064
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040153_Title",
+              "raw": "瑝珑研究院学术讲座安排",
+              "text": "瑝珑研究院学术讲座安排",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

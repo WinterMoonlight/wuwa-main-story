@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80300003,
+      "title": "作战评级",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80300003
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80300003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80300003_Name",
+              "raw": "作战评级",
+              "text": "作战评级",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80300003_AttributesDescription",
+              "raw": "在「潮蚀模拟」中完成模拟后，根据完成情况所获得的作战评级。用于解锁守望协议。",
+              "text": "在「潮蚀模拟」中完成模拟后，根据完成情况所获得的作战评级。用于解锁守望协议。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80300003_BgDescription",
+              "raw": "作战评级反映了测试者在面对威胁时的综合表现。只有在模拟中充分展现出指挥才能的人员，才会被授予更高级，也更复杂的进阶权限。",
+              "text": "作战评级反映了测试者在面对威胁时的综合表现。只有在模拟中充分展现出指挥才能的人员，才会被授予更高级，也更复杂的进阶权限。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80300003_ObtainedShowDescription",
+              "raw": "在「潮蚀模拟」中完成模拟后，根据完成情况所获得的作战评级。用于解锁守望协议。",
+              "text": "在「潮蚀模拟」中完成模拟后，根据完成情况所获得的作战评级。用于解锁守望协议。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130046,
+      "title": "不灭烈阳",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130046
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130046
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_38",
+              "raw": "不灭烈阳",
+              "text": "不灭烈阳",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_38",
+              "raw": "何为太阳？那不吝炽与耀的，即是太阳。她将血肉、荣辉以及生命尽数献于这片古老的土地，于是，她成为了人们所仰望的骄阳，成为了那恒久不灭的光。",
+              "text": "何为太阳？那不吝炽与耀的，即是太阳。她将血肉、荣辉以及生命尽数献于这片古老的土地，于是，她成为了人们所仰望的骄阳，成为了那恒久不灭的光。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_38",
+              "raw": "激活奥古斯塔的全部共鸣链",
+              "text": "激活奥古斯塔的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_38",
+              "raw": "激活奥古斯塔的全部共鸣链",
+              "text": "激活奥古斯塔的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

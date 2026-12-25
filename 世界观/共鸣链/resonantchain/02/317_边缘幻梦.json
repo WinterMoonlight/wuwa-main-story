@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 317,
+      "title": "边缘幻梦",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 317
+      },
+      "metadata": {
+        "GroupId": 1308,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 317
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_317_NodeName",
+              "raw": "边缘幻梦",
+              "text": "边缘幻梦",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_317_AttributesDescription",
+              "raw": "丽贝卡附加<color=Highlight><te href=151101>【骇破·偏移】</te></color>时，自身普攻伤害加成提升{0}，持续{1}秒。",
+              "text": "丽贝卡附加【骇破·偏移】时，自身普攻伤害加成提升{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

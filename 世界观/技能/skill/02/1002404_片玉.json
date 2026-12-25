@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002404,
+      "title": "片玉",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002404
+      },
+      "metadata": {
+        "SkillGroupId": 1106
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002404
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002404_SkillName",
+              "raw": "片玉",
+              "text": "片玉",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002404_SkillDescribe",
+              "raw": "施放共鸣技能<color=Highlight>奇珍赏</color>时，回复附近队伍中所有角色的生命值，回复量为共鸣技能<color=Highlight>匣中问祯</color>治疗量的{0}。",
+              "text": "施放共鸣技能奇珍赏时，回复附近队伍中所有角色的生命值，回复量为共鸣技能匣中问祯治疗量的{0}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002404_SkillResume",
+              "raw": "施放共鸣技能<color=Highlight>奇珍赏</color>时，回复附近队伍中所有角色的生命值，回复量为共鸣技能<color=Highlight>匣中问祯</color>治疗量的{0}。",
+              "text": "施放共鸣技能奇珍赏时，回复附近队伍中所有角色的生命值，回复量为共鸣技能匣中问祯治疗量的{0}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002404_SkillDescribe",
+              "raw": "施放共鸣技能<color=Highlight>奇珍赏</color>时，回复附近队伍中所有角色的生命值，回复量为共鸣技能<color=Highlight>匣中问祯</color>治疗量的{0}。",
+              "text": "施放共鸣技能奇珍赏时，回复附近队伍中所有角色的生命值，回复量为共鸣技能匣中问祯治疗量的{0}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

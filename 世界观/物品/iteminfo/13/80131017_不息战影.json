@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80131017,
+      "title": "不息战影",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80131017
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80131017
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_4.0Mengzhou",
+              "raw": "不息战影",
+              "text": "不息战影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetSourceDesc_4.0Mengzhou",
+              "raw": "在「全息战略·演武」中完成全部挑战",
+              "text": "在「全息战略·演武」中完成全部挑战",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetDesc_4.0Mengzhou",
+              "raw": "引歧帘中的战影永恒不灭，武道之路亦永无尽头。",
+              "text": "引歧帘中的战影永恒不灭，武道之路亦永无尽头。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_4.0Mengzhou",
+              "raw": "在「全息战略·演武」中完成全部挑战",
+              "text": "在「全息战略·演武」中完成全部挑战",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

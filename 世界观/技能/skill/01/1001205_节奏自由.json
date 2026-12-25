@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001205,
+      "title": "节奏自由",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001205
+      },
+      "metadata": {
+        "SkillGroupId": 1204
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001205
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001205_SkillName",
+              "raw": "节奏自由",
+              "text": "节奏自由",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001205_SkillDescribe",
+              "raw": "共鸣解放<color=Highlight><te href=850038>浮翼狂想</te></color>持续期间，每次共鸣解放<color=Highlight>加强音</color>命中后，都会使下次的共鸣解放<color=Highlight>加强音</color>伤害提升{0}，每{1}秒可触发1次，上限{2}层。\n共鸣解放<color=Highlight><te href=850038>浮翼狂想</te></color>结束后重置效果层数。",
+              "text": "共鸣解放浮翼狂想持续期间，每次共鸣解放加强音命中后，都会使下次的共鸣解放加强音伤害提升{0}，每{1}秒可触发1次，上限{2}层。\n共鸣解放浮翼狂想结束后重置效果层数。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001205_SkillResume",
+              "raw": "共鸣解放<color=Highlight>浮翼狂想</color>持续期间，每次共鸣解放<color=Highlight>加强音</color>命中后，都会使下次的共鸣解放<color=Highlight>加强音</color>伤害提升{0}，每{1}秒可触发1次，上限{2}层。\n共鸣解放<color=Highlight>浮翼狂想</color>结束后重置效果层数。",
+              "text": "共鸣解放浮翼狂想持续期间，每次共鸣解放加强音命中后，都会使下次的共鸣解放加强音伤害提升{0}，每{1}秒可触发1次，上限{2}层。\n共鸣解放浮翼狂想结束后重置效果层数。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001205_SkillDescribe",
+              "raw": "共鸣解放<color=Highlight><te href=850038>浮翼狂想</te></color>持续期间，每次共鸣解放<color=Highlight>加强音</color>命中后，都会使下次的共鸣解放<color=Highlight>加强音</color>伤害提升{0}，每{1}秒可触发1次，上限{2}层。\n共鸣解放<color=Highlight><te href=850038>浮翼狂想</te></color>结束后重置效果层数。",
+              "text": "共鸣解放浮翼狂想持续期间，每次共鸣解放加强音命中后，都会使下次的共鸣解放加强音伤害提升{0}，每{1}秒可触发1次，上限{2}层。\n共鸣解放浮翼狂想结束后重置效果层数。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

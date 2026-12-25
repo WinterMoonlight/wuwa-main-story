@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130041,
+      "title": "逆潮告死者",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130041
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130041
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_35",
+              "raw": "逆潮告死者",
+              "text": "逆潮告死者",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_35",
+              "raw": "神明在她耳边低语，她向神明挥出利剑。命运为她写好剧本，她将剧本统统撕碎。\n她为自己选择道路，她要走入风暴之中。",
+              "text": "神明在她耳边低语，她向神明挥出利剑。命运为她写好剧本，她将剧本统统撕碎。\n她为自己选择道路，她要走入风暴之中。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_35",
+              "raw": "激活卡提希娅的全部共鸣链",
+              "text": "激活卡提希娅的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_35",
+              "raw": "激活卡提希娅的全部共鸣链",
+              "text": "激活卡提希娅的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

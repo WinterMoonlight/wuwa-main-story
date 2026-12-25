@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 259,
+      "title": "缄默的观测者",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 259
+      },
+      "metadata": {
+        "GroupId": 1209,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 259
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_259_NodeName",
+              "raw": "缄默的观测者",
+              "text": "缄默的观测者",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_259_AttributesDescription",
+              "raw": "<color=Highlight>普攻·广域观测模式</color>免疫打断。\n莫宁为目标附加的<color=Highlight><te href=120906>干涉标记</te></color>的持续时间延长{0}，且<color=Highlight><te href=120906>干涉标记</te></color>的伤害提升效果不再需要目标处于<color=Highlight><te href=100004>【震谐·干涉】</te></color>或<color=Highlight><te href=100005>【集谐·干涉】</te></color>状态。莫宁为目标附加<color=Highlight><te href=120905>观测标记</te></color>时，将同时附加<color=Highlight><te href=120906>干涉标记</te></color>。",
+              "text": "普攻·广域观测模式免疫打断。\n莫宁为目标附加的干涉标记的持续时间延长{0}，且干涉标记的伤害提升效果不再需要目标处于【震谐·干涉】或【集谐·干涉】状态。莫宁为目标附加观测标记时，将同时附加干涉标记。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

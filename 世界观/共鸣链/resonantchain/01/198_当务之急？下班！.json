@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 198,
+      "title": "当务之急？下班！",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 198
+      },
+      "metadata": {
+        "GroupId": 1507,
+        "GroupIndex": 6,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 198
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_198_NodeName",
+              "raw": "当务之急？下班！",
+              "text": "当务之急？下班！",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_198_AttributesDescription",
+              "raw": "<color=Highlight>重斩·破晓</color>、<color=Highlight>重斩·将明</color>、<color=Highlight>重斩·终夜</color>、<color=Highlight>重斩·闪裂</color>倍率提升{0}。<color=Highlight>重斩·终夜</color>命中时消耗的每点【<te href=850065>焰光</te>】额外增加倍率提升{0}。\n处于<color=Highlight><te href=850064>灼焰形态</te></color>时获得以下效果：\n·【<te href=850065>焰光</te>】低于{1}点时立即回复{2}点，<color=Highlight><te href=850064>灼焰形态</te></color>期间可触发1次。\n·进入<color=Highlight><te href=850064>灼焰形态</te></color> 后{3}秒内受到致死伤害时不会倒下，最少保留1点生命值。",
+              "text": "重斩·破晓、重斩·将明、重斩·终夜、重斩·闪裂倍率提升{0}。重斩·终夜命中时消耗的每点【焰光】额外增加倍率提升{0}。\n处于灼焰形态时获得以下效果：\n·【焰光】低于{1}点时立即回复{2}点，灼焰形态期间可触发1次。\n·进入灼焰形态 后{3}秒内受到致死伤害时不会倒下，最少保留1点生命值。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

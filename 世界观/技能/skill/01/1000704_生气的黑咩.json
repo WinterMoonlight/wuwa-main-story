@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000704,
+      "title": "生气的黑咩",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000704
+      },
+      "metadata": {
+        "SkillGroupId": 1203
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000704
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000704_SkillName",
+              "raw": "生气的黑咩",
+              "text": "生气的黑咩",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000704_SkillDescribe",
+              "raw": "共鸣解放<color=Highlight>黑咩大暴走</color>期间，安可的生命高于{0}时，伤害提升{1}。",
+              "text": "共鸣解放黑咩大暴走期间，安可的生命高于{0}时，伤害提升{1}。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000704_SkillResume",
+              "raw": "共鸣解放<color=Highlight>黑咩大暴走</color>期间，安可的生命高于{0}时，伤害提升{1}。",
+              "text": "共鸣解放黑咩大暴走期间，安可的生命高于{0}时，伤害提升{1}。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000704_SkillDescribe",
+              "raw": "共鸣解放<color=Highlight>黑咩大暴走</color>期间，安可的生命高于{0}时，伤害提升{1}。",
+              "text": "共鸣解放黑咩大暴走期间，安可的生命高于{0}时，伤害提升{1}。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

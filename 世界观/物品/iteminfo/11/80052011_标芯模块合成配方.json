@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80052011,
+      "title": "标芯模块合成配方",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80052011
+      },
+      "metadata": {
+        "ItemType": 60003
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80052011
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80052011_Name",
+              "raw": "标芯模块合成配方",
+              "text": "标芯模块合成配方",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80052011_AttributesDescription",
+              "raw": "使用后会习得标芯模块合成方法。",
+              "text": "使用后会习得标芯模块合成方法。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80052011_BgDescription",
+              "raw": "合成标芯模块的指导配方，使用后会习得标芯模块合成方法。",
+              "text": "合成标芯模块的指导配方，使用后会习得标芯模块合成方法。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80052011_ObtainedShowDescription",
+              "raw": "使用后会习得标芯模块合成方法。",
+              "text": "使用后会习得标芯模块合成方法。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60003
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 37
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_37_Name",
+              "raw": "合成配方-构造",
+              "text": "合成配方-构造",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

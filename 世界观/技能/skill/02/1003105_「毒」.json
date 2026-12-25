@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003105,
+      "title": "「毒」",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003105
+      },
+      "metadata": {
+        "SkillGroupId": 1607
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003105
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003105_SkillName",
+              "raw": "「毒」",
+              "text": "「毒」",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003105_SkillDescribe",
+              "raw": "施放<color=Highlight>声骸技能</color>时，自身的湮灭伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "text": "施放声骸技能时，自身的湮灭伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003105_SkillDescribe",
+              "raw": "施放<color=Highlight>声骸技能</color>时，自身的湮灭伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "text": "施放声骸技能时，自身的湮灭伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003105_SkillDescribe",
+              "raw": "施放<color=Highlight>声骸技能</color>时，自身的湮灭伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "text": "施放声骸技能时，自身的湮灭伤害加成提升{0}，持续{1}秒，可叠加{2}层。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21010063,
+      "title": "钧天正音",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21010063
+      },
+      "metadata": {
+        "ItemId": 21010063,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21010063
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21010063_WeaponName",
+              "raw": "钧天正音",
+              "text": "钧天正音",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21010063_BgDescription",
+              "raw": "据说是由角褪下的龙鳞打造而成的礼器，比起刀剑，更像是一把乐器。",
+              "text": "据说是由角褪下的龙鳞打造而成的礼器，比起刀剑，更像是一把乐器。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21010063_AttributesDescription",
+              "raw": "据说是由角褪下的龙鳞打造而成的礼器，比起刀剑，更像是一把乐器。",
+              "text": "据说是由角褪下的龙鳞打造而成的礼器，比起刀剑，更像是一把乐器。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21010063_ObtainedShowDescription",
+              "raw": "据说是由角褪下的龙鳞打造而成的礼器，比起刀剑，更像是一把乐器。",
+              "text": "据说是由角褪下的龙鳞打造而成的礼器，比起刀剑，更像是一把乐器。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21010063_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21010063_Desc",
+              "raw": "施放变奏技能时，回复{0}点协奏能量；施放延奏技能时，回复{1}点共鸣能量。",
+              "text": "施放变奏技能时，回复{0}点协奏能量；施放延奏技能时，回复{1}点共鸣能量。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 385
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010063_Name",
+              "raw": "轻拢慢捻",
+              "text": "轻拢慢捻",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "4",
+            "4"
+          ],
+          "rendered": "施放变奏技能时，回复4点协奏能量；施放延奏技能时，回复4点共鸣能量。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 386
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010063_Name",
+              "raw": "轻拢慢捻",
+              "text": "轻拢慢捻",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "5",
+            "5"
+          ],
+          "rendered": "施放变奏技能时，回复5点协奏能量；施放延奏技能时，回复5点共鸣能量。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 387
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010063_Name",
+              "raw": "轻拢慢捻",
+              "text": "轻拢慢捻",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "6",
+            "6"
+          ],
+          "rendered": "施放变奏技能时，回复6点协奏能量；施放延奏技能时，回复6点共鸣能量。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 388
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010063_Name",
+              "raw": "轻拢慢捻",
+              "text": "轻拢慢捻",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "7",
+            "7"
+          ],
+          "rendered": "施放变奏技能时，回复7点协奏能量；施放延奏技能时，回复7点共鸣能量。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 389
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21010063_Name",
+              "raw": "轻拢慢捻",
+              "text": "轻拢慢捻",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "8",
+            "8"
+          ],
+          "rendered": "施放变奏技能时，回复8点协奏能量；施放延奏技能时，回复8点共鸣能量。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 353,
+      "title": "原始反终，故知死生",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 353
+      },
+      "metadata": {
+        "GroupId": 1212,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 353
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_353_NodeName",
+              "raw": "原始反终，故知死生",
+              "text": "原始反终，故知死生",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_353_AttributesDescription",
+              "raw": "景燃受到致死伤害时，此次伤害不会使景燃倒下，并获得基于景燃生命上限{0}的护盾，护盾持续{1}秒，该效果每{2}分钟可触发一次，该护盾在切换至其他角色时不会继承。",
+              "text": "景燃受到致死伤害时，此次伤害不会使景燃倒下，并获得基于景燃生命上限{0}的护盾，护盾持续{1}秒，该效果每{2}分钟可触发一次，该护盾在切换至其他角色时不会继承。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80400003,
+      "title": "新知模块",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80400003
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80400003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80400003_Name",
+              "raw": "新知模块",
+              "text": "新知模块",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80400003_AttributesDescription",
+              "raw": "用于解锁演习中测试者的各项天赋。",
+              "text": "用于解锁演习中测试者的各项天赋。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80400003_BgDescription",
+              "raw": "不同天赋助力下，测试者的对战演习数据收集得越全面，未来对海蚀现象支援人员的训练方向将会越明晰。",
+              "text": "不同天赋助力下，测试者的对战演习数据收集得越全面，未来对海蚀现象支援人员的训练方向将会越明晰。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80400003_ObtainedShowDescription",
+              "raw": "dnt/幸存者天赋树代币其他描述",
+              "text": "dnt/幸存者天赋树代币其他描述",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

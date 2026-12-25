@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 193,
+      "title": "风雨之下",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 193
+      },
+      "metadata": {
+        "Type": 147
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 193
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_193_Name",
+              "raw": "风雨之下",
+              "text": "风雨之下",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_193_Descrtption",
+              "raw": "在那绵延的雨中，旧日的伤疤再度被揭开——所谓的击杀鸣式，不过是一句漂亮的谎言。",
+              "text": "在那绵延的雨中，旧日的伤疤再度被揭开——所谓的击杀鸣式，不过是一句漂亮的谎言。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 147
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_147_TypeDescription",
+              "raw": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "text": "新联邦·布法罗山脉 第五章 锈骨的挽歌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

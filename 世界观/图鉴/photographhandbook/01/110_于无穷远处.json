@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 110,
+      "title": "于无穷远处",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 110
+      },
+      "metadata": {
+        "Type": 131
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 110
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_110_Name",
+              "raw": "于无穷远处",
+              "text": "于无穷远处",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_110_Descrtption",
+              "raw": "“所以，星空是属于人类的浪漫。”",
+              "text": "“所以，星空是属于人类的浪漫。”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 131
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_131_TypeDescription",
+              "raw": "拉海洛 第三章 致第二次日出",
+              "text": "拉海洛 第三章 致第二次日出",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

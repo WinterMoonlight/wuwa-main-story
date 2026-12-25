@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72630010,
+      "title": "“空包弹”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72630010
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72630010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72630010_Name",
+              "raw": "“空包弹”",
+              "text": "“空包弹”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72630010_AttributesDescription",
+              "raw": "看似是酒的无酒精饮料。为了防止小淘金客们模仿他喝酒，他戒了酒，用“空包弹”替代。",
+              "text": "看似是酒的无酒精饮料。为了防止小淘金客们模仿他喝酒，他戒了酒，用“空包弹”替代。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72630010_BgDescription",
+              "raw": "“小的时候，我和其他孩子一样喜欢模仿老爹。我们像他一样耍枪，像他一样喝酒。有段时间我还好奇，老爹他们怎么不阻止我们，只是看着我们偷笑。等我长大了，我才知道那时我们枪里填的都是空包弹，瓶子里装的，也都是没有酒精的饮料……”",
+              "text": "“小的时候，我和其他孩子一样喜欢模仿老爹。我们像他一样耍枪，像他一样喝酒。有段时间我还好奇，老爹他们怎么不阻止我们，只是看着我们偷笑。等我长大了，我才知道那时我们枪里填的都是空包弹，瓶子里装的，也都是没有酒精的饮料……”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72630010_ObtainedShowDescription",
+              "raw": "看似是酒的无酒精饮料，沙多里斯的最爱。",
+              "text": "看似是酒的无酒精饮料，沙多里斯的最爱。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

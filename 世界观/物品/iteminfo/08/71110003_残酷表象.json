@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71110003,
+      "title": "残酷表象",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71110003
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71110003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71110003_Name",
+              "raw": "残酷表象",
+              "text": "残酷表象",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71110003_AttributesDescription",
+              "raw": "<color=#c19f51>【抗性降低】</color>对周围目标造成伤害，并使其全属性抗性降低为0，持续20秒，冷却5秒。\n被动：造成任意伤害时使目标全属性抗性降低10%。\n可使用次数：3",
+              "text": "【抗性降低】对周围目标造成伤害，并使其全属性抗性降低为0，持续20秒，冷却5秒。\n被动：造成任意伤害时使目标全属性抗性降低10%。\n可使用次数：3",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71110003_BgDescription",
+              "raw": "纠拧，孳生，无智……此为无尽生命的末途。",
+              "text": "纠拧，孳生，无智……此为无尽生命的末途。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 74
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_74_Name",
+              "raw": "沉淀物",
+              "text": "沉淀物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

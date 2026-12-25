@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050074,
+      "title": "「飞行雪绒」歌友会海报",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050074
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050074
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050074_Name",
+              "raw": "「飞行雪绒」歌友会海报",
+              "text": "「飞行雪绒」歌友会海报",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050074_AttributesDescription",
+              "raw": "色彩鲜艳的海报，承载着歌迷们的热情。",
+              "text": "色彩鲜艳的海报，承载着歌迷们的热情。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050074_BgDescription",
+              "raw": "在那个曾风靡校园的歌声消失后，喜欢飞行雪绒的歌迷聚集在那个设计风格干净明快的个人网站下，无数留言年复一年的积累，最终将人们聚集在一起。\n尽管声音的主人已经许久不曾出现，但歌声仍旧在这所洋溢着青春气息的学院中萦绕。",
+              "text": "在那个曾风靡校园的歌声消失后，喜欢飞行雪绒的歌迷聚集在那个设计风格干净明快的个人网站下，无数留言年复一年的积累，最终将人们聚集在一起。\n尽管声音的主人已经许久不曾出现，但歌声仍旧在这所洋溢着青春气息的学院中萦绕。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050074_ObtainedShowDescription",
+              "raw": "「飞行雪绒」歌友会活动物料",
+              "text": "「飞行雪绒」歌友会活动物料",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 123,
+      "title": "如那黄金一般",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 123
+      },
+      "metadata": {
+        "Type": 134
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 123
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_123_Name",
+              "raw": "如那黄金一般",
+              "text": "如那黄金一般",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_123_Descrtption",
+              "raw": "“那些期待犹如黄金，我不敢让它们落在地上。”",
+              "text": "“那些期待犹如黄金，我不敢让它们落在地上。”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 134
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_134_TypeDescription",
+              "raw": "拉海洛 第三章 影下不落的黄金",
+              "text": "拉海洛 第三章 影下不落的黄金",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

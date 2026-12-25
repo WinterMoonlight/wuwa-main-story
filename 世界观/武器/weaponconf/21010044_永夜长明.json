@@ -1,0 +1,184 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21010044,
+      "title": "永夜长明",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21010044
+      },
+      "metadata": {
+        "ItemId": 21010044,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21010044
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21010044_WeaponName",
+              "raw": "永夜长明",
+              "text": "永夜长明",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21010044_BgDescription",
+              "raw": "为纪念夜归战士的常备不懈而打造的长刃。有诗赞曰：“漫漫长夜秋萧瑟，点点星光负长缨。”",
+              "text": "为纪念夜归战士的常备不懈而打造的长刃。有诗赞曰：“漫漫长夜秋萧瑟，点点星光负长缨。”",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21010044_AttributesDescription",
+              "raw": "为纪念夜归战士的常备不懈而打造的长刃。有诗赞曰：“漫漫长夜秋萧瑟，点点星光负长缨。”",
+              "text": "为纪念夜归战士的常备不懈而打造的长刃。有诗赞曰：“漫漫长夜秋萧瑟，点点星光负长缨。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21010044_ObtainedShowDescription",
+              "raw": "为纪念夜归战士的常备不懈而打造的长刃。有诗赞曰：“漫漫长夜秋萧瑟，点点星光负长缨。”",
+              "text": "为纪念夜归战士的常备不懈而打造的长刃。有诗赞曰：“漫漫长夜秋萧瑟，点点星光负长缨。”",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21010044_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21010044_Desc",
+              "raw": "施放变奏技能时，自身攻击提升{0}，防御提升{1}，持续{2}秒。",
+              "text": "施放变奏技能时，自身攻击提升{0}，防御提升{1}，持续{2}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 169
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_153_Name",
+              "raw": "枕戈待旦",
+              "text": "枕戈待旦",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "8%",
+            "15%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升8%，防御提升15%，持续15秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 170
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_154_Name",
+              "raw": "枕戈待旦",
+              "text": "枕戈待旦",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "10%",
+            "18.75%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升10%，防御提升18.75%，持续15秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 171
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_155_Name",
+              "raw": "枕戈待旦",
+              "text": "枕戈待旦",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "12%",
+            "22.5%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升12%，防御提升22.5%，持续15秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 172
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_156_Name",
+              "raw": "枕戈待旦",
+              "text": "枕戈待旦",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "14%",
+            "26.25%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升14%，防御提升26.25%，持续15秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 173
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_157_Name",
+              "raw": "枕戈待旦",
+              "text": "枕戈待旦",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "16%",
+            "30%",
+            "15"
+          ],
+          "rendered": "施放变奏技能时，自身攻击提升16%，防御提升30%，持续15秒。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004402,
+      "title": "解算",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004402
+      },
+      "metadata": {
+        "SkillGroupId": 1209
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004402
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004402_SkillName",
+              "raw": "解算",
+              "text": "解算",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004402_SkillDescribe",
+              "raw": "<size=40><color=Title>期望误差</color></size>\n回复附近队伍中所有角色的生命值，并进入格挡状态。格挡状态下一定时间内受到的伤害降低100%，若切换至其他角色则提前退出格挡状态。\n若格挡期间受到敌方目标攻击，将退出格挡状态并施放<color=Highlight>共鸣技能·最优求解</color>。\n若格挡期间未受到敌方目标攻击，则一定时间内短按<color=Highlight>普攻</color>，将退出格挡状态并施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>最优求解</color></size>\n停滞周围的目标，造成<color=Fire>热熔伤害</color>，并使<color=Highlight>共鸣技能·期望误差</color>的冷却时间减少{0}秒。\n若切换至其他角色则提前清除停滞效果。\n<size=10></size>\n<size=40><color=Title>分布式阵列</color></size>\n处于<color=Highlight><te href=120902>广域观测模式</te></color>时，共鸣技能替换为<color=Highlight>共鸣技能·分布式阵列</color>。\n回复附近队伍中所有角色的生命值，生成浮游炮单元攻击目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "期望误差\n回复附近队伍中所有角色的生命值，并进入格挡状态。格挡状态下一定时间内受到的伤害降低100%，若切换至其他角色则提前退出格挡状态。\n若格挡期间受到敌方目标攻击，将退出格挡状态并施放共鸣技能·最优求解。\n若格挡期间未受到敌方目标攻击，则一定时间内短按普攻，将退出格挡状态并施放普攻第2段。\n\n最优求解\n停滞周围的目标，造成热熔伤害，并使共鸣技能·期望误差的冷却时间减少{0}秒。\n若切换至其他角色则提前清除停滞效果。\n\n分布式阵列\n处于广域观测模式时，共鸣技能替换为共鸣技能·分布式阵列。\n回复附近队伍中所有角色的生命值，生成浮游炮单元攻击目标，造成热熔伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004402_SkillResume",
+              "raw": "<size=40><color=Title>地面共鸣技能</color></size>\n回复附近队伍中所有角色的生命值，一定时间内可格挡攻击，格挡成功将进行反击，同时减少该技能的冷却时间。\n<size=10></size>\n<size=40><color=Title>空中共鸣技能</color></size>\n<color=Highlight>空中模式</color>时，共鸣技能替换为<color=Highlight>空中共鸣技能</color>。\n回复附近队伍中所有角色的生命值，造成<color=Fire>热熔伤害</color>。",
+              "text": "地面共鸣技能\n回复附近队伍中所有角色的生命值，一定时间内可格挡攻击，格挡成功将进行反击，同时减少该技能的冷却时间。\n\n空中共鸣技能\n空中模式时，共鸣技能替换为空中共鸣技能。\n回复附近队伍中所有角色的生命值，造成热熔伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004402_SkillDescribe",
+              "raw": "<size=40><color=Title>期望误差</color></size>\n回复附近队伍中所有角色的生命值，并进入格挡状态。格挡状态下一定时间内受到的伤害降低100%，若切换至其他角色则提前退出格挡状态。\n若格挡期间受到敌方目标攻击，将退出格挡状态并施放<color=Highlight>共鸣技能·最优求解</color>。\n若格挡期间未受到敌方目标攻击，则一定时间内短按<color=Highlight>普攻</color>，将退出格挡状态并施放<color=Highlight>普攻第2段</color>。\n<size=10></size>\n<size=40><color=Title>最优求解</color></size>\n停滞周围的目标，造成<color=Fire>热熔伤害</color>，并使<color=Highlight>共鸣技能·期望误差</color>的冷却时间减少{0}秒。\n若切换至其他角色则提前清除停滞效果。\n<size=10></size>\n<size=40><color=Title>分布式阵列</color></size>\n处于<color=Highlight><te href=120902>广域观测模式</te></color>时，共鸣技能替换为<color=Highlight>共鸣技能·分布式阵列</color>。\n回复附近队伍中所有角色的生命值，生成浮游炮单元攻击目标，造成<color=Fire>热熔伤害</color>。",
+              "text": "期望误差\n回复附近队伍中所有角色的生命值，并进入格挡状态。格挡状态下一定时间内受到的伤害降低100%，若切换至其他角色则提前退出格挡状态。\n若格挡期间受到敌方目标攻击，将退出格挡状态并施放共鸣技能·最优求解。\n若格挡期间未受到敌方目标攻击，则一定时间内短按普攻，将退出格挡状态并施放普攻第2段。\n\n最优求解\n停滞周围的目标，造成热熔伤害，并使共鸣技能·期望误差的冷却时间减少{0}秒。\n若切换至其他角色则提前清除停滞效果。\n\n分布式阵列\n处于广域观测模式时，共鸣技能替换为共鸣技能·分布式阵列。\n回复附近队伍中所有角色的生命值，生成浮游炮单元攻击目标，造成热熔伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

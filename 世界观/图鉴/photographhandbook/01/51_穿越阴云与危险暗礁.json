@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 51,
+      "title": "穿越阴云与危险暗礁",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 51
+      },
+      "metadata": {
+        "Type": 111
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 51
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_50_Name",
+              "raw": "穿越阴云与危险暗礁",
+              "text": "穿越阴云与危险暗礁",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_50_Descrtption",
+              "raw": "这正适合冒险故事的开幕，不是吗？",
+              "text": "这正适合冒险故事的开幕，不是吗？",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 111
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_111_TypeDescription",
+              "raw": "黎那汐塔 第二章 如一叶小舟穿行于茫茫海洋",
+              "text": "黎那汐塔 第二章 如一叶小舟穿行于茫茫海洋",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

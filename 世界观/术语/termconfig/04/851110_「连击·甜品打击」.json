@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 851110,
+      "title": "「连击·甜品打击」",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 851110
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 851110
+          },
+          "fields": {
+            "名称": {
+              "key": "Term851110_Title",
+              "raw": "「连击·甜品打击」",
+              "text": "「连击·甜品打击」",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term851110_Desc",
+              "raw": "「连击·甜品打击」：造成<color=Highlight>{0}</color>攻击的伤害。",
+              "text": "「连击·甜品打击」：造成{0}攻击的伤害。",
+              "status": "ok"
+            }
+          },
+          "term": "「连击·甜品打击」",
+          "arguments": [
+            "75%"
+          ],
+          "rendered": "「连击·甜品打击」：造成75%攻击的伤害。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 110902,
+      "title": "照片",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 110902
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 110902
+          },
+          "fields": {
+            "名称": {
+              "key": "Term110902_Title",
+              "raw": "照片",
+              "text": "照片",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term110902_Desc",
+              "raw": "<color=Highlight>【照片】</color>上限{16}张。\n每回复{17}点<color=Highlight>【印象】</color>，将自动冲洗为1张<color=Highlight>【照片】</color>。",
+              "text": "【照片】上限{16}张。\n每回复{17}点【印象】，将自动冲洗为1张【照片】。",
+              "status": "ok"
+            }
+          },
+          "term": "照片",
+          "arguments": [
+            "4",
+            "30",
+            "4",
+            "1",
+            "2",
+            "0.5",
+            "1",
+            "30",
+            "1",
+            "10%",
+            "5",
+            "1",
+            "150",
+            "100",
+            "50",
+            "25",
+            "3",
+            "50"
+          ],
+          "rendered": "【照片】上限3张。\n每回复50点【印象】，将自动冲洗为1张【照片】。"
+        }
+      ]
+    }
+  ]
+}

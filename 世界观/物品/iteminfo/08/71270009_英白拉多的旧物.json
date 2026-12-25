@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71270009,
+      "title": "英白拉多的旧物",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71270009
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71270009
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71270009_Name",
+              "raw": "英白拉多的旧物",
+              "text": "英白拉多的旧物",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71270009_AttributesDescription",
+              "raw": "岁主英白拉多留予你的旧物。",
+              "text": "岁主英白拉多留予你的旧物。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71270009_BgDescription",
+              "raw": "岁主英白拉多的旧物，被静默地封存于彻地之楔，等候着注定的归宿。你将手指轻轻叩在匣面上，风声略过耳畔，像是谁在比遥远更遥远的地方，轻声诉说着未及出口的温柔。",
+              "text": "岁主英白拉多的旧物，被静默地封存于彻地之楔，等候着注定的归宿。你将手指轻轻叩在匣面上，风声略过耳畔，像是谁在比遥远更遥远的地方，轻声诉说着未及出口的温柔。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71270009_ObtainedShowDescription",
+              "raw": "岁主英白拉多留予你的旧物，形似匣子，暂时无法开启。",
+              "text": "岁主英白拉多留予你的旧物，形似匣子，暂时无法开启。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

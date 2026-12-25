@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 350000330,
+      "title": "异相·噼啪啪",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 350000330
+      },
+      "metadata": {
+        "MonsterId": 6010178,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 350000330
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 350000330
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000330_Name",
+              "raw": "异相·噼啪啪",
+              "text": "异相·噼啪啪",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000820_UndiscoveredDes",
+              "raw": "由金属包裹的球状闪电咕噜种，不断吸附金属形成保护自身的外壳。通过壳上裂纹，可依稀窥见其闪电本体。",
+              "text": "由金属包裹的球状闪电咕噜种，不断吸附金属形成保护自身的外壳。通过壳上裂纹，可依稀窥见其闪电本体。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000820_DiscoveredDes",
+              "raw": "该敌人<color=Thunder>导电伤害</color><color=HighlightB>抗性提高</color>。\n由金属包裹的球状闪电咕噜种，不断吸附金属形成保护自身的外壳。通过壳上裂纹，可依稀窥见其闪电本体。\n噼啪啪能依附于其他轰鸣种残象，为其功率增幅；当自身能量耗竭时，噼啪啪则反向汲取机械体内的能量自我充能。\n在拉海洛，人们也常在荒野中捕捉噼啪啪，作为应急能源使用。",
+              "text": "该敌人导电伤害抗性提高。\n由金属包裹的球状闪电咕噜种，不断吸附金属形成保护自身的外壳。通过壳上裂纹，可依稀窥见其闪电本体。\n噼啪啪能依附于其他轰鸣种残象，为其功率增幅；当自身能量耗竭时，噼啪啪则反向汲取机械体内的能量自我充能。\n在拉海洛，人们也常在荒野中捕捉噼啪啪，作为应急能源使用。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

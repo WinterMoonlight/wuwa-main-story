@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 148,
+      "title": "万物寂静满溢",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 148
+      },
+      "metadata": {
+        "GroupId": 1505,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 148
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_148_NodeName",
+              "raw": "万物寂静满溢",
+              "text": "万物寂静满溢",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_148_AttributesDescription",
+              "raw": "施放共鸣技能<color=Highlight>混沌理论</color>时，治疗效果加成提升{0}。",
+              "text": "施放共鸣技能混沌理论时，治疗效果加成提升{0}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

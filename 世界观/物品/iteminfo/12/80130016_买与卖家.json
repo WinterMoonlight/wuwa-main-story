@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130016,
+      "title": "买与卖家",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130016
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130016
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_Role_10",
+              "raw": "买与卖家",
+              "text": "买与卖家",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_Role_10",
+              "raw": "秋水游离在市场买与卖的边界间，扮演着不同的身份，投资者、取巧者、大卖家，他将手中的筹码散落在各个角落。\n每一笔投资，都将是未来的财富。",
+              "text": "秋水游离在市场买与卖的边界间，扮演着不同的身份，投资者、取巧者、大卖家，他将手中的筹码散落在各个角落。\n每一笔投资，都将是未来的财富。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_Role_10",
+              "raw": "激活秋水的全部共鸣链",
+              "text": "激活秋水的全部共鸣链",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_Role_10",
+              "raw": "激活秋水的全部共鸣链",
+              "text": "激活秋水的全部共鸣链",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

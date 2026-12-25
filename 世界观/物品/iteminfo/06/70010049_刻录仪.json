@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010049,
+      "title": "刻录仪",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010049
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010049
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010049_Name",
+              "raw": "刻录仪",
+              "text": "刻录仪",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010049_AttributesDescription",
+              "raw": "外表奇特的稷廷设备。",
+              "text": "外表奇特的稷廷设备。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010049_BgDescription",
+              "raw": "与捕音器组合使用的稷廷设备，能够将收集到的鸣纹进行编译，复原曾经存在过的声音。",
+              "text": "与捕音器组合使用的稷廷设备，能够将收集到的鸣纹进行编译，复原曾经存在过的声音。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010049_ObtainedShowDescription",
+              "raw": "外表奇特的稷廷设备。",
+              "text": "外表奇特的稷廷设备。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

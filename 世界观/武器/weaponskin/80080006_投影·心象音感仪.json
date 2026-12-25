@@ -1,0 +1,56 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器投影",
+      "id": 80080006,
+      "title": "投影·心象音感仪",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponskin",
+        "id": 80080006
+      },
+      "metadata": {
+        "IsShow": 1,
+        "WeaponSkinType": 5
+      },
+      "sections": [
+        {
+          "label": "武器投影",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponskin",
+            "id": 80080006
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponSkinConf_80080005_Name",
+              "raw": "投影·心象音感仪",
+              "text": "投影·心象音感仪",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponSkinConf_80080005_TypeDescription",
+              "raw": "武器投影",
+              "text": "武器投影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "WeaponSkinConf_80080005_AttributesDescription",
+              "raw": "可以更改武器外观的投影道具。",
+              "text": "可以更改武器外观的投影道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponSkinConf_80080005_BgDescription",
+              "raw": "纯粹的概念投影，宛若无物的透明音感仪。\n在心之集域中，武器的外观形制不过是表象，其概念的核心是用于战斗的工具。",
+              "text": "纯粹的概念投影，宛若无物的透明音感仪。\n在心之集域中，武器的外观形制不过是表象，其概念的核心是用于战斗的工具。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

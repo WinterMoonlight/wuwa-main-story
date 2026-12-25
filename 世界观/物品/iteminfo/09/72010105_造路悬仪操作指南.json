@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72010105,
+      "title": "造路悬仪操作指南",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72010105
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72010105
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72010105_Name",
+              "raw": "造路悬仪操作指南",
+              "text": "造路悬仪操作指南",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72010105_AttributesDescription",
+              "raw": "使用后可查看信息",
+              "text": "使用后可查看信息",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72010105_BgDescription",
+              "raw": "第一台造路悬仪被生产出来时，现场的研究员们无不感叹，它的出现是拉海洛科考历程上的重要里程碑。",
+              "text": "第一台造路悬仪被生产出来时，现场的研究员们无不感叹，它的出现是拉海洛科考历程上的重要里程碑。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72010105_BgDescription",
+              "raw": "第一台造路悬仪被生产出来时，现场的研究员们无不感叹，它的出现是拉海洛科考历程上的重要里程碑。",
+              "text": "第一台造路悬仪被生产出来时，现场的研究员们无不感叹，它的出现是拉海洛科考历程上的重要里程碑。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

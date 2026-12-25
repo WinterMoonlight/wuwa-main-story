@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 142,
+      "title": "珍宝",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 142
+      },
+      "metadata": {
+        "Type": 140
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 142
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_142_Name",
+              "raw": "珍宝",
+              "text": "珍宝",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_142_Descrtption",
+              "raw": "我要追寻的答案，我要守护的珍宝。",
+              "text": "我要追寻的答案，我要守护的珍宝。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 140
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_140_TypeDescription",
+              "raw": "拉海洛 第三章 我们选择天空",
+              "text": "拉海洛 第三章 我们选择天空",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

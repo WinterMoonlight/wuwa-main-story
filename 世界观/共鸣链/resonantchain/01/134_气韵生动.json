@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 134,
+      "title": "气韵生动",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 134
+      },
+      "metadata": {
+        "GroupId": 1105,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 134
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_133_NodeName",
+              "raw": "气韵生动",
+              "text": "气韵生动",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_133_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>虚实境趣</color>的<color=Highlight>墨鹤</color>的最大召唤数增加{0}只。",
+              "text": "共鸣解放虚实境趣的墨鹤的最大召唤数增加{0}只。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

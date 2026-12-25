@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50003,
+      "title": "残振珊瑚",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50003
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50003_Name",
+              "raw": "残振珊瑚",
+              "text": "残振珊瑚",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50003_AttributesDescription",
+              "raw": "可用于在商城兑换物资。",
+              "text": "可用于在商城兑换物资。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50003_BgDescription",
+              "raw": "波纹的涟漪汇聚成了渴望的新芽。\n“那是你呼唤的余音。”",
+              "text": "波纹的涟漪汇聚成了渴望的新芽。\n“那是你呼唤的余音。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50003_ObtainedShowDescription",
+              "raw": "可用于在商城兑换物资。",
+              "text": "可用于在商城兑换物资。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 18
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_18_Name",
+              "raw": "唤取兑换代币",
+              "text": "唤取兑换代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

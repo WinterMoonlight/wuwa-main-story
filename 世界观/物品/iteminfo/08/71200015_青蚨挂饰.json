@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200015,
+      "title": "青蚨挂饰",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200015
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200015
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200015_Name",
+              "raw": "青蚨挂饰",
+              "text": "青蚨挂饰",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200015_AttributesDescription",
+              "raw": "在雾隐阁中取得的神秘挂饰，看起来是「鬼猫挈灯」特意留下的线索。",
+              "text": "在雾隐阁中取得的神秘挂饰，看起来是「鬼猫挈灯」特意留下的线索。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200015_BgDescription",
+              "raw": "其上缀连的铜钱，似乎在梦州的民俗文化中被称作「阴钱」。",
+              "text": "其上缀连的铜钱，似乎在梦州的民俗文化中被称作「阴钱」。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200015_ObtainedShowDescription",
+              "raw": "在雾隐阁的密室取得的神秘挂饰。",
+              "text": "在雾隐阁的密室取得的神秘挂饰。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

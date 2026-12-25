@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "资料图鉴",
+      "id": 11040161,
+      "title": "东部森林告示板",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "chiphandbook",
+        "id": 11040161
+      },
+      "metadata": {
+        "Type": 5072
+      },
+      "sections": [
+        {
+          "label": "资料图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiphandbook",
+            "id": 11040161
+          },
+          "fields": {
+            "附注": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 11040161
+          },
+          "fields": {
+            "名称": {
+              "key": "InfoDisplay_11040161_Title",
+              "raw": "东部森林告示板",
+              "text": "东部森林告示板",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_11040161_Text",
+              "raw": "褪色的告示板：前方羽鹭湿地保护区，请勿翻越护栏。",
+              "text": "褪色的告示板：前方羽鹭湿地保护区，请勿翻越护栏。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "chiptype",
+            "id": 5072
+          },
+          "fields": {
+            "分类": {
+              "key": "InfoDisplay_11040161_Title",
+              "raw": "东部森林告示板",
+              "text": "东部森林告示板",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

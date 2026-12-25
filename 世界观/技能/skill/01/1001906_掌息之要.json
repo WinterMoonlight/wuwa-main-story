@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001906,
+      "title": "掌息之要",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001906
+      },
+      "metadata": {
+        "SkillGroupId": 1405
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001906
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001906_SkillName",
+              "raw": "掌息之要",
+              "text": "掌息之要",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001906_SkillDescribe",
+              "raw": "牵引范围内的目标，造成<color=Wind>气动伤害</color>。",
+              "text": "牵引范围内的目标，造成气动伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001906_SkillResume",
+              "raw": "牵引目标，造成<color=Wind>气动伤害</color>。",
+              "text": "牵引目标，造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001906_SkillDescribe",
+              "raw": "牵引范围内的目标，造成<color=Wind>气动伤害</color>。",
+              "text": "牵引范围内的目标，造成气动伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

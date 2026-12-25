@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 295,
+      "title": "薄明梦中的寂静光辉",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 295
+      },
+      "metadata": {
+        "GroupId": 1211,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 295
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_295_NodeName",
+              "raw": "薄明梦中的寂静光辉",
+              "text": "薄明梦中的寂静光辉",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_295_AttributesDescription",
+              "raw": "暴击伤害提升{0}。\n<size=10></size>\n施放共鸣技能<color=Highlight>拟态泡泡·布景之形</color>、共鸣技能<color=Highlight>放逐·幻灭之形</color>、<color=Highlight>普攻·幻灭之形第3段</color>、<color=Highlight>普攻·幻灭之形第4段</color>、<color=Highlight>空中攻击·幻灭之形第3段</color>、<color=Highlight>空中攻击·幻灭之形第4段</color>期间，免疫打断。\n<size=10></size>\n处于<color=Highlight>布景之形</color>进入战斗时，获得<color=Highlight><te href=121104>熵变强化·布景之形</te></color>，持续{1}秒。\n处于<color=Highlight>幻灭之形</color>进入战斗时，获得<color=Highlight><te href=121103>熵变强化·幻灭之形</te></color>，持续{2}秒。",
+              "text": "暴击伤害提升{0}。\n\n施放共鸣技能拟态泡泡·布景之形、共鸣技能放逐·幻灭之形、普攻·幻灭之形第3段、普攻·幻灭之形第4段、空中攻击·幻灭之形第3段、空中攻击·幻灭之形第4段期间，免疫打断。\n\n处于布景之形进入战斗时，获得熵变强化·布景之形，持续{1}秒。\n处于幻灭之形进入战斗时，获得熵变强化·幻灭之形，持续{2}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

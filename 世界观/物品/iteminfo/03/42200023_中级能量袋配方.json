@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42200023,
+      "title": "中级能量袋配方",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42200023
+      },
+      "metadata": {
+        "ItemType": 60003
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42200023
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42200023_Name",
+              "raw": "中级能量袋配方",
+              "text": "中级能量袋配方",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42100023_AttributesDescription",
+              "raw": "可使队伍中指定共鸣者每秒回复生命150点固定生命值，持续30秒（多人游戏中只对自己的角色生效）。",
+              "text": "可使队伍中指定共鸣者每秒回复生命150点固定生命值，持续30秒（多人游戏中只对自己的角色生效）。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42200023_BgDescription",
+              "raw": "一张精致小巧的配比数据卡，其中的数据被合成台读取后即可获得合成对应产品的权限。",
+              "text": "一张精致小巧的配比数据卡，其中的数据被合成台读取后即可获得合成对应产品的权限。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42100023_AttributesDescription",
+              "raw": "可使队伍中指定共鸣者每秒回复生命150点固定生命值，持续30秒（多人游戏中只对自己的角色生效）。",
+              "text": "可使队伍中指定共鸣者每秒回复生命150点固定生命值，持续30秒（多人游戏中只对自己的角色生效）。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60003
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 35
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_35_Name",
+              "raw": "合成配方-制药",
+              "text": "合成配方-制药",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000260,
+      "title": "晶鳌蝎",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000260
+      },
+      "metadata": {
+        "MonsterId": 6000041,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000260
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterHandBook_310000260_Name",
+              "raw": "晶鳌蝎",
+              "text": "晶鳌蝎",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterHandBook_310000260_Descrtption",
+              "raw": "晶螯蝎是异变生物学中少有的通用名、学名统一的异变生物，据说发现它的瑝珑生物学家是个性情拖沓之人，思考到去世也没确定合适的学名。而在此期间，通用名已被各大学术期刊引用，后人有想修订的，也碍于巨大的成本而作罢了。",
+              "text": "晶螯蝎是异变生物学中少有的通用名、学名统一的异变生物，据说发现它的瑝珑生物学家是个性情拖沓之人，思考到去世也没确定合适的学名。而在此期间，通用名已被各大学术期刊引用，后人有想修订的，也碍于巨大的成本而作罢了。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000260
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000260_Name",
+              "raw": "晶螯蝎",
+              "text": "晶螯蝎",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000260_UndiscoveredDes",
+              "raw": "阴暗地带的啸叫种残象，据记录其反击能力较强，危险度隶属于轻波级。",
+              "text": "阴暗地带的啸叫种残象，据记录其反击能力较强，危险度隶属于轻波级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000260_DiscoveredDes",
+              "raw": "出没于阴暗地带的拟态蝎，其厚重而刚硬的晶螯是钳制敌手的杀招。",
+              "text": "出没于阴暗地带的拟态蝎，其厚重而刚硬的晶螯是钳制敌手的杀招。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

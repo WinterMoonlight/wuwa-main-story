@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70090003,
+      "title": "过期的胶片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70090003
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70090003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70090003_Name",
+              "raw": "过期的胶片",
+              "text": "过期的胶片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70090003_AttributesDescription",
+              "raw": "一张空白的旧胶片相框，边缘的银盐已经发黑。",
+              "text": "一张空白的旧胶片相框，边缘的银盐已经发黑。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70090003_BgDescription",
+              "raw": "荒弃平原留下的胶片，画面早已褪去，只余下淡淡的轮廓。",
+              "text": "荒弃平原留下的胶片，画面早已褪去，只余下淡淡的轮廓。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70090003_ObtainedShowDescription",
+              "raw": "在荒弃平原拾得的遗物胶片。",
+              "text": "在荒弃平原拾得的遗物胶片。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

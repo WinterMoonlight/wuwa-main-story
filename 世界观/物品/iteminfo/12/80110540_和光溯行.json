@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110540,
+      "title": "和光溯行",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110540
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110540
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110540_Name",
+              "raw": "和光溯行",
+              "text": "和光溯行",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110540_AttributesDescription",
+              "raw": "前往光路时的场景音乐。",
+              "text": "前往光路时的场景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110540_BgDescription",
+              "raw": "完成潮汐任务「烟云幽远心剑鸣」后解锁。",
+              "text": "完成潮汐任务「烟云幽远心剑鸣」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110540_ObtainedShowDescription",
+              "raw": "驾驶云帛机骑前往光路时的背景音乐，完成潮汐任务「烟云幽远心剑鸣」后解锁。",
+              "text": "驾驶云帛机骑前往光路时的背景音乐，完成潮汐任务「烟云幽远心剑鸣」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

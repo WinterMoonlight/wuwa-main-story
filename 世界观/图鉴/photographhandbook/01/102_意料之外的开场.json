@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 102,
+      "title": "意料之外的开场",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 102
+      },
+      "metadata": {
+        "Type": 129
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 102
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_102_Name",
+              "raw": "意料之外的开场",
+              "text": "意料之外的开场",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_102_Descrtption",
+              "raw": "“上车！”",
+              "text": "“上车！”",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 129
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_129_TypeDescription",
+              "raw": "拉海洛 第三章 未知的既感",
+              "text": "拉海洛 第三章 未知的既感",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002309,
+      "title": "链式",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002309
+      },
+      "metadata": {
+        "SkillGroupId": 1305
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002309
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002309_SkillName",
+              "raw": "链式",
+              "text": "链式",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002309_SkillDescribe",
+              "raw": "下一位登场角色<color=Highlight>普攻</color>命中目标时，相里要将攻击目标，造成相里要{1}攻击的<color=Thunder>导电伤害</color>，持续{2}秒，每{0}秒可触发1次，最多可触发3次。",
+              "text": "下一位登场角色普攻命中目标时，相里要将攻击目标，造成相里要{1}攻击的导电伤害，持续{2}秒，每{0}秒可触发1次，最多可触发3次。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002309_SkillResume",
+              "raw": "下一位登场角色<color=Highlight>普攻</color>命中目标时，相里要将攻击目标，造成相里要{1}攻击的<color=Thunder>导电伤害</color>。",
+              "text": "下一位登场角色普攻命中目标时，相里要将攻击目标，造成相里要{1}攻击的导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002309_MultiSkillDescribe_1.2",
+              "raw": "附近队伍中激活相里要延奏技能的角色<color=Highlight>普攻</color>命中目标时，相里要将攻击目标，造成相里要{1}攻击的<color=Thunder>导电伤害</color>，持续{2}秒，每{0}秒可触发1次，最多可触发3次。",
+              "text": "附近队伍中激活相里要延奏技能的角色普攻命中目标时，相里要将攻击目标，造成相里要{1}攻击的导电伤害，持续{2}秒，每{0}秒可触发1次，最多可触发3次。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

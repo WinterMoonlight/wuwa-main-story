@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050100,
+      "title": "“赠礼密钥”",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050100
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050100
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050100_Name",
+              "raw": "“赠礼密钥”",
+              "text": "“赠礼密钥”",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050100_AttributesDescription",
+              "raw": "柯林奇联合广播公司发放的传单，可用于开启特殊地点的仓门并获得特别奖励。",
+              "text": "柯林奇联合广播公司发放的传单，可用于开启特殊地点的仓门并获得特别奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050100_BgDescription",
+              "raw": "“找到‘密钥’上的场景并打开大门即可获得柯林奇为你准备的奖励！”",
+              "text": "“找到‘密钥’上的场景并打开大门即可获得柯林奇为你准备的奖励！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050100_ObtainedShowDescription",
+              "raw": "可用于开启特殊地点的仓门并获得特别奖励。",
+              "text": "可用于开启特殊地点的仓门并获得特别奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

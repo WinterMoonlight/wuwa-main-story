@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400124,
+      "title": "无妄之羽",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400124
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400124
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400124_Name",
+              "raw": "无妄之羽",
+              "text": "无妄之羽",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400124_AttributesDescription",
+              "raw": "无妄者的掉落物，用于技能的升级。",
+              "text": "无妄者的掉落物，用于技能的升级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400124_BgDescription",
+              "raw": "它曾于深渊中起，企图笼罩大地，睥睨今州的众生。\n但如今，它在黑暗中已燃尽得只剩下这枚羽毛。",
+              "text": "它曾于深渊中起，企图笼罩大地，睥睨今州的众生。\n但如今，它在黑暗中已燃尽得只剩下这枚羽毛。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400124_ObtainedShowDescription",
+              "raw": "无妄者的掉落物，用于技能的升级。",
+              "text": "无妄者的掉落物，用于技能的升级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 8
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_8_Name",
+              "raw": "技能升级材料",
+              "text": "技能升级材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

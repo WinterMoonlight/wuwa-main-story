@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010080,
+      "title": "亚哈的日记本",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010080
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010080
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010080_Name",
+              "raw": "亚哈的日记本",
+              "text": "亚哈的日记本",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010080_AttributesDescription",
+              "raw": "饱经海风洗练的日记本，记录着亚哈过去航海时的经历。",
+              "text": "饱经海风洗练的日记本，记录着亚哈过去航海时的经历。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010080_BgDescription",
+              "raw": "他在大海上战无不胜，直到他遇见了“它”。自那以后，索拉里斯四海之内便没有名为亚哈的船长乘风破浪，只有一个在海边满怀仇恨与希望，却仍不服输的等待死亡的老人。",
+              "text": "他在大海上战无不胜，直到他遇见了“它”。自那以后，索拉里斯四海之内便没有名为亚哈的船长乘风破浪，只有一个在海边满怀仇恨与希望，却仍不服输的等待死亡的老人。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010080_ObtainedShowDescription",
+              "raw": "饱经海风洗练的日记本，记录着亚哈过去航海时的经历。",
+              "text": "饱经海风洗练的日记本，记录着亚哈过去航海时的经历。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 120101036
+          },
+          "fields": {
+            "标题": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "正文": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

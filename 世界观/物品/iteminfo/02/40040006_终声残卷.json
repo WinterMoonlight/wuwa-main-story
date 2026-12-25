@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 40040006,
+      "title": "终声残卷",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 40040006
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 40040006
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_40040006_Name",
+              "raw": "终声残卷",
+              "text": "终声残卷",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_40040006_AttributesDescription",
+              "raw": "通过触碰来收集拉海洛的终声残卷；\n也可使用探索工具钩索来快速靠近终声残卷",
+              "text": "通过触碰来收集拉海洛的终声残卷；\n也可使用探索工具钩索来快速靠近终声残卷",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_40040006_BgDescription",
+              "raw": "携有“磁带”的人员被虚质磁暴吞噬后，“磁带”的内部磁矩会被污染，变为「终声残卷」，难以读取其中的信息。\n而一位身着昭日者服饰的机兵，正在收集「终声残卷」，试图“清除”其中的虚质污染，以重现残卷中的信息。",
+              "text": "携有“磁带”的人员被虚质磁暴吞噬后，“磁带”的内部磁矩会被污染，变为「终声残卷」，难以读取其中的信息。\n而一位身着昭日者服饰的机兵，正在收集「终声残卷」，试图“清除”其中的虚质污染，以重现残卷中的信息。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_40040006_ObtainedShowDescription",
+              "raw": "通过触碰来收集拉海洛的终声残卷；\n也可使用探索工具钩索来快速靠近终声残卷",
+              "text": "通过触碰来收集拉海洛的终声残卷；\n也可使用探索工具钩索来快速靠近终声残卷",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 9
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_9_Name",
+              "raw": "材料",
+              "text": "材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

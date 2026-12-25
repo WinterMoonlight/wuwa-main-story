@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 141204,
+      "title": "专注",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 141204
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 141204
+          },
+          "fields": {
+            "名称": {
+              "key": "Term141204_Title",
+              "raw": "专注",
+              "text": "专注",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term141204_Desc",
+              "raw": "西格莉卡下一次获取<color=Highlight>【符文】</color>时，可额外获取一枚不同的<color=Highlight>【符文】</color>，并移除<color=Highlight>专注</color>。\n西格莉卡同时拥有<color=Highlight>专注</color>和<color=Highlight>回声</color>时，<color=Highlight>回声</color>优先生效。\n西格莉卡<color=Highlight>【句点】</color>为{0}点时，<color=Highlight>专注</color>不生效。",
+              "text": "西格莉卡下一次获取【符文】时，可额外获取一枚不同的【符文】，并移除专注。\n西格莉卡同时拥有专注和回声时，回声优先生效。\n西格莉卡【句点】为{0}点时，专注不生效。",
+              "status": "ok"
+            }
+          },
+          "term": "专注",
+          "arguments": [
+            "100"
+          ],
+          "rendered": "西格莉卡下一次获取【符文】时，可额外获取一枚不同的【符文】，并移除专注。\n西格莉卡同时拥有专注和回声时，回声优先生效。\n西格莉卡【句点】为100点时，专注不生效。"
+        }
+      ]
+    }
+  ]
+}

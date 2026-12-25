@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71600010,
+      "title": "记忆中的绯影",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71600010
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71600010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71600010_Name",
+              "raw": "记忆中的绯影",
+              "text": "记忆中的绯影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71600010_AttributesDescription",
+              "raw": "她的身影依旧如梦一般模糊，但你们终有一天会相见……",
+              "text": "她的身影依旧如梦一般模糊，但你们终有一天会相见……",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71600010_BgDescription",
+              "raw": "记忆中的绯影",
+              "text": "记忆中的绯影",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71600010_ObtainedShowDescription",
+              "raw": "她的身影依旧如梦一般模糊，但你们终有一天会相见……",
+              "text": "她的身影依旧如梦一般模糊，但你们终有一天会相见……",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 71600010
+          },
+          "fields": {
+            "标题": {
+              "key": "FeiXueWarmup_1020",
+              "raw": "记忆中的绯影",
+              "text": "记忆中的绯影",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "FeiXueWarmup_1021",
+              "raw": "她的身影依旧如梦一般模糊，但你们终有一天会相见……",
+              "text": "她的身影依旧如梦一般模糊，但你们终有一天会相见……",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

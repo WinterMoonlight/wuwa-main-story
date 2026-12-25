@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70120008,
+      "title": "残损的照片",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70120008
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70120008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70120008_Name",
+              "raw": "残损的照片",
+              "text": "残损的照片",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70120008_AttributesDescription",
+              "raw": "一叠被抓拍下的老照片，大部分画面已因磨损而毁坏。",
+              "text": "一叠被抓拍下的老照片，大部分画面已因磨损而毁坏。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70120008_BgDescription",
+              "raw": "照片上的椿坐在椅子上，似乎正在对身边的人说着什么。",
+              "text": "照片上的椿坐在椅子上，似乎正在对身边的人说着什么。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70120008_ObtainedShowDescription",
+              "raw": "一叠被抓拍下的老照片，大部分画面已因磨损而毁坏。",
+              "text": "一叠被抓拍下的老照片，大部分画面已因磨损而毁坏。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

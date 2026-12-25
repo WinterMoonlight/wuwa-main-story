@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400184,
+      "title": "焚磷厄骨",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400184
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400184
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400184_Name",
+              "raw": "焚磷厄骨",
+              "text": "焚磷厄骨",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400184_AttributesDescription",
+              "raw": "叹息古龙的掉落物，用于共鸣者突破。",
+              "text": "叹息古龙的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400184_BgDescription",
+              "raw": "燃烧着阴森火焰的巨龙之骨。\n炽热的火焰自骨髓涌燃，为闯入者带来灵魂的洗礼与毁灭——这是它如今领受的职责，亦是因被僭越者驱役而燃烧的，永不熄灭的愤怒。",
+              "text": "燃烧着阴森火焰的巨龙之骨。\n炽热的火焰自骨髓涌燃，为闯入者带来灵魂的洗礼与毁灭——这是它如今领受的职责，亦是因被僭越者驱役而燃烧的，永不熄灭的愤怒。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400184_ObtainedShowDescription",
+              "raw": "叹息古龙的掉落物，用于共鸣者突破。",
+              "text": "叹息古龙的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 7
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_7_Name",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80110450,
+      "title": "赴每一程未知",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80110450
+      },
+      "metadata": {
+        "ItemType": 60004
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80110450
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80110450_Name",
+              "raw": "赴每一程未知",
+              "text": "赴每一程未知",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80110450_AttributesDescription",
+              "raw": "与琳奈一同前往研究院时的背景音乐。",
+              "text": "与琳奈一同前往研究院时的背景音乐。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80110450_BgDescription",
+              "raw": "完成潮汐任务「冰原下的星炬」后解锁。",
+              "text": "完成潮汐任务「冰原下的星炬」后解锁。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80110450_ObtainedShowDescription",
+              "raw": "需要填与琳奈一同前往研究院时的背景音乐，完成潮汐任务「冰原下的星炬」后解锁。",
+              "text": "需要填与琳奈一同前往研究院时的背景音乐，完成潮汐任务「冰原下的星炬」后解锁。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60004
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 49
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_49_Name",
+              "raw": "鸣奏之匣",
+              "text": "鸣奏之匣",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

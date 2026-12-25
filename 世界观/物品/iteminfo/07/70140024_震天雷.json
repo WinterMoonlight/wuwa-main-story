@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140024,
+      "title": "震天雷",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140024
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140024
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140021_Name",
+              "raw": "震天雷",
+              "text": "震天雷",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140021_AttributesDescription",
+              "raw": "烟花摊出售的特制爆竹。装备到探索工具后，能够投出爆竹，对敌人造成伤害。",
+              "text": "烟花摊出售的特制爆竹。装备到探索工具后，能够投出爆竹，对敌人造成伤害。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140021_BgDescription",
+              "raw": "使用西沙所找到的秘方所制造的特殊鞭炮。威力强劲，声音洪亮，请务必在远离人群的地方燃放。",
+              "text": "使用西沙所找到的秘方所制造的特殊鞭炮。威力强劲，声音洪亮，请务必在远离人群的地方燃放。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140021_ObtainedShowDescription",
+              "raw": "烟花摊出售的特制爆竹。装备到探索工具后，能够投出爆竹，对敌人造成伤害。",
+              "text": "烟花摊出售的特制爆竹。装备到探索工具后，能够投出爆竹，对敌人造成伤害。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

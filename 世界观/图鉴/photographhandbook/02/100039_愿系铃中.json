@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100039,
+      "title": "愿系铃中",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100039
+      },
+      "metadata": {
+        "Type": 10700
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100039
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100039_Name",
+              "raw": "愿系铃中",
+              "text": "愿系铃中",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100039_Descrtption",
+              "raw": "间章",
+              "text": "间章",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10700
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10017_TypeDescription",
+              "raw": "第三章 驶向尚未点亮之星",
+              "text": "第三章 驶向尚未点亮之星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

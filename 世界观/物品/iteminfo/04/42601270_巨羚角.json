@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42601270,
+      "title": "巨羚角",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42601270
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42601270
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42601270_Name",
+              "raw": "巨羚角",
+              "text": "巨羚角",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42601270_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42601270_BgDescription",
+              "raw": "于巨角羚身上取得的坚角，极端恶劣的环境中，巨角羚甚至会以岩石为食，因而会长出比拟坚岩的巨角。",
+              "text": "于巨角羚身上取得的坚角，极端恶劣的环境中，巨角羚甚至会以岩石为食，因而会长出比拟坚岩的巨角。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42601270_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

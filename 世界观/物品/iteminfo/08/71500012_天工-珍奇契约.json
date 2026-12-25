@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500012,
+      "title": "天工-珍奇契约",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500012
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500012
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500012_Name",
+              "raw": "天工-珍奇契约",
+              "text": "天工-珍奇契约",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500012_AttributesDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            },
+            "背景": {
+              "key": "ItemInfo_71500012_BgDescription",
+              "raw": "飘洋过海而来的珍奇机械和他的使用协议，被神秘的大富豪拍下后却杳无音讯了。",
+              "text": "飘洋过海而来的珍奇机械和他的使用协议，被神秘的大富豪拍下后却杳无音讯了。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500012_ObtainedShowDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500023,
+      "title": "那开云散雾的狂欢",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500023
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500023
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500023_Name",
+              "raw": "那开云散雾的狂欢",
+              "text": "那开云散雾的狂欢",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500023_AttributesDescription",
+              "raw": "队伍中的角色处于空中时，使伤害加深55%，持续15秒\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "队伍中的角色处于空中时，使伤害加深55%，持续15秒\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500023_BgDescription",
+              "raw": "唱吧，跳吧！庆祝我们穿越了一千片暗礁，突破了一千场风雨！唱吧，跳吧！带着对岁主的感激，和对同伴的追思，骄傲地在这片热土上活下去。",
+              "text": "唱吧，跳吧！庆祝我们穿越了一千片暗礁，突破了一千场风雨！唱吧，跳吧！带着对岁主的感激，和对同伴的追思，骄傲地在这片热土上活下去。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500023_ObtainedShowDescription",
+              "raw": "队伍中的角色处于空中时，使伤害加深55%，持续15秒",
+              "text": "队伍中的角色处于空中时，使伤害加深55%，持续15秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

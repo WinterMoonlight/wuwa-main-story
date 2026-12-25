@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004709,
+      "title": "致濒死以答",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004709
+      },
+      "metadata": {
+        "SkillGroupId": 1510
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004709
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004709_SkillName",
+              "raw": "致濒死以答",
+              "text": "致濒死以答",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004709_SkillDescribe",
+              "raw": "造成陆·赫斯{0}攻击的<color=Light>衍射伤害</color>。",
+              "text": "造成陆·赫斯{0}攻击的衍射伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004709_SkillResume",
+              "raw": "造成<color=Light>衍射伤害</color>。",
+              "text": "造成衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004709_SkillDescribe",
+              "raw": "造成陆·赫斯{0}攻击的<color=Light>衍射伤害</color>。",
+              "text": "造成陆·赫斯{0}攻击的衍射伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

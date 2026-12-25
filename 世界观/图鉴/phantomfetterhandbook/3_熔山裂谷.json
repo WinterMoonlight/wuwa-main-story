@@ -1,0 +1,62 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "合鸣图鉴",
+      "id": 3,
+      "title": "熔山裂谷",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomfetterhandbook",
+        "id": 3
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "合鸣图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomfetterhandbook",
+            "id": 3
+          },
+          "fields": {}
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomfetter",
+            "id": 3
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomFetter_2_Name",
+              "raw": "熔山裂谷",
+              "text": "熔山裂谷",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PhantomFetter_3_EffectDefineDescription",
+              "raw": "能让精神沉稳安宁的和鸣，属于能坚守自我的仁者。钟磬是乐器，也是礼器，循礼守矩的人，自会远离灾祸。",
+              "text": "能让精神沉稳安宁的和鸣，属于能坚守自我的仁者。钟磬是乐器，也是礼器，循礼守矩的人，自会远离灾祸。",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "PhantomFetter_3_EffectDescription",
+              "raw": "热熔伤害提升10%",
+              "text": "热熔伤害提升10%",
+              "status": "ok"
+            },
+            "效果简述": {
+              "key": "PhantomFetter_3_SimplyEffectDesc",
+              "raw": "热熔伤害提升",
+              "text": "热熔伤害提升",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

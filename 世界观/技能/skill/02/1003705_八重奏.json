@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1003705,
+      "title": "八重奏",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1003705
+      },
+      "metadata": {
+        "SkillGroupId": 1608
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1003705
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1003705_SkillName",
+              "raw": "八重奏",
+              "text": "八重奏",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1003705_SkillDescribe",
+              "raw": "进入战斗状态获得{0}层<color=Highlight><te href=160803>余响</te></color>，退出战斗状态{1}秒内无法触发该效果。\n每拥有{2}层<color=Highlight>余响</color>，暴击伤害提升{3}。\n<color=Highlight>余响</color>层数达上限时，再次获得<color=Highlight>余响</color>，每溢出1层<color=Highlight>余响</color>，弗洛洛暴击伤害提升{4}，最多通过该方式提升{5}，<color=Highlight>余响</color>层数清除时，同时清除该方式提供的暴击伤害提升效果。",
+              "text": "进入战斗状态获得{0}层余响，退出战斗状态{1}秒内无法触发该效果。\n每拥有{2}层余响，暴击伤害提升{3}。\n余响层数达上限时，再次获得余响，每溢出1层余响，弗洛洛暴击伤害提升{4}，最多通过该方式提升{5}，余响层数清除时，同时清除该方式提供的暴击伤害提升效果。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1003705_SkillResume",
+              "raw": "进入<color=Highlight>战斗状态</color>获得<color=Highlight>余响</color>。\n<color=Highlight>余响</color>可提升暴击伤害。\n<color=Highlight>余响</color>层数达上限时，再次获得<color=Highlight>余响</color>，可小幅提升暴击伤害。",
+              "text": "进入战斗状态获得余响。\n余响可提升暴击伤害。\n余响层数达上限时，再次获得余响，可小幅提升暴击伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1003705_SkillDescribe",
+              "raw": "进入战斗状态获得{0}层<color=Highlight><te href=160803>余响</te></color>，退出战斗状态{1}秒内无法触发该效果。\n每拥有{2}层<color=Highlight>余响</color>，暴击伤害提升{3}。\n<color=Highlight>余响</color>层数达上限时，再次获得<color=Highlight>余响</color>，每溢出1层<color=Highlight>余响</color>，弗洛洛暴击伤害提升{4}，最多通过该方式提升{5}，<color=Highlight>余响</color>层数清除时，同时清除该方式提供的暴击伤害提升效果。",
+              "text": "进入战斗状态获得{0}层余响，退出战斗状态{1}秒内无法触发该效果。\n每拥有{2}层余响，暴击伤害提升{3}。\n余响层数达上限时，再次获得余响，每溢出1层余响，弗洛洛暴击伤害提升{4}，最多通过该方式提升{5}，余响层数清除时，同时清除该方式提供的暴击伤害提升效果。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

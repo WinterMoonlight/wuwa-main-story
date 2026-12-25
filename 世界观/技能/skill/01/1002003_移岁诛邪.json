@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002003,
+      "title": "移岁诛邪",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002003
+      },
+      "metadata": {
+        "SkillGroupId": 1304
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002003
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002003_SkillName",
+              "raw": "移岁诛邪",
+              "text": "移岁诛邪",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002003_SkillDescribe",
+              "raw": "今汐使用祈愿之力，造成<color=Light>衍射伤害</color>。\n可以在空中施放。",
+              "text": "今汐使用祈愿之力，造成衍射伤害。\n可以在空中施放。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002003_SkillResume",
+              "raw": "造成<color=Light>衍射伤害</color>。",
+              "text": "造成衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002003_SkillDescribe",
+              "raw": "今汐使用祈愿之力，造成<color=Light>衍射伤害</color>。\n可以在空中施放。",
+              "text": "今汐使用祈愿之力，造成衍射伤害。\n可以在空中施放。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 292,
+      "title": "有如苇草浮沉",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 292
+      },
+      "metadata": {
+        "GroupId": 1108,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 292
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_292_NodeName",
+              "raw": "有如苇草浮沉",
+              "text": "有如苇草浮沉",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_292_AttributesDescription",
+              "raw": "施放<color=Highlight>共鸣技能·常世身</color>、<color=Highlight>霜罚·白玉切</color>、<color=Highlight>霜罚·落华</color>时，使附近队伍中所有角色造成的伤害提升{0}，持续{1}秒。\n<size=10></size>\n每次施放<color=Highlight>霜罚·白玉切</color>、<color=Highlight>霜罚·落华</color>时，回复自身生命上限{2}的生命值。",
+              "text": "施放共鸣技能·常世身、霜罚·白玉切、霜罚·落华时，使附近队伍中所有角色造成的伤害提升{0}，持续{1}秒。\n\n每次施放霜罚·白玉切、霜罚·落华时，回复自身生命上限{2}的生命值。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

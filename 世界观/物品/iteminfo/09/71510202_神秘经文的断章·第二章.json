@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71510202,
+      "title": "神秘经文的断章·第二章",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71510202
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71510202
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71510202_Name",
+              "raw": "神秘经文的断章·第二章",
+              "text": "神秘经文的断章·第二章",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71510202_AttributesDescription",
+              "raw": "偶然获得的经文断章，可以提升菲比的捕捞技巧，增加船体耐久度。",
+              "text": "偶然获得的经文断章，可以提升菲比的捕捞技巧，增加船体耐久度。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71510202_BgDescription",
+              "raw": "“……昭告尔等，平静的大海上，永远没有顶尖的水手。”",
+              "text": "“……昭告尔等，平静的大海上，永远没有顶尖的水手。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71510202_ObtainedShowDescription",
+              "raw": "偶然获得的经文断章，可以提升菲比的捕捞技巧，增加船体耐久度。",
+              "text": "偶然获得的经文断章，可以提升菲比的捕捞技巧，增加船体耐久度。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 48
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_48_Name",
+              "raw": "活动道具",
+              "text": "活动道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050049,
+      "title": "莫塔里权限组件-等级Ⅲ",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050049
+      },
+      "metadata": {
+        "ItemType": 13
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050049
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050049_Name",
+              "raw": "莫塔里权限组件-等级Ⅲ",
+              "text": "莫塔里权限组件-等级Ⅲ",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050049_AttributesDescription",
+              "raw": "由珂莱塔特别授权给漂泊者的权限组件，可让你在埃弗拉德金库内畅行无阻。",
+              "text": "由珂莱塔特别授权给漂泊者的权限组件，可让你在埃弗拉德金库内畅行无阻。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050049_BgDescription",
+              "raw": "”虽然还是需要麻烦地到处刷取权限，但这也是我本人能拿到的最高权限，拜托了。“\n换句话说，在埃弗拉德金库内，你与她的权限同等。",
+              "text": "”虽然还是需要麻烦地到处刷取权限，但这也是我本人能拿到的最高权限，拜托了。“\n换句话说，在埃弗拉德金库内，你与她的权限同等。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050049_ObtainedShowDescription",
+              "raw": "由珂莱塔特别授权给漂泊者的权限组件，可让你在埃弗拉德金库内畅行无阻。",
+              "text": "由珂莱塔特别授权给漂泊者的权限组件，可让你在埃弗拉德金库内畅行无阻。",
+              "status": "ok"
+            }
+          },
+          "item_type": 13
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

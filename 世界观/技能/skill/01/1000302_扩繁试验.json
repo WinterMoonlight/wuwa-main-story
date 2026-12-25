@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000302,
+      "title": "扩繁试验",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000302
+      },
+      "metadata": {
+        "SkillGroupId": 1503
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000302
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000302_SkillName",
+              "raw": "扩繁试验",
+              "text": "扩繁试验",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000302_SkillDescribe",
+              "raw": "向前方集聚能量，让部分植物急速生长，在范围内造成<color=Light>衍射伤害</color>。",
+              "text": "向前方集聚能量，让部分植物急速生长，在范围内造成衍射伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000302_SkillResume",
+              "raw": "造成<color=Light>衍射伤害</color>。",
+              "text": "造成衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000302_SkillDescribe",
+              "raw": "向前方集聚能量，让部分植物急速生长，在范围内造成<color=Light>衍射伤害</color>。",
+              "text": "向前方集聚能量，让部分植物急速生长，在范围内造成衍射伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

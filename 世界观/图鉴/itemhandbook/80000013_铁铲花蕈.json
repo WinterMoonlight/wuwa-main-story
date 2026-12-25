@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 80000013,
+      "title": "铁铲花蕈",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 80000013
+      },
+      "metadata": {
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 80000013
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_80000013_Title",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000013
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000013_Name",
+              "raw": "铁铲花蕈",
+              "text": "铁铲花蕈",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000013_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者16%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者16%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000013_BgDescription",
+              "raw": "起源于瑝珑军中的特色美食。瑝珑军人会以工兵铲为铁板，加热后炙烤食材享用。这种吃法后随着军人们退役传回家中，成为了一道著名的小菜。",
+              "text": "起源于瑝珑军中的特色美食。瑝珑军人会以工兵铲为铁板，加热后炙烤食材享用。这种吃法后随着军人们退役传回家中，成为了一道著名的小菜。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000013_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者16%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者16%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 2
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_2_Descrtption",
+              "raw": "美食",
+              "text": "美食",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

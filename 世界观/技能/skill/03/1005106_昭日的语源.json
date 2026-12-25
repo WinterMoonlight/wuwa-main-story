@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1005106,
+      "title": "昭日的语源",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1005106
+      },
+      "metadata": {
+        "SkillGroupId": 1412
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1005106
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1005106_SkillName",
+              "raw": "昭日的语源",
+              "text": "昭日的语源",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1005106_SkillDescribe",
+              "raw": "造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>变奏技能</color>后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第2段</color>。",
+              "text": "造成气动伤害。\n施放变奏技能后的一段时间内，短按普攻施放普攻第2段。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1005106_SkillResume",
+              "raw": "造成<color=Wind>气动伤害</color>。",
+              "text": "造成气动伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1005106_SkillDescribe",
+              "raw": "造成<color=Wind>气动伤害</color>。\n施放<color=Highlight>变奏技能</color>后的一段时间内，<color=Highlight>短按普攻</color>施放<color=Highlight>普攻第2段</color>。",
+              "text": "造成气动伤害。\n施放变奏技能后的一段时间内，短按普攻施放普攻第2段。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 100028,
+      "title": "暗潮将映的黎明",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 100028
+      },
+      "metadata": {
+        "Type": 10500
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 100028
+          },
+          "fields": {
+            "名称": {
+              "key": "QuestHandBook_100028_Name",
+              "raw": "暗潮将映的黎明",
+              "text": "暗潮将映的黎明",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "QuestHandBook_100028_Descrtption",
+              "raw": "第二章第十一幕",
+              "text": "第二章第十一幕",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 10500
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_10015_TypeDescription",
+              "raw": "第二章 致缄默以欢歌",
+              "text": "第二章 致缄默以欢歌",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

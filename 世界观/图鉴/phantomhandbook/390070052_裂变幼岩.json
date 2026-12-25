@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390070052,
+      "title": "裂变幼岩",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390070052
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390070052
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390070052_Name",
+              "raw": "裂变幼岩",
+              "text": "裂变幼岩",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390070052_TypeDescrtption",
+              "raw": "残象-自然种",
+              "text": "残象-自然种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390070052_Intensity",
+              "raw": "轻波级",
+              "text": "轻波级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390070052_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390070052_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390070052_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【物理伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【物理伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390070052_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390070052_Descrtption2",
+              "raw": "召唤裂变幼岩，进行治疗。",
+              "text": "召唤裂变幼岩，进行治疗。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000022
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000020_Name",
+              "raw": "裂变幼岩",
+              "text": "裂变幼岩",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200003
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 181
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200003_DescriptionEx",
+              "raw": "使用声骸技能，召唤裂变幼岩。产生共鸣，每次回复友方角色{0}生命值。\n可以在非战斗情况下，拾取附近的矿物、植物。\n技能冷却：{1}秒",
+              "text": "使用声骸技能，召唤裂变幼岩。产生共鸣，每次回复友方角色{0}生命值。\n可以在非战斗情况下，拾取附近的矿物、植物。\n技能冷却：{1}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200003_SimplyDescription",
+              "raw": "召唤裂变幼岩，进行治疗。\n可以在非战斗情况下，拾取附近的矿物、植物。",
+              "text": "召唤裂变幼岩，进行治疗。\n可以在非战斗情况下，拾取附近的矿物、植物。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

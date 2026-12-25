@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 390077022,
+      "title": "奏谕乐师",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 390077022
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 390077022
+          },
+          "fields": {
+            "名称": {
+              "key": "PhantomHandBook_390077022_Name",
+              "raw": "奏谕乐师",
+              "text": "奏谕乐师",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "PhantomHandBook_390077022_TypeDescrtption",
+              "raw": "残象-失序种",
+              "text": "残象-失序种",
+              "status": "ok"
+            },
+            "强度": {
+              "key": "PhantomHandBook_390077022_Intensity",
+              "raw": "巨浪级",
+              "text": "巨浪级",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "PhantomHandBook_390077022_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "标题一": {
+              "key": "PhantomHandBook_390077022_Title1",
+              "raw": "主音属性池",
+              "text": "主音属性池",
+              "status": "ok"
+            },
+            "描述一": {
+              "key": "PhantomHandBook_390077022_Descrtption1",
+              "raw": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【导电伤害加成】",
+              "text": "【攻击】\n【生命】\n【防御】\n【暴击】\n【共鸣效率】\n【导电伤害加成】",
+              "status": "ok"
+            },
+            "标题二": {
+              "key": "PhantomHandBook_390077022_Title2",
+              "raw": "技能效果",
+              "text": "技能效果",
+              "status": "ok"
+            },
+            "描述二": {
+              "key": "PhantomHandBook_390077022_Descrtption2",
+              "raw": "变身奏谕乐师，释放贯穿闪电造成导电伤害，随后降下落雷，每道雷电造成导电伤害。",
+              "text": "变身奏谕乐师，释放贯穿闪电造成导电伤害，随后降下落雷，每道雷电造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000192
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000040_Name",
+              "raw": "奏谕乐师",
+              "text": "奏谕乐师",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200019
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 262
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200019_DescriptionEx",
+              "raw": "长按声骸技能，持续幻形为奏谕乐师，持续发射导电激光，造成10次{0}导电伤害，每次造成伤害时可以获得{1}点协奏能量。\n技能冷却：{2}秒",
+              "text": "长按声骸技能，持续幻形为奏谕乐师，持续发射导电激光，造成10次{0}导电伤害，每次造成伤害时可以获得{1}点协奏能量。\n技能冷却：{2}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200019_SimplyDescription",
+              "raw": "幻形为奏谕乐师，施放导电激光，造成伤害时获得协奏能量。",
+              "text": "幻形为奏谕乐师，施放导电激光，造成伤害时获得协奏能量。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

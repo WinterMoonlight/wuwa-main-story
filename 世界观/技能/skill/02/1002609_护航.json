@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002609,
+      "title": "护航",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002609
+      },
+      "metadata": {
+        "SkillGroupId": 1504
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002609
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002609_SkillName",
+              "raw": "护航",
+              "text": "护航",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002609_SkillDescribe",
+              "raw": "下一位登场角色共鸣技能伤害加深{0}，效果持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "text": "下一位登场角色共鸣技能伤害加深{0}，效果持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002609_SkillResume",
+              "raw": "下一位登场角色共鸣技能伤害加深{0}，若切换至其他角色则该效果提前结束。",
+              "text": "下一位登场角色共鸣技能伤害加深{0}，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002609_MultiSkillDescribe",
+              "raw": "附近队伍中激活灯灯延奏技能的角色共鸣技能伤害加深{0}，效果持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "text": "附近队伍中激活灯灯延奏技能的角色共鸣技能伤害加深{0}，效果持续{1}秒，若切换至其他角色则该效果提前结束。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

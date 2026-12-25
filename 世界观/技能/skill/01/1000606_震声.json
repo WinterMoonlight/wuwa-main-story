@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000606,
+      "title": "震声",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000606
+      },
+      "metadata": {
+        "SkillGroupId": 1501
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000606
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000606_SkillName",
+              "raw": "震声",
+              "text": "震声",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000606_SkillDescribe",
+              "raw": "攻击目标，造成<color=Light>衍射伤害</color>。",
+              "text": "攻击目标，造成衍射伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000606_SkillResume",
+              "raw": "造成<color=Light>衍射伤害</color>。",
+              "text": "造成衍射伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000606_SkillDescribe",
+              "raw": "攻击目标，造成<color=Light>衍射伤害</color>。",
+              "text": "攻击目标，造成衍射伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

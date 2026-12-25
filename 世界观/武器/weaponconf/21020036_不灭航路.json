@@ -1,0 +1,194 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21020036,
+      "title": "不灭航路",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21020036
+      },
+      "metadata": {
+        "ItemId": 21020036,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21020036
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21020036_WeaponName",
+              "raw": "不灭航路",
+              "text": "不灭航路",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21020036_BgDescription",
+              "raw": "狂风呼啸，浪涛汹涌。大海将一切吞没其中，唯有船灯大笑！\n前进吧，前进吧！一直航行到世界尽头！",
+              "text": "狂风呼啸，浪涛汹涌。大海将一切吞没其中，唯有船灯大笑！\n前进吧，前进吧！一直航行到世界尽头！",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21020036_AttributesDescription",
+              "raw": "狂风呼啸，浪涛汹涌。大海将一切吞没其中，唯有船灯大笑！\n前进吧，前进吧！一直航行到世界尽头！",
+              "text": "狂风呼啸，浪涛汹涌。大海将一切吞没其中，唯有船灯大笑！\n前进吧，前进吧！一直航行到世界尽头！",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21020036_ObtainedShowDescription",
+              "raw": "狂风呼啸，浪涛汹涌。大海将一切吞没其中，唯有船灯大笑！",
+              "text": "狂风呼啸，浪涛汹涌。大海将一切吞没其中，唯有船灯大笑！",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21020036_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21020036_Desc",
+              "raw": "暴击提升{0}。施放共鸣解放后，普攻伤害加成提高{1}，持续{2}秒。造成普攻伤害时，普攻伤害加成提升{3}，持续{4}秒。",
+              "text": "暴击提升{0}。施放共鸣解放后，普攻伤害加成提高{1}，持续{2}秒。造成普攻伤害时，普攻伤害加成提升{3}，持续{4}秒。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 501
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020036_Name",
+              "raw": "欢笑海",
+              "text": "欢笑海",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "8%",
+            "24%",
+            "10",
+            "24%",
+            "4"
+          ],
+          "rendered": "暴击提升8%。施放共鸣解放后，普攻伤害加成提高24%，持续10秒。造成普攻伤害时，普攻伤害加成提升24%，持续4秒。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 502
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020036_Name",
+              "raw": "欢笑海",
+              "text": "欢笑海",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "10%",
+            "30%",
+            "10",
+            "30%",
+            "4"
+          ],
+          "rendered": "暴击提升10%。施放共鸣解放后，普攻伤害加成提高30%，持续10秒。造成普攻伤害时，普攻伤害加成提升30%，持续4秒。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 503
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020036_Name",
+              "raw": "欢笑海",
+              "text": "欢笑海",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "12%",
+            "36%",
+            "10",
+            "36%",
+            "4"
+          ],
+          "rendered": "暴击提升12%。施放共鸣解放后，普攻伤害加成提高36%，持续10秒。造成普攻伤害时，普攻伤害加成提升36%，持续4秒。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 504
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020036_Name",
+              "raw": "欢笑海",
+              "text": "欢笑海",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "14%",
+            "42%",
+            "10",
+            "42%",
+            "4"
+          ],
+          "rendered": "暴击提升14%。施放共鸣解放后，普攻伤害加成提高42%，持续10秒。造成普攻伤害时，普攻伤害加成提升42%，持续4秒。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 505
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020036_Name",
+              "raw": "欢笑海",
+              "text": "欢笑海",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "16%",
+            "48%",
+            "10",
+            "48%",
+            "4"
+          ],
+          "rendered": "暴击提升16%。施放共鸣解放后，普攻伤害加成提高48%，持续10秒。造成普攻伤害时，普攻伤害加成提升48%，持续4秒。"
+        }
+      ]
+    }
+  ]
+}

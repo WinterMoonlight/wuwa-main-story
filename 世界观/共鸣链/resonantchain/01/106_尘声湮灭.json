@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 106,
+      "title": "尘声湮灭",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 106
+      },
+      "metadata": {
+        "GroupId": 1604,
+        "GroupIndex": 4,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 106
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_106_NodeName",
+              "raw": "尘声湮灭",
+              "text": "尘声湮灭",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_106_AttributesDescription",
+              "raw": "重击<color=Highlight>灭音</color>、共鸣解放<color=Highlight>临渊死寂</color>命中目标时，目标的湮灭抗性降低{0}，持续{1}秒。",
+              "text": "重击灭音、共鸣解放临渊死寂命中目标时，目标的湮灭抗性降低{0}，持续{1}秒。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71300509,
+      "title": "碧水映玉影",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71300509
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71300509
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71300509_Name",
+              "raw": "碧水映玉影",
+              "text": "碧水映玉影",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71300509_AttributesDescription",
+              "raw": "碧波荡漾中倒映着你和丹瑾的模样，这一刻，永远停留在彼此的记忆中。",
+              "text": "碧波荡漾中倒映着你和丹瑾的模样，这一刻，永远停留在彼此的记忆中。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71300509_BgDescription",
+              "raw": "失去至亲的伤痛，将少女的心与胸前的玉佩一同染上阴霾。千百次的挥剑，斩不断梦魇，只将苦痛镌刻更深。然而，断裂的羁绊终需新的温情来弥合。如今，那份赤诚的关怀与陪伴，化作了推开重重迷雾的微光。当少女终于绽放笑容，就如这清风吹拂的碧水，又似那重焕华光的美玉。",
+              "text": "失去至亲的伤痛，将少女的心与胸前的玉佩一同染上阴霾。千百次的挥剑，斩不断梦魇，只将苦痛镌刻更深。然而，断裂的羁绊终需新的温情来弥合。如今，那份赤诚的关怀与陪伴，化作了推开重重迷雾的微光。当少女终于绽放笑容，就如这清风吹拂的碧水，又似那重焕华光的美玉。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71300509_ObtainedShowDescription",
+              "raw": "碧波荡漾中倒映着你和丹瑾的模样，这一刻，永远停留在彼此的记忆中。",
+              "text": "碧波荡漾中倒映着你和丹瑾的模样，这一刻，永远停留在彼此的记忆中。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 35000016
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_35000016_Title",
+              "raw": "碧水映玉影",
+              "text": "碧水映玉影",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_35000016_Text",
+              "raw": "碧波荡漾中倒映着你和丹瑾的模样，这一刻，永远停留在彼此的记忆中。",
+              "text": "碧波荡漾中倒映着你和丹瑾的模样，这一刻，永远停留在彼此的记忆中。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

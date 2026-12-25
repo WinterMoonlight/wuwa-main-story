@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80000003,
+      "title": "红油手撕鸡",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80000003
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000003_Name",
+              "raw": "红油手撕鸡",
+              "text": "红油手撕鸡",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000003_AttributesDescription",
+              "raw": "减少队伍中所有共鸣者15%纵跑、游泳耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者15%纵跑、游泳耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000003_BgDescription",
+              "raw": "简简单单的凉拌手撕鸡，加入烫好的红油提香。虽做法简单，但总能让人想到小时候的味道。",
+              "text": "简简单单的凉拌手撕鸡，加入烫好的红油提香。虽做法简单，但总能让人想到小时候的味道。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000003_ObtainedShowDescription",
+              "raw": "减少队伍中所有共鸣者15%纵跑、游泳耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "减少队伍中所有共鸣者15%纵跑、游泳耐力消耗，持续时间15分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

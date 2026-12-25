@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72630008,
+      "title": "欲望之花",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72630008
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72630008
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72630008_Name",
+              "raw": "欲望之花",
+              "text": "欲望之花",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72630008_AttributesDescription",
+              "raw": "寄宿着安娜频率的欲望之花，正是她向你立下誓言、成为你在新联邦盟友的见证。",
+              "text": "寄宿着安娜频率的欲望之花，正是她向你立下誓言、成为你在新联邦盟友的见证。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72630008_BgDescription",
+              "raw": "那朵她未能转交的花，历经数十年回到了你的手中。她将花朵染红，以此向你立下誓言——这一次，她绝不会放手。",
+              "text": "那朵她未能转交的花，历经数十年回到了你的手中。她将花朵染红，以此向你立下誓言——这一次，她绝不会放手。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72630008_ObtainedShowDescription",
+              "raw": "带有安娜频率的欲望之花。",
+              "text": "带有安娜频率的欲望之花。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

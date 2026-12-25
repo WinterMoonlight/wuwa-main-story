@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 42310190,
+      "title": "隐火蜕",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 42310190
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42310190
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42310190_Name",
+              "raw": "隐火蜕",
+              "text": "隐火蜕",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42310190_AttributesDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42310190_BgDescription",
+              "raw": "隐火蜕常见于村庄或城市的废墟间，因发出的萤光形似幽火却没有热度而得名。\n隐火蝉以荧光植物为食，其遗留的蝉蜕保存了原虫体表富集的荧光酶。",
+              "text": "隐火蜕常见于村庄或城市的废墟间，因发出的萤光形似幽火却没有热度而得名。\n隐火蝉以荧光植物为食，其遗留的蝉蜕保存了原虫体表富集的荧光酶。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42310190_ObtainedShowDescription",
+              "raw": "用于合成的材料。",
+              "text": "用于合成的材料。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 44
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_44_Name",
+              "raw": "药材",
+              "text": "药材",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

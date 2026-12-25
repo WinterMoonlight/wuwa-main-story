@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000049,
+      "title": "巡哨机傀",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000049
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000049
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60000492
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_320000180_Name",
+              "raw": "巡哨机傀",
+              "text": "巡哨机傀",
+              "status": "ok"
+            }
+          },
+          "skill_id": 200048
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 200048
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_200048_DescriptionEx",
+              "raw": "使用声骸技能，幻形为巡哨机傀，对周围造成{0}冷凝伤害，并生成最多3块冰墙阻拦敌人。\n技能冷却：{1}秒",
+              "text": "使用声骸技能，幻形为巡哨机傀，对周围造成{0}冷凝伤害，并生成最多3块冰墙阻拦敌人。\n技能冷却：{1}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_200048_SimplyDescription",
+              "raw": "幻形为巡哨机傀，对周围造成冷凝伤害并生成冰墙阻拦敌人。",
+              "text": "幻形为巡哨机傀，对周围造成冷凝伤害并生成冰墙阻拦敌人。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

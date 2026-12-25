@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 307,
+      "title": "月球、船票与梦想",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 307
+      },
+      "metadata": {
+        "GroupId": 1511,
+        "GroupIndex": 1,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 307
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_307_NodeName",
+              "raw": "月球、船票与梦想",
+              "text": "月球、船票与梦想",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_307_AttributesDescription",
+              "raw": "<color=Highlight>共鸣技能·有效载荷</color>、<color=Highlight>共鸣技能·脉冲干扰</color>、<color=Highlight>重击·双线程</color>和<color=Highlight>重击·多线程</color>免疫打断。\n施放<color=Highlight>变奏技能·过时幻觉</color>时攻击提升{0}%，持续{1}秒。\n队伍中的角色直接造成的伤害击败带有<color=Highlight><te href=151107>欺骗程式</te></color>效果的目标时，露西记录该效果并激活对应的<color=Highlight>快捷响应</color>，持续{2}秒。露西失去意识时，记录效果失效。\n<color=Highlight>快捷响应</color>：生效期间，对队伍中登场角色周围一定范围内的所有目标附加记录的<color=Highlight><te href=151107>欺骗程式</te></color>效果，对范围内每名目标仅生效一次。\n可被记录的<color=Highlight><te href=151107>欺骗程式</te></color>效果：<color=Highlight>欺骗程式·义体故障</color>、<color=Highlight>欺骗程式·突破协议</color>、<color=Highlight>欺骗程式·运动失能</color>、<color=Highlight>欺骗程式·武装故障</color>、<color=Highlight>欺骗程式·赛博精神病</color>。通过<color=Highlight>快捷响应</color>附加<color=Highlight><te href=151107>欺骗程式</te></color>效果时，仅附加可持续生效的状态效果。",
+              "text": "共鸣技能·有效载荷、共鸣技能·脉冲干扰、重击·双线程和重击·多线程免疫打断。\n施放变奏技能·过时幻觉时攻击提升{0}%，持续{1}秒。\n队伍中的角色直接造成的伤害击败带有欺骗程式效果的目标时，露西记录该效果并激活对应的快捷响应，持续{2}秒。露西失去意识时，记录效果失效。\n快捷响应：生效期间，对队伍中登场角色周围一定范围内的所有目标附加记录的欺骗程式效果，对范围内每名目标仅生效一次。\n可被记录的欺骗程式效果：欺骗程式·义体故障、欺骗程式·突破协议、欺骗程式·运动失能、欺骗程式·武装故障、欺骗程式·赛博精神病。通过快捷响应附加欺骗程式效果时，仅附加可持续生效的状态效果。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

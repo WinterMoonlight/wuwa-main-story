@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80400004,
+      "title": "行动资金",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80400004
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80400004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80400004_Name",
+              "raw": "行动资金",
+              "text": "行动资金",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80400004_AttributesDescription",
+              "raw": "黑海岸发放的虚拟行动资金，用于各种模拟测试。",
+              "text": "黑海岸发放的虚拟行动资金，用于各种模拟测试。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80400004_BgDescription",
+              "raw": "为了让模拟项目尽可能接近现实,黑海岸发放了这些通用的虚拟货币,用于模拟包含物资交易在内的各种潜在情境。",
+              "text": "为了让模拟项目尽可能接近现实,黑海岸发放了这些通用的虚拟货币,用于模拟包含物资交易在内的各种潜在情境。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80400001_ObtainedShowDescription",
+              "raw": "dnt/幸存者武器/角色升级代币其他描述",
+              "text": "dnt/幸存者武器/角色升级代币其他描述",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

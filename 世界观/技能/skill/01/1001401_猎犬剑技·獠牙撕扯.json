@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1001401,
+      "title": "猎犬剑技·獠牙撕扯",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1001401
+      },
+      "metadata": {
+        "SkillGroupId": 1301
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1001401
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1001401_SkillName",
+              "raw": "猎犬剑技·獠牙撕扯",
+              "text": "猎犬剑技·獠牙撕扯",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1001401_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n最多进行4段攻击，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻\n最多进行4段攻击，造成导电伤害。\n \n重击\n消耗耐力攻击目标，造成导电伤害。\n \n空中攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n \n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1001401_SkillResume",
+              "raw": "<size=40><color=Title>普攻</color></size>\n造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>重击</color></size>\n消耗耐力，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力，造成<color=Thunder>导电伤害</color>。\n<size=10></size>\n<size=40><color=Title>闪避反击</color></size>\n造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻\n造成导电伤害。\n\n重击\n消耗耐力，造成导电伤害。\n\n空中攻击\n消耗耐力，造成导电伤害。\n\n闪避反击\n造成导电伤害。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1001401_SkillDescribe",
+              "raw": "<size=40><color=Title>普攻</color></size>\n最多进行4段攻击，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>\n<size=40><color=Title>重击</color></size>\n消耗耐力攻击目标，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>\n<size=40><color=Title>空中攻击</color></size>\n消耗耐力进行空中下落攻击，造成<color=Thunder>导电伤害</color>。\n<size=10> </size>\n<size=40><color=Title>闪避反击</color></size>\n成功<color=Highlight>闪避</color>后一定时间内短按<color=Highlight>普攻</color>，将会攻击目标，造成<color=Thunder>导电伤害</color>。",
+              "text": "普攻\n最多进行4段攻击，造成导电伤害。\n \n重击\n消耗耐力攻击目标，造成导电伤害。\n \n空中攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n \n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

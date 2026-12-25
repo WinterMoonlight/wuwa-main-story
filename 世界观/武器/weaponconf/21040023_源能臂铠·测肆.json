@@ -1,0 +1,184 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21040023,
+      "title": "源能臂铠·测肆",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21040023
+      },
+      "metadata": {
+        "ItemId": 21040023,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21040023
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21040023_WeaponName",
+              "raw": "源能臂铠·测肆",
+              "text": "源能臂铠·测肆",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21040023_BgDescription",
+              "raw": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型臂铠，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "text": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型臂铠，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21040023_AttributesDescription",
+              "raw": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型臂铠，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "text": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型臂铠，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21040023_ObtainedShowDescription",
+              "raw": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型臂铠，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "text": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型臂铠，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21040023_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21040023_Desc",
+              "raw": "造成普攻伤害时，回复自身{0}生命值，每{1}秒可触发{2}次。",
+              "text": "造成普攻伤害时，回复自身{0}生命值，每{1}秒可触发{2}次。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 132
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040023_Name",
+              "raw": "愈合",
+              "text": "愈合",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "0.5%",
+            "3",
+            "1"
+          ],
+          "rendered": "造成普攻伤害时，回复自身0.5%生命值，每3秒可触发1次。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 133
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040023_Name",
+              "raw": "愈合",
+              "text": "愈合",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "0.65%",
+            "3",
+            "1"
+          ],
+          "rendered": "造成普攻伤害时，回复自身0.65%生命值，每3秒可触发1次。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 134
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040023_Name",
+              "raw": "愈合",
+              "text": "愈合",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "0.8%",
+            "3",
+            "1"
+          ],
+          "rendered": "造成普攻伤害时，回复自身0.8%生命值，每3秒可触发1次。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 135
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040023_Name",
+              "raw": "愈合",
+              "text": "愈合",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "0.95%",
+            "3",
+            "1"
+          ],
+          "rendered": "造成普攻伤害时，回复自身0.95%生命值，每3秒可触发1次。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 136
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21040023_Name",
+              "raw": "愈合",
+              "text": "愈合",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "1.1%",
+            "3",
+            "1"
+          ],
+          "rendered": "造成普攻伤害时，回复自身1.1%生命值，每3秒可触发1次。"
+        }
+      ]
+    }
+  ]
+}

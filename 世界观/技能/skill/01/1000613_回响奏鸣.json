@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000613,
+      "title": "回响奏鸣",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000613
+      },
+      "metadata": {
+        "SkillGroupId": 1501
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000613
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000603_SkillName",
+              "raw": "回响奏鸣",
+              "text": "回响奏鸣",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000613_SkillDescribe",
+              "raw": "聚集衍射能量攻击目标区域，短暂延迟后，目标区域将发生爆炸，造成<color=Light>衍射伤害</color>，附加{0}层<color=Highlight>【<te href=850008>光噪效应</te>】</color>。",
+              "text": "聚集衍射能量攻击目标区域，短暂延迟后，目标区域将发生爆炸，造成衍射伤害，附加{0}层【光噪效应】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000613_SkillResume",
+              "raw": "造成<color=Light>衍射伤害</color>。附加<color=Highlight>【光噪效应】</color>。",
+              "text": "造成衍射伤害。附加【光噪效应】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000613_SkillDescribe",
+              "raw": "聚集衍射能量攻击目标区域，短暂延迟后，目标区域将发生爆炸，造成<color=Light>衍射伤害</color>，附加{0}层<color=Highlight>【<te href=850008>光噪效应</te>】</color>。",
+              "text": "聚集衍射能量攻击目标区域，短暂延迟后，目标区域将发生爆炸，造成衍射伤害，附加{0}层【光噪效应】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

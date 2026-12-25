@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80010054,
+      "title": "怪味“当当”蟹食谱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80010054
+      },
+      "metadata": {
+        "ItemType": 60000
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80010054
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80010054_Name",
+              "raw": "怪味“当当”蟹食谱",
+              "text": "怪味“当当”蟹食谱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80010054_AttributesDescription",
+              "raw": "使用后会习得怪味“当当”蟹的制作方法。",
+              "text": "使用后会习得怪味“当当”蟹的制作方法。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80010054_BgDescription",
+              "raw": "详尽记录着怪味“当当”蟹制作方法的食谱。",
+              "text": "详尽记录着怪味“当当”蟹制作方法的食谱。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80010054_ObtainedShowDescription",
+              "raw": "使用后会习得怪味“当当”蟹的制作方法。",
+              "text": "使用后会习得怪味“当当”蟹的制作方法。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60000
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 24
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_24_Name",
+              "raw": "食谱",
+              "text": "食谱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

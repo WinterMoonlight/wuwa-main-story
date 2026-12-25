@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1002305,
+      "title": "潜心",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1002305
+      },
+      "metadata": {
+        "SkillGroupId": 1305
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1002305
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1002305_SkillName",
+              "raw": "潜心",
+              "text": "潜心",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1002305_SkillDescribe",
+              "raw": "共鸣解放<color=Highlight><te href=850025>洞见</te></color>期间抗打断能力提升。",
+              "text": "共鸣解放洞见期间抗打断能力提升。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1002305_SkillResume",
+              "raw": "共鸣解放<color=Highlight>洞见</color>期间抗打断能力提升。",
+              "text": "共鸣解放洞见期间抗打断能力提升。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1002305_SkillDescribe",
+              "raw": "共鸣解放<color=Highlight><te href=850025>洞见</te></color>期间抗打断能力提升。",
+              "text": "共鸣解放洞见期间抗打断能力提升。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

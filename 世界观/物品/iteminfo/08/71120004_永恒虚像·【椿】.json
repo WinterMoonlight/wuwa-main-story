@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71120004,
+      "title": "永恒虚像·【椿】",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71120004
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71120004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71120004_Name",
+              "raw": "永恒虚像·【椿】",
+              "text": "永恒虚像·【椿】",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71120004_AttributesDescription",
+              "raw": "在荒寂梦野深处找到的遗留物。在活动「梦野寻奇」中，排名结算时使用共鸣者椿进入前20%后获得。<color=Highlight>该物品为限时物品，有效期至4.0版本结束。</color>",
+              "text": "在荒寂梦野深处找到的遗留物。在活动「梦野寻奇」中，排名结算时使用共鸣者椿进入前20%后获得。该物品为限时物品，有效期至4.0版本结束。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71120004_BgDescription",
+              "raw": "无比奇异的陀螺，即使在离开心之集域后也能够永远保持旋转状态。时空在梦境之中失去了原有的意义与概念，唯有重新诠释它们之人，才算是窥见了永恒的一角。",
+              "text": "无比奇异的陀螺，即使在离开心之集域后也能够永远保持旋转状态。时空在梦境之中失去了原有的意义与概念，唯有重新诠释它们之人，才算是窥见了永恒的一角。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71120004_ObtainedShowDescription",
+              "raw": "在荒寂梦野深处找到的遗留物，以【椿】排行前20%的奖励。",
+              "text": "在荒寂梦野深处找到的遗留物，以【椿】排行前20%的奖励。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 73
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_73_Name",
+              "raw": "活动限时道具",
+              "text": "活动限时道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

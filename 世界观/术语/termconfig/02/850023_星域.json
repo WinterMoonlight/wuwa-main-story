@@ -1,0 +1,42 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 850023,
+      "title": "星域",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 850023
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 850023
+          },
+          "fields": {
+            "名称": {
+              "key": "Term850023_Title",
+              "raw": "星域",
+              "text": "星域",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term850023_Desc",
+              "raw": "持续为处于<color=Highlight>星域</color>生效范围内的附近队伍中登场角色回复生命值，每3秒可触发1次。",
+              "text": "持续为处于星域生效范围内的附近队伍中登场角色回复生命值，每3秒可触发1次。",
+              "status": "ok"
+            }
+          },
+          "term": "星域"
+        }
+      ]
+    }
+  ]
+}

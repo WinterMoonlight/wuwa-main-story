@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 42300050,
+      "title": "灯笼果",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 42300050
+      },
+      "metadata": {
+        "Type": 1
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 42300050
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_42300050_Title",
+              "raw": "食材",
+              "text": "食材",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 42300050
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_42300050_Name",
+              "raw": "灯笼果",
+              "text": "灯笼果",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_42300050_AttributesDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_42300050_BgDescription",
+              "raw": "灯笼果于岩洞中生长，结出的果实能在黑暗中散发荧光。\n虎口山脉的矿工下矿前，家属会在他们衣袋里装上一枚灯笼果，以盼灯笼果帮他们照亮回家的路。",
+              "text": "灯笼果于岩洞中生长，结出的果实能在黑暗中散发荧光。\n虎口山脉的矿工下矿前，家属会在他们衣袋里装上一枚灯笼果，以盼灯笼果帮他们照亮回家的路。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_42300050_ObtainedShowDescription",
+              "raw": "用于共鸣者突破的材料。",
+              "text": "用于共鸣者突破的材料。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 1
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_1_Descrtption",
+              "raw": "野外物产",
+              "text": "野外物产",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

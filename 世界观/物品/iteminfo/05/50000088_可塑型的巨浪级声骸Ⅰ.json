@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000088,
+      "title": "可塑型的巨浪级声骸Ⅰ",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000088
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000088
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000082_Name",
+              "raw": "可塑型的巨浪级声骸Ⅰ",
+              "text": "可塑型的巨浪级声骸Ⅰ",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000088_AttributesDescription",
+              "raw": "开启后可自选获得1枚<color=Rare5>5星巨浪级声骸</color>。\n\n可选声骸列表：\n凝夜白霜套装·游鳞机枢·冷凝伤害加成\n熔山裂谷套装·绿熔蜥·热熔伤害加成\n彻空冥雷套装·紫羽鹭·导电伤害加成 \n啸谷长风套装·戏猿·气动伤害加成\n浮星祛暗套装·踏光兽·衍射伤害加成\n沉日劫明套装·暗鬃狼·湮灭伤害加成",
+              "text": "开启后可自选获得1枚5星巨浪级声骸。\n\n可选声骸列表：\n凝夜白霜套装·游鳞机枢·冷凝伤害加成\n熔山裂谷套装·绿熔蜥·热熔伤害加成\n彻空冥雷套装·紫羽鹭·导电伤害加成 \n啸谷长风套装·戏猿·气动伤害加成\n浮星祛暗套装·踏光兽·衍射伤害加成\n沉日劫明套装·暗鬃狼·湮灭伤害加成",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000059_BgDescription",
+              "raw": "裂隙中的声响你难以辨认。",
+              "text": "裂隙中的声响你难以辨认。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000088_ObtainedShowDescription",
+              "raw": "开启后可自选获得1枚5星巨浪级声骸。",
+              "text": "开启后可自选获得1枚5星巨浪级声骸。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 41
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_41_Name",
+              "raw": "随机声骸道具",
+              "text": "随机声骸道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

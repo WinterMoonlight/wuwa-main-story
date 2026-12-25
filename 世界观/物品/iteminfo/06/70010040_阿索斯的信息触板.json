@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010040,
+      "title": "阿索斯的信息触板",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010040
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010040
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010040_Name",
+              "raw": "阿索斯的信息触板",
+              "text": "阿索斯的信息触板",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010040_AttributesDescription",
+              "raw": "将信息触板还给阿索斯。",
+              "text": "将信息触板还给阿索斯。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010040_BgDescription",
+              "raw": "阿索斯遗落在纪念广场的信息触板。",
+              "text": "阿索斯遗落在纪念广场的信息触板。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010040_ObtainedShowDescription",
+              "raw": "将信息触板还给阿索斯。",
+              "text": "将信息触板还给阿索斯。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

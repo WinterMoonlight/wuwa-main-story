@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72630001,
+      "title": "待送达的包裹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72630001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72630001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72630001_Name",
+              "raw": "待送达的包裹",
+              "text": "待送达的包裹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72630001_AttributesDescription",
+              "raw": "一份待送达的包裹。",
+              "text": "一份待送达的包裹。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72630001_BgDescription",
+              "raw": "装着一枚被摩挲得旧了的九连环，还有一封半开口的信。那是女儿留给父亲的东西，和她本人一样沉默，诉说着无声的关心。",
+              "text": "装着一枚被摩挲得旧了的九连环，还有一封半开口的信。那是女儿留给父亲的东西，和她本人一样沉默，诉说着无声的关心。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72630001_ObtainedShowDescription",
+              "raw": "一份待送达的包裹。",
+              "text": "一份待送达的包裹。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70139325,
+      "title": "心核",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70139325
+      },
+      "metadata": {
+        "ItemType": 8
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70139325
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70139325_Name",
+              "raw": "心核",
+              "text": "心核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70139325_AttributesDescription",
+              "raw": "由稷廷制造的能量装置，可用于解除眠龙庭的封锁状态。",
+              "text": "由稷廷制造的能量装置，可用于解除眠龙庭的封锁状态。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70139325_BgDescription",
+              "raw": "受福泽的子民，希求为那威严神祇修筑一道庇护的门楹，纵使这遮护于神而言既微不足道。然则榱崩栋折之时，那道破落且孑立的门，却仍固执地向世人宣告着：恭谨肃穆，前有神灵。",
+              "text": "受福泽的子民，希求为那威严神祇修筑一道庇护的门楹，纵使这遮护于神而言既微不足道。然则榱崩栋折之时，那道破落且孑立的门，却仍固执地向世人宣告着：恭谨肃穆，前有神灵。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70139325_ObtainedShowDescription",
+              "raw": "由稷廷制造的能量装置，可用于解除眠龙庭的封锁状态。",
+              "text": "由稷廷制造的能量装置，可用于解除眠龙庭的封锁状态。",
+              "status": "ok"
+            }
+          },
+          "item_type": 8
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

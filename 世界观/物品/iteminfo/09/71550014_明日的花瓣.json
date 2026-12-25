@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71550014,
+      "title": "明日的花瓣",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71550014
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71550014
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71550014_Name",
+              "raw": "明日的花瓣",
+              "text": "明日的花瓣",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71550014_AttributesDescription",
+              "raw": "一片寄托着希望的百合花花瓣。",
+              "text": "一片寄托着希望的百合花花瓣。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71550014_BgDescription",
+              "raw": "一片寄托着希望的百合花花瓣，那是女孩鼓起勇气前往明天的证明。也许在未来，她会去世界各地，收集不同的香料，体验不同的文化，做出最厉害的香水。",
+              "text": "一片寄托着希望的百合花花瓣，那是女孩鼓起勇气前往明天的证明。也许在未来，她会去世界各地，收集不同的香料，体验不同的文化，做出最厉害的香水。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71550014_ObtainedShowDescription",
+              "raw": "一片洁白的花瓣。",
+              "text": "一片洁白的花瓣。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

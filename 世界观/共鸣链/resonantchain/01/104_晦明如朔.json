@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 104,
+      "title": "晦明如朔",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 104
+      },
+      "metadata": {
+        "GroupId": 1604,
+        "GroupIndex": 2,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 104
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_104_NodeName",
+              "raw": "晦明如朔",
+              "text": "晦明如朔",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_104_AttributesDescription",
+              "raw": "施放重击<color=Highlight>灭音</color>进入<color=Highlight><te href=850034>暗涌</te></color>状态时，重置共鸣技能的冷却时间。",
+              "text": "施放重击灭音进入暗涌状态时，重置共鸣技能的冷却时间。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

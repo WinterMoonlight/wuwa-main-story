@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50000202,
+      "title": "诗与乐武器箱",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50000202
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50000202
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50000202_Name",
+              "raw": "诗与乐武器箱",
+              "text": "诗与乐武器箱",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50000202_AttributesDescription",
+              "raw": "开启后可自选获得一把诗与乐系列武器：\n<color=Rare4>容赦的沉思录*1</color>\n<color=Rare4>风流的寓言诗*1</color>\n<color=Rare4>叙别的罗曼史*1</color>\n<color=Rare4>酩酊的英雄志*1</color>\n<color=Rare4>虚饰的华尔兹*1</color>",
+              "text": "开启后可自选获得一把诗与乐系列武器：\n容赦的沉思录*1\n风流的寓言诗*1\n叙别的罗曼史*1\n酩酊的英雄志*1\n虚饰的华尔兹*1",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50000202_BgDescription",
+              "raw": "莫塔里家族制造的制式武器，虽然看起来华丽得如同舞台上的道具，但实则威力不俗。\n据说，狂欢节上有许多家族成员装备着这套武器，以备不时之需……",
+              "text": "莫塔里家族制造的制式武器，虽然看起来华丽得如同舞台上的道具，但实则威力不俗。\n据说，狂欢节上有许多家族成员装备着这套武器，以备不时之需……",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50000202_ObtainedShowDescription",
+              "raw": "开启后可自选获得一把诗与乐系列武器。",
+              "text": "开启后可自选获得一把诗与乐系列武器。",
+              "status": "ok"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 16
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_16_Name",
+              "raw": "物资箱",
+              "text": "物资箱",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

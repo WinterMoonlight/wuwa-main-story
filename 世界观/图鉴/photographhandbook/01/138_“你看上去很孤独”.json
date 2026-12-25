@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 138,
+      "title": "“你看上去很孤独”",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 138
+      },
+      "metadata": {
+        "Type": 139
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 138
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_138_Name",
+              "raw": "“你看上去很孤独”",
+              "text": "“你看上去很孤独”",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_138_Descrtption",
+              "raw": "无论有多痛苦……我也不想忘记。",
+              "text": "无论有多痛苦……我也不想忘记。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 139
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_139_TypeDescription",
+              "raw": "拉海洛 第三章外传 边缘幻梦",
+              "text": "拉海洛 第三章外传 边缘幻梦",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

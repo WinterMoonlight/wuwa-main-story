@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70290004,
+      "title": "日轮之识",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70290004
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70290004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70290004_Name",
+              "raw": "日轮之识",
+              "text": "日轮之识",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70290004_AttributesDescription",
+              "raw": "织星从日轮中获取的知识，可以通过它与引日殿取得连接。",
+              "text": "织星从日轮中获取的知识，可以通过它与引日殿取得连接。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70290004_BgDescription",
+              "raw": "通过你的授权，织星将六席的算量汇于一身，于数据与辉光的洪流中，窥见拉海洛的一切真实。",
+              "text": "通过你的授权，织星将六席的算量汇于一身，于数据与辉光的洪流中，窥见拉海洛的一切真实。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70290004_ObtainedShowDescription",
+              "raw": "织星从日轮中获取的知识，可以通过它与引日殿取得连接。",
+              "text": "织星从日轮中获取的知识，可以通过它与引日殿取得连接。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

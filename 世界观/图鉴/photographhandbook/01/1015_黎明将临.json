@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 1015,
+      "title": "黎明将临",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 1015
+      },
+      "metadata": {
+        "Type": 1014
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 1015
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_1015_Name",
+              "raw": "黎明将临",
+              "text": "黎明将临",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_1015_Descrtption",
+              "raw": "最为黑暗的时刻即将过去。名为希望的种子悄悄在她心底萌发。",
+              "text": "最为黑暗的时刻即将过去。名为希望的种子悄悄在她心底萌发。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 1014
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_1014_TypeDescription",
+              "raw": "伴星任务 夜行的焰光",
+              "text": "伴星任务 夜行的焰光",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

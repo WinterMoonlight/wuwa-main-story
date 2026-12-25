@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050073,
+      "title": "甘甜的糖果",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050073
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050073
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050073_Name",
+              "raw": "甘甜的糖果",
+              "text": "甘甜的糖果",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050073_AttributesDescription",
+              "raw": "包裹在晶莹糖纸中的糖果，带着甘甜的味道。",
+              "text": "包裹在晶莹糖纸中的糖果，带着甘甜的味道。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050073_BgDescription",
+              "raw": "被五颜六色的晶莹糖纸包裹着的糖果，质感较硬，含在口中的时候，能够品尝到一丝丝甘甜。\n品尝甘甜，是为了不麻木。你理解了，也接受了他的善意。尽管那甜味之中，仍残留淡淡的苦涩。",
+              "text": "被五颜六色的晶莹糖纸包裹着的糖果，质感较硬，含在口中的时候，能够品尝到一丝丝甘甜。\n品尝甘甜，是为了不麻木。你理解了，也接受了他的善意。尽管那甜味之中，仍残留淡淡的苦涩。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050073_ObtainedShowDescription",
+              "raw": "陆的糖果",
+              "text": "陆的糖果",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

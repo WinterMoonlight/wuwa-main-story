@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500019,
+      "title": "那赞颂交融的福音",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500019
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500019
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500019_Name",
+              "raw": "那赞颂交融的福音",
+              "text": "那赞颂交融的福音",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500019_AttributesDescription",
+              "raw": "施放变奏技能后，使队伍角色暴击率提升40%，暴击伤害提升80%，持续15秒\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次",
+              "text": "施放变奏技能后，使队伍角色暴击率提升40%，暴击伤害提升80%，持续15秒\n\n该信物在冥歌海墟中最多使用2次",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500019_BgDescription",
+              "raw": "“他在一众惊惶的「愚人」中格外显眼，虔诚地向眼前的异象跪服。他将胸前的胸针举起颂唱圣歌，温顺地任由潮水将他吞噬，直至与万物交融……”",
+              "text": "“他在一众惊惶的「愚人」中格外显眼，虔诚地向眼前的异象跪服。他将胸前的胸针举起颂唱圣歌，温顺地任由潮水将他吞噬，直至与万物交融……”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500019_ObtainedShowDescription",
+              "raw": "施放变奏技能后，使队伍角色暴击率提升40%，暴击伤害提升80%，持续15秒",
+              "text": "施放变奏技能后，使队伍角色暴击率提升40%，暴击伤害提升80%，持续15秒",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

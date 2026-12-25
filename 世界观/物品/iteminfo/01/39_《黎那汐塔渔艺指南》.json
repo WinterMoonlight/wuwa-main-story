@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 39,
+      "title": "《黎那汐塔渔艺指南》",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 39
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 39
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_39_Name",
+              "raw": "《黎那汐塔渔艺指南》",
+              "text": "《黎那汐塔渔艺指南》",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_39_AttributesDescription",
+              "raw": "偶然获得的小册子，用于提升漂泊者的捕捞技巧。",
+              "text": "偶然获得的小册子，用于提升漂泊者的捕捞技巧。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_39_BgDescription",
+              "raw": "由黎那汐塔捕鱼业权威编纂的全方面渔业指南，但对捕鱼的最终结果并不负责。",
+              "text": "由黎那汐塔捕鱼业权威编纂的全方面渔业指南，但对捕鱼的最终结果并不负责。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_39_ObtainedShowDescription",
+              "raw": "偶然获得的小册子，用于提升漂泊者的捕捞技巧。",
+              "text": "偶然获得的小册子，用于提升漂泊者的捕捞技巧。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

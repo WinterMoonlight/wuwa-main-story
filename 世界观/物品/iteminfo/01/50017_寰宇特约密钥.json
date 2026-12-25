@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 50017,
+      "title": "寰宇特约密钥",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 50017
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 50017
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_50017_Name",
+              "raw": "寰宇特约密钥",
+              "text": "寰宇特约密钥",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_50017_AttributesDescription",
+              "raw": "可用于解锁先约电台的寰宇频道，并获得额外的特权奖励。\n通过完成电台任务，可以获得丰厚奖励。",
+              "text": "可用于解锁先约电台的寰宇频道，并获得额外的特权奖励。\n通过完成电台任务，可以获得丰厚奖励。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_50017_BgDescription",
+              "raw": "先行公约发行的寰宇特约豪华实体密钥。\n“现在就开始收听寰宇频道吧，这些讯息准能让你在野外获得意外发现！”",
+              "text": "先行公约发行的寰宇特约豪华实体密钥。\n“现在就开始收听寰宇频道吧，这些讯息准能让你在野外获得意外发现！”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_50017_ObtainedShowDescription",
+              "raw": "寰宇特约的解锁凭证。",
+              "text": "寰宇特约的解锁凭证。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 32
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_32_Name",
+              "raw": "先约电台",
+              "text": "先约电台",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

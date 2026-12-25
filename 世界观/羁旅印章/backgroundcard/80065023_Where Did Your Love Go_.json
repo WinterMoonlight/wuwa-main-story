@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "cards",
+      "kind": "羁旅印章",
+      "id": 80065023,
+      "title": "Where Did Your Love Go?",
+      "source": {
+        "file": "db_personal_card.db",
+        "table": "backgroundcard",
+        "id": 80065023
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "羁旅印章",
+          "source": {
+            "file": "db_personal_card.db",
+            "table": "backgroundcard",
+            "id": 80065023
+          },
+          "fields": {
+            "名称": {
+              "key": "BackgroundCard_80065023_Title",
+              "raw": "Where Did Your Love Go?",
+              "text": "Where Did Your Love Go?",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "BackgroundCard_80065023_AttributesDescription",
+              "raw": "Is it real？",
+              "text": "Is it real？",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "BackgroundCard_80060000_TypeDescription",
+              "raw": "羁旅印章",
+              "text": "羁旅印章",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "BackgroundCard_80070001_BgDescription",
+              "raw": "见证漂泊者旅途的印章，可展示给其他旅者。\n在漂泊者信息中可更换羁旅印章。",
+              "text": "见证漂泊者旅途的印章，可展示给其他旅者。\n在漂泊者信息中可更换羁旅印章。",
+              "status": "ok"
+            },
+            "获取提示": {
+              "key": "PrefabTextItem_80065023_Text",
+              "raw": "在活动「夜都漫游」中累计获得信用芯片达到100后领取",
+              "text": "在活动「夜都漫游」中累计获得信用芯片达到100后领取",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

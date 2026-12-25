@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70010085,
+      "title": "特制：怪味当当蟹",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70010085
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70010085
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70010085_Name",
+              "raw": "特制：怪味当当蟹",
+              "text": "特制：怪味当当蟹",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70010085_AttributesDescription",
+              "raw": "特制的怪味当当蟹，不过看起来味道有点怪。",
+              "text": "特制的怪味当当蟹，不过看起来味道有点怪。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70010085_BgDescription",
+              "raw": "也许鲜美永远是相对而言的，就像英白拉多也会接受有人不会骑马。",
+              "text": "也许鲜美永远是相对而言的，就像英白拉多也会接受有人不会骑马。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70010085_ObtainedShowDescription",
+              "raw": "特制的怪味当当蟹，不过看起来味道有点怪。",
+              "text": "特制的怪味当当蟹，不过看起来味道有点怪。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

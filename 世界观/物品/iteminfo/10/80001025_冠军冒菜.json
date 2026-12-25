@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001025,
+      "title": "冠军冒菜",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001025
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001025
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001025_Name",
+              "raw": "冠军冒菜",
+              "text": "冠军冒菜",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001025_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者30%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001025_BgDescription",
+              "raw": "加了很多冠军辣酱的冒菜，热辣鲜香。\n炽霞认为，这是世界上最好吃的冒菜。\n但对于不嗜辣的人来说，切忌囫囵一口吞，否则……小心肠胃。",
+              "text": "加了很多冠军辣酱的冒菜，热辣鲜香。\n炽霞认为，这是世界上最好吃的冒菜。\n但对于不嗜辣的人来说，切忌囫囵一口吞，否则……小心肠胃。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001025_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者30%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者30%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

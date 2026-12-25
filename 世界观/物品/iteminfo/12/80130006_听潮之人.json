@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80130006,
+      "title": "听潮之人",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80130006
+      },
+      "metadata": {
+        "ItemType": 22
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80130006
+          },
+          "fields": {
+            "名称": {
+              "key": "EpithetName_GecaoTower_1",
+              "raw": "听潮之人",
+              "text": "听潮之人",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "EpithetDesc_GecaoTower_1",
+              "raw": "你身披海潮，自彼岸归来。",
+              "text": "你身披海潮，自彼岸归来。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "EpithetSourcebriefDesc_GecaoTower_1",
+              "raw": "累计1期在「冥歌海墟·无尽湍渊」获得SSS级评分",
+              "text": "累计1期在「冥歌海墟·无尽湍渊」获得SSS级评分",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "EpithetSourcebriefDesc_GecaoTower_1",
+              "raw": "累计1期在「冥歌海墟·无尽湍渊」获得SSS级评分",
+              "text": "累计1期在「冥歌海墟·无尽湍渊」获得SSS级评分",
+              "status": "ok"
+            }
+          },
+          "item_type": 22
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 51
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_51_Name",
+              "raw": "称号",
+              "text": "称号",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

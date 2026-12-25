@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400084,
+      "title": "群孽异核",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400084
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400084
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400084_Name",
+              "raw": "群孽异核",
+              "text": "群孽异核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400084_AttributesDescription",
+              "raw": "聚械机偶的掉落物，用于共鸣者突破。",
+              "text": "聚械机偶的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400084_BgDescription",
+              "raw": "潜藏于稷廷地下遗迹的巨大轰鸣种，是无数程序逻辑的庞大集合体。异构声核层叠无序，一如机偶错综而庞杂的代码。",
+              "text": "潜藏于稷廷地下遗迹的巨大轰鸣种，是无数程序逻辑的庞大集合体。异构声核层叠无序，一如机偶错综而庞杂的代码。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400084_ObtainedShowDescription",
+              "raw": "聚械机偶的掉落物，用于共鸣者突破。",
+              "text": "聚械机偶的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 7
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_7_Name",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

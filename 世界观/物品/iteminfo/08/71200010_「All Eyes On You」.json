@@ -1,0 +1,94 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71200010,
+      "title": "「All Eyes On You」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71200010
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71200010
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71200010_Name",
+              "raw": "「All Eyes On You」",
+              "text": "「All Eyes On You」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71200010_AttributesDescription",
+              "raw": "一份来自洛瑟菈校长的礼物。露西将它留在了索拉里斯，从未曾选择的梦中醒来。",
+              "text": "一份来自洛瑟菈校长的礼物。露西将它留在了索拉里斯，从未曾选择的梦中醒来。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71200010_BgDescription",
+              "raw": "记忆会褪色，但这份来自异界的友谊不会。",
+              "text": "记忆会褪色，但这份来自异界的友谊不会。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71200010_ObtainedShowDescription",
+              "raw": "一张从记忆里打印出来的照片。",
+              "text": "一张从记忆里打印出来的照片。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联资料",
+          "source": {
+            "file": "db_infodisplay.db",
+            "table": "infodisplay",
+            "id": 34000012
+          },
+          "fields": {
+            "标题": {
+              "key": "InfoDisplay_34000012_Title",
+              "raw": "「All Eyes On You」",
+              "text": "「All Eyes On You」",
+              "status": "ok"
+            },
+            "正文": {
+              "key": "InfoDisplay_34000012_Text",
+              "raw": "你没有带我去月球，但我们却在那里重逢。",
+              "text": "你没有带我去月球，但我们却在那里重逢。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

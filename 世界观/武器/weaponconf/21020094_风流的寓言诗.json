@@ -1,0 +1,184 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "weapons",
+      "kind": "武器故事",
+      "id": 21020094,
+      "title": "风流的寓言诗",
+      "source": {
+        "file": "db_weapon.db",
+        "table": "weaponconf",
+        "id": 21020094
+      },
+      "metadata": {
+        "ItemId": 21020094,
+        "IsShow": 1
+      },
+      "sections": [
+        {
+          "label": "武器",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponconf",
+            "id": 21020094
+          },
+          "fields": {
+            "名称": {
+              "key": "WeaponConf_21020094_WeaponName",
+              "raw": "风流的寓言诗",
+              "text": "风流的寓言诗",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "WeaponConf_21020094_BgDescription",
+              "raw": "武器的设计灵感取材自剧目——《风流的寓言诗》。\n以浪客之风流，携笑语之巧妙，携此迅刀讲述寓言之诗——言辞风趣，却蕴藏着真理的暗喻。对明智之人而言，寓言的真谛显而易见；对那些不解之人而言，这不过是一笑置之的玩笑罢了。",
+              "text": "武器的设计灵感取材自剧目——《风流的寓言诗》。\n以浪客之风流，携笑语之巧妙，携此迅刀讲述寓言之诗——言辞风趣，却蕴藏着真理的暗喻。对明智之人而言，寓言的真谛显而易见；对那些不解之人而言，这不过是一笑置之的玩笑罢了。",
+              "status": "ok"
+            },
+            "物品描述": {
+              "key": "WeaponConf_21020094_AttributesDescription",
+              "raw": "武器的设计灵感取材自剧目——《风流的寓言诗》。\n以浪客之风流，携笑语之巧妙，携此迅刀讲述寓言之诗——言辞风趣，却蕴藏着真理的暗喻。对明智之人而言，寓言的真谛显而易见；对那些不解之人而言，这不过是一笑置之的玩笑罢了。",
+              "text": "武器的设计灵感取材自剧目——《风流的寓言诗》。\n以浪客之风流，携笑语之巧妙，携此迅刀讲述寓言之诗——言辞风趣，却蕴藏着真理的暗喻。对明智之人而言，寓言的真谛显而易见；对那些不解之人而言，这不过是一笑置之的玩笑罢了。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "WeaponConf_21020094_ObtainedShowDescription",
+              "raw": "武器的设计灵感取材自剧目——《风流的寓言诗》。\n以浪客之风流，携笑语之巧妙，携此迅刀讲述寓言之诗——言辞风趣，却蕴藏着真理的暗喻。对明智之人而言，寓言的真谛显而易见；对那些不解之人而言，这不过是一笑置之的玩笑罢了。",
+              "text": "武器的设计灵感取材自剧目——《风流的寓言诗》。\n以浪客之风流，携笑语之巧妙，携此迅刀讲述寓言之诗——言辞风趣，却蕴藏着真理的暗喻。对明智之人而言，寓言的真谛显而易见；对那些不解之人而言，这不过是一笑置之的玩笑罢了。",
+              "status": "ok"
+            },
+            "类型": {
+              "key": "WeaponConf_21020094_TypeDescription",
+              "raw": "武器",
+              "text": "武器",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "WeaponConf_21020094_Desc",
+              "raw": "对带有【异常效应】的怪物造成伤害时，自身攻击提升{0}，持续{1}秒，每秒可触发1次，可叠加{2}层。",
+              "text": "对带有【异常效应】的怪物造成伤害时，自身攻击提升{0}，持续{1}秒，每秒可触发1次，可叠加{2}层。",
+              "status": "ok"
+            }
+          },
+          "is_show": 1
+        },
+        {
+          "label": "谐振 1 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 481
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020094_Name",
+              "raw": "修辞",
+              "text": "修辞",
+              "status": "ok"
+            }
+          },
+          "level": 1,
+          "arguments": [
+            "4%",
+            "10",
+            "4"
+          ],
+          "rendered": "对带有【异常效应】的怪物造成伤害时，自身攻击提升4%，持续10秒，每秒可触发1次，可叠加4层。"
+        },
+        {
+          "label": "谐振 2 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 482
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020094_Name",
+              "raw": "修辞",
+              "text": "修辞",
+              "status": "ok"
+            }
+          },
+          "level": 2,
+          "arguments": [
+            "5%",
+            "10",
+            "4"
+          ],
+          "rendered": "对带有【异常效应】的怪物造成伤害时，自身攻击提升5%，持续10秒，每秒可触发1次，可叠加4层。"
+        },
+        {
+          "label": "谐振 3 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 483
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020094_Name",
+              "raw": "修辞",
+              "text": "修辞",
+              "status": "ok"
+            }
+          },
+          "level": 3,
+          "arguments": [
+            "6%",
+            "10",
+            "4"
+          ],
+          "rendered": "对带有【异常效应】的怪物造成伤害时，自身攻击提升6%，持续10秒，每秒可触发1次，可叠加4层。"
+        },
+        {
+          "label": "谐振 4 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 484
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020094_Name",
+              "raw": "修辞",
+              "text": "修辞",
+              "status": "ok"
+            }
+          },
+          "level": 4,
+          "arguments": [
+            "7%",
+            "10",
+            "4"
+          ],
+          "rendered": "对带有【异常效应】的怪物造成伤害时，自身攻击提升7%，持续10秒，每秒可触发1次，可叠加4层。"
+        },
+        {
+          "label": "谐振 5 阶",
+          "source": {
+            "file": "db_weapon.db",
+            "table": "weaponreson",
+            "id": 485
+          },
+          "fields": {
+            "标题": {
+              "key": "WeaponReson_21020094_Name",
+              "raw": "修辞",
+              "text": "修辞",
+              "status": "ok"
+            }
+          },
+          "level": 5,
+          "arguments": [
+            "8%",
+            "10",
+            "4"
+          ],
+          "rendered": "对带有【异常效应】的怪物造成伤害时，自身攻击提升8%，持续10秒，每秒可触发1次，可叠加4层。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 99,
+      "title": "瞠目顾盼，其声昂昂",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 99
+      },
+      "metadata": {
+        "GroupId": 1104,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 99
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_99_NodeName",
+              "raw": "瞠目顾盼，其声昂昂",
+              "text": "瞠目顾盼，其声昂昂",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_99_AttributesDescription",
+              "raw": "共鸣解放<color=Highlight>狮子奋迅</color>持续期间，凌阳的普攻伤害加成提升{0}，共鸣技能伤害加成提升{1}。",
+              "text": "共鸣解放狮子奋迅持续期间，凌阳的普攻伤害加成提升{0}，共鸣技能伤害加成提升{1}。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71900002,
+      "title": "染血黑花",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71900002
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71900002
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71900002_Name",
+              "raw": "染血黑花",
+              "text": "染血黑花",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71900002_AttributesDescription",
+              "raw": "沾染鲜血的、造型独特的黑花，与“群星”相似而不同。",
+              "text": "沾染鲜血的、造型独特的黑花，与“群星”相似而不同。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71900002_BgDescription",
+              "raw": "它原本并无太大价值，却因炒作与流言，化作万人争相追逐、用以联络黑海岸的“名片”。竞拍者们只看重它的功用，却从不追问它的来历，更无视了它身上沾染的血迹。",
+              "text": "它原本并无太大价值，却因炒作与流言，化作万人争相追逐、用以联络黑海岸的“名片”。竞拍者们只看重它的功用，却从不追问它的来历，更无视了它身上沾染的血迹。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71900002_ObtainedShowDescription",
+              "raw": "沾染鲜血的、造型独特的黑花。",
+              "text": "沾染鲜血的、造型独特的黑花。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

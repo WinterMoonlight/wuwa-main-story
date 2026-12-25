@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70140028,
+      "title": "带有浅浅香气的邀请函",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70140028
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70140028
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70140028_Name",
+              "raw": "带有浅浅香气的邀请函",
+              "text": "带有浅浅香气的邀请函",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70140028_AttributesDescription",
+              "raw": "一封带有浅浅香气的邀请函，信笺上加封的火漆印显示出“莫塔里家族”的纹样。",
+              "text": "一封带有浅浅香气的邀请函，信笺上加封的火漆印显示出“莫塔里家族”的纹样。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70140028_BgDescription",
+              "raw": "信中除“黎那汐塔狂欢节举办在即”外，还提到：持有此信者，将被视为莫塔里家族的特邀宾客，可前往埃弗拉德银行领取家族的资金赠礼。\n在这样一个科技时代里，依然选择以信笺传递邀请，定是希望能令受邀者感受到其中真心，与之建立更深厚的情谊吧。",
+              "text": "信中除“黎那汐塔狂欢节举办在即”外，还提到：持有此信者，将被视为莫塔里家族的特邀宾客，可前往埃弗拉德银行领取家族的资金赠礼。\n在这样一个科技时代里，依然选择以信笺传递邀请，定是希望能令受邀者感受到其中真心，与之建立更深厚的情谊吧。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70140028_ObtainedShowDescription",
+              "raw": "一封带有浅浅香气的邀请函",
+              "text": "一封带有浅浅香气的邀请函",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1004702,
+      "title": "所有陨落在此重逢",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1004702
+      },
+      "metadata": {
+        "SkillGroupId": 1510
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1004702
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1004702_SkillName",
+              "raw": "所有陨落在此重逢",
+              "text": "所有陨落在此重逢",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1004702_SkillDescribe",
+              "raw": "<size=40><color=Title>流金回潮</color></size>\n高速位移至目标位置，造成<color=Light>衍射伤害</color>，并为命中目标附加<color=Highlight><te href=100003>【集谐·偏移】</te></color>，持续25秒。\n<color=Highlight>流金回潮</color>拥有2次可施放次数。\n可在空中施放。\n<size=10></size>\n<size=40><color=Title>斩杀日冕</color></size>\n每次施放<color=Highlight>普攻第4段</color>或<color=Highlight>空中攻击第3段</color>时，<color=Highlight>共鸣技能</color>替换为<color=Highlight>斩杀日冕</color>，<color=Highlight>斩杀日冕</color>造成的伤害为普攻伤害，并为命中目标附加<color=Highlight><te href=100003>【集谐·偏移】</te></color>，持续25秒。\n<color=Highlight>斩杀日冕</color>共有{0}个形态，依次为：<color=Highlight>斩杀日冕·环</color>、<color=Highlight>斩杀日冕·破</color>、<color=Highlight>斩杀日冕·曜</color>。\n施放任意形态<color=Highlight>斩杀日冕</color>时，获得{1}层【<te href=151001>终局之释义</te>】，且下次施放的<color=Highlight>斩杀日冕</color>会变为下个形态。\n若切换至其他角色，则<color=Highlight>斩杀日冕</color>的形态顺序会重置，且<color=Highlight>共鸣技能</color>会替换回<color=Highlight>流金回潮</color>。\n可在空中施放。\n<size=10></size>\n<size=40><color=Title>斩杀日冕·环</color></size>\n造成<color=Light>衍射伤害</color>，并使<color=Highlight>空中攻击</color>重置为第1段。\n下次<color=Highlight>按下普攻</color>，可以施放<color=Highlight>普攻·流金贯行</color>。\n期间如果切换至其他角色或在空中施放<color=Highlight>闪避反击</color>，则无法再施放<color=Highlight>普攻·流金贯行</color>。\n<size=10></size>\n<size=40><color=Title>斩杀日冕·破</color></size>\n旋转冲锋，对沿途敌人造成<color=Light>衍射伤害</color>，使<color=Highlight>空中攻击</color>重置为第1段，并发出<color=Highlight><te href=151004>日髓碎刃</te></color>。\n下次<color=Highlight>按下普攻</color>，可以施放<color=Highlight>普攻·流金贯行</color>。\n期间如果切换至其他角色或在空中施放<color=Highlight>闪避反击</color>，则无法再施放<color=Highlight>普攻·流金贯行</color>。\n<size=10></size>\n<size=40><color=Title>斩杀日冕·曜</color></size>\n投掷固相日髓，造成<color=Light>衍射伤害</color>，并在地上形成<color=Highlight>日髓阵列</color>。\n<size=10></size>\n<size=40><color=Title>普攻·流金贯行</color></size>\n高速位移至目标位置，造成<color=Light>衍射伤害</color>，此伤害为普攻伤害。\n<size=10></size>\n<size=40><color=Title>日髓阵列</color></size>\n<color=Highlight>日髓阵列</color>在{3}秒后会自动爆炸，造成<color=Light>衍射伤害</color>，此伤害为普攻伤害。\n<size=10></size>\n<size=40><color=Title>终局之释义</color></size>\n使共鸣解放<color=Highlight>于永冻中释义</color>伤害倍率提升{4}，可叠加{2}层，施放共鸣解放<color=Highlight>于永冻中释义</color>或切换至下个角色后移除。",
+              "text": "流金回潮\n高速位移至目标位置，造成衍射伤害，并为命中目标附加【集谐·偏移】，持续25秒。\n流金回潮拥有2次可施放次数。\n可在空中施放。\n\n斩杀日冕\n每次施放普攻第4段或空中攻击第3段时，共鸣技能替换为斩杀日冕，斩杀日冕造成的伤害为普攻伤害，并为命中目标附加【集谐·偏移】，持续25秒。\n斩杀日冕共有{0}个形态，依次为：斩杀日冕·环、斩杀日冕·破、斩杀日冕·曜。\n施放任意形态斩杀日冕时，获得{1}层【终局之释义】，且下次施放的斩杀日冕会变为下个形态。\n若切换至其他角色，则斩杀日冕的形态顺序会重置，且共鸣技能会替换回流金回潮。\n可在空中施放。\n\n斩杀日冕·环\n造成衍射伤害，并使空中攻击重置为第1段。\n下次按下普攻，可以施放普攻·流金贯行。\n期间如果切换至其他角色或在空中施放闪避反击，则无法再施放普攻·流金贯行。\n\n斩杀日冕·破\n旋转冲锋，对沿途敌人造成衍射伤害，使空中攻击重置为第1段，并发出日髓碎刃。\n下次按下普攻，可以施放普攻·流金贯行。\n期间如果切换至其他角色或在空中施放闪避反击，则无法再施放普攻·流金贯行。\n\n斩杀日冕·曜\n投掷固相日髓，造成衍射伤害，并在地上形成日髓阵列。\n\n普攻·流金贯行\n高速位移至目标位置，造成衍射伤害，此伤害为普攻伤害。\n\n日髓阵列\n日髓阵列在{3}秒后会自动爆炸，造成衍射伤害，此伤害为普攻伤害。\n\n终局之释义\n使共鸣解放于永冻中释义伤害倍率提升{4}，可叠加{2}层，施放共鸣解放于永冻中释义或切换至下个角色后移除。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1004702_SkillResume",
+              "raw": "<size=40><color=Title>共鸣技能</color></size>\n造成<color=Light>衍射伤害</color>，为目标附加<color=Highlight>【集谐·偏移】</color>，可施放2次。\n<size=10></size>\n<size=40><color=Title>强化共鸣技能</color></size>\n施放<color=Highlight>普攻第4段</color>或<color=Highlight>空中攻击第3段</color>后，可以施放<color=Highlight>强化共鸣技能</color>，造成<color=Light>衍射伤害</color>，此伤害为普攻伤害，为目标附加<color=Highlight>【集谐·偏移】</color>，并使自身<color=Highlight>共鸣解放</color>技能伤害提升，可叠加3层。\n<color=Highlight>强化共鸣技能</color>共有三个形态，每次施放后，使下次施放的<color=Highlight>强化共鸣技能</color>变为下个形态。",
+              "text": "共鸣技能\n造成衍射伤害，为目标附加【集谐·偏移】，可施放2次。\n\n强化共鸣技能\n施放普攻第4段或空中攻击第3段后，可以施放强化共鸣技能，造成衍射伤害，此伤害为普攻伤害，为目标附加【集谐·偏移】，并使自身共鸣解放技能伤害提升，可叠加3层。\n强化共鸣技能共有三个形态，每次施放后，使下次施放的强化共鸣技能变为下个形态。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1004702_SkillDescribe",
+              "raw": "<size=40><color=Title>流金回潮</color></size>\n高速位移至目标位置，造成<color=Light>衍射伤害</color>，并为命中目标附加<color=Highlight><te href=100003>【集谐·偏移】</te></color>，持续25秒。\n<color=Highlight>流金回潮</color>拥有2次可施放次数。\n可在空中施放。\n<size=10></size>\n<size=40><color=Title>斩杀日冕</color></size>\n每次施放<color=Highlight>普攻第4段</color>或<color=Highlight>空中攻击第3段</color>时，<color=Highlight>共鸣技能</color>替换为<color=Highlight>斩杀日冕</color>，<color=Highlight>斩杀日冕</color>造成的伤害为普攻伤害，并为命中目标附加<color=Highlight><te href=100003>【集谐·偏移】</te></color>，持续25秒。\n<color=Highlight>斩杀日冕</color>共有{0}个形态，依次为：<color=Highlight>斩杀日冕·环</color>、<color=Highlight>斩杀日冕·破</color>、<color=Highlight>斩杀日冕·曜</color>。\n施放任意形态<color=Highlight>斩杀日冕</color>时，获得{1}层【<te href=151001>终局之释义</te>】，且下次施放的<color=Highlight>斩杀日冕</color>会变为下个形态。\n若切换至其他角色，则<color=Highlight>斩杀日冕</color>的形态顺序会重置，且<color=Highlight>共鸣技能</color>会替换回<color=Highlight>流金回潮</color>。\n可在空中施放。\n<size=10></size>\n<size=40><color=Title>斩杀日冕·环</color></size>\n造成<color=Light>衍射伤害</color>，并使<color=Highlight>空中攻击</color>重置为第1段。\n下次<color=Highlight>按下普攻</color>，可以施放<color=Highlight>普攻·流金贯行</color>。\n期间如果切换至其他角色或在空中施放<color=Highlight>闪避反击</color>，则无法再施放<color=Highlight>普攻·流金贯行</color>。\n<size=10></size>\n<size=40><color=Title>斩杀日冕·破</color></size>\n旋转冲锋，对沿途敌人造成<color=Light>衍射伤害</color>，使<color=Highlight>空中攻击</color>重置为第1段，并发出<color=Highlight><te href=151004>日髓碎刃</te></color>。\n下次<color=Highlight>按下普攻</color>，可以施放<color=Highlight>普攻·流金贯行</color>。\n期间如果切换至其他角色或在空中施放<color=Highlight>闪避反击</color>，则无法再施放<color=Highlight>普攻·流金贯行</color>。\n<size=10></size>\n<size=40><color=Title>斩杀日冕·曜</color></size>\n投掷固相日髓，造成<color=Light>衍射伤害</color>，并在地上形成<color=Highlight>日髓阵列</color>。\n<size=10></size>\n<size=40><color=Title>普攻·流金贯行</color></size>\n高速位移至目标位置，造成<color=Light>衍射伤害</color>，此伤害为普攻伤害。\n<size=10></size>\n<size=40><color=Title>日髓阵列</color></size>\n<color=Highlight>日髓阵列</color>在{3}秒后会自动爆炸，造成<color=Light>衍射伤害</color>，此伤害为普攻伤害。\n<size=10></size>\n<size=40><color=Title>终局之释义</color></size>\n使共鸣解放<color=Highlight>于永冻中释义</color>伤害倍率提升{4}，可叠加{2}层，施放共鸣解放<color=Highlight>于永冻中释义</color>或切换至下个角色后移除。",
+              "text": "流金回潮\n高速位移至目标位置，造成衍射伤害，并为命中目标附加【集谐·偏移】，持续25秒。\n流金回潮拥有2次可施放次数。\n可在空中施放。\n\n斩杀日冕\n每次施放普攻第4段或空中攻击第3段时，共鸣技能替换为斩杀日冕，斩杀日冕造成的伤害为普攻伤害，并为命中目标附加【集谐·偏移】，持续25秒。\n斩杀日冕共有{0}个形态，依次为：斩杀日冕·环、斩杀日冕·破、斩杀日冕·曜。\n施放任意形态斩杀日冕时，获得{1}层【终局之释义】，且下次施放的斩杀日冕会变为下个形态。\n若切换至其他角色，则斩杀日冕的形态顺序会重置，且共鸣技能会替换回流金回潮。\n可在空中施放。\n\n斩杀日冕·环\n造成衍射伤害，并使空中攻击重置为第1段。\n下次按下普攻，可以施放普攻·流金贯行。\n期间如果切换至其他角色或在空中施放闪避反击，则无法再施放普攻·流金贯行。\n\n斩杀日冕·破\n旋转冲锋，对沿途敌人造成衍射伤害，使空中攻击重置为第1段，并发出日髓碎刃。\n下次按下普攻，可以施放普攻·流金贯行。\n期间如果切换至其他角色或在空中施放闪避反击，则无法再施放普攻·流金贯行。\n\n斩杀日冕·曜\n投掷固相日髓，造成衍射伤害，并在地上形成日髓阵列。\n\n普攻·流金贯行\n高速位移至目标位置，造成衍射伤害，此伤害为普攻伤害。\n\n日髓阵列\n日髓阵列在{3}秒后会自动爆炸，造成衍射伤害，此伤害为普攻伤害。\n\n终局之释义\n使共鸣解放于永冻中释义伤害倍率提升{4}，可叠加{2}层，施放共鸣解放于永冻中释义或切换至下个角色后移除。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

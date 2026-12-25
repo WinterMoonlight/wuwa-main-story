@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 71500121,
+      "title": "那丈量心魂的天平",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 71500121
+      },
+      "metadata": {
+        "ItemType": 60005
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 71500121
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_71500097_Name",
+              "raw": "那丈量心魂的天平",
+              "text": "那丈量心魂的天平",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_71500097_AttributesDescription",
+              "raw": "角色附加集谐·偏移状态后，造成伤害最终提升40%，持续30秒。\n我方造成谐度破坏伤害时，全队全属性伤害加成提升30%，气动伤害加成额外提升30%，持续30秒。\n\n该信物在冥歌海墟中最多使用<color=#fee388>2</color>次。",
+              "text": "角色附加集谐·偏移状态后，造成伤害最终提升40%，持续30秒。\n我方造成谐度破坏伤害时，全队全属性伤害加成提升30%，气动伤害加成额外提升30%，持续30秒。\n\n该信物在冥歌海墟中最多使用2次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_71500097_BgDescription",
+              "raw": "左盘落灰，右盘结痂。审判官，请放入你的砝码。",
+              "text": "左盘落灰，右盘结痂。审判官，请放入你的砝码。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_71500097_ObtainedShowDescription",
+              "raw": "角色附加集谐·偏移状态后，造成伤害最终提升40%，持续30秒。\n我方造成谐度破坏伤害时，全队全属性伤害加成提升30%，气动伤害加成额外提升30%，持续30秒。",
+              "text": "角色附加集谐·偏移状态后，造成伤害最终提升40%，持续30秒。\n我方造成谐度破坏伤害时，全队全属性伤害加成提升30%，气动伤害加成额外提升30%，持续30秒。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60005
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 50
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_50_Name",
+              "raw": "信物",
+              "text": "信物",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

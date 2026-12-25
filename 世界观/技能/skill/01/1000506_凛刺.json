@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "skills",
+      "kind": "技能",
+      "id": 1000506,
+      "title": "凛刺",
+      "source": {
+        "file": "db_skill.db",
+        "table": "skill",
+        "id": 1000506
+      },
+      "metadata": {
+        "SkillGroupId": 1102
+      },
+      "sections": [
+        {
+          "label": "技能",
+          "source": {
+            "file": "db_skill.db",
+            "table": "skill",
+            "id": 1000506
+          },
+          "fields": {
+            "名称": {
+              "key": "Skill_1000506_SkillName",
+              "raw": "凛刺",
+              "text": "凛刺",
+              "status": "ok"
+            },
+            "技能描述": {
+              "key": "Skill_1000506_SkillDescribe",
+              "raw": "挥刀坠击 ，造成<color=Ice>冷凝伤害</color>，留下1道【<te href=850036>冰棘</te>】。",
+              "text": "挥刀坠击 ，造成冷凝伤害，留下1道【冰棘】。",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "Skill_1000506_SkillResume",
+              "raw": "造成<color=Ice>冷凝伤害</color>，留下1道【冰棘】。",
+              "text": "造成冷凝伤害，留下1道【冰棘】。",
+              "status": "ok"
+            },
+            "补充描述": {
+              "key": "Skill_1000506_SkillDescribe",
+              "raw": "挥刀坠击 ，造成<color=Ice>冷凝伤害</color>，留下1道【<te href=850036>冰棘</te>】。",
+              "text": "挥刀坠击 ，造成冷凝伤害，留下1道【冰棘】。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

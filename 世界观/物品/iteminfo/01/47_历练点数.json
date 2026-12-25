@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 47,
+      "title": "历练点数",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 47
+      },
+      "metadata": {
+        "ItemType": 0
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 47
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_47_Name",
+              "raw": "历练点数",
+              "text": "历练点数",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_47_AttributesDescription",
+              "raw": "历练点数可提升历练等级。",
+              "text": "历练点数可提升历练等级。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_47_BgDescription",
+              "raw": "战士们的磨砺汇聚为历练点数，为不落旌旗提供能量。",
+              "text": "战士们的磨砺汇聚为历练点数，为不落旌旗提供能量。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_47_ObtainedShowDescription",
+              "raw": "历练点数可提升历练等级。",
+              "text": "历练点数可提升历练等级。",
+              "status": "ok"
+            }
+          },
+          "item_type": 0
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

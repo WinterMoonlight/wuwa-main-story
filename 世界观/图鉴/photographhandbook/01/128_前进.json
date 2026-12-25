@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "留影图鉴",
+      "id": 128,
+      "title": "前进",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "photographhandbook",
+        "id": 128
+      },
+      "metadata": {
+        "Type": 137
+      },
+      "sections": [
+        {
+          "label": "留影图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "photographhandbook",
+            "id": 128
+          },
+          "fields": {
+            "名称": {
+              "key": "PhotographHandBook_128_Name",
+              "raw": "前进",
+              "text": "前进",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "PhotographHandBook_128_Descrtption",
+              "raw": "向未知深处，迈出一步。",
+              "text": "向未知深处，迈出一步。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "plottype",
+            "id": 137
+          },
+          "fields": {
+            "分类": {
+              "key": "PlotType_137_TypeDescription",
+              "raw": "拉海洛 第三章 昨夜群星",
+              "text": "拉海洛 第三章 昨夜群星",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

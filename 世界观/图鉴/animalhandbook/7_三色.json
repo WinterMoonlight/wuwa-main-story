@@ -1,0 +1,55 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "动物图鉴",
+      "id": 7,
+      "title": "三色",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "animalhandbook",
+        "id": 7
+      },
+      "metadata": {
+        "MeshId": 390069
+      },
+      "sections": [
+        {
+          "label": "动物图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "animalhandbook",
+            "id": 7
+          },
+          "fields": {
+            "名称": {
+              "key": "AnimalHandBook_7_Name",
+              "raw": "三色",
+              "text": "三色",
+              "status": "ok"
+            },
+            "种类": {
+              "key": "AnimalHandBook_7_TypeDescrtption",
+              "raw": "兽类",
+              "text": "兽类",
+              "status": "ok"
+            },
+            "地点": {
+              "key": "AnimalHandBook_7_Place",
+              "raw": "瑝珑",
+              "text": "瑝珑",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "AnimalHandBook_7_Descrtption",
+              "raw": "三色是全世界家庭中最常见的宠物之一，属于猫科。头圆面短，身上有黑、橘、白三种颜色，毛发短而光亮滑润。活泼好动，需要较大的活动空间，大多出现在城镇中的空旷地带。",
+              "text": "三色是全世界家庭中最常见的宠物之一，属于猫科。头圆面短，身上有黑、橘、白三种颜色，毛发短而光亮滑润。活泼好动，需要较大的活动空间，大多出现在城镇中的空旷地带。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

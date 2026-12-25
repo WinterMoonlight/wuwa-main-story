@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 72010034,
+      "title": "扉页书馆回忆录",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 72010034
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 72010034
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_72010034_Name",
+              "raw": "扉页书馆回忆录",
+              "text": "扉页书馆回忆录",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_72010034_AttributesDescription",
+              "raw": "于阿维纽林收集到的书籍。",
+              "text": "于阿维纽林收集到的书籍。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_72010034_BgDescription",
+              "raw": "“岁主教导我们成为照亮世间的灯塔，但并没有让我们忘记照亮身边的人。”",
+              "text": "“岁主教导我们成为照亮世间的灯塔，但并没有让我们忘记照亮身边的人。”",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_72010034_ObtainedShowDescription",
+              "raw": "于阿维纽林收集到的书籍。",
+              "text": "于阿维纽林收集到的书籍。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

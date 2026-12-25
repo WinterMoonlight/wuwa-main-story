@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70330001,
+      "title": "特制的嘻嘻果冻",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70330001
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70330001
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70330001_Name",
+              "raw": "特制的嘻嘻果冻",
+              "text": "特制的嘻嘻果冻",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70330001_AttributesDescription",
+              "raw": "依照食品安全检测结果，每样配料都是常见物，但却糅合出了复杂新奇的味道。",
+              "text": "依照食品安全检测结果，每样配料都是常见物，但却糅合出了复杂新奇的味道。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70330001_BgDescription",
+              "raw": "明明是第一次尝到，却令你感到怀念。",
+              "text": "明明是第一次尝到，却令你感到怀念。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70330001_ObtainedShowDescription",
+              "raw": "依照食品安全检测结果，每样配料都是常见物，但却糅合出了复杂新奇的味道。",
+              "text": "依照食品安全检测结果，每样配料都是常见物，但却糅合出了复杂新奇的味道。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

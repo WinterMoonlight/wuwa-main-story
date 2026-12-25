@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 44010031,
+      "title": "「莫内」",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 44010031
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 44010031
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_44010031_Name",
+              "raw": "「莫内」",
+              "text": "「莫内」",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_44010031_AttributesDescription",
+              "raw": "拉古那地区的特殊掉落物，可用此在“埃弗拉德银行”兑换各种道具。",
+              "text": "拉古那地区的特殊掉落物，可用此在“埃弗拉德银行”兑换各种道具。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_44010031_BgDescription",
+              "raw": "拉古那不再流通的旧币「莫内」，由埃弗拉德银行发行。\n现今，「莫内」的纪念价值已远大于使用价值，埃弗拉德银行正着手回收。",
+              "text": "拉古那不再流通的旧币「莫内」，由埃弗拉德银行发行。\n现今，「莫内」的纪念价值已远大于使用价值，埃弗拉德银行正着手回收。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_44010031_ObtainedShowDescription",
+              "raw": "拉古那地区的特殊掉落物，可用此在“埃弗拉德银行”兑换各种道具。",
+              "text": "拉古那地区的特殊掉落物，可用此在“埃弗拉德银行”兑换各种道具。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 15
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_15_Name",
+              "raw": "特殊代币",
+              "text": "特殊代币",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 359,
+      "title": "诸相流转由心定",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 359
+      },
+      "metadata": {
+        "GroupId": 1311,
+        "GroupIndex": 5,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 359
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_359_NodeName",
+              "raw": "诸相流转由心定",
+              "text": "诸相流转由心定",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_359_AttributesDescription",
+              "raw": "处于<color=Highlight>照世相</color>时，心受到的伤害降低{0}。\n心受到致命伤害时，此次伤害不会使心倒下，并回复心{1}生命上限的生命值，同时免疫伤害和受击，持续{2}秒。该效果每{3}分钟可触发1次。",
+              "text": "处于照世相时，心受到的伤害降低{0}。\n心受到致命伤害时，此次伤害不会使心倒下，并回复心{1}生命上限的生命值，同时免疫伤害和受击，持续{2}秒。该效果每{3}分钟可触发1次。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

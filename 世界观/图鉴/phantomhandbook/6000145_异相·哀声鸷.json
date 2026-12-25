@@ -1,0 +1,116 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "声骸图鉴",
+      "id": 6000145,
+      "title": "异相·哀声鸷",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "phantomhandbook",
+        "id": 6000145
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "声骸图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "phantomhandbook",
+            "id": 6000145
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "种类": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "强度": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "地点": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述一": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "标题二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述二": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "声骸",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomitem",
+            "id": 60001455
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_350000010_Name",
+              "raw": "异相·哀声鸷",
+              "text": "异相·哀声鸷",
+              "status": "ok"
+            }
+          },
+          "skill_id": 281008
+        },
+        {
+          "label": "声骸技能",
+          "source": {
+            "file": "db_phantom.db",
+            "table": "phantomskill",
+            "id": 1882
+          },
+          "fields": {
+            "技能说明": {
+              "key": "PhantomSkill_280008_DescriptionEx",
+              "raw": "使用声骸技能，幻形为哀声鸷发动二连爪击，分别造成{0}、{1}衍射伤害。\n幻形后，自身衍射伤害加成提升{2}，共鸣解放伤害加成提升{3}，持续{4}秒。\n技能冷却：{5}秒",
+              "text": "使用声骸技能，幻形为哀声鸷发动二连爪击，分别造成{0}、{1}衍射伤害。\n幻形后，自身衍射伤害加成提升{2}，共鸣解放伤害加成提升{3}，持续{4}秒。\n技能冷却：{5}秒",
+              "status": "ok"
+            },
+            "技能简述": {
+              "key": "PhantomSkill_280008_SimplyDescription",
+              "raw": "幻形为哀声鸷，连续攻击敌人造成衍射伤害，提高自身的衍射和共鸣解放伤害。",
+              "text": "幻形为哀声鸷，连续攻击敌人造成衍射伤害，提高自身的衍射和共鸣解放伤害。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

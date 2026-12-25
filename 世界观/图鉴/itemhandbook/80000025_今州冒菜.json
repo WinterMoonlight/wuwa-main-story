@@ -1,0 +1,87 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "物品图鉴",
+      "id": 80000025,
+      "title": "今州冒菜",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "itemhandbook",
+        "id": 80000025
+      },
+      "metadata": {
+        "Type": 2
+      },
+      "sections": [
+        {
+          "label": "物品图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbook",
+            "id": 80000025
+          },
+          "fields": {
+            "类别": {
+              "key": "ItemHandBook_80000025_Title",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80000025
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80000025_Name",
+              "raw": "今州冒菜",
+              "text": "今州冒菜",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80000025_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者28%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者28%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80000025_BgDescription",
+              "raw": "瑝珑矿工因工作忙碌，故而把各种香料和食材扔进去煮食而成的菜肴，后逐渐演变成了如今的今州冒菜。",
+              "text": "瑝珑矿工因工作忙碌，故而把各种香料和食材扔进去煮食而成的菜肴，后逐渐演变成了如今的今州冒菜。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80000025_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者28%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者28%暴击率，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "归类",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "itemhandbooktype",
+            "id": 2
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemHandBookType_2_Descrtption",
+              "raw": "美食",
+              "text": "美食",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

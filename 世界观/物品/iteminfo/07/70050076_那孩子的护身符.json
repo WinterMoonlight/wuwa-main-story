@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050076,
+      "title": "那孩子的护身符",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050076
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050076
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050076_Name",
+              "raw": "那孩子的护身符",
+              "text": "那孩子的护身符",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050076_AttributesDescription",
+              "raw": "线条柔和质感莹润的护身符，雕刻着罗伊族的图案。",
+              "text": "线条柔和质感莹润的护身符，雕刻着罗伊族的图案。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050076_BgDescription",
+              "raw": "一枚罗伊族的护身符，曾被带着它的孩子珍重地握着，却不慎丢失。\n现在，它漂流到了你的手中，向你证明着这一切并非毫无意义。此刻世界宁静美好，正如你在自己走的道路上所期望的那样。\n那段不长不短的缘分，由它而起，也归于它。",
+              "text": "一枚罗伊族的护身符，曾被带着它的孩子珍重地握着，却不慎丢失。\n现在，它漂流到了你的手中，向你证明着这一切并非毫无意义。此刻世界宁静美好，正如你在自己走的道路上所期望的那样。\n那段不长不短的缘分，由它而起，也归于它。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050076_ObtainedShowDescription",
+              "raw": "那孩子的护身符",
+              "text": "那孩子的护身符",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

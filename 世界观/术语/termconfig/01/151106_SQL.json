@@ -1,0 +1,49 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 151106,
+      "title": "SQL",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 151106
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 151106
+          },
+          "fields": {
+            "名称": {
+              "key": "Term151106_Title",
+              "raw": "SQL",
+              "text": "SQL",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term151106_Desc",
+              "raw": "施放<color=Highlight>共鸣技能·死锁</color>后露西进入<color=Highlight>算法压缩</color>状态，并获得{0}层<color=Highlight>SQL</color>。\n<color=Highlight>算法压缩</color>状态下，施放<color=Highlight>共鸣技能·死锁</color>不会重复获得<color=Highlight>SQL</color>。\n施放<color=Highlight>重击·多线程</color>时若自身持有<color=Highlight>SQL</color>，则使本次伤害倍率提升{1}%并移除<color=Highlight>SQL</color>。\n施放<color=Highlight>重击·多线程</color>时若自身未持有<color=Highlight>SQL</color>，则损失{2}%的当前生命值；当露西生命低于{3}%时，不消耗生命值。",
+              "text": "施放共鸣技能·死锁后露西进入算法压缩状态，并获得{0}层SQL。\n算法压缩状态下，施放共鸣技能·死锁不会重复获得SQL。\n施放重击·多线程时若自身持有SQL，则使本次伤害倍率提升{1}%并移除SQL。\n施放重击·多线程时若自身未持有SQL，则损失{2}%的当前生命值；当露西生命低于{3}%时，不消耗生命值。",
+              "status": "ok"
+            }
+          },
+          "term": "SQL",
+          "arguments": [
+            "1",
+            "270",
+            "20",
+            "1"
+          ],
+          "rendered": "施放共鸣技能·死锁后露西进入算法压缩状态，并获得1层SQL。\n算法压缩状态下，施放共鸣技能·死锁不会重复获得SQL。\n施放重击·多线程时若自身持有SQL，则使本次伤害倍率提升270%并移除SQL。\n施放重击·多线程时若自身未持有SQL，则损失20%的当前生命值；当露西生命低于1%时，不消耗生命值。"
+        }
+      ]
+    }
+  ]
+}

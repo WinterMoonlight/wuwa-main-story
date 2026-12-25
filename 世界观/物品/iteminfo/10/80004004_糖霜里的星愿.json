@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80004004,
+      "title": "糖霜里的星愿",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80004004
+      },
+      "metadata": {
+        "ItemType": 60007
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80004004
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80004004_Name",
+              "raw": "糖霜里的星愿",
+              "text": "糖霜里的星愿",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80004004_AttributesDescription",
+              "raw": "2026年生日纪念入口，使用后可以回顾友人的祝福。",
+              "text": "2026年生日纪念入口，使用后可以回顾友人的祝福。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80004004_BgDescription",
+              "raw": "奶油、糖霜、戚风胚……伙伴们用所有与幸福相关的食材，制作出这块散发着甜香的「美梦」，只为你闭眼许愿时的那抹笑颜。一口柔软，仿佛能尝见回忆的温度——那些同行的日子、未说出口的祝愿，都融化在此刻的香气里。",
+              "text": "奶油、糖霜、戚风胚……伙伴们用所有与幸福相关的食材，制作出这块散发着甜香的「美梦」，只为你闭眼许愿时的那抹笑颜。一口柔软，仿佛能尝见回忆的温度——那些同行的日子、未说出口的祝愿，都融化在此刻的香气里。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80004004_ObtainedShowDescription",
+              "raw": "2026年生日纪念入口，使用后可以回顾友人的祝福。",
+              "text": "2026年生日纪念入口，使用后可以回顾友人的祝福。",
+              "status": "ok"
+            }
+          },
+          "item_type": 60007
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 21
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_21_Name",
+              "raw": "任务道具",
+              "text": "任务道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

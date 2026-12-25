@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 310000020,
+      "title": "裂变幼岩",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 310000020
+      },
+      "metadata": {
+        "MonsterId": 390070052,
+        "Type": 0
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 310000020
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000020_Name",
+              "raw": "裂变幼岩",
+              "text": "裂变幼岩",
+              "status": "ok"
+            },
+            "描述": {
+              "key": "MonsterInfo_310000020_DiscoveredDes",
+              "raw": "碎岩构筑的残象，常和先锋幼岩一同出现。\n与先锋幼岩不同的是，裂变幼岩的能量更活跃且不稳定，在外部的冲击下容易爆炸，有被其他残象当作投掷武器的情况。",
+              "text": "碎岩构筑的残象，常和先锋幼岩一同出现。\n与先锋幼岩不同的是，裂变幼岩的能量更活跃且不稳定，在外部的冲击下容易爆炸，有被其他残象当作投掷武器的情况。",
+              "status": "ok"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 310000020
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_310000020_Name",
+              "raw": "裂变幼岩",
+              "text": "裂变幼岩",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_310000020_UndiscoveredDes",
+              "raw": "出现在山岩地区的静默种残象，因形如熔岩，常常被人容易忽略，危险度隶属于轻波级。",
+              "text": "出现在山岩地区的静默种残象，因形如熔岩，常常被人容易忽略，危险度隶属于轻波级。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_310000020_DiscoveredDes",
+              "raw": "碎岩构筑的残象，常和先锋幼岩一同出现。\n与先锋幼岩不同的是，裂变幼岩的能量更活跃且不稳定，在外部的冲击下容易爆炸，有被其他残象当作投掷武器的情况。",
+              "text": "碎岩构筑的残象，常和先锋幼岩一同出现。\n与先锋幼岩不同的是，裂变幼岩的能量更活跃且不稳定，在外部的冲击下容易爆炸，有被其他残象当作投掷武器的情况。",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

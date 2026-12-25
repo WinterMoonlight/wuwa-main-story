@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400374,
+      "title": "缄默的铁心",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400374
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400374
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400374_Name",
+              "raw": "缄默的铁心",
+              "text": "缄默的铁心",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400374_AttributesDescription",
+              "raw": "波莱默斯的掉落物，用于共鸣者突破。",
+              "text": "波莱默斯的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400374_BgDescription",
+              "raw": "祈祷的手臂之下，被战火烧蚀的千万个呼声熔成它铁的心脏，因此它不再言语。\n从它生长出冰冷的炮管，倾诉出喷吐的火舌，将倾泻的弹雨替代它无法言说的恐惧和苦恨——\n直到安眠的花朵从枪炮中开放，轻柔的绿草在钢铁上生根。花和草摇摆在风里，代替了没能说出口的，他们所有的话。",
+              "text": "祈祷的手臂之下，被战火烧蚀的千万个呼声熔成它铁的心脏，因此它不再言语。\n从它生长出冰冷的炮管，倾诉出喷吐的火舌，将倾泻的弹雨替代它无法言说的恐惧和苦恨——\n直到安眠的花朵从枪炮中开放，轻柔的绿草在钢铁上生根。花和草摇摆在风里，代替了没能说出口的，他们所有的话。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400374_ObtainedShowDescription",
+              "raw": "波莱默斯的掉落物，用于共鸣者突破。",
+              "text": "波莱默斯的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 7
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_7_Name",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

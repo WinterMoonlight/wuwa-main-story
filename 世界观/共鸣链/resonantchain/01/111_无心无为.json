@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "chains",
+      "kind": "共鸣链",
+      "id": 111,
+      "title": "无心无为",
+      "source": {
+        "file": "db_resonate_chain.db",
+        "table": "resonantchain",
+        "id": 111
+      },
+      "metadata": {
+        "GroupId": 1405,
+        "GroupIndex": 3,
+        "NodeType": 1
+      },
+      "sections": [
+        {
+          "label": "共鸣链",
+          "source": {
+            "file": "db_resonate_chain.db",
+            "table": "resonantchain",
+            "id": 111
+          },
+          "fields": {
+            "名称": {
+              "key": "ResonantChain_111_NodeName",
+              "raw": "无心无为",
+              "text": "无心无为",
+              "status": "ok"
+            },
+            "效果": {
+              "key": "ResonantChain_111_AttributesDescription",
+              "raw": "共鸣技能<color=Highlight>静气循行</color>进入<color=Highlight>架势姿态</color>持续{0}秒后，可以直接打出共鸣技能<color=Highlight>行气反击</color>。",
+              "text": "共鸣技能静气循行进入架势姿态持续{0}秒后，可以直接打出共鸣技能行气反击。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "PrefabTextItem_Empty_Text",
+              "raw": "",
+              "text": "",
+              "status": "empty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

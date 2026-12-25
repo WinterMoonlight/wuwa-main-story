@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 70050082,
+      "title": "标准飞镖",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 70050082
+      },
+      "metadata": {
+        "ItemType": 7
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 70050082
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_70050082_Name",
+              "raw": "标准飞镖",
+              "text": "标准飞镖",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_70050082_AttributesDescription",
+              "raw": "新联邦常见的标准飞镖，比较容易上手。",
+              "text": "新联邦常见的标准飞镖，比较容易上手。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_70050082_BgDescription",
+              "raw": "dnt/废弃删除",
+              "text": "dnt/废弃删除",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_70050082_ObtainedShowDescription",
+              "raw": "新联邦常见的标准飞镖，比较容易上手。",
+              "text": "新联邦常见的标准飞镖，比较容易上手。",
+              "status": "ok"
+            }
+          },
+          "item_type": 7
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 33
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_33_Name",
+              "raw": "关卡道具",
+              "text": "关卡道具",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

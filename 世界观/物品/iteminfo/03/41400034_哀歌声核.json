@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 41400034,
+      "title": "哀歌声核",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 41400034
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 41400034
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_41400034_Name",
+              "raw": "哀歌声核",
+              "text": "哀歌声核",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_41400034_AttributesDescription",
+              "raw": "哀声鸷的掉落物，用于共鸣者突破。",
+              "text": "哀声鸷的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_41400034_BgDescription",
+              "raw": "哀声鸷的声核，吟唱着永不消逝的哀歌。触碰到声核的人会为巨大的孤独与失落感裹挟，并不自觉地流泪。但这并非共情，或许只是一种情绪过敏。",
+              "text": "哀声鸷的声核，吟唱着永不消逝的哀歌。触碰到声核的人会为巨大的孤独与失落感裹挟，并不自觉地流泪。但这并非共情，或许只是一种情绪过敏。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_41400034_ObtainedShowDescription",
+              "raw": "哀声鸷的掉落物，用于共鸣者突破。",
+              "text": "哀声鸷的掉落物，用于共鸣者突破。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 7
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_7_Name",
+              "raw": "共鸣者突破材料",
+              "text": "共鸣者突破材料",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

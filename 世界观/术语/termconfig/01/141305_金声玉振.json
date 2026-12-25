@@ -1,0 +1,46 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 141305,
+      "title": "金声玉振",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 141305
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 141305
+          },
+          "fields": {
+            "名称": {
+              "key": "Term141305_Title",
+              "raw": "金声玉振",
+              "text": "金声玉振",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term141305_Desc",
+              "raw": "施放<color=Highlight>共鸣技能·浮声一刹·行罚</color>可获得{0}点<color=Highlight>【琴心】</color>并移除<color=Highlight>金声玉振</color>。",
+              "text": "施放共鸣技能·浮声一刹·行罚可获得{0}点【琴心】并移除金声玉振。",
+              "status": "ok"
+            }
+          },
+          "term": "金声玉振",
+          "arguments": [
+            "30"
+          ],
+          "rendered": "施放共鸣技能·浮声一刹·行罚可获得30点【琴心】并移除金声玉振。"
+        }
+      ]
+    }
+  ]
+}

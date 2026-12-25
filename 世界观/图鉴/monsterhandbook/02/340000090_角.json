@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "handbook",
+      "kind": "敌人图鉴",
+      "id": 340000090,
+      "title": "角",
+      "source": {
+        "file": "db_handbook.db",
+        "table": "monsterhandbook",
+        "id": 340000090
+      },
+      "metadata": {
+        "MonsterId": 6000059,
+        "Type": 3
+      },
+      "sections": [
+        {
+          "label": "敌人图鉴",
+          "source": {
+            "file": "db_handbook.db",
+            "table": "monsterhandbook",
+            "id": 340000090
+          },
+          "fields": {
+            "名称": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            },
+            "描述": {
+              "key": "",
+              "raw": null,
+              "text": "",
+              "status": "unconfigured"
+            }
+          }
+        },
+        {
+          "label": "关联正文",
+          "source": {
+            "file": "db_monster_Info.db",
+            "table": "monsterinfo",
+            "id": 340000090
+          },
+          "fields": {
+            "名称": {
+              "key": "MonsterInfo_340000090_Name",
+              "raw": "角",
+              "text": "角",
+              "status": "ok"
+            },
+            "未发现描述": {
+              "key": "MonsterInfo_340000090_UndiscoveredDes",
+              "raw": "瑝珑岁主之其一，其形如龙，掌握着时序之能，是今州文明的引导者。",
+              "text": "瑝珑岁主之其一，其形如龙，掌握着时序之能，是今州文明的引导者。",
+              "status": "ok"
+            },
+            "发现后描述": {
+              "key": "MonsterInfo_340000090_DiscoveredDes",
+              "raw": "该敌人<color=Light>衍射伤害</color><color=HighlightB>抗性提高</color>。\n该敌人<color=Thunder>导电伤害</color><color=HighlightB>抗性提高</color>。\n瑝珑岁主之其一，今州文明的引导者。\n威严而不容质疑的“神祇”，通晓着今州的过去、现在与将来。「角」手握时序之能，时流常伴其身，岁月瀚海于祂而言不过是泥沼浅滩，一朝乘云而去，只消一瞬，天地间便已日月更替，星移斗转。\n「四时有序，万物有常，是为天之道。」",
+              "text": "该敌人衍射伤害抗性提高。\n该敌人导电伤害抗性提高。\n瑝珑岁主之其一，今州文明的引导者。\n威严而不容质疑的“神祇”，通晓着今州的过去、现在与将来。「角」手握时序之能，时流常伴其身，岁月瀚海于祂而言不过是泥沼浅滩，一朝乘云而去，只消一瞬，天地间便已日月更替，星移斗转。\n「四时有序，万物有常，是为天之道。」",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

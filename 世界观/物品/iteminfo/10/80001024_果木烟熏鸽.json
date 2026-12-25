@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80001024,
+      "title": "果木烟熏鸽",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80001024
+      },
+      "metadata": {
+        "ItemType": 1
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80001024
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80001024_Name",
+              "raw": "果木烟熏鸽",
+              "text": "果木烟熏鸽",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80001024_AttributesDescription",
+              "raw": "提高队伍中所有共鸣者55%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者55%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80001024_BgDescription",
+              "raw": "莫特斐在荒野中历练时发明的菜品，最初经常会因控制不了自己的火力而浪费食材，如今已驾轻就熟。外焦里嫩，甜香四溢的同时，又很好地保留了肉质本身的鲜美。",
+              "text": "莫特斐在荒野中历练时发明的菜品，最初经常会因控制不了自己的火力而浪费食材，如今已驾轻就熟。外焦里嫩，甜香四溢的同时，又很好地保留了肉质本身的鲜美。",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80001024_ObtainedShowDescription",
+              "raw": "提高队伍中所有共鸣者55%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "text": "提高队伍中所有共鸣者55%防御力，持续时间30分钟，在多人游戏中仅对自己的角色生效。",
+              "status": "ok"
+            }
+          },
+          "item_type": 1
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 23
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_23_Name",
+              "raw": "菜肴",
+              "text": "菜肴",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

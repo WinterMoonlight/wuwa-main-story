@@ -1,0 +1,47 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "terms",
+      "kind": "术语",
+      "id": 131112,
+      "title": "响应同奏",
+      "source": {
+        "file": "db_Term.db",
+        "table": "termconfig",
+        "id": 131112
+      },
+      "metadata": {},
+      "sections": [
+        {
+          "label": "术语",
+          "source": {
+            "file": "db_Term.db",
+            "table": "termconfig",
+            "id": 131112
+          },
+          "fields": {
+            "名称": {
+              "key": "Term131112_Title",
+              "raw": "响应同奏",
+              "text": "响应同奏",
+              "status": "ok"
+            },
+            "释义": {
+              "key": "Term131112_Desc",
+              "raw": "当前角色拥有<color=Highlight>响应同奏</color>的能力，该效果联机状态下不会生效。\n队伍中的登场角色拥有<color=Highlight>同奏</color>时，若切换至该角色，该角色施放<color=Highlight>变奏技能</color>后<color=Highlight>响应同奏</color>，队伍中的角色获得{0}层<color=Highlight>【同奏增益】</color>，持续{1}秒。\n该角色至多以此方式提供{0}层<color=Highlight>【同奏增益】</color>。",
+              "text": "当前角色拥有响应同奏的能力，该效果联机状态下不会生效。\n队伍中的登场角色拥有同奏时，若切换至该角色，该角色施放变奏技能后响应同奏，队伍中的角色获得{0}层【同奏增益】，持续{1}秒。\n该角色至多以此方式提供{0}层【同奏增益】。",
+              "status": "ok"
+            }
+          },
+          "term": "响应同奏",
+          "arguments": [
+            "1",
+            "30"
+          ],
+          "rendered": "当前角色拥有响应同奏的能力，该效果联机状态下不会生效。\n队伍中的登场角色拥有同奏时，若切换至该角色，该角色施放变奏技能后响应同奏，队伍中的角色获得1层【同奏增益】，持续30秒。\n该角色至多以此方式提供1层【同奏增益】。"
+        }
+      ]
+    }
+  ]
+}

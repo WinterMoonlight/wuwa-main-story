@@ -1,0 +1,72 @@
+{
+  "schema_version": "4.0-lore-1",
+  "records": [
+    {
+      "category": "items",
+      "kind": "物品",
+      "id": 80601003,
+      "title": "通用·贴纸包",
+      "source": {
+        "file": "db_item.db",
+        "table": "iteminfo",
+        "id": 80601003
+      },
+      "metadata": {
+        "ItemType": 11
+      },
+      "sections": [
+        {
+          "label": "物品",
+          "source": {
+            "file": "db_item.db",
+            "table": "iteminfo",
+            "id": 80601003
+          },
+          "fields": {
+            "名称": {
+              "key": "ItemInfo_80601003_Name",
+              "raw": "通用·贴纸包",
+              "text": "通用·贴纸包",
+              "status": "ok"
+            },
+            "用途": {
+              "key": "ItemInfo_80601003_AttributesDescription",
+              "raw": "撕开后可获得一个<color=#ed354d>传说</color>品质的随机通用贴纸",
+              "text": "撕开后可获得一个传说品质的随机通用贴纸",
+              "status": "ok"
+            },
+            "背景": {
+              "key": "ItemInfo_80601003_BgDescription",
+              "raw": "运气也是实力的一种",
+              "text": "运气也是实力的一种",
+              "status": "ok"
+            },
+            "获得说明": {
+              "key": "ItemInfo_80601003_ObtainedShowDescription",
+              "raw": null,
+              "text": "",
+              "status": "missing"
+            }
+          },
+          "item_type": 11
+        },
+        {
+          "label": "物品分类",
+          "source": {
+            "file": "db_item.db",
+            "table": "itemshowtype",
+            "id": 10
+          },
+          "fields": {
+            "分类": {
+              "key": "ItemShowType_10_Name",
+              "raw": "消耗品",
+              "text": "消耗品",
+              "status": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
